@@ -1,0 +1,526 @@
+{
+ "id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+ "titre": "L'ammoniac, un futur carburant pour les transports maritimes",
+ "source": "Labolycée — Bac 2024 Centres étrangers 1 J2, exercice 1",
+ "discipline": "chimie",
+ "theme": "Acide-base ; titrage ; avancement ; électrolyse",
+ "points_total": 9,
+ "contexte": "NH3 : Z(N) = 7 ; électronégativités χ(N) = 3,04, χ(H) = 2,20, χ(O) = 3,44 ; molécule pyramidale. pKA(NH4+/NH3) = 9,2. Indicateurs : hélianthine 3,1–4,4 ; rouge de méthyle 4,2–6,2 ; BBT 6,0–7,6 (jaune/bleu) ; thymolphtaléine 9,3–10,5. Expérience du jet d'eau, puis ajout de BBT ; solution d'ammoniac de pH 11,0. Titrage simulé de VB = 20,0 mL par HCl CA = 0,100 mol/L : méthode des tangentes, Véq = 10,0 mL et pHéq ≈ 5,5. Synthèse : 6,0 mol de N2 + 6,0 mol de H2 donnent 0,80 mol de NH3. Projet de Pilbara : 640 t de H2 par an ; rendement de production d'ammoniac de 20 %. Électrodes : 2H+ + 2e− → H2 ; 2H2O → O2 + 4H+ + 4e−. L'électrode A est reliée à la borne négative, l'électrode B à la borne positive ; 4,0 mL de gaz recueillis côté A et 2,0 mL côté B. Vm = 24 L/mol ; NA = 6,02×10^23 ; e = 1,6×10^−19 C ; Q = I·Δt = ne·NA·e ; durée 3 min 20 s ; I = 0,16 A ; M(H) = 1,0 ; M(N) = 14,0 g/mol.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.5,
+   "textuel": false,
+   "enonce": "Représenter le schéma de Lewis de NH3.",
+   "corrige": "N lié à 3 H avec un doublet non liant.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Schéma correct."
+    }
+   ],
+   "erreurs": [],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Donner un argument justifiant la grande solubilité de l'ammoniac dans l'eau.",
+   "corrige": "Liaisons N–H polarisées (Δχ = 0,84) et géométrie pyramidale : NH3 est polaire, comme l'eau (solvant polaire) ; des liaisons hydrogène sont possibles.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Liaisons N–H polarisées (différence d'électronégativité 0,84)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Géométrie pyramidale : molécule polaire, comme l'eau (affinité ou liaisons hydrogène)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Conclut que NH3 est apolaire car symétrique."
+    },
+    {
+     "critere": "C1",
+     "desc": "Argumente avec la masse molaire."
+    }
+   ],
+   "tolerances": [
+    "Argument « liaisons hydrogène » seul partiellement accepté."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Définir une base selon Brönsted.",
+   "corrige": "Espèce capable de capter un proton H+.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Capte un proton H+."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Cède un proton."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Écrire l'équation de la réaction de l'ammoniac avec l'eau.",
+   "corrige": "NH3 + H2O ⇄ NH4+ + HO−.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "equation",
+     "attendu": "NH3 + H2O ⇄ NH4+ + HO−."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Produit H3O+."
+    },
+    {
+     "critere": "C1",
+     "desc": "Charges non conservées."
+    }
+   ],
+   "tolerances": [
+    "Simple flèche acceptée."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "En déduire, en justifiant, la couleur de la solution avec le BBT.",
+   "corrige": "Formation d'ions HO− : pH > 7,6, donc le BBT est bleu.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Formation de HO− : solution basique (pH > 7,6)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Bleu."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Jaune."
+    },
+    {
+     "critere": "C1",
+     "desc": "Pas de justification."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Indiquer l'espèce prédominante à pH = 11,0, à l'aide d'un diagramme de prédominance.",
+   "corrige": "pH 11,0 > pKA = 9,2 : NH3 prédomine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Diagramme : NH4+ si pH < 9,2, NH3 au-dessus."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "NH3."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Répond NH4+."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Écrire l'équation support du titrage.",
+   "corrige": "NH3 + H3O+ → NH4+ + H2O.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "equation",
+     "attendu": "NH3 + H3O+ → NH4+ + H2O."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Fait réagir HO− avec H3O+."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier l'utilisation du rouge de méthyle pour ce titrage.",
+   "corrige": "pHéq ≈ 5,5, compris dans la zone de virage du rouge de méthyle (4,2–6,2).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "pHéq ≈ 5,5."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Zone de virage contenant pHéq."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Suppose pHéq = 7."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la concentration CB de la solution d'ammoniac.",
+   "corrige": "Véq = 10,0 mL ; CB·VB = CA·Véq ⇒ CB = 0,100×10,0/20,0 = 5,0×10^−2 mol/L.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Véq = 10,0 mL."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Relation à l'équivalence (1:1)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "5,0×10^−2 mol/L."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Inverse VB et Véq."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Écrire l'équation de synthèse de l'ammoniac.",
+   "corrige": "N2 + 3H2 → 2NH3.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "N2 + 3H2 → 2NH3."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "N2 + H2 → NH3 non équilibrée."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer l'avancement final xf, le comparer à xmax et conclure.",
+   "corrige": "2xf = 0,80 ⇒ xf = 0,40 mol. xmax : N2 → 6,0 mol ; H2 → 6,0/3 = 2,0 mol ; xmax = 2,0 mol (H2 limitant). xf < xmax : réaction non totale (τ = 20 %).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "xf = 0,40 mol."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "xmax = 2,0 mol (H2 limitant)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "xf < xmax : non totale."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "xf = 0,80 mol."
+    },
+    {
+     "critere": "C2",
+     "desc": "xmax = 6,0 mol (N2 limitant)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 0.5,
+   "textuel": false,
+   "enonce": "Indiquer les flèches représentant le sens du courant et celui des électrons (figure 4).",
+   "corrige": "Courant : flèche ③ ; électrons : flèche ②.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "lecture",
+     "attendu": "Flèches correctes."
+    }
+   ],
+   "erreurs": [],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q13",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Associer à chaque électrode (A, B) une équation électrochimique et nommer les gaz formés.",
+   "corrige": "A (borne −, réduction) : 2H+ + 2e− → H2, dihydrogène. B (borne +, oxydation) : 2H2O → O2 + 4H+ + 4e−, dioxygène.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Borne − : apport d'électrons, réduction."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "A : H2."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "B : O2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Inverse les gaz."
+    },
+    {
+     "critere": "C1",
+     "desc": "Pas de justification."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Écrire l'équation de l'électrolyse et valider la stœchiométrie avec les volumes de gaz (4,0 et 2,0 mL).",
+   "corrige": "2H2O → 2H2 + O2 ; volume de H2 (4,0 mL) double de celui de O2 (2,0 mL), conforme aux coefficients 2:1.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "2H2O → 2H2 + O2."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Rapport des volumes 2:1 conforme."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Équation non simplifiée (H+ et e− restants)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Associe 4,0 mL à O2."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer la quantité d'électricité Q et en déduire la quantité de matière d'électrons échangés.",
+   "corrige": "Q = 0,16×200 = 32 C ; ne = Q/(NA·e) = 32/(6,02×10^23×1,6×10^−19) ≈ 3,3×10^−4 mol.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Q = 32 C (Δt = 200 s)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "ne ≈ 3,3×10^−4 mol."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Δt = 3,20 min."
+    },
+    {
+     "critere": "C2",
+     "desc": "Multiplie par NA·e."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "En déduire le volume de dihydrogène attendu et le comparer à l'expérience.",
+   "corrige": "n(H2) = ne/2 ≈ 1,66×10^−4 mol ; V = n·Vm ≈ 4,0×10^−3 L = 4,0 mL : conforme aux 4,0 mL mesurés.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "n(H2) = ne/2."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "V ≈ 4,0 mL, comparé à l'expérience."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "n(H2) = ne (8,0 mL)."
+    }
+   ],
+   "tolerances": [
+    "Cohérent avec Q15."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q17",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la masse d'ammoniac produite en 2024 à partir des 640 t de H2 (rendement 20 %). Commenter. (Résolution de problème.)",
+   "corrige": "n(NH3) = 2/3·n(H2) ⇒ m(NH3) = 2/3×(640×10^6/2,0)×17,0 ≈ 3,6×10^9 g = 3,6×10^3 t (théorique) ; avec 20 % : ≈ 7,2×10^2 t, faible devant les 180 millions de tonnes produites par an dans le monde.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Stœchiométrie n(NH3) = 2/3·n(H2)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Masse théorique ≈ 3,6×10^3 t."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Avec rendement : ≈ 720 t, et commentaire."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise n(NH3) = 3/2·n(H2)."
+    },
+    {
+     "critere": "C3",
+     "desc": "Divise par 0,20 au lieu de multiplier."
+    },
+    {
+     "critere": "C2",
+     "desc": "M(H2) = 1,0 g/mol."
+    }
+   ],
+   "tolerances": [
+    "Démarche partielle valorisée."
+   ],
+   "alternatives": []
+  }
+ ]
+}

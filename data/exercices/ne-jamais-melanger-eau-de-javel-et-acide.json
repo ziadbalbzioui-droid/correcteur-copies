@@ -1,0 +1,531 @@
+{
+ "id": "ne-jamais-melanger-eau-de-javel-et-acide",
+ "titre": "Ne jamais mélanger eau de Javel et acide",
+ "source": "Labolycée — Bac 2024 Asie J1, exercice 1",
+ "discipline": "chimie",
+ "theme": "Acide-base ; oxydoréduction ; titrage ; cinétique",
+ "points_total": 9,
+ "contexte": "Eau de Javel : pH entre 11,5 et 12,5 ; couple HClO/ClO−, pKA = 7,5 ; C0(ClO−) = 0,40 mol/L. Mélange de 1 L d'eau de Javel et de 1 L d'acide chlorhydrique : solution Sm de pH ≈ 0. Couples HClO/Cl2 (HClO oxydant) et Cl2/Cl− (Cl− réducteur). Réaction : Cl− + HClO + H3O+ ⇄ Cl2(g) + 2H2O, supposée totale, HClO limitant (0,40 mol). Vm(Cl2) = 24 L/mol à 20 °C sous 1 atm. Acide chlorhydrique commercial : M(HCl) = 36,5 g/mol, w = 23 %, ρ = 1 120,0 g/L. Titrage : solution S = acide commercial dilué 500 fois (1,0 L) ; VS = 20,0 mL titrés par la soude Cb = 2,0×10^−2 mol/L ; document 2 : maximum de dpH/dVb à Véq = 14,0 mL. Dégradation de l'eau de Javel : 2ClO− + 2H2O → 2Cl− + O2 + 2H2O ; « à conserver au frais ». Document 3 : C(ClO−) décroît depuis 0,40 mol/L ; à 30 °C, C = 0,20 mol/L au bout d'environ 100 jours ; la décroissance est plus rapide à 35 °C et plus lente à 20 °C ; à 20 °C, après 540 jours, C ≈ 0,05 mol/L. La bouteille de l'étudiant était ouverte depuis 18 mois à 20 °C.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Représenter le diagramme de prédominance du couple HClO/ClO−.",
+   "corrige": "pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Frontière à pH = pKA = 7,5."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "HClO à gauche, ClO− à droite."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Inverse acide et base."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Indiquer l'espèce prédominante dans l'eau de Javel.",
+   "corrige": "pH ≈ 12 > 7,5 : ClO− prédomine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison : pH de l'eau de Javel (11,5–12,5) > pKA = 7,5."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "ClO− prédomine."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Répond HClO."
+    },
+    {
+     "critere": "C1",
+     "desc": "Affirme sans comparer au pKA."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier que, dans Sm (pH ≈ 0), les ions hypochlorite ont presque tous été transformés en HClO.",
+   "corrige": "pH ≈ 0 ≪ pKA = 7,5 : la forme acide HClO prédomine très largement.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison pH ≪ pKA."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "HClO largement majoritaire."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Compare au pH de l'eau de Javel."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Écrire les demi-équations redox des couples Cl2/Cl− et HClO/Cl2 en milieu acide.",
+   "corrige": "Cl2 + 2e− = 2Cl− ; 2HClO + 2H+ + 2e− = Cl2 + 2H2O.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Cl2 + 2e− = 2Cl−."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Conservation de Cl, O, H dans la demi-équation de HClO."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Conservation de la charge (2H+, 2e−)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Oublie le coefficient 2 devant HClO."
+    },
+    {
+     "critere": "C3",
+     "desc": "Électrons du mauvais côté."
+    }
+   ],
+   "tolerances": [
+    "Écriture avec H3O+ acceptée."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.",
+   "corrige": "Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Combinaison avec élimination des électrons."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Simplification jusqu'à l'équation donnée."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Additionne sans éliminer les électrons."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.",
+   "corrige": "Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "HClO limitant, stœchiométrie 1:1."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "n(Cl2) = 0,40 mol."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Divise par 2 (0,20 mol)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).",
+   "corrige": "V = n·Vm = 0,40×24 = 9,6 L.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "V = n·Vm."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "9,6 L."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "V = n/Vm."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.",
+   "corrige": "CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Masse de HCl dans 1 L = w·ρ."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "CA = w·ρ/M."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "≈ 7,1 mol/L."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise w = 23 au lieu de 0,23."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie ρ."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Écrire l'équation support du titrage.",
+   "corrige": "H3O+ + HO− → 2H2O.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "H3O+ + HO− → 2H2O."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Fait réagir Cl−."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).",
+   "corrige": "VA = 1,0 L/500 = 2,0 mL.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Conservation de la matière : VA = V/500."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "2,0 mL."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Erreur de conversion (0,2 mL)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.",
+   "corrige": "Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Pipette jaugée de 2,0 mL."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Fiole jaugée de 1 L."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Étapes : compléter au trait de jauge, homogénéiser."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prélève à l'éprouvette."
+    },
+    {
+     "critere": "C3",
+     "desc": "Verse l'eau sur l'acide concentré sans précaution, sans compléter au trait de jauge."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Vérifier que la concentration de l'acide commercial correspond à celle estimée en Q8. (Résolution de problème.)",
+   "corrige": "Véq = 14,0 mL (maximum de la dérivée). Cb·Véq = CS·VS ⇒ CS = 2,0×10^−2×14,0/20,0 = 1,4×10^−2 mol/L ; CA = 500·CS = 7,0 mol/L : conforme.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Véq = 14,0 mL."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Relation à l'équivalence (1:1)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Facteur de dilution 500."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "CA ≈ 7,0 mol/L : conforme à Q8."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Oublie la dilution."
+    },
+    {
+     "critere": "C1",
+     "desc": "Lit Véq au pH = 7 de façon imprécise."
+    }
+   ],
+   "tolerances": [
+    "Démarche partielle valorisée."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q13",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Définir le temps de demi-réaction et expliquer comment le mesurer sur la courbe « 30 °C ».",
+   "corrige": "Durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale. La réaction est totale : on lit l'abscisse du point où C = C0/2 = 0,20 mol/L, soit t1/2 ≈ 100 jours.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Définition (x = xf/2)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Réaction totale : C = C0/2 = 0,20 mol/L."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "t1/2 ≈ 100 jours."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Lit l'abscisse où C = 0,20 sur une autre courbe."
+    },
+    {
+     "critere": "C1",
+     "desc": "« Moitié de la durée totale »."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Caractériser, à l'aide des temps de demi-réaction, l'influence de la température sur la cinétique.",
+   "corrige": "t1/2 est plus court à 35 °C qu'à 30 °C, lui-même plus court qu'à 20 °C : la température est un facteur cinétique, elle accélère la dégradation.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Comparaison des t1/2 des trois courbes."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Plus la température est élevée, plus la réaction est rapide."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Conclusion inversée."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Justifier la recommandation « à conserver au frais ».",
+   "corrige": "À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Basse température : dégradation ralentie."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Invoque l'évaporation du produit."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.",
+   "corrige": "18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "C ≈ 0,05 mol/L après environ 540 jours à 20 °C."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Moins de ClO−, donc moins de Cl2 formé."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise la courbe à 35 °C."
+    },
+    {
+     "critere": "C2",
+     "desc": "Pas de lien avec la quantité de Cl2."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

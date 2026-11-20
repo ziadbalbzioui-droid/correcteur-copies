@@ -1,0 +1,29 @@
+{
+ "_doc": "Profils d'élèves. p_reussite = probabilité de valider un critère selon sa nature (utilisée pour les cas 'standard'). style = consignes d'écriture données au LLM rédacteur. mots = longueur indicative d'une réponse (hors questions de résolution de problème, où la longueur est doublée).",
+ "profils": {
+  "en_difficulte": {
+   "poids": 0.25,
+   "p_reussite": {"connaissance": 0.45, "raisonnement": 0.25, "expression": 0.3, "calcul": 0.35, "unite": 0.3, "lecture": 0.5, "equation": 0.35, "conclusion": 0.3},
+   "mots": [8, 45],
+   "style": "Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan."
+  },
+  "moyen": {
+   "poids": 0.35,
+   "p_reussite": {"connaissance": 0.7, "raisonnement": 0.5, "expression": 0.6, "calcul": 0.65, "unite": 0.55, "lecture": 0.7, "equation": 0.6, "conclusion": 0.55},
+   "mots": [15, 70],
+   "style": "Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… »."
+  },
+  "bon": {
+   "poids": 0.28,
+   "p_reussite": {"connaissance": 0.88, "raisonnement": 0.75, "expression": 0.85, "calcul": 0.85, "unite": 0.8, "lecture": 0.88, "equation": 0.85, "conclusion": 0.75},
+   "mots": [20, 90],
+   "style": "Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite."
+  },
+  "excellent": {
+   "poids": 0.12,
+   "p_reussite": {"connaissance": 0.96, "raisonnement": 0.92, "expression": 0.95, "calcul": 0.95, "unite": 0.93, "lecture": 0.95, "equation": 0.95, "conclusion": 0.9},
+   "mots": [20, 100],
+   "style": "Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique."
+  }
+ }
+}

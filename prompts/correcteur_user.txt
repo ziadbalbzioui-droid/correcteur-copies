@@ -1,0 +1,17 @@
+=== EXERCICE ===
+{{titre}}
+Contexte et données : {{contexte}}
+
+=== QUESTION {{question_id}} ({{points}} pt) ===
+{{enonce}}
+
+=== CORRIGÉ ===
+{{corrige}}
+
+=== GRILLE ===
+{{grille}}
+Tolérances : {{tolerances}}
+Méthodes alternatives acceptées : {{alternatives}}
+
+=== COPIE DE L'ÉLÈVE (transcription automatique) ===
+{{copie}}

@@ -1,0 +1,559 @@
+{
+ "id": "le-kefir-de-fruit",
+ "titre": "Le kéfir de fruit",
+ "source": "Labolycée — Bac 2026 Métropole J2, exercice 1",
+ "discipline": "chimie",
+ "theme": "Titrage conductimétrique ; cinétique ; spectroscopie IR ; extraction",
+ "points_total": 9,
+ "contexte": "Titrage conductimétrique de V1 = 250,0 mL d'eau du robinet par le nitrate d'argent C = 1,00×10^−2 mol/L : Ag+ + Cl− → AgCl(s). M(Cl) = 35,5 g/mol ; λ(Cl−) = 7,6 ; λ(NO3−) = 7,1 ; λ(Ag+) = 6,2 mS·m²/mol. Programme Python : ligne 4 « V1 = … » (volume titré en mL), ligne 5 « C = … » (mol/L), ligne 7 « VE = … », lignes 11 et 13 déjà écrites sur le modèle [valeur pour V = 0, V = VE, V = Vmax] ; ligne 15 « nproduit = [ … ] » (AgCl formé), volumes en mL convertis par 0.001. Figure 2 : σ diminue légèrement puis augmente ; les deux droites se coupent à VE = 10,8 mL. Teneur maximale en chlorure pour la fermentation : 2 g/L. Fermentation : C6H12O6 → 2 CH3CH2OH + 2 CO2(g) ; M(glucose) = 180,0 g/mol ; VBoisson = 1 L ; 20 g de glucose introduits ; suivi de la concentration en éthanol. Figure 3 : ln Cglu en fonction de t, droite d'équation ln Cglu = −5,34×10^−6·t − 2,22 ; t1/2 = ln2/k. Recette : fermenter au moins 24 h. IR : O–H 3 200–3 700 cm^−1 (forte, large) ; C=O 1 650–1 730 (forte, fine) ; C=C 1 620–1 680. Spectre B : bande forte et large vers 3 200–3 400 cm^−1 ; spectre A : pas de bande O–H. Seul l'acide citrique possède des liaisons O–H (le citral est un aldéhyde). Solubilités : limonène et citral très peu solubles dans l'eau, convenables dans l'acétate d'éthyle, grandes dans le cyclohexane ; acide citrique grande dans l'eau et dans l'acétate d'éthyle, nulle dans le cyclohexane. Miscibilité avec l'eau : acétate d'éthyle faible, cyclohexane nulle. CCM : l'extrait K donne une seule tache, à la même hauteur que l'acide citrique A.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.25,
+   "textuel": false,
+   "enonce": "Schématiser le dispositif de titrage.",
+   "corrige": "Burette (nitrate d'argent), bécher (eau du robinet), conductimètre, agitateur.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Schéma légendé."
+    }
+   ],
+   "erreurs": [],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Compléter les lignes 4 et 5 du programme par une valeur numérique.",
+   "corrige": "V1 = 250.0 (mL) ; C = 1E-2 (mol/L).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "V1 = 250.0."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "C = 1E-2 (ou 0.01)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "V1 = 0.25 alors que le programme travaille en mL."
+    },
+    {
+     "critere": "C2",
+     "desc": "C = 1E2."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Compléter la ligne 7 par l'expression du volume à l'équivalence.",
+   "corrige": "À l'équivalence : C·VE = C1·V1 ⇒ VE = C1*V1/C.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Relation à l'équivalence C·VE = C1·V1."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "VE = C1*V1/C."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "VE = C*V1/C1."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Compléter la ligne 15 (quantité d'AgCl formé pour V = 0, VE et Vmax).",
+   "corrige": "nproduit = [0, C*VE*0.001, C*VE*0.001] : rien au départ ; à l'équivalence et au-delà, AgCl formé = Ag+ versé jusqu'à l'équivalence.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "0 au départ, C·VE ensuite (constant après l'équivalence)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Conversion mL → L (×0.001)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit C*Vmax pour V = Vmax."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie la conversion des mL."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.25,
+   "textuel": false,
+   "enonce": "Tracer l'évolution de la quantité d'ions nitrate.",
+   "corrige": "Droite croissante passant par l'origine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Tracé correct."
+    }
+   ],
+   "erreurs": [],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Interpréter qualitativement l'évolution de la conductivité au cours du titrage.",
+   "corrige": "Avant l'équivalence : chaque Cl− consommé est remplacé par un NO3−, de conductivité molaire légèrement plus faible : σ diminue légèrement. Après : Ag+ et NO3− s'accumulent : σ augmente.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Remplacement de Cl− par NO3−."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "λ(NO3−) < λ(Cl−), donc diminution."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Après l'équivalence : accumulation d'Ag+ et NO3−, donc augmentation."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Dit que σ diminue car « les ions disparaissent »."
+    },
+    {
+     "critere": "C3",
+     "desc": "Oublie la phase après l'équivalence."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Déterminer la concentration en masse en ions chlorure de l'eau du robinet et conclure sur son utilisation. (Résolution de problème.)",
+   "corrige": "VE = 10,8 mL ; C1 = C·VE/V1 ; Cm = C·VE·M/V1 = 1,00×10^−2×10,8×35,5/250,0 ≈ 1,53×10^−2 g/L ≪ 2 g/L : eau utilisable.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "VE ≈ 10,8 mL (intersection des droites)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Cm = C·VE·M(Cl)/V1."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "≈ 1,5×10^−2 g/L."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Très inférieur à 2 g/L : utilisable."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Lit le minimum de σ de façon imprécise (ou 15 mL)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie de multiplier par M."
+    },
+    {
+     "critere": "C4",
+     "desc": "Pas de conclusion."
+    }
+   ],
+   "tolerances": [
+    "10,5 à 11,0 mL.",
+    "Démarche partielle valorisée."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Citer une autre méthode pour suivre la cinétique de la fermentation.",
+   "corrige": "Suivi de la pression (CO2 formé) en récipient clos, ou du volume de gaz dégagé, ou de la masse du système.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Méthode pertinente (pression ou volume de CO2, masse…)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Propose une CCM."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que nglu(t) = nglu(t0) − Céth(t)·VBoisson/2.",
+   "corrige": "nglu(t) = nglu(t0) − nglu consommé ; 1 glucose donne 2 éthanol : nglu consommé = néth/2 = Céth·V/2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Restant = initial − consommé."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Stœchiométrie : consommé = néth/2."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "néth = Céth·VBoisson."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Écrit consommé = 2·néth."
+    },
+    {
+     "critere": "C1",
+     "desc": "Recopie la relation sans justification."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": [
+    "Tableau d'avancement."
+   ]
+  },
+  {
+   "id": "Q10",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.",
+   "corrige": "v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "v = −dCglu/dt."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Ordre 1 : v = k·Cglu, d'où l'équation."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie le signe moins."
+    },
+    {
+     "critere": "C2",
+     "desc": "v = k·Cglu²."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.",
+   "corrige": "dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Dérivée correcte."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Somme nulle vérifiée."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Dérivée sans le facteur −k."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.",
+   "corrige": "ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "ln Cglu = ln Cglu(0) − k·t."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "La figure montre une droite."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit ln(a·e^b) = ln a × b."
+    },
+    {
+     "critere": "C2",
+     "desc": "Parle de proportionnalité."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q13",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer la masse de glucose initiale à partir de la modélisation. Commenter.",
+   "corrige": "ln Cglu(0) = −2,22 ⇒ Cglu(0) = e^−2,22 ≈ 0,109 mol/L ; m = 0,109×1,00×180,0 ≈ 19,5 g ≈ 20 g de la recette.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Ordonnée à l'origine −2,22, donc Cglu(0) = e^−2,22."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "m ≈ 19,5 g."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Cohérent avec les 20 g."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend Cglu(0) = −2,22."
+    },
+    {
+     "critere": "C1",
+     "desc": "Utilise 10^−2,22."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer le temps de demi-réaction et conclure sur la recette (la boisson doit rester sucrée).",
+   "corrige": "k = 5,34×10^−6 s^−1 ; t1/2 = ln2/k ≈ 1,30×10^5 s ≈ 36 h. Après 24 h, il reste plus de la moitié du sucre ; au-delà de quelques jours, la boisson devient peu sucrée : il faut la consommer rapidement.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "k = 5,34×10^−6 s^−1 (opposé de la pente)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "t1/2 ≈ 1,3×10^5 s ≈ 36 h."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Conclusion cohérente avec les 24 h de la recette."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend k = −5,34×10^−6 (négatif)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie la conversion en heures pour comparer à 24 h."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Attribuer les spectres A et B au citral et à l'acide citrique. Justifier.",
+   "corrige": "Le spectre B présente une bande O–H forte et large (3 200–3 400 cm^−1) : acide citrique, seule molécule avec des O–H. Le spectre A correspond au citral.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Bande O–H large sur le spectre B."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "B = acide citrique, A = citral."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Inverse les deux spectres."
+    },
+    {
+     "critere": "C1",
+     "desc": "Justifie par la bande C=O, commune aux deux."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Choisir le solvant le plus approprié pour extraire simultanément citral, acide citrique et limonène. Justifier.",
+   "corrige": "L'acétate d'éthyle : il dissout les trois espèces et est peu miscible avec l'eau. L'eau ne peut pas servir à séparer, et le cyclohexane ne dissout pas l'acide citrique.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Critères : solubilité des trois espèces et non-miscibilité avec l'eau."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Acétate d'éthyle."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Choisit le cyclohexane (non miscible) sans voir l'acide citrique."
+    },
+    {
+     "critere": "C1",
+     "desc": "Ignore le critère de miscibilité."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q17",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Déterminer, avec la CCM, l'espèce du citron présente dans le kéfir et responsable du goût acidulé.",
+   "corrige": "Une seule tache dans K, à la même hauteur que A : acide citrique.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Même hauteur de migration que A : acide citrique."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Répond citral."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

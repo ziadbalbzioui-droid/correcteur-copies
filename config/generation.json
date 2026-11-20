@@ -1,0 +1,55 @@
+{
+ "_doc": "Paramètres de génération des fiches (make_specs.py) et d'assemblage du dataset (build_dataset.py).",
+ "seed": 42,
+ "copies_par_question": 18,
+ "cas": {
+  "_doc": "Répartition des cas. standard : critères tirés selon le profil, avec équilibrage des notes. parfait : tout juste, rédaction propre. methode_alternative : tout juste par une méthode non prévue par le corrigé (si la grille en propose une). juste_mal_redige : tout juste mais forme très négligée (ne doit rien coûter). resultat_sans_justification : seuls les critères de résultat sont validés. hors_sujet / abandon : 0 point.",
+  "standard": 0.72,
+  "parfait": 0.05,
+  "methode_alternative": 0.05,
+  "juste_mal_redige": 0.07,
+  "resultat_sans_justification": 0.05,
+  "hors_sujet": 0.03,
+  "abandon": 0.03
+ },
+ "equilibrage_notes": {
+  "_doc": "Cas standard : la note cible est tirée uniformément par tranche de note relative (parmi les notes atteignables de la question), avec un poids réduit pour 0 et pour la note maximale. Sans cela, les questions à 1 ou 2 critères concentrent tout aux extrêmes.",
+  "actif": true,
+  "n_tranches": 5,
+  "poids_extremes": 0.6
+ },
+ "p_erreur_specifique": 0.7,
+ "p_defauts_forme": 0.35,
+ "generateurs": {
+  "_doc": "Proportion des copies rédigées par chaque modèle (diversité de style). Les noms doivent correspondre aux clés MODELS du notebook Kaggle.",
+  "qwen": 0.6,
+  "ministral": 0.4
+ },
+ "bruit_ocr": {
+  "_doc": "Taux d'erreur caractère simulé. Mettre le CER mesuré sur ton OCR une fois connu.",
+  "cer": 0.04,
+  "p_version_bruitee": 0.7
+ },
+ "split": {
+  "_doc": "Séparation par EXERCICE (jamais par copie) : val et test_synth contiennent des sujets jamais vus à l'entraînement. Le vrai test reste un jeu de copies réelles notées par un prof.",
+  "val": [
+   "la-wemba-mania",
+   "la-lessive-de-cendre",
+   "le-trombone-de-koenig",
+   "slam-dunk-au-golf",
+   "phytoremediation"
+  ],
+  "test_synth": [
+   "satellites-de-communication",
+   "une-synthese-non-totale-l-esterification",
+   "des-ecoulements-sanguins",
+   "la-face-cachee-de-la-lune",
+   "eau-de-quinton"
+  ]
+ },
+ "qc": {
+  "_doc": "Une copie est rejetée si la recorrection à l'aveugle s'écarte de la note imposée de plus de ecart_note_max_relatif × points de la question.",
+  "ecart_note_max_relatif": 0.34,
+  "taux_echantillon_revue": 0.05
+ }
+}

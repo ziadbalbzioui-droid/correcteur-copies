@@ -1,0 +1,9 @@
+# Sujets/corrigés Labolycée bruts : usage personnel, ne pas redistribuer
+data/raw/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+kaggle.json
+access_token

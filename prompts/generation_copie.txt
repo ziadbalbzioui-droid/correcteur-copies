@@ -1,0 +1,32 @@
+Tu es un générateur de données pour entraîner un correcteur automatique de copies de physique-chimie (bac, terminale spécialité). Tu dois écrire la réponse qu'un lycéen a rédigée sur sa copie pour UNE question, en respectant EXACTEMENT la fiche ci-dessous.
+
+=== EXERCICE ===
+{{titre}}
+Contexte et données : {{contexte}}
+
+=== QUESTION {{question_id}} ({{points}} pt) ===
+{{enonce}}
+
+=== CORRIGÉ DE RÉFÉRENCE (pour toi seulement) ===
+{{corrige}}
+
+=== FICHE DE LA COPIE À ÉCRIRE ===
+Profil de l'élève : {{profil_style}}
+Longueur indicative : entre {{mots_min}} et {{mots_max}} mots.
+Situation : {{consigne_cas}}
+
+Critères de la grille, avec ce que la copie doit faire pour chacun :
+{{criteres_fiche}}
+
+Défauts de forme à inclure (ils ne coûtent aucun point) :
+{{defauts_forme}}
+
+{{exemples}}=== RÈGLES ABSOLUES ===
+1. Un critère marqué VALIDÉ doit être clairement satisfait dans la copie : un correcteur doit pouvoir accorder les points sans hésiter.
+2. Un critère marqué RATÉ ne doit PAS être satisfait : l'élément correct correspondant ne doit apparaître nulle part dans la copie, ni barré, ni corrigé ensuite, ni sous une autre forme. Commets l'erreur indiquée de façon naturelle, comme un vrai élève qui croit avoir raison. Un correcteur qui lit la copie doit refuser ces points sans hésiter.
+3. Si un résultat dépend d'une erreur commise plus haut dans la copie, reste cohérent avec cette erreur (report d'erreur).
+3 bis. Si l'erreur imposée pour un critère RATÉ est incompatible avec un critère VALIDÉ (par exemple une formule fausse alors que le résultat qui en découle doit être juste), rate ce critère autrement, de façon compatible : en omettant l'étape ou la justification correspondante. La liste des critères VALIDÉS / RATÉS reste prioritaire sur l'erreur suggérée.
+4. N'écris JAMAIS de commentaire sur la copie : pas de « (erreur volontaire) », pas de mention des critères ou de la fiche. L'élève ne sait pas qu'il se trompe.
+5. N'écris que le texte de la copie, sans titre, sans guillemets, sans « Réponse : ». Commence directement par la réponse de l'élève.
+6. Écriture manuscrite retranscrite : formules en texte simple (v = d/t, 3,0×10^8 m/s, √(2gH), Δt…), virgule décimale française, passages barrés notés ~~ainsi~~ s'il y en a (un passage barré ne doit jamais contenir la bonne réponse d'un critère RATÉ).
+7. Avant d'écrire, relis la liste : chaque VALIDÉ est présent, chaque RATÉ est absent ou faux.

@@ -1,0 +1,86 @@
+{
+ "id": "datation",
+ "titre": "Datation d'une roche lunaire (Apollo 17)",
+ "source": "Labolycée — Bac 2026 Asie J2, exercice 2",
+ "discipline": "physique",
+ "theme": "Nucléaire",
+ "points_total": 4,
+ "contexte": "Datation par la méthode rubidium-strontium d'une roche lunaire rapportée par Apollo 17. Noyaux : Rb-86 (Z=37, A=86), Rb-87 (Z=37, A=87), Sr-86 (Z=38, A=86), Sr-87 (Z=38, A=87). Demi-vie du rubidium 87 : t1/2 = 4,88×10^10 ans. Le rubidium 87 se désintègre en strontium 87 stable. Loi de décroissance (relation 1) : N(t) = N0·exp(−λt). Modélisation des mesures (figure 1) : y = 0,0650·x + 0,6990 avec y = N(Sr87)/N(Sr86) et x = N(Rb87)/N(Sr86). Relation théorique : y = (exp(λ·tR) − 1)·x + [N(Sr87)/N(Sr86)]0.",
+ "questions": [
+  {"id": "Q1", "points": 0.5, "textuel": true,
+   "enonce": "Choisir, en justifiant, la paire de noyaux isotopes parmi (Rb-86 ; Sr-86) ou (Sr-86 ; Sr-87).",
+   "corrige": "Des isotopes ont le même nombre de protons Z mais des nombres de neutrons (donc A) différents. (Rb-86 ; Sr-86) : Z = 37 ≠ 38. (Sr-86 ; Sr-87) : même Z = 38, A différents → ce sont des isotopes.",
+   "criteres": [
+    {"id": "C1", "points": 0.25, "nature": "connaissance", "attendu": "Définition des isotopes : même Z, nombre de neutrons (ou A) différent."},
+    {"id": "C2", "points": 0.25, "nature": "raisonnement", "attendu": "Choix de (Sr-86 ; Sr-87) justifié par la comparaison des Z."}],
+   "erreurs": [
+    {"critere": "C1", "desc": "Définit les isotopes comme ayant le même nombre de masse A."},
+    {"critere": "C2", "desc": "Choisit (Rb-86 ; Sr-86) parce qu'ils ont le même nombre 86."},
+    {"critere": "C2", "desc": "Donne la bonne paire sans aucune justification."}],
+   "tolerances": ["« même élément chimique » accepté à la place de « même Z »."],
+   "alternatives": []},
+  {"id": "Q2", "points": 0.5, "textuel": true,
+   "enonce": "Écrire l'équation de la réaction de désintégration du rubidium 87 en strontium 87.",
+   "corrige": "Rb(87,37) → Sr(87,38) + e(0,−1), obtenue par conservation du nombre de charge (37 = 38 + Z → Z = −1) et du nombre de masse (A = 0).",
+   "criteres": [
+    {"id": "C1", "points": 0.25, "nature": "equation", "attendu": "Utilisation des lois de conservation (charge et nombre de masse)."},
+    {"id": "C2", "points": 0.25, "nature": "equation", "attendu": "Équation correcte avec la particule e(0,−1)."}],
+   "erreurs": [
+    {"critere": "C2", "desc": "Écrit un positon e(0,+1) au lieu d'un électron (erreur de signe sur Z)."},
+    {"critere": "C2", "desc": "Fait apparaître une particule alpha He(4,2)."},
+    {"critere": "C1", "desc": "Écrit l'équation sans mentionner ni vérifier les lois de conservation."}],
+   "tolerances": ["Lois de Soddy implicites acceptées si l'équation est équilibrée et écrite proprement."],
+   "alternatives": []},
+  {"id": "Q3", "points": 0.5, "textuel": true,
+   "enonce": "En déduire le nom de la particule émise et le type de radioactivité mis en jeu.",
+   "corrige": "La particule émise est un électron ; il s'agit d'une radioactivité β−.",
+   "criteres": [
+    {"id": "C1", "points": 0.25, "nature": "connaissance", "attendu": "Particule émise : électron."},
+    {"id": "C2", "points": 0.25, "nature": "connaissance", "attendu": "Radioactivité β−."}],
+   "erreurs": [
+    {"critere": "C2", "desc": "Annonce une radioactivité β+."},
+    {"critere": "C1", "desc": "Nomme la particule « neutron » ou « proton »."},
+    {"critere": "C2", "desc": "Écrit « radioactivité bêta » sans préciser le signe."}],
+   "tolerances": ["Cohérence avec une équation fausse en Q2 : pas de double sanction si le raisonnement est cohérent."],
+   "alternatives": []},
+  {"id": "Q4", "points": 0.5, "textuel": true,
+   "enonce": "Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.",
+   "corrige": "Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.",
+   "criteres": [
+    {"id": "C1", "points": 0.5, "nature": "connaissance", "attendu": "Durée nécessaire pour que la moitié des noyaux radioactifs initialement présents se soient désintégrés (ou N(t1/2) = N0/2)."}],
+   "erreurs": [
+    {"critere": "C1", "desc": "Parle de « la moitié de la durée de vie » de l'élément."},
+    {"critere": "C1", "desc": "Dit « le temps pour que tous les noyaux se désintègrent »."}],
+   "tolerances": ["La relation N(t1/2) = N0/2 seule est acceptée."],
+   "alternatives": []},
+  {"id": "Q5", "points": 0.75, "textuel": true,
+   "enonce": "Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.",
+   "corrige": "N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.",
+   "criteres": [
+    {"id": "C1", "points": 0.25, "nature": "raisonnement", "attendu": "Point de départ : N(t1/2) = N0/2 injecté dans la relation 1."},
+    {"id": "C2", "points": 0.25, "nature": "expression", "attendu": "exp(−λ·t1/2) = 1/2 puis passage au logarithme népérien."},
+    {"id": "C3", "points": 0.25, "nature": "expression", "attendu": "Gestion correcte du signe (ln(1/2) = −ln 2) et conclusion t1/2 = ln2/λ."}],
+   "erreurs": [
+    {"critere": "C3", "desc": "Oublie le signe moins et écrit ln(1/2) = ln 2."},
+    {"critere": "C2", "desc": "Passe au log décimal (log) au lieu du ln."},
+    {"critere": "C1", "desc": "Part directement du résultat à démontrer (raisonnement circulaire)."}],
+   "tolerances": [],
+   "alternatives": ["Partir de exp(λ·t1/2) = 2 directement."]},
+  {"id": "Q6", "points": 1.25, "textuel": true,
+   "enonce": "Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)",
+   "corrige": "Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).",
+   "criteres": [
+    {"id": "C1", "points": 0.25, "nature": "raisonnement", "attendu": "Identification : coefficient directeur 0,0650 = exp(λ·tR) − 1."},
+    {"id": "C2", "points": 0.25, "nature": "expression", "attendu": "Expression littérale tR = ln(1,0650)/λ avec λ = ln2/t1/2."},
+    {"id": "C3", "points": 0.25, "nature": "calcul", "attendu": "Valeur tR ≈ 4,4×10^9 ans."},
+    {"id": "C4", "points": 0.25, "nature": "unite", "attendu": "Unité (années) et nombre de chiffres significatifs cohérent."},
+    {"id": "C5", "points": 0.25, "nature": "conclusion", "attendu": "Commentaire pertinent (comparaison à l'âge de la Terre/système solaire, ordre de grandeur cohérent)."}],
+   "erreurs": [
+    {"critere": "C1", "desc": "Identifie l'ordonnée à l'origine 0,6990 à exp(λ·tR) − 1."},
+    {"critere": "C2", "desc": "Écrit tR = ln(0,0650)/λ (oubli du +1), d'où un âge négatif."},
+    {"critere": "C3", "desc": "Utilise λ = t1/2/ln2 (relation inversée), valeur absurde."},
+    {"critere": "C5", "desc": "Ne commente pas le résultat ou affirme que la roche est plus vieille que l'Univers sans s'en étonner."}],
+   "tolerances": ["Valeur entre 4,4 et 4,5×10^9 ans acceptée.", "Démarche partielle valorisée même si elle n'aboutit pas."],
+   "alternatives": ["Calcul de λ numériquement d'abord (λ ≈ 1,42×10^−11 an^−1) puis tR."]}
+ ]
+}

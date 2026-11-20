@@ -1,0 +1,335 @@
+{
+  "id": "radar-pedagogique-equipe-d-un-panneau-solaire",
+  "titre": "Radar pédagogique équipé d'un panneau solaire",
+  "source": "Labolycée — Bac 2025 Centres étrangers 1 J1, exercice 2",
+  "discipline": "physique",
+  "theme": "Photovoltaïque ; effet Doppler ; cinématique",
+  "points_total": 6,
+  "contexte": "Panneau photovoltaïque 850 mm × 950 mm, rendement annoncé 20 % ; Plum = E×S ; éclairement moyen E = 600 W/m². Figure 3 : sur la courbe P(U) à 600 W/m², le maximum vaut 100 W. Modèle de radar en classe : émetteur et récepteur d'ultrasons fixes, plaque sur un chariot à vitesse constante. Température 21,0 °C, donc v(son) = 344,25 m/s (tableau). Δf = 2·fE·vchariot/v. Chronophotographie (figure 7) : 13 intervalles entre t0 = 0 et t13 = 0,429 s ; positions x6 = 19,8 mm, x8 = 26,2 mm, x10 = 32,8 mm, x12 = 39,3 mm. Figure 8a (courbe A) : points à peu près constants autour de 0,096 m/s ; figure 8b (courbe B) : droite passant par l'origine et par le point (0,25 s ; 0,024 m). Figure 9 (chariot immobile) : 5 périodes du signal reçu entre 20 µs et 138 µs. Chariot en mouvement vers le radar : Δf = 22,7 Hz.",
+  "questions": [
+    {
+      "id": "Q1",
+      "points": 0.5,
+      "textuel": true,
+      "enonce": "Justifier, avec la figure 3, que la puissance électrique maximale vaut Pm = 100 W dans les conditions d'éclairement du radar.",
+      "corrige": "L'éclairement est de 600 W/m² ; sur la courbe P(U) correspondant à 600 W/m², le maximum vaut 100 W.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "Choix de la courbe à 600 W/m²."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "Maximum de P lu à 100 W."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C1",
+          "desc": "Lit la courbe I(U) au lieu de P(U)."
+        },
+        {
+          "critere": "C1",
+          "desc": "Utilise la courbe d'un autre éclairement."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    },
+    {
+      "id": "Q2",
+      "points": 0.75,
+      "textuel": true,
+      "enonce": "Calculer le rendement η du panneau. Conclure.",
+      "corrige": "η = Pm/(E·S) = 100/(600×0,850×0,950) ≈ 0,206 = 20,6 % ≈ 20 % annoncé.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "expression",
+          "attendu": "η = Pm/(E·S)."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "≈ 21 % (surface en m²)."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "conclusion",
+          "attendu": "Conforme à la valeur annoncée."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C2",
+          "desc": "Dimensions laissées en mm."
+        },
+        {
+          "critere": "C1",
+          "desc": "Rapport inversé."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    },
+    {
+      "id": "Q3",
+      "points": 0.5,
+      "textuel": true,
+      "enonce": "Décrire qualitativement l'effet Doppler.",
+      "corrige": "Lorsque la source et le récepteur sont en mouvement relatif, la fréquence reçue diffère de la fréquence émise : plus élevée au rapprochement, plus faible à l'éloignement.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "connaissance",
+          "attendu": "Décalage de fréquence dû au mouvement relatif."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "connaissance",
+          "attendu": "Sens du décalage (rapprochement → fréquence plus élevée)."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C2",
+          "desc": "Inverse le sens du décalage."
+        },
+        {
+          "critere": "C1",
+          "desc": "Parle d'un changement de vitesse de l'onde."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    },
+    {
+      "id": "Q4",
+      "points": 1.0,
+      "textuel": true,
+      "enonce": "Calculer les vitesses v7 et v11 du chariot aux dates t7 et t11.",
+      "corrige": "τ = 0,429/13 s. v7 = (x8 − x6)/(2τ) = (26,2 − 19,8)×10^−3/(2×0,033) ≈ 9,70×10^−2 m/s ; v11 = (x12 − x10)/(2τ) = (39,3 − 32,8)×10^−3/0,066 ≈ 9,85×10^−2 m/s.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "expression",
+          "attendu": "Vitesse par les positions encadrantes : v7 = (x8 − x6)/(t8 − t6)."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "Intervalle de temps 2×0,429/13 ≈ 0,066 s."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "v7 ≈ 9,7×10^−2 m/s."
+        },
+        {
+          "id": "C4",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "v11 ≈ 9,9×10^−2 m/s."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C2",
+          "desc": "Prend 0,429 s comme intervalle."
+        },
+        {
+          "critere": "C1",
+          "desc": "Divise x7 par t7."
+        },
+        {
+          "critere": "C3",
+          "desc": "Garde les positions en cm sans le dire."
+        }
+      ],
+      "tolerances": [
+        "Résultat en cm/s accepté s'il est cohérent."
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "Q5",
+      "points": 0.75,
+      "textuel": true,
+      "enonce": "Associer, en justifiant, les courbes A et B aux grandeurs x(t) et vx(t).",
+      "corrige": "Courbe A (figure 8a) : valeurs constantes proches des vitesses calculées (≈ 0,097 m/s), donc vx. Courbe B (figure 8b) : grandeur croissante avec le temps, donc la position x.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "raisonnement",
+          "attendu": "A = vx justifié (valeurs proches de Q4, constantes)."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "raisonnement",
+          "attendu": "B = x justifié (croissante)."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "Justification appuyée sur les valeurs des figures."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C1",
+          "desc": "Inverse A et B."
+        },
+        {
+          "critere": "C3",
+          "desc": "Associe sans justification."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    },
+    {
+      "id": "Q6",
+      "points": 0.75,
+      "textuel": true,
+      "enonce": "Estimer la vitesse moyenne du chariot à partir d'une des figures 8a ou 8b.",
+      "corrige": "Figure 8b : droite passant par l'origine, coefficient directeur 0,024/0,25 ≈ 9,6×10^−2 m/s (ou figure 8a : valeur moyenne ≈ 9,6×10^−2 m/s).",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "raisonnement",
+          "attendu": "Méthode : coefficient directeur de x(t) ou moyenne de vx."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "Point de lecture correct (0,25 s ; 0,024 m)."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "≈ 9,6×10^−2 m/s."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C2",
+          "desc": "Lecture d'un point hors de la droite."
+        },
+        {
+          "critere": "C3",
+          "desc": "Calcule t/x."
+        }
+      ],
+      "tolerances": [
+        "9 à 10×10^−2 m/s."
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "Q7",
+      "points": 0.75,
+      "textuel": true,
+      "enonce": "Déterminer la période TR du signal reçu (chariot immobile) et en déduire que fE = 42 kHz.",
+      "corrige": "5 périodes entre 20 et 138 µs : TR = 118/5 = 23,6 µs ; fR = 1/TR ≈ 4,24×10^4 Hz. Chariot immobile, pas d'effet Doppler : fE = fR ≈ 42 kHz.",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "TR ≈ 23,6 µs (mesure sur plusieurs périodes)."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "f = 1/T ≈ 42 kHz."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "raisonnement",
+          "attendu": "Chariot immobile : fE = fR."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C1",
+          "desc": "Mesure une seule période imprécisément (ou 138 µs/5)."
+        },
+        {
+          "critere": "C3",
+          "desc": "Ne justifie pas l'égalité fE = fR."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    },
+    {
+      "id": "Q8",
+      "points": 1.0,
+      "textuel": true,
+      "enonce": "Calculer vchariot par effet Doppler (Δf = 22,7 Hz) et comparer aux résultats de Q4 et Q6.",
+      "corrige": "vchariot = Δf·v/(2fE) = 22,7×344,25/(2×42×10^3) ≈ 9,3×10^−2 m/s, proche de 9,6 à 9,9×10^−2 m/s obtenus avant (écarts de quelques mm/s).",
+      "criteres": [
+        {
+          "id": "C1",
+          "points": 0.25,
+          "nature": "expression",
+          "attendu": "vchariot = Δf·v/(2fE)."
+        },
+        {
+          "id": "C2",
+          "points": 0.25,
+          "nature": "lecture",
+          "attendu": "v = 344,25 m/s à 21 °C."
+        },
+        {
+          "id": "C3",
+          "points": 0.25,
+          "nature": "calcul",
+          "attendu": "≈ 9,3×10^−2 m/s."
+        },
+        {
+          "id": "C4",
+          "points": 0.25,
+          "nature": "conclusion",
+          "attendu": "Comparaison : valeurs proches."
+        }
+      ],
+      "erreurs": [
+        {
+          "critere": "C2",
+          "desc": "Utilise c = 3,00×10^8 m/s."
+        },
+        {
+          "critere": "C1",
+          "desc": "Oublie le facteur 2."
+        },
+        {
+          "critere": "C4",
+          "desc": "Pas de comparaison."
+        }
+      ],
+      "tolerances": [],
+      "alternatives": []
+    }
+  ]
+}

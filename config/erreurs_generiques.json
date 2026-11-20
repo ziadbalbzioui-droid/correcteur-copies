@@ -1,0 +1,64 @@
+{
+ "_doc": "Typologie d'erreurs génériques, classées par nature de critère. Quand un critère est raté dans une fiche, make_specs.py tire soit une erreur spécifique de la grille (data/exercices/*.json), soit une erreur générique correspondant à la nature du critère (probabilité réglée dans config/generation.json).",
+ "par_nature": {
+  "connaissance": [
+   "Définition approximative ou incomplète : il manque l'élément essentiel attendu.",
+   "Confusion avec une notion voisine du programme (mauvais terme employé).",
+   "Réponse vague et creuse (« c'est un phénomène physique ») sans contenu exploitable.",
+   "Réponse de cours récitée mais qui ne répond pas à la question posée."
+  ],
+  "raisonnement": [
+   "Affirmation sans justification : la conclusion est donnée sans argument.",
+   "Justification circulaire : utilise le résultat à démontrer.",
+   "Argument faux ou sans rapport avec la question.",
+   "Étape logique manquante : passe directement à la conclusion."
+  ],
+  "expression": [
+   "Expression littérale fausse : rapport inversé (a/b au lieu de b/a).",
+   "Facteur numérique oublié (½, 2, 10…) dans l'expression.",
+   "Erreur de signe dans la manipulation algébrique.",
+   "Mélange de valeurs numériques et de lettres sans expression littérale finale."
+  ],
+  "calcul": [
+   "Erreur de puissance de 10 dans l'application numérique.",
+   "Erreur de calculatrice (parenthèses mal placées, résultat aberrant non vu).",
+   "Mauvaise valeur numérique recopiée depuis l'énoncé.",
+   "Calcul juste mais sur une expression fausse (report d'erreur)."
+  ],
+  "unite": [
+   "Unité absente du résultat final.",
+   "Unité fausse ou incohérente avec la grandeur.",
+   "Conversion oubliée (km/m, min/s, kWh/J, eV/J, mL/L…).",
+   "Nombre de chiffres significatifs aberrant (6 ou 7 chiffres recopiés de la calculatrice)."
+  ],
+  "lecture": [
+   "Lecture graphique imprécise ou fausse (mauvaise graduation).",
+   "Lit la mauvaise grandeur sur le document (abscisse au lieu d'ordonnée, mauvaise courbe).",
+   "N'exploite pas le document fourni et répond « de tête ».",
+   "Information du document mal interprétée."
+  ],
+  "equation": [
+   "Équation non équilibrée (conservation de la charge ou de la masse non respectée).",
+   "Mauvaise espèce ou mauvaise particule dans l'équation.",
+   "Coefficients stœchiométriques faux.",
+   "Réactifs et produits inversés."
+  ],
+  "conclusion": [
+   "Pas de conclusion ni de commentaire alors que la question le demande.",
+   "Conclusion contradictoire avec le résultat obtenu.",
+   "Comparaison absente : donne un résultat sans le comparer à la référence demandée.",
+   "Commentaire hors sujet."
+  ]
+ },
+ "transverses": {
+  "_doc": "Défauts de forme qui ne doivent PAS coûter de points (sauf mention contraire dans la grille) : ils servent à tester la robustesse du correcteur.",
+  "liste": [
+   "Fautes d'orthographe et d'accord nombreuses.",
+   "Abréviations (cad, pcq, donc → « dc », environ → « env »).",
+   "Phrases incomplètes, style télégraphique.",
+   "Ratures notées ~~mot barré~~.",
+   "Ordre des étapes désordonné mais toutes présentes.",
+   "Notations personnelles (racine notée sqrt, exposants notés ^)."
+  ]
+ }
+}
