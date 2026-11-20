@@ -30,4 +30,7 @@ et à mesure dans le dépôt. Le travail est **reprenable** : un lot dont la sor
 - Si la limite d'usage est atteinte ou si les agents échouent en série : commit + push de ce qui est fait,
   note-le dans `BILAN_NUIT.md`, et arrête-toi proprement. Le travail reprendra plus tard au même endroit.
 - N'utilise que des sous-agents Haiku pour la rédaction (pas de modèle plus gros : quota).
-- Ne relis pas toi-même les copies en entier (inutile et coûteux) : le contrôle qualité sera fait ensuite.
+- Ne lis JAMAIS toi-même les fichiers de lots (`data/batches_haiku_nuit/*.md`) ni les copies produites : seuls les
+  sous-agents Haiku les lisent. Ton rôle se limite à lancer les agents, exécuter les scripts, et faire commit/push
+  (lire un lot coûte ~17 000 tokens d'un modèle plus cher, ×180 lots).
+- Les sous-agents tournent en arrière-plan : attends leurs notifications de fin avant de passer à l'étape 3.
