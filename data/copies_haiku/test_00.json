@@ -1,0 +1,12 @@
+[
+  {
+    "spec_id": "combustible-mox-pour-limiter-les-dechets-radioactifs__Q1__012",
+    "copie": "dans le noyau U 235 il y a 92 électrons. pour les neutrons je fais (235 - 92 × 2) à la calculatrice ça donne 51 neutrons je pense que c'est bon",
+    "justifications": {
+      "C1": "RATÉ : l'élève écrit 92 électrons, confusion avec une notion voisine ; le nombre est bon mais le terme employé pour les particules du noyau est faux.",
+      "C2": "RATÉ : calcul posé avec des parenthèses mal placées, (235 - 92 × 2) = 51 neutrons ; résultat aberrant (plus petit que le nombre de nucléons) non vérifié."
+    },
+    "commentaire": "Attention au vocabulaire : relis la définition des particules présentes dans le noyau et ne confonds pas avec celles du cortège électronique. Pour le calcul, vérifie l'ordre des opérations et si ton résultat est cohérent avec le nombre total de nucléons.",
+    "ajustement": null
+  }
+]
