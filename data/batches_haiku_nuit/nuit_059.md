@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Expérience de Lenard : électrode de zinc éclairée dan
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__008`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__009`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -68,7 +78,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__010`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -79,7 +89,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__011`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -113,7 +123,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__014`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__015`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -133,7 +143,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__016`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -143,7 +153,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q1__017`
 Question Q1 (0,5 pt) : Décrire l'effet photoélectrique.
 Corrigé (pour toi seulement) : Émission d'électrons par un métal éclairé par une radiation lumineuse ; s'explique par le modèle particulaire : un photon d'énergie suffisante arrache un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -154,7 +164,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__002`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -178,7 +188,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__004`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -189,7 +199,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__005`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -200,7 +210,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__006`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -214,7 +224,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__007`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -250,7 +260,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__010`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -261,7 +271,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__011`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -285,7 +295,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__013`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -297,7 +307,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__014`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -310,7 +320,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__015`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -322,7 +332,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__016`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -333,7 +343,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q2__017`
 Question Q2 (0,75 pt) : Calculer la fréquence seuil νS permettant une émission photoélectrique pour le zinc.
 Corrigé (pour toi seulement) : Wext = h·νS ⇒ νS = Wext/h = 4,3×1,60×10^−19 / 6,63×10^−34 ≈ 1,0×10^15 Hz.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -344,7 +354,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__002`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -379,7 +389,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__005`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -392,7 +402,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__006`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -416,7 +426,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__008`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -438,7 +448,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__010`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -450,7 +460,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__011`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -473,7 +483,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__013`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -484,7 +494,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__014`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -497,7 +507,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__015`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -509,7 +519,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__016`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -522,7 +532,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q3__017`
 Question Q3 (0,75 pt) : En déduire la longueur d'onde correspondante et préciser le domaine des ondes électromagnétiques.
 Corrigé (pour toi seulement) : λS = c/νS = 3,00×10^8 / 1,04×10^15 ≈ 2,9×10^−7 m (289 nm) < 400 nm : domaine des ultraviolets.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -533,7 +543,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q4__002`
 Question Q4 (0,5 pt) : On éclaire le zinc avec λ = 250 nm. Justifier que l'effet photoélectrique se produit.
 Corrigé (pour toi seulement) : λ = 250 nm < λS ≈ 289 nm donc Ephoton = hc/λ > Wext : le photon a assez d'énergie pour arracher un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -545,7 +555,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q4__003`
 Question Q4 (0,5 pt) : On éclaire le zinc avec λ = 250 nm. Justifier que l'effet photoélectrique se produit.
 Corrigé (pour toi seulement) : λ = 250 nm < λS ≈ 289 nm donc Ephoton = hc/λ > Wext : le photon a assez d'énergie pour arracher un électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -567,7 +577,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q4__005`
 Question Q4 (0,5 pt) : On éclaire le zinc avec λ = 250 nm. Justifier que l'effet photoélectrique se produit.
 Corrigé (pour toi seulement) : λ = 250 nm < λS ≈ 289 nm donc Ephoton = hc/λ > Wext : le photon a assez d'énergie pour arracher un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -588,7 +598,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q4__007`
 Question Q4 (0,5 pt) : On éclaire le zinc avec λ = 250 nm. Justifier que l'effet photoélectrique se produit.
 Corrigé (pour toi seulement) : λ = 250 nm < λS ≈ 289 nm donc Ephoton = hc/λ > Wext : le photon a assez d'énergie pour arracher un électron.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -609,7 +619,7 @@ Critères :
 ### Fiche `l-effet-photoelectrique-et-ses-applications__Q4__009`
 Question Q4 (0,5 pt) : On éclaire le zinc avec λ = 250 nm. Justifier que l'effet photoélectrique se produit.
 Corrigé (pour toi seulement) : λ = 250 nm < λS ≈ 289 nm donc Ephoton = hc/λ > Wext : le photon a assez d'énergie pour arracher un électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :

@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Traitement du paludisme : 3 prises par jour de 8 mg de qu
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__004`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -61,7 +71,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__005`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -88,7 +98,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__007`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -102,7 +112,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__008`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -115,7 +125,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__009`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -130,7 +140,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__010`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__011`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -159,7 +169,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__012`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -199,7 +209,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__015`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -226,7 +236,7 @@ Critères :
 ### Fiche `le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante__Q9__017`
 Question Q9 (1 pt) : Expliquer si une personne de 50 kg peut utiliser le Schweppes pour traiter le paludisme. (Résolution de problème.)
 Corrigé (pour toi seulement) : Une prise = 8×50 = 400 mg de quinine. Volume nécessaire = 400/71 ≈ 5,6 L par prise, trois fois par jour : irréaliste, le Schweppes ne permet pas de traiter le paludisme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -242,7 +252,7 @@ Contexte et données : Deux tubes en U (un fixe, un mobile) ; un haut-parleur é
 ### Fiche `le-trombone-de-koenig__Q1__002`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -254,7 +264,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__003`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -265,7 +275,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__004`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -298,7 +308,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__007`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -321,7 +331,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__009`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -331,7 +341,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__010`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -352,7 +362,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__012`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__013`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -383,7 +393,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__015`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -395,7 +405,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__016`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -407,7 +417,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q1__017`
 Question Q1 (0,5 pt) : Justifier en quoi le trombone de Koenig vérifie les conditions nécessaires à l'observation d'interférences au niveau du microphone.
 Corrigé (pour toi seulement) : Les deux ondes proviennent de la même source : elles ont la même fréquence et un déphasage constant (ondes cohérentes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -430,7 +440,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__003`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -444,7 +454,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__004`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -458,7 +468,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__005`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -483,7 +493,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__007`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -497,7 +507,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__008`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -511,7 +521,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__009`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -522,7 +532,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__010`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -535,7 +545,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__011`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -548,7 +558,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__012`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -559,7 +569,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__013`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -571,7 +581,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__014`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -582,7 +592,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__015`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -595,7 +605,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__016`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -607,7 +617,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q2__017`
 Question Q2 (0,75 pt) : Préciser le type d'interférences observé sur la figure 4 et justifier s'il est associé à l'expérience 1 ou à l'expérience 2.
 Corrigé (pour toi seulement) : Signal du microphone d'amplitude quasi nulle : interférences destructives (ondes en opposition de phase), associées à l'expérience 1.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -620,7 +630,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q3__002`
 Question Q3 (0,5 pt) : Exprimer la différence de marche δ en fonction de D.
 Corrigé (pour toi seulement) : L'onde du tube mobile parcourt 2D de plus (aller et retour dans la partie tirée) : δ = 2D.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -641,7 +651,7 @@ Critères :
 ### Fiche `le-trombone-de-koenig__Q3__004`
 Question Q3 (0,5 pt) : Exprimer la différence de marche δ en fonction de D.
 Corrigé (pour toi seulement) : L'onde du tube mobile parcourt 2D de plus (aller et retour dans la partie tirée) : δ = 2D.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :

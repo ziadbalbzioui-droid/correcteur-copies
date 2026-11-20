@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -70,7 +80,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__010`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -105,7 +115,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__013`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -116,7 +126,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__014`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -128,7 +138,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__015`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -142,7 +152,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__016`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -153,7 +163,7 @@ Critères :
 ### Fiche `au-bonheur-des-hippocampes__Q9__017`
 Question Q9 (0,75 pt) : Discuter la faisabilité d'utiliser uniquement le Soleil pour maintenir la température entre 24 et 28 °C dans la journée.
 Corrigé (pour toi seulement) : θf ≈ 21,4 °C < 24 °C : la température finit par sortir de l'intervalle. Durée pour atteindre 24 °C : t = −τ·ln((24 − 21,4)/(26 − 21,4)) ≈ 1,0×10^4 s ≈ 2 h 50 : impossible de maintenir la température toute la journée avec le Soleil seul.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -170,7 +180,7 @@ Contexte et données : Fuselage modélisé par un cylindre creux : L = 60 m ; r 
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__002`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -181,7 +191,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__003`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -203,7 +213,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__005`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -215,7 +225,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__006`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -236,7 +246,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__008`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -257,7 +267,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__010`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -267,7 +277,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__011`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -277,7 +287,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__012`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -288,7 +298,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__013`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -299,7 +309,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__014`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -309,7 +319,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__015`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -319,7 +329,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__016`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q1__017`
 Question Q1 (0,5 pt) : Indiquer le sens du transfert thermique par conduction à travers le fuselage. Justifier.
 Corrigé (pour toi seulement) : Du chaud vers le froid : de l'intérieur (20 °C) vers l'extérieur (−53 °C).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -340,7 +350,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__002`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -351,7 +361,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__003`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -365,7 +375,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__004`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -377,7 +387,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__005`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -390,7 +400,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__006`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -403,7 +413,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__007`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -415,7 +425,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__008`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -428,7 +438,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__009`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -441,7 +451,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__010`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -452,7 +462,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__011`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -463,7 +473,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__012`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -487,7 +497,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__014`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -499,7 +509,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__015`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -512,7 +522,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__016`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -524,7 +534,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q2__017`
 Question Q2 (0,75 pt) : Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e.
 Corrigé (pour toi seulement) : Tint − Text = Rth·Φcond ⇒ Φcond = (Tint − Text)/Rth avec Rth = e/(2πλrL), d'où l'expression.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -537,7 +547,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__002`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -548,7 +558,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__003`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -559,7 +569,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__004`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -569,7 +579,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__005`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -581,7 +591,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__006`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -593,7 +603,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__007`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -604,7 +614,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__008`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :

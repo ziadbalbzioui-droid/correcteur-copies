@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -55,7 +65,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__003`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -65,7 +75,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__004`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -77,7 +87,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__005`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -99,7 +109,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__007`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -121,7 +131,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__009`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__010`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__011`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -154,7 +164,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__012`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -165,7 +175,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__013`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -177,7 +187,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__014`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -188,7 +198,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__015`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -199,7 +209,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__016`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -210,7 +220,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q7__017`
 Question Q7 (0,5 pt) : Indiquer, en justifiant, la position relative et le contenu des phases dans l'ampoule à décanter.
 Corrigé (pour toi seulement) : Phase organique (ester + géraniol restant, densité entre 0,89 et 0,92) au-dessus ; phase aqueuse (acide restant, d ≈ 1,0) en dessous.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -221,7 +231,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__002`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -233,7 +243,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__003`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -244,7 +254,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__004`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -255,7 +265,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__005`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -266,7 +276,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__006`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -277,7 +287,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__007`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -288,7 +298,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__008`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -299,7 +309,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__009`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -311,7 +321,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__010`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -321,7 +331,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__011`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -332,7 +342,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__012`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -342,7 +352,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__013`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -364,7 +374,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__015`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -374,7 +384,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__016`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -384,7 +394,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q8__017`
 Question Q8 (0,5 pt) : Vérifier que l'acide éthanoïque et le géraniol sont introduits dans les proportions stœchiométriques.
 Corrigé (pour toi seulement) : n(acide) = CA·VA = 1,0×50×10^−3 = 5,0×10^−2 mol ; n(G) = 7,7/154,25 ≈ 5,0×10^−2 mol ; stœchiométrie 1:1, donc proportions stœchiométriques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -396,7 +406,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__002`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -408,7 +418,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__003`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -419,7 +429,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__004`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -442,7 +452,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__006`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -454,7 +464,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__007`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -466,7 +476,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__008`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -476,7 +486,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__009`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -486,7 +496,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__010`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -497,7 +507,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__011`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -509,7 +519,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__012`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -521,7 +531,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__013`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -532,7 +542,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__014`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -565,7 +575,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q9__017`
 Question Q9 (0,5 pt) : Écrire l'équation support du titrage et déterminer la quantité d'acide éthanoïque restant (VE = 32,8 mL).
 Corrigé (pour toi seulement) : CH3CO2H + HO− → CH3CO2− + H2O. À l'équivalence : n = CB·VE = 1,0×32,8×10^−3 ≈ 3,3×10^−2 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -581,7 +591,7 @@ Contexte et données : Pile comestible : électrode CA/R recouverte de 0,75 mg d
 ### Fiche `une-batterie-comestible__Q1__002`
 Question Q1 (0,5 pt) : Écrire la demi-équation de la transformation de la riboflavine lors du fonctionnement de la pile.
 Corrigé (pour toi seulement) : La riboflavine C17H20N4O6 est le réducteur du couple : C17H20N4O6 → C17H18N4O6 + 2H+ + 2e−.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

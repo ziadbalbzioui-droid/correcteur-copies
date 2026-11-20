@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Datation par la méthode rubidium-strontium d'une roche l
 ### Fiche `datation__Q4__012`
 Question Q4 (0,5 pt) : Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.
 Corrigé (pour toi seulement) : Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -54,7 +64,7 @@ Critères :
 ### Fiche `datation__Q4__013`
 Question Q4 (0,5 pt) : Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.
 Corrigé (pour toi seulement) : Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -72,7 +82,7 @@ Critères :
 ### Fiche `datation__Q4__015`
 Question Q4 (0,5 pt) : Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.
 Corrigé (pour toi seulement) : Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -82,7 +92,7 @@ Critères :
 ### Fiche `datation__Q4__016`
 Question Q4 (0,5 pt) : Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.
 Corrigé (pour toi seulement) : Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -92,7 +102,7 @@ Critères :
 ### Fiche `datation__Q4__017`
 Question Q4 (0,5 pt) : Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.
 Corrigé (pour toi seulement) : Durée au bout de laquelle la moitié des noyaux radioactifs initialement présents dans l'échantillon se sont désintégrés : N(t1/2) = N0/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -102,7 +112,7 @@ Critères :
 ### Fiche `datation__Q5__002`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -114,7 +124,7 @@ Critères :
 ### Fiche `datation__Q5__003`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -128,7 +138,7 @@ Critères :
 ### Fiche `datation__Q5__004`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -142,7 +152,7 @@ Critères :
 ### Fiche `datation__Q5__005`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : Partir de exp(λ·t1/2) = 2 directement.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -164,7 +174,7 @@ Critères :
 ### Fiche `datation__Q5__007`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -187,7 +197,7 @@ Critères :
 ### Fiche `datation__Q5__009`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -220,7 +230,7 @@ Critères :
 ### Fiche `datation__Q5__012`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -232,7 +242,7 @@ Critères :
 ### Fiche `datation__Q5__013`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -245,7 +255,7 @@ Critères :
 ### Fiche `datation__Q5__014`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : Partir de exp(λ·t1/2) = 2 directement.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -256,7 +266,7 @@ Critères :
 ### Fiche `datation__Q5__015`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -281,7 +291,7 @@ Critères :
 ### Fiche `datation__Q5__017`
 Question Q5 (0,75 pt) : Montrer, à partir de la relation 1, que t1/2 et λ sont liés par t1/2 = ln(2)/λ.
 Corrigé (pour toi seulement) : N(t1/2) = N0/2 ⇒ N0·exp(−λ·t1/2) = N0/2 ⇒ exp(−λ·t1/2) = 1/2 ⇒ −λ·t1/2 = ln(1/2) = −ln 2 ⇒ t1/2 = ln 2 / λ.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -292,7 +302,7 @@ Critères :
 ### Fiche `datation__Q6__002`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -307,7 +317,7 @@ Critères :
 ### Fiche `datation__Q6__003`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -339,7 +349,7 @@ Critères :
 ### Fiche `datation__Q6__005`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -355,7 +365,7 @@ Critères :
 ### Fiche `datation__Q6__006`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -368,7 +378,7 @@ Critères :
 ### Fiche `datation__Q6__007`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -383,7 +393,7 @@ Critères :
 ### Fiche `datation__Q6__008`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : Calcul de λ numériquement d'abord (λ ≈ 1,42×10^−11 an^−1) puis tR.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -396,7 +406,7 @@ Critères :
 ### Fiche `datation__Q6__009`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -409,7 +419,7 @@ Critères :
 ### Fiche `datation__Q6__010`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -453,7 +463,7 @@ Critères :
 ### Fiche `datation__Q6__013`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -466,7 +476,7 @@ Critères :
 ### Fiche `datation__Q6__014`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -479,7 +489,7 @@ Critères :
 ### Fiche `datation__Q6__015`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -492,7 +502,7 @@ Critères :
 ### Fiche `datation__Q6__016`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -509,7 +519,7 @@ Critères :
 ### Fiche `datation__Q6__017`
 Question Q6 (1,25 pt) : Déterminer l'âge tR de la roche prélevée sur la Lune en exploitant l'ensemble des données. Commenter. (Résolution de problème : la démarche est évaluée.)
 Corrigé (pour toi seulement) : Par identification des coefficients directeurs : exp(λ·tR) − 1 = 0,0650 ⇒ tR = ln(1,0650)/λ = ln(1,0650)·t1/2/ln 2 = ln(1,0650)×4,88×10^10/ln 2 ≈ 4,43×10^9 ans. Commentaire : roche de plus de 4 milliards d'années, cohérent avec l'âge du système solaire / légèrement inférieur à l'âge de la Terre (4,5 Ga).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -540,7 +550,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__003`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -550,7 +560,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__004`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -570,7 +580,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__006`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -580,7 +590,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__007`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -591,7 +601,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__008`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -601,7 +611,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__009`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -611,7 +621,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__010`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -623,7 +633,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__011`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -634,7 +644,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__012`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -645,7 +655,7 @@ Critères :
 ### Fiche `des-batteries-a-flux-redox-organiques__Q10__013`
 Question Q10 (0,5 pt) : Déterminer si la batterie peut se positionner sur le marché (au moins 10 Wh/L). Justifier.
 Corrigé (pour toi seulement) : EV = 9,0×10^4/(2,4×10^3 + 2,4×10^3) ≈ 19 Wh/L > 10 Wh/L : oui.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :

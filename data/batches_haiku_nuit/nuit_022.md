@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Boîte d'ibuprofène étiquetée 200 mg. L'ibuprofène po
 ### Fiche `controle-d-un-medicament__Q2__014`
 Question Q2 (0,5 pt) : Identifier le groupe caractéristique de l'ibuprofène et nommer la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe carboxyle (–COOH), famille des acides carboxyliques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -67,7 +77,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q2__016`
 Question Q2 (0,5 pt) : Identifier le groupe caractéristique de l'ibuprofène et nommer la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe carboxyle (–COOH), famille des acides carboxyliques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -77,7 +87,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q2__017`
 Question Q2 (0,5 pt) : Identifier le groupe caractéristique de l'ibuprofène et nommer la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe carboxyle (–COOH), famille des acides carboxyliques.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -97,7 +107,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__003`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -108,7 +118,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__004`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -120,7 +130,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__005`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__006`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -143,7 +153,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__007`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -155,7 +165,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__008`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -165,7 +175,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__009`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -176,7 +186,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__010`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -186,7 +196,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__011`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__012`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -208,7 +218,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__013`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -228,7 +238,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__015`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -239,7 +249,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__016`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -249,7 +259,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q3__017`
 Question Q3 (0,5 pt) : Justifier que le spectre IR peut correspondre à celui de l'ibuprofène.
 Corrigé (pour toi seulement) : Bande large vers 3 000 cm^−1 : O–H d'acide carboxylique ; bande forte et fine vers 1 700 cm^−1 : C=O d'acide carboxylique. Compatible avec le groupe carboxyle de l'ibuprofène.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -260,7 +270,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__002`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -272,7 +282,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__003`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -293,7 +303,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__005`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -303,7 +313,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__006`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -314,7 +324,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__007`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -324,7 +334,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__008`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -355,7 +365,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__011`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -377,7 +387,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__013`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -399,7 +409,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__015`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -420,7 +430,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q5__017`
 Question Q5 (0,5 pt) : Écrire la réaction support du titrage (ibuprofène noté R–COOH).
 Corrigé (pour toi seulement) : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -432,7 +442,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__002`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -444,7 +454,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__003`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -456,7 +466,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__004`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -478,7 +488,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__006`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -489,7 +499,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__007`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -511,7 +521,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__009`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -522,7 +532,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__010`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -534,7 +544,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__011`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -556,7 +566,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__013`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -567,7 +577,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__014`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -578,7 +588,7 @@ Critères :
 ### Fiche `controle-d-un-medicament__Q6__015`
 Question Q6 (0,5 pt) : Expliquer le rôle du rouge de crésol lors du titrage.
 Corrigé (pour toi seulement) : Indicateur coloré acido-basique : son changement de couleur repère l'équivalence (le volume équivalent).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :

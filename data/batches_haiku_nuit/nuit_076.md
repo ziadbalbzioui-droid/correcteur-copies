@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Partie 1, capteur de niveau capacitif : une tige conductr
 ### Fiche `la-physique-au-service-du-vigneron__Q5__010`
 Question Q5 (1,5 pt) : À l'aide des figures 5 et 6, déterminer la hauteur htest de liquide de la première expérience. (Résolution de problème.)
 Corrigé (pour toi seulement) : À t = τ, uC = 0,63·E = 3,15 V ; lecture τ ≈ 0,11 s. C = τ/R = 0,11/6,0×10^6 ≈ 1,8×10^−8 F = 18 nF. Sur la figure 6 : h ≈ 12 cm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -78,7 +88,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q5__012`
 Question Q5 (1,5 pt) : À l'aide des figures 5 et 6, déterminer la hauteur htest de liquide de la première expérience. (Résolution de problème.)
 Corrigé (pour toi seulement) : À t = τ, uC = 0,63·E = 3,15 V ; lecture τ ≈ 0,11 s. C = τ/R = 0,11/6,0×10^6 ≈ 1,8×10^−8 F = 18 nF. Sur la figure 6 : h ≈ 12 cm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -107,7 +117,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q5__014`
 Question Q5 (1,5 pt) : À l'aide des figures 5 et 6, déterminer la hauteur htest de liquide de la première expérience. (Résolution de problème.)
 Corrigé (pour toi seulement) : À t = τ, uC = 0,63·E = 3,15 V ; lecture τ ≈ 0,11 s. C = τ/R = 0,11/6,0×10^6 ≈ 1,8×10^−8 F = 18 nF. Sur la figure 6 : h ≈ 12 cm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q5__015`
 Question Q5 (1,5 pt) : À l'aide des figures 5 et 6, déterminer la hauteur htest de liquide de la première expérience. (Résolution de problème.)
 Corrigé (pour toi seulement) : À t = τ, uC = 0,63·E = 3,15 V ; lecture τ ≈ 0,11 s. C = τ/R = 0,11/6,0×10^6 ≈ 1,8×10^−8 F = 18 nF. Sur la figure 6 : h ≈ 12 cm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -139,7 +149,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q5__016`
 Question Q5 (1,5 pt) : À l'aide des figures 5 et 6, déterminer la hauteur htest de liquide de la première expérience. (Résolution de problème.)
 Corrigé (pour toi seulement) : À t = τ, uC = 0,63·E = 3,15 V ; lecture τ ≈ 0,11 s. C = τ/R = 0,11/6,0×10^6 ≈ 1,8×10^−8 F = 18 nF. Sur la figure 6 : h ≈ 12 cm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -171,7 +181,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__002`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -181,7 +191,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__003`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -192,7 +202,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__004`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -202,7 +212,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__005`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -213,7 +223,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__006`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -223,7 +233,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__007`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -244,7 +254,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__009`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -254,7 +264,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__010`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -264,7 +274,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__011`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -275,7 +285,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__012`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -285,7 +295,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__013`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -297,7 +307,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__014`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -318,7 +328,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__016`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q6__017`
 Question Q6 (0,5 pt) : Indiquer, en justifiant, le sens du transfert thermique entre le jus (18 °C) et l'air extérieur (22 °C).
 Corrigé (pour toi seulement) : θjus < θext : le transfert se fait spontanément du corps chaud (air extérieur) vers le corps froid (jus).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -341,7 +351,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__002`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -352,7 +362,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__003`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -364,7 +374,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__004`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -397,7 +407,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__007`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -427,7 +437,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__010`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -450,7 +460,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__012`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -460,7 +470,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__013`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -470,7 +480,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__014`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -482,7 +492,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__015`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -494,7 +504,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q7__016`
 Question Q7 (0,5 pt) : Calculer le flux thermique ΦP à travers les parois.
 Corrigé (pour toi seulement) : ΦP = 12×9×(22 − 18) = 432 W ≈ 4×10^2 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -518,7 +528,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__002`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -528,7 +538,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__003`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -540,7 +550,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__004`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -562,7 +572,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__006`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -573,7 +583,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__007`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -584,7 +594,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__008`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -595,7 +605,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__009`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -607,7 +617,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q8__010`
 Question Q8 (0,5 pt) : Calculer la puissance PF dégagée par la fermentation dans la cuve pleine.
 Corrigé (pour toi seulement) : mjus = ρ·V = 1 090×2 = 2 180 kg ; PF = 0,127×2 180 ≈ 277 W.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

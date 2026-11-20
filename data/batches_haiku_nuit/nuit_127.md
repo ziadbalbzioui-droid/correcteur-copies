@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Vitrage perforé de fentes. Partie 1, diffraction par une
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q8__016`
 Question Q8 (0,75 pt) : Calculer vA et vB par la conservation du débit volumique.
 Corrigé (pour toi seulement) : v1·S0 = vA·SA = vB·SB ⇒ vA = 2,0×4,0×10^−2/1,8×10^−3 ≈ 44 m/s ; vB = 2,0×4,0×10^−2/0,95×10^−3 ≈ 84 m/s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -56,7 +66,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q8__017`
 Question Q8 (0,75 pt) : Calculer vA et vB par la conservation du débit volumique.
 Corrigé (pour toi seulement) : v1·S0 = vA·SA = vB·SB ⇒ vA = 2,0×4,0×10^−2/1,8×10^−3 ≈ 44 m/s ; vB = 2,0×4,0×10^−2/0,95×10^−3 ≈ 84 m/s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -82,7 +92,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__003`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -112,7 +122,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__005`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -127,7 +137,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__006`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -142,7 +152,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__007`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -155,7 +165,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__008`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -169,7 +179,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__009`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -186,7 +196,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__010`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -203,7 +213,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__011`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -216,7 +226,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__012`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -229,7 +239,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__013`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -246,7 +256,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__014`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -264,7 +274,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q9__015`
 Question Q9 (1,25 pt) : Montrer, avec Bernoulli, que la Mostiglass provoque un effet Venturi ; évaluer l'ordre de grandeur de la baisse de température et comparer à l'expérience. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Δp = pB − pA = ½ρ(vA² − vB²) = ½×1,2×(44² − 84²) ≈ −3,1×10^3 Pa < 0 : chute de pression, effet Venturi. ΔT = T·Δp/pA = 305×(−3,1×10^3)/1,01×10^5 ≈ −9 K. Baisse prévue ≈ 9 °C > 5 °C mesurés : modèle trop idéal (air ni parfait ni incompressible, pertes).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -311,7 +321,7 @@ Contexte et données : Mobile sur un plan incliné à θ = 30°, mouvement recti
 ### Fiche `mouvement-sur-un-plan-incline__Q2__002`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -323,7 +333,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__003`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -353,7 +363,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__006`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__007`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -373,7 +383,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__008`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -383,7 +393,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__009`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -394,7 +404,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__010`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -406,7 +416,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__011`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -417,7 +427,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__012`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -438,7 +448,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__014`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -450,7 +460,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__015`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -473,7 +483,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q2__017`
 Question Q2 (0,5 pt) : Écrire la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées à un système est égale au produit de sa masse par le vecteur accélération de son centre de masse : ΣF = m·a.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -484,7 +494,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__002`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -496,7 +506,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__003`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -520,7 +530,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__005`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -532,7 +542,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__006`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -546,7 +556,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__007`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -559,7 +569,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__008`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -596,7 +606,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__011`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -619,7 +629,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__013`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -630,7 +640,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__014`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -642,7 +652,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__015`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -654,7 +664,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__016`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -666,7 +676,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q3__017`
 Question Q3 (0,75 pt) : En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox.
 Corrigé (pour toi seulement) : Selon Oy : ΣFy = m·ay = 0, donc la résultante n'a pas de composante sur Oy ; elle est portée par Ox (ax = 4,92 m/s² ≠ 0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

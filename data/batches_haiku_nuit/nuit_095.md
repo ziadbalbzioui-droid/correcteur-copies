@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Synthèse du gallate de propyle (E310) à partir d'acide 
 ### Fiche `le-gallate-de-propyle__Q6__016`
 Question Q6 (1 pt) : Déterminer la masse d'acide gallique nécessaire pour 500 L d'huile à la teneur maximale (rendement 60 %). Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : m(huile) = 0,91×500 = 455 kg ; m(gallate) = 455×200 mg = 91 g ; n = 91/212,2 ≈ 0,43 mol ; avec 60 % : n(acide) = 0,43/0,60 ≈ 0,71 mol ; m = 0,71×170,1 ≈ 1,2×10^2 g : faible masse pour un grand volume d'huile.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -59,7 +69,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q6__017`
 Question Q6 (1 pt) : Déterminer la masse d'acide gallique nécessaire pour 500 L d'huile à la teneur maximale (rendement 60 %). Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : m(huile) = 0,91×500 = 455 kg ; m(gallate) = 455×200 mg = 91 g ; n = 91/212,2 ≈ 0,43 mol ; avec 60 % : n(acide) = 0,43/0,60 ≈ 0,71 mol ; m = 0,71×170,1 ≈ 1,2×10^2 g : faible masse pour un grand volume d'huile.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -76,7 +86,7 @@ Contexte et données : Titrage conductimétrique de V1 = 250,0 mL d'eau du robin
 ### Fiche `le-kefir-de-fruit__Q10__002`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -87,7 +97,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__003`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -98,7 +108,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__004`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -110,7 +120,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__005`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -120,7 +130,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__006`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -141,7 +151,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__008`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -152,7 +162,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__009`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -175,7 +185,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__011`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -187,7 +197,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__012`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -199,7 +209,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__013`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -211,7 +221,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__014`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -222,7 +232,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__015`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -232,7 +242,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__016`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -243,7 +253,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q10__017`
 Question Q10 (0,5 pt) : À partir de la vitesse de disparition (ordre 1), montrer que dCglu/dt + k·Cglu = 0.
 Corrigé (pour toi seulement) : v = −dCglu/dt et, à l'ordre 1, v = k·Cglu ⇒ −dCglu/dt = k·Cglu.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -253,7 +263,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__002`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -273,7 +283,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__004`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -283,7 +293,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__005`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -295,7 +305,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__006`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -307,7 +317,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__007`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -319,7 +329,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__008`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -329,7 +339,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__009`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -340,7 +350,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__010`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -350,7 +360,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__011`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -362,7 +372,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__012`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -373,7 +383,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__013`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -384,7 +394,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__014`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -394,7 +404,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__015`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -405,7 +415,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__016`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -417,7 +427,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q11__017`
 Question Q11 (0,5 pt) : Justifier que Cglu(t) = Cglu(0)·e^(−kt) est solution.
 Corrigé (pour toi seulement) : dCglu/dt = −k·Cglu(0)·e^(−kt) ; donc dCglu/dt + k·Cglu = −kCglu(0)e^(−kt) + kCglu(0)e^(−kt) = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -440,7 +450,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__003`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -452,7 +462,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__004`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -462,7 +472,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__005`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -473,7 +483,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__006`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -484,7 +494,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__007`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -495,7 +505,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__008`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -517,7 +527,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__010`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -527,7 +537,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__011`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -561,7 +571,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__014`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -583,7 +593,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__016`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -594,7 +604,7 @@ Critères :
 ### Fiche `le-kefir-de-fruit__Q12__017`
 Question Q12 (0,5 pt) : Justifier que le tracé de ln Cglu confirme une loi d'ordre 1.
 Corrigé (pour toi seulement) : ln Cglu = ln Cglu(0) − k·t : fonction affine de t, cohérente avec la droite de la figure 3.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :

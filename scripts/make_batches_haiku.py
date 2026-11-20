@@ -41,6 +41,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -60,6 +70,22 @@ on a CA = 3,5x10^-2 mol/L
 dc AT = CA x M = 3,5x10^-2 x 150 = 5,25 g/L
 l'acidité totale du vin est de 5,3 g/L
 """
+
+
+STYLES_SWAP = {}  # spec_id -> profil de style utilisé quand il diffère du profil de la fiche
+
+
+def style_de(s, p_swap=0.2):
+    """Découple le style d'écriture de la note (anti-raccourci) : dans 20 % des fiches, le style vient du côté opposé
+    (copie faible rédigée proprement, copie juste rédigée de façon brouillonne). Déterministe par spec_id."""
+    rng = random.Random("style|" + s["spec_id"])
+    if s["cas"] in ("abandon", "hors_sujet", "juste_mal_redige") or rng.random() >= p_swap:
+        return s["profil"]
+    ratio = s["note_cible"] / s["note_max"] if s["note_max"] else 0
+    choix = ["bon", "excellent"] if ratio < 0.5 else ["en_difficulte", "moyen"]
+    st = rng.choice(choix)
+    STYLES_SWAP[s["spec_id"]] = st
+    return st
 
 
 def main():
@@ -98,7 +124,7 @@ def main():
             parts.append(f"\n---\n## Exercice : {ex['titre']}\nContexte et données : {ex['contexte']}\n")
             for s in ss:
                 _, q = P.get_question(exercises, s["exercice_id"], s["question_id"])
-                prof = profils[s["profil"]]
+                prof = profils[style_de(s)]
                 mn, mx = prof["mots"]
                 if "Résolution de problème" in q["enonce"]:
                     mn, mx = mn * 2, mx * 2
@@ -116,6 +142,8 @@ def main():
                     f"Critères :\n{P.criteres_fiche(s)}\n")
         (out / f"{args.prefixe}_{num}.md").write_text("".join(parts), encoding="utf-8")
     (ROOT / "data" / "copies_haiku").mkdir(parents=True, exist_ok=True)
+    (out / "styles_echanges.json").write_text(json.dumps(STYLES_SWAP, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"Styles échangés (anti-raccourci) : {len(STYLES_SWAP)} fiches")
     tailles = [len(f.read_text()) for f in out.glob(f"{args.prefixe}_*.md")]
     print(f"{len(specs)} fiches → {len(lots)} lots dans {out} (≈ {sum(tailles) / len(lots) / 3.5:.0f} tokens d'entrée par lot)")
 

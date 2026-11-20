@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Eau de Javel : pH entre 11,5 et 12,5 ; couple HClO/ClO−
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__012`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__013`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -67,7 +77,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__014`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -78,7 +88,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__015`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -89,7 +99,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__016`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -99,7 +109,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q5__017`
 Question Q5 (0,5 pt) : En déduire l'équation globale Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O.
 Corrigé (pour toi seulement) : Somme des demi-équations (2Cl− = Cl2 + 2e− et 2HClO + 2H+ + 2e− = Cl2 + 2H2O), division par 2, puis H+ + H2O = H3O+.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -111,7 +121,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__002`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -121,7 +131,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__003`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__004`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -155,7 +165,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__006`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -166,7 +176,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__007`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -178,7 +188,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__008`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -200,7 +210,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__010`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -212,7 +222,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__011`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -222,7 +232,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__012`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -254,7 +264,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__015`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -265,7 +275,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q6__016`
 Question Q6 (0,5 pt) : Montrer que la quantité de dichlore théoriquement produite vaut 0,40 mol.
 Corrigé (pour toi seulement) : Réaction totale, HClO limitant, stœchiométrie 1:1 : n(Cl2) = n(HClO) = 0,40 mol.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -287,7 +297,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__002`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -297,7 +307,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__003`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -308,7 +318,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__004`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__006`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__009`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -373,7 +383,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__010`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -393,7 +403,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__012`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -414,7 +424,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__014`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -424,7 +434,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q7__015`
 Question Q7 (0,5 pt) : Calculer le volume de dichlore théoriquement produit (Vm = 24 L/mol).
 Corrigé (pour toi seulement) : V = n·Vm = 0,40×24 = 9,6 L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__003`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -478,7 +488,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__004`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -491,7 +501,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__005`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -538,7 +548,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__009`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -562,7 +572,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__011`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -573,7 +583,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__012`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -585,7 +595,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q8__013`
 Question Q8 (0,75 pt) : Montrer que, d'après l'étiquette, la concentration en H3O+ de l'acide commercial vaut environ 7 mol/L.
 Corrigé (pour toi seulement) : CA = w·ρ/M = 0,23×1 120,0/36,5 ≈ 7,1 mol/L (HCl acide fort : [H3O+] = c apportée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : M(CaCO3) = 100,1 g/mol ; M(SO2) = 64,1 g/mol ; R = 8,31 J
 ### Fiche `les-pluies-acides-2__Q7__016`
 Question Q7 (1 pt) : Montrer que n(CO2)max = 2,5×10^−3 mol pour l'expérience 1.
 Corrigé (pour toi seulement) : n(CaCO3) = 2,0/100,1 ≈ 2,0×10^−2 mol ; n(H3O+) = 0,10×0,050 = 5,0×10^−3 mol. xmax = min(2,0×10^−2 ; 5,0×10^−3/2) = 2,5×10^−3 mol (H3O+ limitant) ⇒ n(CO2)max = 2,5×10^−3 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -59,7 +69,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q7__017`
 Question Q7 (1 pt) : Montrer que n(CO2)max = 2,5×10^−3 mol pour l'expérience 1.
 Corrigé (pour toi seulement) : n(CaCO3) = 2,0/100,1 ≈ 2,0×10^−2 mol ; n(H3O+) = 0,10×0,050 = 5,0×10^−3 mol. xmax = min(2,0×10^−2 ; 5,0×10^−3/2) = 2,5×10^−3 mol (H3O+ limitant) ⇒ n(CO2)max = 2,5×10^−3 mol.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -73,7 +83,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__002`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -88,7 +98,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__003`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -102,7 +112,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__004`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -114,7 +124,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__005`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -129,7 +139,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__006`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -165,7 +175,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__009`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -179,7 +189,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__010`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -195,7 +205,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__011`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -223,7 +233,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__013`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -250,7 +260,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__015`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -262,7 +272,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__016`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -274,7 +284,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q8__017`
 Question Q8 (1 pt) : Estimer la quantité de CO2 réellement présente dans l'état final de l'expérience 1. Commenter.
 Corrigé (pour toi seulement) : pfinal ≈ 2,2×10^4 Pa ; n = pV/(RT) = 2,2×10^4×280×10^−6/(8,31×295) ≈ 2,5×10^−3 mol = n max : transformation totale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -289,7 +299,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__002`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -299,7 +309,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__003`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -311,7 +321,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__004`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -322,7 +332,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__005`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -333,7 +343,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__006`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -385,7 +395,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__011`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -397,7 +407,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__012`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -407,7 +417,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__013`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -437,7 +447,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__016`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -448,7 +458,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q9__017`
 Question Q9 (0,5 pt) : Estimer t1/2 de l'expérience 1 en expliquant la démarche.
 Corrigé (pour toi seulement) : p proportionnelle à n(CO2), donc à x : à t1/2, p = pfinal/2 = 1,1×10^4 Pa, lu à t ≈ 250 s.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -463,7 +473,7 @@ Contexte et données : Condensateur plan : C = ε0·εr·S/e, ε0 = 8,85×10^−
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__002`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -475,7 +485,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__003`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -489,7 +499,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__004`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -502,7 +512,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__005`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -515,7 +525,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__006`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -527,7 +537,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__007`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -551,7 +561,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__009`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -575,7 +585,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__011`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -588,7 +598,7 @@ Critères :
 ### Fiche `mesure-de-l-epaisseur-d-un-film-alimentaire__Q10__012`
 Question Q10 (0,75 pt) : Calculer l'épaisseur du film par pesée (rouleau 29 cm × 30 m, 70,56 g, ρ = 1,25×10^3 kg/m³).
 Corrigé (pour toi seulement) : m = ρ·e·ℓ·L ⇒ e = m/(ρ·ℓ·L) = 70,56×10^−3/(1,25×10^3×0,29×30) ≈ 6,5×10^−6 m = 6,5 µm.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :

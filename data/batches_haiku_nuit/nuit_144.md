@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Balle de 2,7 g, diamètre 40 mm ; g = 9,81 N/kg. Article 
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__002`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -56,7 +66,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__003`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -68,7 +78,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__004`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -79,7 +89,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__005`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -91,7 +101,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__006`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -113,7 +123,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__008`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -125,7 +135,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__009`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -135,7 +145,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__010`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -147,7 +157,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__011`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -158,7 +168,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__012`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -170,7 +180,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__013`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -182,7 +192,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__014`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -194,7 +204,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__015`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -204,7 +214,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__016`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -216,7 +226,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q18__017`
 Question Q18 (0,5 pt) : Indiquer si la vitesse du joueur amateur est du même ordre de grandeur que le record du monde (112,5 km/h).
 Corrigé (pour toi seulement) : 27,8 m/s × 3,6 ≈ 100 km/h : même ordre de grandeur (10^2 km/h).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -228,7 +238,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__002`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -239,7 +249,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__003`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -251,7 +261,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__004`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -263,7 +273,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__005`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -274,7 +284,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__006`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -297,7 +307,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__008`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -307,7 +317,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__009`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -319,7 +329,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__010`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -329,7 +339,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__011`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -340,7 +350,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__012`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -351,7 +361,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__013`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__014`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -373,7 +383,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__015`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -385,7 +395,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__016`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -395,7 +405,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q1__017`
 Question Q1 (0,5 pt) : Exprimer les composantes ax et ay de l'accélération de M.
 Corrigé (pour toi seulement) : Système {balle}, poids seul, 2e loi de Newton : a = g ⇒ ax = 0, ay = −g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -406,7 +416,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__002`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -418,7 +428,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__003`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -430,7 +440,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__004`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -462,7 +472,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__007`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -474,7 +484,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__008`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -486,7 +496,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__009`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -508,7 +518,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__011`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -519,7 +529,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__012`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -531,7 +541,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__013`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -573,7 +583,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q2__017`
 Question Q2 (0,5 pt) : Justifier, avec la figure 2, que la norme de la vitesse est assimilable à vy.
 Corrigé (pour toi seulement) : Mouvement vertical : vx = 0, donc v = √(vx² + vy²) = |vy| = vy (vy > 0 en montée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -584,7 +594,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q3__002`
 Question Q3 (0,75 pt) : En déduire que v(t) = −g·t + v0.
 Corrigé (pour toi seulement) : dvy/dt = ay = −g ⇒ vy = −g·t + C ; à t = 0, vy = v0 ⇒ C = v0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -598,7 +608,7 @@ Critères :
 ### Fiche `points-de-reglement-au-tennis-de-table__Q3__003`
 Question Q3 (0,75 pt) : En déduire que v(t) = −g·t + v0.
 Corrigé (pour toi seulement) : dvy/dt = ay = −g ⇒ vy = −g·t + C ; à t = 0, vy = v0 ⇒ C = v0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :

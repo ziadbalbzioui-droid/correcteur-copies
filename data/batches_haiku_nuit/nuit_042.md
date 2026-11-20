@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Synthèse de l'éthanoate d'éthyle CH3COOC2H5 (acide ét
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__006`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -55,7 +65,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__007`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -66,7 +76,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__008`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -77,7 +87,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__009`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -98,7 +108,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__011`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -110,7 +120,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__012`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -122,7 +132,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__013`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__015`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -166,7 +176,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q3__017`
 Question Q3 (0,5 pt) : Définir un catalyseur et justifier que l'acide sulfurique joue ce rôle.
 Corrigé (pour toi seulement) : Espèce qui accélère la réaction et est régénérée ; l'acide sulfurique n'apparaît pas dans l'équation de la réaction.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -176,7 +186,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__002`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -186,7 +196,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__003`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -195,7 +205,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__004`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -204,7 +214,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__005`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -214,7 +224,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__006`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -223,7 +233,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__007`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -233,7 +243,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__008`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -242,7 +252,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__009`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -261,7 +271,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__011`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -270,7 +280,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__012`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -279,7 +289,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__013`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -289,7 +299,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__014`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -299,7 +309,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__015`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -308,7 +318,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__016`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -317,7 +327,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q4__017`
 Question Q4 (0,25 pt) : Indiquer l'étape du protocole qui correspond à une extraction.
 Corrigé (pour toi seulement) : L'étape 2 (ampoule à décanter avec de l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -340,7 +350,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__003`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -355,7 +365,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__004`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -380,7 +390,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__006`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -392,7 +402,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__007`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -416,7 +426,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__009`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -455,7 +465,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__012`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__013`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -482,7 +492,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__014`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -510,7 +520,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q5__016`
 Question Q5 (1 pt) : Décrire l'ampoule à décanter après l'étape 2 : position et contenu des phases. Justifier.
 Corrigé (pour toi seulement) : Phase supérieure : organique, éthanoate d'éthyle (presque insoluble dans l'eau salée, ρ = 0,902). Phase inférieure : aqueuse (eau salée, ρ ≈ 1,15) contenant l'acide éthanoïque, l'éthanol et l'acide sulfurique (très solubles dans l'eau salée).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -536,7 +546,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__002`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -547,7 +557,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__003`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -559,7 +569,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__004`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -570,7 +580,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__005`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -581,7 +591,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__006`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -591,7 +601,7 @@ Critères :
 ### Fiche `etude-d-un-vernis-a-ongles__Q6__007`
 Question Q6 (0,5 pt) : Écrire l'équation de la réaction entre HCO3− et l'acide éthanoïque ; nommer le gaz formé.
 Corrigé (pour toi seulement) : CH3COOH + HCO3− → CH3COO− + CO2,H2O ; gaz : dioxyde de carbone.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

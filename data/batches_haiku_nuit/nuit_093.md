@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Cyclotron : ions H− accélérés entre deux plaques (zo
 ### Fiche `le-cyclotron-arronax__Q7__012`
 Question Q7 (1 pt) : Calculer le nombre de tours complets effectués avant la sortie (70 MeV en sortie, 1,0×10^−14 J par passage). (Résolution de problème.)
 Corrigé (pour toi seulement) : Ec,S = 70×10^6×1,60×10^−19 = 1,12×10^−11 J. Nombre de passages = 1,12×10^−11/1,0×10^−14 = 1 120. Deux passages par tour : N = 560 tours.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -61,7 +71,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q7__013`
 Question Q7 (1 pt) : Calculer le nombre de tours complets effectués avant la sortie (70 MeV en sortie, 1,0×10^−14 J par passage). (Résolution de problème.)
 Corrigé (pour toi seulement) : Ec,S = 70×10^6×1,60×10^−19 = 1,12×10^−11 J. Nombre de passages = 1,12×10^−11/1,0×10^−14 = 1 120. Deux passages par tour : N = 560 tours.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -91,7 +101,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q7__015`
 Question Q7 (1 pt) : Calculer le nombre de tours complets effectués avant la sortie (70 MeV en sortie, 1,0×10^−14 J par passage). (Résolution de problème.)
 Corrigé (pour toi seulement) : Ec,S = 70×10^6×1,60×10^−19 = 1,12×10^−11 J. Nombre de passages = 1,12×10^−11/1,0×10^−14 = 1 120. Deux passages par tour : N = 560 tours.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -106,7 +116,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q7__016`
 Question Q7 (1 pt) : Calculer le nombre de tours complets effectués avant la sortie (70 MeV en sortie, 1,0×10^−14 J par passage). (Résolution de problème.)
 Corrigé (pour toi seulement) : Ec,S = 70×10^6×1,60×10^−19 = 1,12×10^−11 J. Nombre de passages = 1,12×10^−11/1,0×10^−14 = 1 120. Deux passages par tour : N = 560 tours.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -121,7 +131,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q7__017`
 Question Q7 (1 pt) : Calculer le nombre de tours complets effectués avant la sortie (70 MeV en sortie, 1,0×10^−14 J par passage). (Résolution de problème.)
 Corrigé (pour toi seulement) : Ec,S = 70×10^6×1,60×10^−19 = 1,12×10^−11 J. Nombre de passages = 1,12×10^−11/1,0×10^−14 = 1 120. Deux passages par tour : N = 560 tours.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -133,7 +143,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__002`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__003`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -155,7 +165,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__004`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -176,7 +186,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__006`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -186,7 +196,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__007`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__008`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -209,7 +219,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__009`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -221,7 +231,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__010`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -231,7 +241,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__011`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -241,7 +251,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__012`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -253,7 +263,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__013`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -275,7 +285,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__015`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -296,7 +306,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q8__017`
 Question Q8 (0,5 pt) : Écrire l'équation de la réaction nucléaire conduisant à la formation du fluor 18 (protons sur oxygène 18, production d'un neutron).
 Corrigé (pour toi seulement) : H(1,1) + O(18,8) → F(18,9) + n(1,0).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -306,7 +316,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__002`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -317,7 +327,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__003`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__004`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -354,7 +364,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__006`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -365,7 +375,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__007`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -379,7 +389,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__008`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -392,7 +402,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__009`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -403,7 +413,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__010`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -416,7 +426,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__011`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -428,7 +438,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__012`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -442,7 +452,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__013`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -453,7 +463,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__014`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q9__015`
 Question Q9 (0,75 pt) : Nom et symbole de la particule émise lors d'une désintégration β+ ; écrire l'équation de désintégration du fluor 18.
 Corrigé (pour toi seulement) : Positon (positron) e(0,+1). F(18,9) → O(18,8) + e(0,1), par conservation de A et Z.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -506,7 +516,7 @@ Contexte et données : Synthèse du gallate de propyle (E310) à partir d'acide 
 ### Fiche `le-gallate-de-propyle__Q1__002`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -517,7 +527,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__003`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -528,7 +538,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__004`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -549,7 +559,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__006`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -560,7 +570,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__007`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -572,7 +582,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__008`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -583,7 +593,7 @@ Critères :
 ### Fiche `le-gallate-de-propyle__Q1__009`
 Question Q1 (0,5 pt) : Identifier les groupes caractéristiques modifiés lors de la transformation et nommer les familles correspondantes.
 Corrigé (pour toi seulement) : Le groupe carboxyle (famille des acides carboxyliques) de l'acide gallique devient un groupe ester (famille des esters) dans le gallate de propyle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :

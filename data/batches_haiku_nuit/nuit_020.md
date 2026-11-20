@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Âge de la Terre : 4,5 milliards d'années ; M(Pu239) = 2
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__010`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__011`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -67,7 +77,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__012`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -79,7 +89,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__013`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -91,7 +101,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__014`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -101,7 +111,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__015`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -112,7 +122,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__016`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q3__017`
 Question Q3 (0,5 pt) : Expliquer pourquoi l'uranium 238 est toujours présent depuis l'origine de la Terre, contrairement au plutonium 239.
 Corrigé (pour toi seulement) : La demi-vie de U238 (4,5×10^9 ans) est égale à l'âge de la Terre : il en reste environ la moitié. Celle du Pu239 (24 110 ans) est négligeable devant l'âge de la Terre : il n'en reste quasiment plus.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -134,7 +144,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__002`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__003`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -195,7 +205,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__008`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -207,7 +217,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__009`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -218,7 +228,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__010`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -239,7 +249,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__012`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -250,7 +260,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__013`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -261,7 +271,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__014`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -271,7 +281,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__015`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -292,7 +302,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q4__017`
 Question Q4 (0,5 pt) : Expliquer en quoi cette fission peut être qualifiée de réaction en chaîne.
 Corrigé (pour toi seulement) : Chaque fission libère 3 neutrons qui peuvent provoquer à leur tour d'autres fissions, libérant d'autres neutrons…
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -304,7 +314,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__002`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__004`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -343,7 +353,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__005`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -356,7 +366,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__006`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -368,7 +378,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__007`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -382,7 +392,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__008`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -394,7 +404,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__009`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -408,7 +418,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__010`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -447,7 +457,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__013`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -460,7 +470,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__014`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -472,7 +482,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__015`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -500,7 +510,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q5__017`
 Question Q5 (1 pt) : Écrire les trois équations permettant de passer de U238 à Pu239 et nommer la particule émise lors d'une désintégration β−.
 Corrigé (pour toi seulement) : U(238,92) + n(1,0) → U(239,92) ; U(239,92) → Np(239,93) + e(0,−1) ; Np(239,93) → Pu(239,94) + e(0,−1). Particule émise : électron.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -521,7 +531,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__003`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -530,7 +540,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__004`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -549,7 +559,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__006`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -559,7 +569,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__007`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -577,7 +587,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__009`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -587,7 +597,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__010`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -596,7 +606,7 @@ Critères :
 ### Fiche `combustible-mox-pour-limiter-les-dechets-radioactifs__Q6__011`
 Question Q6 (0,25 pt) : Indiquer le type de radioactivité de Pu(239,94) → U(235,92) + He(4,2).
 Corrigé (pour toi seulement) : Émission d'un noyau d'hélium : radioactivité α.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

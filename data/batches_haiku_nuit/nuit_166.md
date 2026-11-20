@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Géraniol G (alcool, groupe hydroxyle entouré sur la rep
 ### Fiche `un-parfum-de-rose__Q10__014`
 Question Q10 (0,25 pt) : Déterminer le rendement de l'estérification.
 Corrigé (pour toi seulement) : Acide consommé = 5,0×10^−2 − 3,3×10^−2 = 1,7×10^−2 mol = n(ester) ; n max = 5,0×10^−2 mol ; rendement ≈ 34 %.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -64,7 +74,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q10__016`
 Question Q10 (0,25 pt) : Déterminer le rendement de l'estérification.
 Corrigé (pour toi seulement) : Acide consommé = 5,0×10^−2 − 3,3×10^−2 = 1,7×10^−2 mol = n(ester) ; n max = 5,0×10^−2 mol ; rendement ≈ 34 %.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -73,7 +83,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q10__017`
 Question Q10 (0,25 pt) : Déterminer le rendement de l'estérification.
 Corrigé (pour toi seulement) : Acide consommé = 5,0×10^−2 − 3,3×10^−2 = 1,7×10^−2 mol = n(ester) ; n max = 5,0×10^−2 mol ; rendement ≈ 34 %.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -106,7 +116,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__004`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -120,7 +130,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__005`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -144,7 +154,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__007`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -180,7 +190,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__010`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -193,7 +203,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__011`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -252,7 +262,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__016`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -263,7 +273,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q11__017`
 Question Q11 (0,75 pt) : Déterminer le nombre maximal de pulvérisations sans danger pour une personne de 65 kg. Commenter. (Résolution de problème.)
 Corrigé (pour toi seulement) : Dose maximale : 65×17,75 ≈ 1,15×10^3 mg = 1,15 g. Masse de parfum par pulvérisation : 0,84×1,00×0,15 ≈ 0,126 g ; géraniol : 0,001 % × 0,126 g ≈ 1,26×10^−6 g. N = 1,15/1,26×10^−6 ≈ 9×10^5 pulvérisations : valeur énorme, aucun risque en usage normal.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -276,7 +286,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__002`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -308,7 +318,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__005`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -320,7 +330,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__006`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -331,7 +341,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__007`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -353,7 +363,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__009`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__010`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -374,7 +384,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__011`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -386,7 +396,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__012`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -408,7 +418,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__014`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -420,7 +430,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__015`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -431,7 +441,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__016`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -441,7 +451,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q1__017`
 Question Q1 (0,5 pt) : Nommer le groupe caractéristique entouré sur le géraniol ; identifier les familles du géraniol et de l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Groupe hydroxyle ; géraniol : alcool ; éthanoate de géranyle : ester.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -453,7 +463,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__002`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -475,7 +485,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__004`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -485,7 +495,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__005`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -496,7 +506,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__006`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -507,7 +517,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__007`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -518,7 +528,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__008`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -529,7 +539,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__009`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -541,7 +551,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__010`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -561,7 +571,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__012`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -593,7 +603,7 @@ Critères :
 ### Fiche `un-parfum-de-rose__Q2__015`
 Question Q2 (0,5 pt) : Attribuer, en justifiant, le spectre IR de la figure 1 au géraniol ou à l'éthanoate de géranyle.
 Corrigé (pour toi seulement) : Bande forte et fine vers 1 740 cm^−1 (C=O d'ester) et absence de bande O–H d'alcool (3 200–3 700) : c'est l'éthanoate de géranyle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

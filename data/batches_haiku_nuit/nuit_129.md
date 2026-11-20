@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Mobile sur un plan incliné à θ = 30°, mouvement recti
 ### Fiche `mouvement-sur-un-plan-incline__Q7__004`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q7__005`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -92,7 +102,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q7__008`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -164,7 +174,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q7__014`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -175,7 +185,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q7__015`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -188,7 +198,7 @@ Critères :
 ### Fiche `mouvement-sur-un-plan-incline__Q7__016`
 Question Q7 (0,75 pt) : La valeur obtenue est-elle exactement celle du modèle ? Sinon, proposer une explication.
 Corrigé (pour toi seulement) : 4,8 < 4,92 m/s² : proche mais plus faible, ce qui confirme des frottements non totalement négligeables.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -216,7 +226,7 @@ Contexte et données : Eau de Javel : pH entre 11,5 et 12,5 ; couple HClO/ClO−
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__002`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -227,7 +237,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__003`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -239,7 +249,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__004`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -251,7 +261,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__005`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -262,7 +272,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__006`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -282,7 +292,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__008`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -293,7 +303,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__009`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -326,7 +336,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__012`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -336,7 +346,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__013`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -358,7 +368,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__015`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -369,7 +379,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__016`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -379,7 +389,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q10__017`
 Question Q10 (0,5 pt) : Calculer le volume de solution commerciale à prélever pour préparer 1,0 L de solution S (dilution par 500).
 Corrigé (pour toi seulement) : VA = 1,0 L/500 = 2,0 mL.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -389,7 +399,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__002`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -401,7 +411,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__003`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -413,7 +423,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__004`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -424,7 +434,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__005`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -435,7 +445,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__006`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -446,7 +456,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__007`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -460,7 +470,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__008`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -474,7 +484,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__009`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -487,7 +497,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__010`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -499,7 +509,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__011`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -524,7 +534,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__013`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -551,7 +561,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__015`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -564,7 +574,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q11__016`
 Question Q11 (0,75 pt) : Proposer un protocole pour préparer 1 L de solution S, en précisant la verrerie.
 Corrigé (pour toi seulement) : Prélever 2,0 mL d'acide commercial à la pipette jaugée (sous hotte, avec des gants), les verser dans une fiole jaugée de 1,000 L contenant un peu d'eau, compléter au trait de jauge, boucher et homogénéiser.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -589,7 +599,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q12__002`
 Question Q12 (1 pt) : Vérifier que la concentration de l'acide commercial correspond à celle estimée en Q8. (Résolution de problème.)
 Corrigé (pour toi seulement) : Véq = 14,0 mL (maximum de la dérivée). Cb·Véq = CS·VS ⇒ CS = 2,0×10^−2×14,0/20,0 = 1,4×10^−2 mol/L ; CA = 500·CS = 7,0 mol/L : conforme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -601,7 +611,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q12__003`
 Question Q12 (1 pt) : Vérifier que la concentration de l'acide commercial correspond à celle estimée en Q8. (Résolution de problème.)
 Corrigé (pour toi seulement) : Véq = 14,0 mL (maximum de la dérivée). Cb·Véq = CS·VS ⇒ CS = 2,0×10^−2×14,0/20,0 = 1,4×10^−2 mol/L ; CA = 500·CS = 7,0 mol/L : conforme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -615,7 +625,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q12__004`
 Question Q12 (1 pt) : Vérifier que la concentration de l'acide commercial correspond à celle estimée en Q8. (Résolution de problème.)
 Corrigé (pour toi seulement) : Véq = 14,0 mL (maximum de la dérivée). Cb·Véq = CS·VS ⇒ CS = 2,0×10^−2×14,0/20,0 = 1,4×10^−2 mol/L ; CA = 500·CS = 7,0 mol/L : conforme.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -631,7 +641,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q12__005`
 Question Q12 (1 pt) : Vérifier que la concentration de l'acide commercial correspond à celle estimée en Q8. (Résolution de problème.)
 Corrigé (pour toi seulement) : Véq = 14,0 mL (maximum de la dérivée). Cb·Véq = CS·VS ⇒ CS = 2,0×10^−2×14,0/20,0 = 1,4×10^−2 mol/L ; CA = 500·CS = 7,0 mol/L : conforme.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :

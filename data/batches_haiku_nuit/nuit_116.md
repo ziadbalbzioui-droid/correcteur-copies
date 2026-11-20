@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : M(CaCO3) = 100,1 g/mol ; M(SO2) = 64,1 g/mol ; R = 8,31 J
 ### Fiche `les-pluies-acides-2__Q10__010`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q10__011`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -94,7 +104,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q10__014`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -108,7 +118,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q10__015`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -121,7 +131,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q10__016`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -135,7 +145,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q10__017`
 Question Q10 (0,75 pt) : Indiquer, à partir des trois expériences, un facteur qui influence la cinétique de dégradation des bâtiments.
 Corrigé (pour toi seulement) : Expériences 1 et 2 : une concentration en acide plus grande diminue t1/2 (pluies plus acides : dégradation plus rapide). Expériences 2 et 3 : la surface de contact (poudre ou morceaux) influe aussi.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -155,7 +165,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__003`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -165,7 +175,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__004`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -174,7 +184,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__005`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -183,7 +193,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__006`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -201,7 +211,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__008`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -219,7 +229,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__010`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -247,7 +257,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__013`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -257,7 +267,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__014`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -267,7 +277,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__015`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -277,7 +287,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q11__016`
 Question Q11 (0,5 pt) : Déterminer la relation entre n(SO2) et n(H3O+) dans la solution Sa.
 Corrigé (pour toi seulement) : 1 SO2 donne 2 H3O+ : n(SO2) = n(H3O+)/2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -295,7 +305,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__002`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -312,7 +322,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__003`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -345,7 +355,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__005`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -363,7 +373,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__006`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -383,7 +393,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__007`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -399,7 +409,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__008`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -417,7 +427,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__009`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -433,7 +443,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__010`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -451,7 +461,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__011`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__012`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -485,7 +495,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__013`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -501,7 +511,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__014`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -517,7 +527,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__015`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -532,7 +542,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__016`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -550,7 +560,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q12__017`
 Question Q12 (1,5 pt) : Déterminer si l'air analysé respecte les normes en SO2. Commenter le protocole et les hypothèses. (Résolution de problème.)
 Corrigé (pour toi seulement) : n(H3O+) = cb·VE = 1,0×10^−2×4,0×10^−3 = 4,0×10^−5 mol ; n(SO2) = 2,0×10^−5 mol ; m = 1,28×10^−3 g ; cm = 1,28×10^−3/18,5 ≈ 6,9×10^−5 g/m³ = 69 µg/m³ : supérieur à l'objectif annuel (50), inférieur à la valeur limite journalière (125). Hypothèses discutables : absorption totale du SO2, concentration constante sur 7 jours (des pics journaliers sont possibles).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -567,7 +577,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__002`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -588,7 +598,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__004`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -600,7 +610,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__005`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -612,7 +622,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__006`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -623,7 +633,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__007`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -634,7 +644,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__008`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -657,7 +667,7 @@ Critères :
 ### Fiche `les-pluies-acides-2__Q1__010`
 Question Q1 (0,5 pt) : Écrire l'équation de la réaction entre le CO2 dissous et l'eau ; justifier que le CO2 rend les pluies acides.
 Corrigé (pour toi seulement) : CO2(aq) + 2H2O ⇄ HCO3− + H3O+ : formation d'ions oxonium, donc acidité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

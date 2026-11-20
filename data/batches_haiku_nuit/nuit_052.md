@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Panneau lumineux alimenté par un panneau solaire (silici
 ### Fiche `installation-d-un-panneau-routier__Q9__010`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -56,7 +66,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q9__011`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -67,7 +77,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q9__012`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -78,7 +88,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q9__013`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -101,7 +111,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q9__015`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q9__017`
 Question Q9 (0,5 pt) : Déterminer si le panneau s'éclaire lors du passage du véhicule (|Δf| = 2 010 Hz).
 Corrigé (pour toi seulement) : v = c·|Δf|/(2·fE) = 3,00×10^8×2 010/(2×24,125×10^9) ≈ 12,5 m/s = 45 km/h > 25 km/h : le panneau s'allume.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -138,7 +148,7 @@ Contexte et données : Acide azélaïque HOOC–(CH2)7–COOH : diacide faible A
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__002`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -149,7 +159,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__003`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -159,7 +169,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__004`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -170,7 +180,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__005`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -182,7 +192,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__006`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -192,7 +202,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__007`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -204,7 +214,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__008`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -214,7 +224,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__009`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -225,7 +235,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__010`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -236,7 +246,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__011`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -247,7 +257,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__012`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -257,7 +267,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__013`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -278,7 +288,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__015`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -290,7 +300,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__016`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -302,7 +312,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q2__017`
 Question Q2 (0,5 pt) : Identifier les groupes caractéristiques et nommer la fonction chimique associée.
 Corrigé (pour toi seulement) : Deux groupes carboxyle (–COOH) : fonction acide carboxylique.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -313,7 +323,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__002`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -325,7 +335,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__003`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -337,7 +347,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__004`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -347,7 +357,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__005`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -357,7 +367,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__006`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -378,7 +388,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__008`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -400,7 +410,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__010`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -412,7 +422,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__011`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -422,7 +432,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__012`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -434,7 +444,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__013`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -455,7 +465,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__015`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -465,7 +475,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q3__016`
 Question Q3 (0,5 pt) : Nommer l'acide azélaïque en nomenclature officielle.
 Corrigé (pour toi seulement) : 9 carbones et deux groupes COOH : acide nonanedioïque.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -487,7 +497,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__002`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -499,7 +509,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__003`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -511,7 +521,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__004`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -523,7 +533,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__005`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -534,7 +544,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__006`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -545,7 +555,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__007`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -557,7 +567,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__008`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -569,7 +579,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__009`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -591,7 +601,7 @@ Critères :
 ### Fiche `l-acide-azelaique-dans-les-cosmetiques__Q4__011`
 Question Q4 (0,5 pt) : Établir le diagramme de prédominance de l'acide azélaïque.
 Corrigé (pour toi seulement) : pH < 4,55 : AH2 ; 4,55 < pH < 5,50 : AH− ; pH > 5,50 : A^2−.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

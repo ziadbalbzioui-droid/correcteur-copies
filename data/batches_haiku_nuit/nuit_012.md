@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Fuselage modélisé par un cylindre creux : L = 60 m ; r 
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__010`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -65,7 +75,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__012`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -88,7 +98,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__014`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -99,7 +109,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__015`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -111,7 +121,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__016`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -121,7 +131,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q3__017`
 Question Q3 (0,5 pt) : Vérifier que Φcond ≈ 7,7 kW.
 Corrigé (pour toi seulement) : Φ = (20 − (−53))×2π×0,030×2,8×60/0,30 ≈ 7,7×10^3 W.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__002`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -143,7 +153,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__003`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -157,7 +167,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__004`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -169,7 +179,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__005`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -183,7 +193,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__006`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -196,7 +206,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__007`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -210,7 +220,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__008`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -235,7 +245,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__010`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -247,7 +257,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__011`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -258,7 +268,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__012`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -269,7 +279,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__013`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -282,7 +292,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__014`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -294,7 +304,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__015`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -305,7 +315,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__016`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -318,7 +328,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q4__017`
 Question Q4 (0,75 pt) : Exprimer Cair en fonction de cair, ρair et V ; calculer sa valeur et la comparer à C.
 Corrigé (pour toi seulement) : Cair = ρair·V·cair = 1,3×1,4×10^3×1,0×10^3 ≈ 1,8×10^6 J/K, légèrement inférieure à C (C inclut aussi les sièges, les passagers…).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -343,7 +353,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__003`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -355,7 +365,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__004`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -367,7 +377,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__005`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -395,7 +405,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__007`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -409,7 +419,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__008`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -450,7 +460,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__011`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -462,7 +472,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__012`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -477,7 +487,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__013`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -489,7 +499,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__014`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -517,7 +527,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__016`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -531,7 +541,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q5__017`
 Question Q5 (1 pt) : Montrer, avec le premier principe appliqué à l'air de l'habitacle en régime permanent, que PCVC = Φcond − Ppass.
 Corrigé (pour toi seulement) : ΔU = W + Q avec W = 0 ; température constante ⇒ ΔU = 0, donc Q = 0. Q = (Ppass + PCVC − Φcond)·Δt = 0 ⇒ PCVC = Φcond − Ppass.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -557,7 +567,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q6__003`
 Question Q6 (1 pt) : Calculer PCVC et en déduire si le dispositif chauffe ou climatise.
 Corrigé (pour toi seulement) : PCVC = 7,7 − 14 = −6,3 kW < 0 : le dispositif évacue de l'énergie, il fonctionne en climatisation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -611,7 +621,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q6__007`
 Question Q6 (1 pt) : Calculer PCVC et en déduire si le dispositif chauffe ou climatise.
 Corrigé (pour toi seulement) : PCVC = 7,7 − 14 = −6,3 kW < 0 : le dispositif évacue de l'énergie, il fonctionne en climatisation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -649,7 +659,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q6__010`
 Question Q6 (1 pt) : Calculer PCVC et en déduire si le dispositif chauffe ou climatise.
 Corrigé (pour toi seulement) : PCVC = 7,7 − 14 = −6,3 kW < 0 : le dispositif évacue de l'énergie, il fonctionne en climatisation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -664,7 +674,7 @@ Critères :
 ### Fiche `bilan-thermique-d-un-avion-en-altitude-de-croisiere__Q6__011`
 Question Q6 (1 pt) : Calculer PCVC et en déduire si le dispositif chauffe ou climatise.
 Corrigé (pour toi seulement) : PCVC = 7,7 − 14 = −6,3 kW < 0 : le dispositif évacue de l'énergie, il fonctionne en climatisation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

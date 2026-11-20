@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -58,7 +68,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__009`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : Raisonnement en demi-vies : 2^−7 ≈ 0,8 % ⇒ environ 7 t1/2 ≈ 12,6 h.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -94,7 +104,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__012`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -109,7 +119,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__013`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -124,7 +134,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__014`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -138,7 +148,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__015`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -164,7 +174,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q15__017`
 Question Q15 (1 pt) : Calculer la durée pour qu'il reste moins de 1 % de traceur. Commenter.
 Corrigé (pour toi seulement) : e^(−λt) < 0,01 ⇒ t > −ln(0,01)/λ = ln(100)×6 500/ln2 ≈ 4,3×10^4 s ≈ 12 h. Durée courte : le traceur ne reste qu'une demi-journée, risque d'irradiation limité.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -179,7 +189,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__002`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -193,7 +203,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__003`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -205,7 +215,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__004`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -229,7 +239,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__006`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -241,7 +251,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__007`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -253,7 +263,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__008`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -267,7 +277,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__009`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -279,7 +289,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__010`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -290,7 +300,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__011`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -301,7 +311,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__012`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -313,7 +323,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__013`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -324,7 +334,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__014`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -336,7 +346,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__015`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -361,7 +371,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q1__017`
 Question Q1 (0,75 pt) : Montrer que le poids de l'ion H− est négligeable devant la force électrique.
 Corrigé (pour toi seulement) : P = m·g ; Fe = e·E = e·U/d. Fe/P = e·U/(d·m·g) = 1,6×10^−19×65×10^3/(5,0×10^−3×1,67×10^−27×9,81) ≈ 1,3×10^14 : poids négligeable.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -374,7 +384,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__002`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -387,7 +397,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__003`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -401,7 +411,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__004`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -428,7 +438,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__006`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -442,7 +452,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__007`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -453,7 +463,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__008`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__009`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -478,7 +488,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__010`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -500,7 +510,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__012`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -524,7 +534,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__014`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -547,7 +557,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__016`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -560,7 +570,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q3__017`
 Question Q3 (0,75 pt) : Exprimer l'accélération ax de l'ion en fonction de e, U, d et m avec la deuxième loi de Newton.
 Corrigé (pour toi seulement) : Système {ion H−}, référentiel galiléen, poids négligé : m·a = q·E = −e·E. E = −(U/d)·i donc a = (e·U/(m·d))·i ; ax = e·U/(m·d).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -601,7 +611,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q4__004`
 Question Q4 (1 pt) : Montrer que vx(t) = (e·U/(m·d))·t et x(t) = ½·(e·U/(m·d))·t².
 Corrigé (pour toi seulement) : Primitive de ax : vx = (eU/md)·t + C1, vx(0) = 0 ⇒ C1 = 0. Primitive de vx : x = ½(eU/md)·t² + C2, x(0) = 0 ⇒ C2 = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -614,7 +624,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q4__005`
 Question Q4 (1 pt) : Montrer que vx(t) = (e·U/(m·d))·t et x(t) = ½·(e·U/(m·d))·t².
 Corrigé (pour toi seulement) : Primitive de ax : vx = (eU/md)·t + C1, vx(0) = 0 ⇒ C1 = 0. Primitive de vx : x = ½(eU/md)·t² + C2, x(0) = 0 ⇒ C2 = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -641,7 +651,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q4__007`
 Question Q4 (1 pt) : Montrer que vx(t) = (e·U/(m·d))·t et x(t) = ½·(e·U/(m·d))·t².
 Corrigé (pour toi seulement) : Primitive de ax : vx = (eU/md)·t + C1, vx(0) = 0 ⇒ C1 = 0. Primitive de vx : x = ½(eU/md)·t² + C2, x(0) = 0 ⇒ C2 = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -656,7 +666,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q4__008`
 Question Q4 (1 pt) : Montrer que vx(t) = (e·U/(m·d))·t et x(t) = ½·(e·U/(m·d))·t².
 Corrigé (pour toi seulement) : Primitive de ax : vx = (eU/md)·t + C1, vx(0) = 0 ⇒ C1 = 0. Primitive de vx : x = ½(eU/md)·t² + C2, x(0) = 0 ⇒ C2 = 0.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -672,7 +682,7 @@ Critères :
 ### Fiche `le-cyclotron-arronax__Q4__009`
 Question Q4 (1 pt) : Montrer que vx(t) = (e·U/(m·d))·t et x(t) = ½·(e·U/(m·d))·t².
 Corrigé (pour toi seulement) : Primitive de ax : vx = (eU/md)·t + C1, vx(0) = 0 ⇒ C1 = 0. Primitive de vx : x = ½(eU/md)·t² + C2, x(0) = 0 ⇒ C2 = 0.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

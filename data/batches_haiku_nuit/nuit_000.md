@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Acide fulvique (groupes entourés : alcool, acide carboxy
 ### Fiche `acidite-des-sols__Q10__002`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -60,7 +70,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__003`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -74,7 +84,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__004`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -104,7 +114,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__006`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -130,7 +140,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__008`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -146,7 +156,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__009`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -159,7 +169,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__010`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -186,7 +196,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__012`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -200,7 +210,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__013`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -238,7 +248,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__016`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -251,7 +261,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q10__017`
 Question Q10 (1 pt) : Montrer que [HO−] = 3,38×10^−2 mol/L dans la solution S.
 Corrigé (pour toi seulement) : n(HO−) = 2·n(Ca(OH)2) = 2m/M ⇒ [HO−] = 2×0,250/(74,0×0,200) ≈ 3,38×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -267,7 +277,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__002`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -290,7 +300,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__004`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -300,7 +310,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__005`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -310,7 +320,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__006`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -332,7 +342,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__008`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -344,7 +354,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__009`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -365,7 +375,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__011`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -387,7 +397,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__013`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -408,7 +418,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__015`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -418,7 +428,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__016`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : pOH = 1,47 puis pH = 14 − pOH.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -428,7 +438,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q11__017`
 Question Q11 (0,5 pt) : En déduire le pH de la solution S.
 Corrigé (pour toi seulement) : [H3O+] = Ke/[HO−] ⇒ pH = −log(1,00×10^−14/3,38×10^−2) ≈ 12,5.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : pOH = 1,47 puis pH = 14 − pOH.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -438,7 +448,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__002`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -454,7 +464,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__003`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -473,7 +483,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__004`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -489,7 +499,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__005`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -522,7 +532,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__007`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -538,7 +548,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__008`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -554,7 +564,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__009`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -574,7 +584,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__010`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -590,7 +600,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__011`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -613,7 +623,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__012`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -651,7 +661,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__014`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -671,7 +681,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__015`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -693,7 +703,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__016`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -711,7 +721,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q12__017`
 Question Q12 (2 pt) : Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50. (Résolution de problème.)
 Corrigé (pour toi seulement) : mc = 1,4×1,00×10^4×0,100 = 1,4×10^3 t de sol. Figure 3 : 2,5 mmol de Ca2+ pour 100 g. Proportionnalité : n = 2,5×1,4×10^9/100 ≈ 3,5×10^7 mmol = 3,5×10^4 mol de Ca2+ = n(Ca(OH)2). m = 3,5×10^4×74,0 ≈ 2,6×10^6 g ≈ 2,6 t : réaliste pour un hectare.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -727,7 +737,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q2__002`
 Question Q2 (0,5 pt) : Préciser la famille qui contribue à l'acidité de la molécule.
 Corrigé (pour toi seulement) : La famille des acides carboxyliques : le groupe COOH peut céder un proton H+.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -738,7 +748,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q2__003`
 Question Q2 (0,5 pt) : Préciser la famille qui contribue à l'acidité de la molécule.
 Corrigé (pour toi seulement) : La famille des acides carboxyliques : le groupe COOH peut céder un proton H+.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

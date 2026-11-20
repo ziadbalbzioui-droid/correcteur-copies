@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Couples H2CO3/HCO3− ; HCO3−/CO3^2− ; H3O+/H2O ; H2O
 ### Fiche `la-lessive-de-cendre__Q6__002`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__003`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -69,7 +79,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__004`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -80,7 +90,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__005`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -101,7 +111,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__007`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -133,7 +143,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__010`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -154,7 +164,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__012`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -174,7 +184,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__014`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -205,7 +215,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q6__017`
 Question Q6 (0,5 pt) : Écrire les demi-équations acido-basiques et justifier l'équation support du titrage CO3^2− + 2H3O+ → H2CO3 + 2H2O.
 Corrigé (pour toi seulement) : CO3^2− + H+ = HCO3− ; HCO3− + H+ = H2CO3 ; H3O+ = H2O + H+. Deux étapes : CO3^2− + H3O+ → HCO3− + H2O puis HCO3− + H3O+ → H2CO3 + H2O ; leur somme donne l'équation support.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -216,7 +226,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__002`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -229,7 +239,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__003`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -242,7 +252,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__004`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -255,7 +265,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__005`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -269,7 +279,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__006`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -281,7 +291,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__007`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -294,7 +304,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__008`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -308,7 +318,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__009`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -319,7 +329,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__010`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -331,7 +341,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__011`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -342,7 +352,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__012`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -366,7 +376,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__014`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -380,7 +390,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__015`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -393,7 +403,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__016`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -404,7 +414,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q7__017`
 Question Q7 (0,75 pt) : Déterminer la concentration en ions carbonate de la lessive S0. (Résolution de problème.)
 Corrigé (pour toi seulement) : À l'équivalence : n(H3O+) versé = 2·n(CO3^2−) ⇒ c1 = cA·Veq/(2·V1) = 5,00×10^−3×17,0/(2×10,0) ≈ 4,25×10^−3 mol/L. Dilution par 10 : c0 = 4,25×10^−2 mol/L.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -416,7 +426,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__002`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -430,7 +440,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__003`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__006`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -479,7 +489,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__007`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -493,7 +503,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__008`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -516,7 +526,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__010`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -530,7 +540,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__011`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -542,7 +552,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__012`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -555,7 +565,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__013`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -566,7 +576,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__014`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -579,7 +589,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__015`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -593,7 +603,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__016`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -604,7 +614,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q8__017`
 Question Q8 (0,75 pt) : Déterminer un encadrement du volume de lessive de cendre à utiliser pour une eau dure. Commenter.
 Corrigé (pour toi seulement) : 6,0×10^−3 ≤ n ≤ 1,0×10^−2 mol ; V = n/c0 ⇒ 0,14 L ≤ V ≤ 0,24 L. C'est plus que les 50 à 150 mL de lessive commerciale.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -622,7 +632,7 @@ Contexte et données : Partie 1, capteur de niveau capacitif : une tige conductr
 ### Fiche `la-physique-au-service-du-vigneron__Q10__002`
 Question Q10 (0,5 pt) : Identifier les deux forces agissant sur le mustimètre en équilibre dans le jus.
 Corrigé (pour toi seulement) : Son poids et la poussée d'Archimède exercée par le jus.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -634,7 +644,7 @@ Critères :
 ### Fiche `la-physique-au-service-du-vigneron__Q10__003`
 Question Q10 (0,5 pt) : Identifier les deux forces agissant sur le mustimètre en équilibre dans le jus.
 Corrigé (pour toi seulement) : Son poids et la poussée d'Archimède exercée par le jus.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :

@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Acide fulvique (groupes entourés : alcool, acide carboxy
 ### Fiche `acidite-des-sols__Q5__006`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -64,7 +74,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__008`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -74,7 +84,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__009`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -102,7 +112,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__012`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -122,7 +132,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__014`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -131,7 +141,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__015`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -149,7 +159,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q5__017`
 Question Q5 (0,5 pt) : Donner l'expression de KA1.
 Corrigé (pour toi seulement) : KA1 = ([HCO3−]/c°)·([H3O+]/c°)/([H2CO3]/c°).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -158,7 +168,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__002`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -171,7 +181,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__003`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -206,7 +216,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__006`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -217,7 +227,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__007`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -239,7 +249,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__009`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -285,7 +295,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__013`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -296,7 +306,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__014`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Fautes d'orthographe et d'accord nombreuses.; Ratures notées ~~mot barré~~.
 Critères :
@@ -307,7 +317,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__015`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -332,7 +342,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q6__017`
 Question Q6 (0,75 pt) : En déduire pH = pKA1 + log([HCO3−]/[H2CO3]).
 Corrigé (pour toi seulement) : pKA1 = −log KA1 = −log([H3O+]/c°) − log([HCO3−]/[H2CO3]) = pH − log([HCO3−]/[H2CO3]), d'où la relation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -358,7 +368,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__003`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -372,7 +382,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__004`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -383,7 +393,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__005`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -394,7 +404,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__006`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -408,7 +418,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__007`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -421,7 +431,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__008`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -434,7 +444,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__009`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -447,7 +457,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__010`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -471,7 +481,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__012`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -505,7 +515,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__015`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -517,7 +527,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q7__016`
 Question Q7 (0,75 pt) : Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente.
 Corrigé (pour toi seulement) : Si [HCO3−] = [H2CO3], log 1 = 0 donc pH = pKA1 : abscisse de l'intersection des courbes 1 et 2, pKA1 ≈ 6,4.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -541,7 +551,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__002`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -551,7 +561,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__003`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -562,7 +572,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__004`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -572,7 +582,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__005`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -583,7 +593,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__006`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -594,7 +604,7 @@ Critères :
 ### Fiche `acidite-des-sols__Q8__007`
 Question Q8 (0,5 pt) : Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5).
 Corrigé (pour toi seulement) : pH ≈ 5 < pKA1 ≈ 6,4 : H2CO3 prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

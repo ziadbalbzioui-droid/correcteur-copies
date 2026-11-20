@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -65,7 +75,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__002`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -75,7 +85,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__003`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -84,7 +94,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__004`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -103,7 +113,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__006`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -113,7 +123,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__007`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__008`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -133,7 +143,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__009`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -142,7 +152,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__010`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -161,7 +171,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__012`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -170,7 +180,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__013`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -179,7 +189,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__014`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q3__016`
 Question Q3 (0,25 pt) : Écrire l'équation de la réaction entre CO3^2− et H2O.
 Corrigé (pour toi seulement) : CO3^2−(aq) + H2O(ℓ) ⇄ HCO3−(aq) + HO−(aq).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -226,7 +236,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__003`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -237,7 +247,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__004`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -249,7 +259,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__005`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -270,7 +280,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__007`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -300,7 +310,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__010`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -312,7 +322,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__011`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -323,7 +333,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__012`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -335,7 +345,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__013`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -345,7 +355,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__014`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -355,7 +365,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__015`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -377,7 +387,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q4__017`
 Question Q4 (0,5 pt) : En déduire la concentration en ions HO− dans S (pH = 11,8).
 Corrigé (pour toi seulement) : [HO−] = Ke/[H3O+] = 10^−14/10^−11,8 ≈ 6,3×10^−3 mol/L.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -388,7 +398,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__002`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -398,7 +408,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__003`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -421,7 +431,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__005`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -443,7 +453,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__007`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -453,7 +463,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__008`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -485,7 +495,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__011`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -516,7 +526,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__014`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -527,7 +537,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__015`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -550,7 +560,7 @@ Critères :
 ### Fiche `la-lessive-de-cendre__Q5__017`
 Question Q5 (0,5 pt) : Comparer [HO−] à la concentration apportée en carbonate ; en déduire que l'ion carbonate est une base faible.
 Corrigé (pour toi seulement) : [HO−] ≈ 6,3×10^−3 mol/L ≪ C = 0,22 mol/L. Si la réaction était totale, on aurait [HO−] = C : la réaction est limitée, l'ion carbonate est une base faible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :

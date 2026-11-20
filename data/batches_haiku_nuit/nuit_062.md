@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Synthèse de l'éthanoate de benzyle (C9H10O2, ester) : C
 ### Fiche `l-odeur-de-jasmin__Q10__014`
 Question Q10 (0,25 pt) : Proposer une modification du protocole permettant d'optimiser le rendement.
 Corrigé (pour toi seulement) : Éliminer un produit (l'eau) au fur et à mesure de sa formation, par exemple avec un montage Dean-Stark ou de distillation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -64,7 +74,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q10__016`
 Question Q10 (0,25 pt) : Proposer une modification du protocole permettant d'optimiser le rendement.
 Corrigé (pour toi seulement) : Éliminer un produit (l'eau) au fur et à mesure de sa formation, par exemple avec un montage Dean-Stark ou de distillation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -74,7 +84,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q10__017`
 Question Q10 (0,25 pt) : Proposer une modification du protocole permettant d'optimiser le rendement.
 Corrigé (pour toi seulement) : Éliminer un produit (l'eau) au fur et à mesure de sa formation, par exemple avec un montage Dean-Stark ou de distillation.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -84,7 +94,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__002`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -94,7 +104,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__003`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -104,7 +114,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__004`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -123,7 +133,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__006`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__007`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -142,7 +152,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__008`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -151,7 +161,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__009`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -160,7 +170,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__010`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -178,7 +188,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__012`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -188,7 +198,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__013`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__014`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -207,7 +217,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__015`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -226,7 +236,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q1__017`
 Question Q1 (0,25 pt) : Indiquer le groupe caractéristique de l'éthanoate de benzyle et la famille fonctionnelle associée.
 Corrigé (pour toi seulement) : Groupe ester (–COO–), famille des esters.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -235,7 +245,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__002`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -255,7 +265,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__004`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie entièrement juste et bien rédigée.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -276,7 +286,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__006`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -296,7 +306,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__008`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -306,7 +316,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__009`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -317,7 +327,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__010`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -327,7 +337,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__011`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Notations personnelles (racine notée sqrt, exposants notés ^).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -347,7 +357,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__013`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -359,7 +369,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__014`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -370,7 +380,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__015`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -380,7 +390,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q2__016`
 Question Q2 (0,5 pt) : Identifier le rôle de l'étape C (versement dans l'eau glacée).
 Corrigé (pour toi seulement) : Bloquer l'évolution du système (trempe) à la date choisie : baisse de température et dilution, deux facteurs cinétiques.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -412,7 +422,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__003`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -422,7 +432,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__004`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -433,7 +443,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__005`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -444,7 +454,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__006`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -456,7 +466,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__007`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -467,7 +477,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__008`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -479,7 +489,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__009`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -490,7 +500,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__010`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -520,7 +530,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__013`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Notations personnelles (racine notée sqrt, exposants notés ^).; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -540,7 +550,7 @@ Critères :
 ### Fiche `l-odeur-de-jasmin__Q3__015`
 Question Q3 (0,5 pt) : Établir que n_ac(t) = n0,ac − n_EB(t).
 Corrigé (pour toi seulement) : Stœchiométrie 1:1 : n_ac consommé = n_EB formé. Or n_ac consommé = n0,ac − n_ac(t). Donc n_ac(t) = n0,ac − n_EB(t).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :

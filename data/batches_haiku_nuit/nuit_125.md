@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Vitrage perforé de fentes. Partie 1, diffraction par une
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q2__012`
 Question Q2 (0,5 pt) : Donner la relation entre l'angle de diffraction θ, la longueur d'onde λ et la largeur de la fente ℓ.
 Corrigé (pour toi seulement) : θ = λ/ℓ (θ en radians).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -66,7 +76,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q2__014`
 Question Q2 (0,5 pt) : Donner la relation entre l'angle de diffraction θ, la longueur d'onde λ et la largeur de la fente ℓ.
 Corrigé (pour toi seulement) : θ = λ/ℓ (θ en radians).
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -77,7 +87,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q2__015`
 Question Q2 (0,5 pt) : Donner la relation entre l'angle de diffraction θ, la longueur d'onde λ et la largeur de la fente ℓ.
 Corrigé (pour toi seulement) : θ = λ/ℓ (θ en radians).
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -89,7 +99,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q2__016`
 Question Q2 (0,5 pt) : Donner la relation entre l'angle de diffraction θ, la longueur d'onde λ et la largeur de la fente ℓ.
 Corrigé (pour toi seulement) : θ = λ/ℓ (θ en radians).
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -109,7 +119,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__002`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -122,7 +132,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__003`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -135,7 +145,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__004`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -147,7 +157,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__005`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -160,7 +170,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__006`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -172,7 +182,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__007`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -185,7 +195,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__008`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__009`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -210,7 +220,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__010`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -235,7 +245,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__012`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -248,7 +258,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__013`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -274,7 +284,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__015`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -287,7 +297,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__016`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -300,7 +310,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q3__017`
 Question Q3 (0,75 pt) : Établir, avec l'approximation tan θ ≈ θ, la relation entre θ, D et d. En déduire ℓ = 2λD/d.
 Corrigé (pour toi seulement) : tan θ = (d/2)/D ≈ θ ⇒ θ = d/(2D). Avec θ = λ/ℓ : λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -313,7 +323,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__002`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -324,7 +334,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__003`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -335,7 +345,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__004`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -367,7 +377,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__007`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -389,7 +399,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__009`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -401,7 +411,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__010`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -412,7 +422,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__011`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -423,7 +433,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__012`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -433,7 +443,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__013`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -476,7 +486,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q4__017`
 Question Q4 (0,5 pt) : En déduire la valeur de la largeur ℓ de la fente.
 Corrigé (pour toi seulement) : ℓ = 2×650×10^−9×3,00/6,0×10^−3 = 6,5×10^−4 m = 0,65 mm.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -487,7 +497,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__002`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -501,7 +511,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__003`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -513,7 +523,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__004`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 20 à 100 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -537,7 +547,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__006`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -561,7 +571,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__008`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -572,7 +582,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__009`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -594,7 +604,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__011`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -608,7 +618,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__012`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -620,7 +630,7 @@ Critères :
 ### Fiche `mostiglass-le-vitrage-moustiquaire-rafraichissant__Q5__013`
 Question Q5 (0,75 pt) : Calculer u(ℓ). Vérifier que la mesure est compatible avec la valeur de référence ℓ = 0,55 mm.
 Corrigé (pour toi seulement) : u(ℓ) = 0,65×√((0,5/6,0)² + (0,01/3,00)²) ≈ 0,06 mm. z = |0,65 − 0,55|/0,06 ≈ 1,7 < 2 : compatible.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :

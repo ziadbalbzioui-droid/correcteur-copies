@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -56,7 +66,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__003`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -67,7 +77,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__004`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -80,7 +90,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__005`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -91,7 +101,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__006`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -102,7 +112,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__007`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -126,7 +136,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__009`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -139,7 +149,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__010`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -150,7 +160,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__011`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -162,7 +172,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__012`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -174,7 +184,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__013`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -187,7 +197,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__014`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -200,7 +210,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__015`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -212,7 +222,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__016`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -223,7 +233,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q6__017`
 Question Q6 (0,75 pt) : Montrer que la masse de dihydrogène produite vaut 3,06×10^−5 g.
 Corrigé (pour toi seulement) : D'après 2H+ + 2e− = H2 : n(H2) = n(e−)/2 ≈ 1,53×10^−5 mol ; m = n·M(H2) = 1,53×10^−5×2,0 ≈ 3,06×10^−5 g.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -236,7 +246,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__002`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -251,7 +261,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__003`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -263,7 +273,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__004`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -277,7 +287,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__005`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -292,7 +302,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__006`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -318,7 +328,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__008`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : L'élève répond juste mais par une méthode différente de celle du corrigé : Passer par n(H2) = 2×10^5 mol, n(e−) = 4×10^5 mol, Q = n·F, E = U·Q.. Tous les critères doivent être satisfaits par cette autre méthode.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -330,7 +340,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__009`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 40 à 180 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -358,7 +368,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__011`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Excellent élève : réponse concise et rigoureuse, toutes les étapes justifiées, notations soignées, regard critique sur le résultat. Peut être très synthétique. — longueur 40 à 200 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -373,7 +383,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__012`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -389,7 +399,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__013`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -402,7 +412,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__014`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Ratures notées ~~mot barré~~.
 Critères :
@@ -427,7 +437,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q7__016`
 Question Q7 (1 pt) : Calculer l'énergie nécessaire, dans ces conditions, pour produire 400 kg de dihydrogène. (Résolution de problème.)
 Corrigé (pour toi seulement) : Énergie au laboratoire : E = U·I·Δt = 4,74×7,25×10^−3×407 ≈ 14,0 J pour 3,06×10^−5 g. Par proportionnalité : E400 = 14,0×400×10^3/3,06×10^−5 ≈ 1,83×10^11 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -464,7 +474,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__003`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -495,7 +505,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__006`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -507,7 +517,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__007`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -529,7 +539,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__009`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -550,7 +560,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__011`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -560,7 +570,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__012`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -580,7 +590,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__014`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -592,7 +602,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__015`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -613,7 +623,7 @@ Critères :
 ### Fiche `hope-l-espoir-du-dihydrogene-vert__Q8__017`
 Question Q8 (0,5 pt) : Vérifier si ce résultat est cohérent avec celui de Q1. Commenter.
 Corrigé (pour toi seulement) : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh ≈ 50,8 MWh > 29,7 MWh : l'éolienne seule ne suffit pas (il en faudrait deux), sauf si l'électrolyseur industriel est plus performant.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -628,7 +638,7 @@ Contexte et données : Panneau lumineux alimenté par un panneau solaire (silici
 ### Fiche `installation-d-un-panneau-routier__Q10__002`
 Question Q10 (0,5 pt) : Déterminer la durée maximale de clignotement possible pendant la nuit (batterie de 4 000 mAh, 0,79 A). Commenter.
 Corrigé (pour toi seulement) : Q = I·Δt ⇒ Δt = 4,000 Ah/0,79 A ≈ 5,1 h. Durée largement suffisante puisque le panneau ne clignote qu'en cas d'excès de vitesse.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -638,7 +648,7 @@ Critères :
 ### Fiche `installation-d-un-panneau-routier__Q10__003`
 Question Q10 (0,5 pt) : Déterminer la durée maximale de clignotement possible pendant la nuit (batterie de 4 000 mAh, 0,79 A). Commenter.
 Corrigé (pour toi seulement) : Q = I·Δt ⇒ Δt = 4,000 Ah/0,79 A ≈ 5,1 h. Durée largement suffisante puisque le panneau ne clignote qu'en cas d'excès de vitesse.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :

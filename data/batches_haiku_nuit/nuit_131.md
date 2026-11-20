@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Eau de Javel : pH entre 11,5 et 12,5 ; couple HClO/ClO−
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__008`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -55,7 +65,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__009`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -64,7 +74,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__010`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.
 Critères :
@@ -73,7 +83,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__011`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -83,7 +93,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__012`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -92,7 +102,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__013`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -101,7 +111,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__014`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -110,7 +120,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__015`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -119,7 +129,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__016`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Notations personnelles (racine notée sqrt, exposants notés ^).; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -128,7 +138,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q15__017`
 Question Q15 (0,25 pt) : Justifier la recommandation « à conserver au frais ».
 Corrigé (pour toi seulement) : À basse température, la dégradation des ions ClO− est ralentie : l'eau de Javel se conserve plus longtemps.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -137,7 +147,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__002`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -147,7 +157,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__003`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -169,7 +179,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__005`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -181,7 +191,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__006`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -203,7 +213,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__008`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -213,7 +223,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__009`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -225,7 +235,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__010`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -236,7 +246,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__011`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -248,7 +258,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__012`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.; Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -268,7 +278,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__014`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -278,7 +288,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__015`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -289,7 +299,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q16__016`
 Question Q16 (0,5 pt) : Justifier que la bouteille ouverte depuis 18 mois à 20 °C explique la faible quantité de gaz produite.
 Corrigé (pour toi seulement) : 18 mois ≈ 540 jours : à 20 °C, C ≈ 0,05 mol/L, soit environ 8 fois moins que 0,40 mol/L ; moins de ClO−, donc moins de HClO, donc moins de Cl2.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -312,7 +322,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__002`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -334,7 +344,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__004`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -356,7 +366,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__006`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.; Abréviations (cad, pcq, donc → « dc », environ → « env »).; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -366,7 +376,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__007`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Phrases incomplètes, style télégraphique.
 Critères :
@@ -377,7 +387,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__008`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.; Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -387,7 +397,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__009`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -399,7 +409,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__010`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -420,7 +430,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__012`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -430,7 +440,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__013`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -441,7 +451,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__014`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -452,7 +462,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__015`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -463,7 +473,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__016`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -474,7 +484,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q1__017`
 Question Q1 (0,5 pt) : Représenter le diagramme de prédominance du couple HClO/ClO−.
 Corrigé (pour toi seulement) : pH < 7,5 : HClO prédomine ; pH > 7,5 : ClO− prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ratures notées ~~mot barré~~.
 Critères :
@@ -516,7 +526,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q2__005`
 Question Q2 (0,5 pt) : Indiquer l'espèce prédominante dans l'eau de Javel.
 Corrigé (pour toi seulement) : pH ≈ 12 > 7,5 : ClO− prédomine.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Phrases incomplètes, style télégraphique.; Ratures notées ~~mot barré~~.
 Critères :
@@ -548,7 +558,7 @@ Critères :
 ### Fiche `ne-jamais-melanger-eau-de-javel-et-acide__Q2__008`
 Question Q2 (0,5 pt) : Indiquer l'espèce prédominante dans l'eau de Javel.
 Corrigé (pour toi seulement) : pH ≈ 12 > 7,5 : ClO− prédomine.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :

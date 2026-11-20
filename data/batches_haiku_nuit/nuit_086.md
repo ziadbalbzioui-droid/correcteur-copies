@@ -19,6 +19,16 @@ qu'un lycéen a écrite sur sa copie, en respectant EXACTEMENT la fiche, puis le
    Varie les tournures d'une copie à l'autre : pas de formule d'ouverture répétée (« On sait que… » partout).
 6 bis. Ne recopie JAMAIS mot pour mot le texte des critères ou du corrigé (ni « Conversion des tonnes en g : »,
    ni les parenthèses de la grille) : l'élève exprime l'idée avec SES mots et sa démarche, comme sur une vraie copie.
+6 ter. ANTI-RACCOURCIS (très important : le correcteur entraîné ne doit pas pouvoir deviner la note sur la forme) :
+   - Le ton ne dépend PAS de la justesse : un élève qui se trompe est le plus souvent SÛR DE LUI. Les marques de doute
+     (« je pense que », « il me semble », « ? ») sont RARES (au plus une copie sur dix) et peuvent aussi apparaître
+     dans une copie juste. Ne les utilise jamais comme signal d'erreur.
+   - La longueur ne dépend PAS du nombre de critères ratés : une copie fausse peut être longue et détaillée (erreur
+     développée avec aplomb), une copie juste peut être très courte.
+   - Quand un critère est RATÉ, préfère le plus souvent une erreur écrite et développée plutôt qu'un simple oubli.
+   - Pas de formule finale creuse : ni « c'est bon », ni « voilà », ni « c'est ce qu'il fallait démontrer ».
+   - Le style d'écriture indiqué dans la fiche peut ne pas correspondre au niveau (un élève soigné peut tout rater,
+     un élève brouillon peut tout réussir) : respecte le style ET les critères, indépendamment l'un de l'autre.
 7. Aucun commentaire méta dans la copie (pas de « erreur volontaire », pas de mention des critères ou de la fiche).
 8. Justifications : une phrase courte par critère, qui cite ou résume ce que la copie contient réellement
    (élément présent pour un VALIDÉ, erreur ou manque précis pour un RATÉ). Commentaire : 1-2 phrases à l'élève.
@@ -45,7 +55,7 @@ Contexte et données : Lancer franc de Victor Wembanyama ; ligne de lancer franc
 ### Fiche `la-wemba-mania__Q6__014`
 Question Q6 (1 pt) : Montrer que x(t) = 4,0·t et y(t) = −4,9·t² + 5,0·t + 3,05.
 Corrigé (pour toi seulement) : Primitives de a : vx = v0x = 4,0 ; vy = −g·t + vy0. Primitives de v avec x(0) = 0, y(0) = h : x = 4,0·t ; y = −½·g·t² + 5,0·t + 3,05 = −4,9·t² + 5,0·t + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ratures notées ~~mot barré~~.; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -57,7 +67,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q6__015`
 Question Q6 (1 pt) : Montrer que x(t) = 4,0·t et y(t) = −4,9·t² + 5,0·t + 3,05.
 Corrigé (pour toi seulement) : Primitives de a : vx = v0x = 4,0 ; vy = −g·t + vy0. Primitives de v avec x(0) = 0, y(0) = h : x = 4,0·t ; y = −½·g·t² + 5,0·t + 3,05 = −4,9·t² + 5,0·t + 3,05.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 2 à 15 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -81,7 +91,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q6__017`
 Question Q6 (1 pt) : Montrer que x(t) = 4,0·t et y(t) = −4,9·t² + 5,0·t + 3,05.
 Corrigé (pour toi seulement) : Primitives de a : vx = v0x = 4,0 ; vy = −g·t + vy0. Primitives de v avec x(0) = 0, y(0) = h : x = 4,0·t ; y = −½·g·t² + 5,0·t + 3,05 = −4,9·t² + 5,0·t + 3,05.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -108,7 +118,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__003`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -120,7 +130,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__004`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -132,7 +142,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__005`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -154,7 +164,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__007`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -175,7 +185,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__009`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).; Ratures notées ~~mot barré~~.
 Critères :
@@ -187,7 +197,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__010`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -197,7 +207,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__011`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -207,7 +217,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__012`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -218,7 +228,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__013`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -229,7 +239,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__014`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).
 Critères :
@@ -240,7 +250,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__015`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -261,7 +271,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q7__017`
 Question Q7 (0,5 pt) : Montrer que la trajectoire peut être modélisée par y = −0,31x² + 1,3x + 3,05.
 Corrigé (pour toi seulement) : t = x/4,0 injecté dans y(t) : y = −4,9·x²/16 + 5,0·x/4,0 + 3,05 = −0,31x² + 1,3x + 3,05.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -272,7 +282,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__002`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -284,7 +294,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__003`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -295,7 +305,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__004`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Ordre des étapes désordonné mais toutes présentes.
 Critères :
@@ -308,7 +318,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__005`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -322,7 +332,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__006`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Phrases incomplètes, style télégraphique.
 Critères :
@@ -356,7 +366,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__009`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -367,7 +377,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__010`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -390,7 +400,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__012`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 16 à 90 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 16 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -404,7 +414,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__013`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 30 à 140 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 30 à 140 mots.
 Situation : Tout est juste sur le fond, mais la forme est très négligée (orthographe, abréviations, phrases télégraphiques, ordre un peu désordonné). Le fond doit rester irréprochable.
 Défauts de forme (sans perte de points) : Abréviations (cad, pcq, donc → « dc », environ → « env »).; Fautes d'orthographe et d'accord nombreuses.; Phrases incomplètes, style télégraphique.
 Critères :
@@ -427,7 +437,7 @@ Critères :
 ### Fiche `la-wemba-mania__Q8__015`
 Question Q8 (0,75 pt) : Déterminer, par le calcul, si le lancer franc est réussi sans toucher le cercle du panier. (Résolution de problème.)
 Corrigé (pour toi seulement) : Pour x = 4,2 m : y = −0,31×4,2² + 1,3×4,2 + 3,05 ≈ 3,04 m ≈ h : le centre du ballon passe au centre du panier ; le ballon (25 cm) a environ 10 cm de marge de chaque côté dans le panier (45 cm) : lancer réussi sans toucher le cercle.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 2 à 15 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 2 à 15 mots.
 Situation : L'élève écrit une ou deux lignes au plus (une formule de départ FAUSSE, une phrase inachevée sans contenu juste) puis abandonne, ou écrit qu'il ne sait pas. Aucun critère n'est satisfait : pas de bonne formule, pas de bonne valeur lue, pas de bon résultat, même partiel.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -477,7 +487,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__003`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -489,7 +499,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__004`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève répond à côté de la question (il traite une autre notion ou recopie une partie du cours sans rapport). Aucun critère n'est satisfait : la copie ne contient AUCUN élément juste de la grille.
 Défauts de forme (sans perte de points) : Fautes d'orthographe et d'accord nombreuses.
 Critères :
@@ -510,7 +520,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__006`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -522,7 +532,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__007`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Ordre des étapes désordonné mais toutes présentes.; Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -533,7 +543,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__008`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : Notations personnelles (racine notée sqrt, exposants notés ^).
 Critères :
@@ -555,7 +565,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__010`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -567,7 +577,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__011`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut écrire « je pense que » ou laisser un raisonnement en plan. — longueur 8 à 45 mots.
+Profil : Élève en difficulté : phrases courtes ou incomplètes, nombreuses fautes d'orthographe et d'accord, vocabulaire approximatif, peu de justifications, calculs posés de façon désordonnée, oublie souvent les unités. Peut laisser un raisonnement en plan. — longueur 8 à 45 mots.
 Situation : L'élève donne le(s) résultat(s) final(aux) sans démarche, sans expression littérale ni justification.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -578,7 +588,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__012`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Bon élève : rédaction claire et structurée, vocabulaire scientifique précis, expressions littérales avant les applications numériques, peu de fautes, conclusion explicite. — longueur 20 à 90 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -588,7 +598,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__013`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
@@ -610,7 +620,7 @@ Critères :
 ### Fiche `la-yaourtiere__Q1__015`
 Question Q1 (0,5 pt) : Montrer que l'énergie thermique Qchauffage transférée à {S} lors de l'étape A est voisine de 9,2×10^4 J.
 Corrigé (pour toi seulement) : Premier principe, sans travail : ΔU = Q = C·(θfab − θamb) = 4,0×10^3×(43 − 20) = 9,2×10^4 J.
-Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »), structure « on sait que… donc… ». — longueur 15 à 70 mots.
+Profil : Élève moyen : rédaction correcte mais parfois maladroite, quelques fautes, justifications présentes mais parfois incomplètes, utilise des abréviations (donc → « dc », c'est-à-dire → « cad »). — longueur 15 à 70 mots.
 Situation : Copie ordinaire : l'élève réussit certains critères et en rate d'autres, comme indiqué ci-dessous.
 Défauts de forme (sans perte de points) : aucun
 Critères :
