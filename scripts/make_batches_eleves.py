@@ -232,16 +232,24 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--reponses-par-lot", type=int, default=70, help="taille cible d'un lot en nombre de réponses")
     ap.add_argument("--out", default="data/batches_haiku_eleves")
+    ap.add_argument("--retirer-fiches", action="store_true",
+                    help="retire les fiches au hasard (après un changement de calibrage) au lieu de lire fiches_eleves.jsonl.gz")
     a = ap.parse_args()
     exercises = P.load_exercises(ROOT)
     generiques = P.load_json(ROOT / "config" / "erreurs_generiques.json")
     eleves = json.load(open(ROOT / "data" / "eleves" / "eleves.json", encoding="utf-8"))
 
-    fiches = [fiche(e, ex, generiques) for ex in exercises.values() for e in eleves]
-    contenu = "".join(json.dumps(fi, ensure_ascii=False) + "\n" for fi in fiches)
     chemin = ROOT / "data" / "eleves" / "fiches_eleves.jsonl.gz"
-    ancien = gzip.open(chemin, "rt", encoding="utf-8").read() if chemin.exists() else None
-    if ancien != contenu:  # n'écrit que si le contenu change (le gzip contient une date : sinon faux « modifié » dans git)
+    if chemin.exists() and not a.retirer_fiches:
+        # les lots sont construits à partir des fiches VERSIONNÉES (vérité terrain) : aucune dépendance au hasard ni à la
+        # version de Python de la machine qui régénère les lots
+        fiches = [json.loads(l) for l in gzip.open(chemin, "rt", encoding="utf-8")]
+        ancien = contenu = None
+    else:
+        fiches = [fiche(e, ex, generiques) for ex in exercises.values() for e in eleves]
+        contenu = "".join(json.dumps(fi, ensure_ascii=False) + "\n" for fi in fiches)
+        ancien = gzip.open(chemin, "rt", encoding="utf-8").read() if chemin.exists() else None
+    if contenu is not None and ancien != contenu:  # n'écrit que si le contenu change (le gzip contient une date : sinon faux « modifié » dans git)
         with gzip.GzipFile(chemin, "wb", mtime=0) as f:
             f.write(contenu.encode("utf-8"))
         print("fiches_eleves.jsonl.gz " + ("créé" if ancien is None else "MODIFIÉ (les fiches ont changé !)"))
