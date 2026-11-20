@@ -170,9 +170,13 @@ def main():
     eleves = json.load(open(ROOT / "data" / "eleves" / "eleves.json", encoding="utf-8"))
 
     fiches = [fiche(e, ex, generiques) for ex in exercises.values() for e in eleves]
-    with gzip.open(ROOT / "data" / "eleves" / "fiches_eleves.jsonl.gz", "wt", encoding="utf-8") as f:
-        for fi in fiches:
-            f.write(json.dumps(fi, ensure_ascii=False) + "\n")
+    contenu = "".join(json.dumps(fi, ensure_ascii=False) + "\n" for fi in fiches)
+    chemin = ROOT / "data" / "eleves" / "fiches_eleves.jsonl.gz"
+    ancien = gzip.open(chemin, "rt", encoding="utf-8").read() if chemin.exists() else None
+    if ancien != contenu:  # n'écrit que si le contenu change (le gzip contient une date : sinon faux « modifié » dans git)
+        with gzip.GzipFile(chemin, "wb", mtime=0) as f:
+            f.write(contenu.encode("utf-8"))
+        print("fiches_eleves.jsonl.gz " + ("créé" if ancien is None else "MODIFIÉ (les fiches ont changé !)"))
     par_cle = {fi["fiche_id"]: fi for fi in fiches}
 
     # découpage : par exercice, groupes d'élèves de taille adaptée au nombre de questions ; puis tourniquet
