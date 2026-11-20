@@ -1,0 +1,6739 @@
+[
+ {
+  "id": "E001",
+  "niveau": "faible",
+  "theta": -1.22,
+  "forces_faiblesses": {
+   "chimie": -0.87,
+   "calcul": -0.97,
+   "conclusion": 0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.173,
+  "p_resultat_sans_justification": 0.059
+ },
+ {
+  "id": "E002",
+  "niveau": "faible",
+  "theta": -0.94,
+  "forces_faiblesses": {
+   "unite": 0.68,
+   "connaissance": -0.56
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.121,
+  "p_resultat_sans_justification": 0.109
+ },
+ {
+  "id": "E003",
+  "niveau": "en grande difficulté",
+  "theta": -1.68,
+  "forces_faiblesses": {
+   "equation": 0.87,
+   "expression": -0.95
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.143,
+  "p_resultat_sans_justification": 0.115
+ },
+ {
+  "id": "E004",
+  "niveau": "moyen",
+  "theta": -0.48,
+  "forces_faiblesses": {
+   "equation": -0.41,
+   "connaissance": -0.65
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.113,
+  "p_resultat_sans_justification": 0.038
+ },
+ {
+  "id": "E005",
+  "niveau": "faible",
+  "theta": -1.26,
+  "forces_faiblesses": {
+   "calcul": 0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.145,
+  "p_resultat_sans_justification": 0.071
+ },
+ {
+  "id": "E006",
+  "niveau": "moyen",
+  "theta": -0.53,
+  "forces_faiblesses": {
+   "physique": -0.44,
+   "expression": -0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.201,
+  "p_resultat_sans_justification": 0.046
+ },
+ {
+  "id": "E007",
+  "niveau": "bon",
+  "theta": 0.82,
+  "forces_faiblesses": {
+   "chimie": -0.67,
+   "expression": 0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.032,
+  "p_resultat_sans_justification": 0.004
+ },
+ {
+  "id": "E008",
+  "niveau": "bon",
+  "theta": 0.71,
+  "forces_faiblesses": {
+   "raisonnement": 0.75,
+   "expression": -0.7
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.055,
+  "p_resultat_sans_justification": 0.043
+ },
+ {
+  "id": "E009",
+  "niveau": "faible",
+  "theta": -0.84,
+  "forces_faiblesses": {
+   "chimie": 0.88,
+   "conclusion": 0.42
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.09,
+  "p_resultat_sans_justification": 0.059
+ },
+ {
+  "id": "E010",
+  "niveau": "faible",
+  "theta": -0.87,
+  "forces_faiblesses": {
+   "raisonnement": -0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.099,
+  "p_resultat_sans_justification": 0.04
+ },
+ {
+  "id": "E011",
+  "niveau": "très bon",
+  "theta": 1.68,
+  "forces_faiblesses": {
+   "chimie": -0.65,
+   "connaissance": -0.67
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.061,
+  "p_resultat_sans_justification": 0.087
+ },
+ {
+  "id": "E012",
+  "niveau": "moyen",
+  "theta": -0.4,
+  "forces_faiblesses": {
+   "conclusion": 0.49,
+   "connaissance": -0.52
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   },
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.08,
+  "p_resultat_sans_justification": 0.063
+ },
+ {
+  "id": "E013",
+  "niveau": "en grande difficulté",
+  "theta": -1.53,
+  "forces_faiblesses": {
+   "physique": 0.67,
+   "conclusion": -0.59,
+   "equation": 0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.163,
+  "p_resultat_sans_justification": 0.021
+ },
+ {
+  "id": "E014",
+  "niveau": "très bon",
+  "theta": 1.36,
+  "forces_faiblesses": {
+   "physique": 0.44,
+   "expression": 0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.068,
+  "p_resultat_sans_justification": 0.127
+ },
+ {
+  "id": "E015",
+  "niveau": "excellent",
+  "theta": 1.78,
+  "forces_faiblesses": {
+   "conclusion": -0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.034,
+  "p_resultat_sans_justification": 0.014
+ },
+ {
+  "id": "E016",
+  "niveau": "en grande difficulté",
+  "theta": -2.08,
+  "forces_faiblesses": {
+   "physique": 0.68,
+   "calcul": -0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.138,
+  "p_resultat_sans_justification": 0.056
+ },
+ {
+  "id": "E017",
+  "niveau": "en grande difficulté",
+  "theta": -1.98,
+  "forces_faiblesses": {
+   "expression": 0.86,
+   "connaissance": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "commence souvent par une phrase de cours générale",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.155,
+  "p_resultat_sans_justification": 0.016
+ },
+ {
+  "id": "E018",
+  "niveau": "excellent",
+  "theta": 2.31,
+  "forces_faiblesses": {
+   "unite": 0.59,
+   "connaissance": -0.7
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.132
+ },
+ {
+  "id": "E019",
+  "niveau": "en grande difficulté",
+  "theta": -1.97,
+  "forces_faiblesses": {
+   "physique": 0.73,
+   "raisonnement": -0.88,
+   "conclusion": 0.78
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "commence souvent par une phrase de cours générale",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.209,
+  "p_resultat_sans_justification": 0.014
+ },
+ {
+  "id": "E020",
+  "niveau": "faible",
+  "theta": -0.85,
+  "forces_faiblesses": {
+   "chimie": -0.67,
+   "connaissance": 0.71
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.115,
+  "p_resultat_sans_justification": 0.104
+ },
+ {
+  "id": "E021",
+  "niveau": "moyen",
+  "theta": -0.26,
+  "forces_faiblesses": {
+   "lecture": 0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.126,
+  "p_resultat_sans_justification": 0.066
+ },
+ {
+  "id": "E022",
+  "niveau": "en grande difficulté",
+  "theta": -2.03,
+  "forces_faiblesses": {
+   "chimie": -0.41,
+   "unite": -0.46,
+   "expression": 0.92
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.14,
+  "p_resultat_sans_justification": 0.035
+ },
+ {
+  "id": "E023",
+  "niveau": "moyen",
+  "theta": 0.06,
+  "forces_faiblesses": {
+   "equation": 0.54,
+   "lecture": 0.65
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.118,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E024",
+  "niveau": "bon",
+  "theta": 0.26,
+  "forces_faiblesses": {
+   "unite": -0.42,
+   "expression": -0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.084,
+  "p_resultat_sans_justification": 0.019
+ },
+ {
+  "id": "E025",
+  "niveau": "faible",
+  "theta": -1.33,
+  "forces_faiblesses": {
+   "physique": -0.45,
+   "equation": 0.49
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.161,
+  "p_resultat_sans_justification": 0.092
+ },
+ {
+  "id": "E026",
+  "niveau": "bon",
+  "theta": 0.53,
+  "forces_faiblesses": {
+   "equation": 0.56,
+   "lecture": -0.95
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.038,
+  "p_resultat_sans_justification": 0.008
+ },
+ {
+  "id": "E027",
+  "niveau": "moyen",
+  "theta": 0.18,
+  "forces_faiblesses": {
+   "lecture": -0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "commence souvent par une phrase de cours générale",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.089,
+  "p_resultat_sans_justification": 0.012
+ },
+ {
+  "id": "E028",
+  "niveau": "bon",
+  "theta": 0.9,
+  "forces_faiblesses": {
+   "physique": 0.43,
+   "unite": -0.59,
+   "conclusion": 0.9
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.027,
+  "p_resultat_sans_justification": 0.017
+ },
+ {
+  "id": "E029",
+  "niveau": "bon",
+  "theta": 0.35,
+  "forces_faiblesses": {
+   "chimie": -0.67,
+   "expression": -0.85,
+   "connaissance": -0.4
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.096,
+  "p_resultat_sans_justification": 0.087
+ },
+ {
+  "id": "E030",
+  "niveau": "moyen",
+  "theta": -0.15,
+  "forces_faiblesses": {
+   "physique": -0.53,
+   "unite": -0.85
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.109,
+  "p_resultat_sans_justification": 0.002
+ },
+ {
+  "id": "E031",
+  "niveau": "bon",
+  "theta": 0.57,
+  "forces_faiblesses": {
+   "equation": -0.55,
+   "connaissance": -0.71
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.101,
+  "p_resultat_sans_justification": 0.02
+ },
+ {
+  "id": "E032",
+  "niveau": "faible",
+  "theta": -1.29,
+  "forces_faiblesses": {
+   "expression": 0.58
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.128,
+  "p_resultat_sans_justification": 0.042
+ },
+ {
+  "id": "E033",
+  "niveau": "très bon",
+  "theta": 1.1,
+  "forces_faiblesses": {
+   "unite": -0.92,
+   "lecture": -0.5
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.048,
+  "p_resultat_sans_justification": 0.012
+ },
+ {
+  "id": "E034",
+  "niveau": "faible",
+  "theta": -0.97,
+  "forces_faiblesses": {
+   "lecture": -0.54
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.102,
+  "p_resultat_sans_justification": 0.058
+ },
+ {
+  "id": "E035",
+  "niveau": "faible",
+  "theta": -0.9,
+  "forces_faiblesses": {
+   "chimie": 0.66,
+   "conclusion": 0.92
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.139,
+  "p_resultat_sans_justification": 0.03
+ },
+ {
+  "id": "E036",
+  "niveau": "moyen",
+  "theta": -0.54,
+  "forces_faiblesses": {
+   "equation": 0.82
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.072,
+  "p_resultat_sans_justification": 0.005
+ },
+ {
+  "id": "E037",
+  "niveau": "moyen",
+  "theta": -0.4,
+  "forces_faiblesses": {
+   "chimie": -0.59,
+   "calcul": -0.42,
+   "lecture": 0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.128,
+  "p_resultat_sans_justification": 0.006
+ },
+ {
+  "id": "E038",
+  "niveau": "très bon",
+  "theta": 1.69,
+  "forces_faiblesses": {
+   "expression": -0.49
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.03,
+  "p_resultat_sans_justification": 0.001
+ },
+ {
+  "id": "E039",
+  "niveau": "moyen",
+  "theta": -0.34,
+  "forces_faiblesses": {
+   "physique": 0.74,
+   "connaissance": 0.5
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.085,
+  "p_resultat_sans_justification": 0.102
+ },
+ {
+  "id": "E040",
+  "niveau": "moyen",
+  "theta": 0.16,
+  "forces_faiblesses": {
+   "expression": 0.45,
+   "connaissance": -0.62
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.065,
+  "p_resultat_sans_justification": 0.019
+ },
+ {
+  "id": "E041",
+  "niveau": "bon",
+  "theta": 0.21,
+  "forces_faiblesses": {
+   "chimie": -0.49,
+   "connaissance": -0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.056,
+  "p_resultat_sans_justification": 0.007
+ },
+ {
+  "id": "E042",
+  "niveau": "moyen",
+  "theta": 0.07,
+  "forces_faiblesses": {
+   "equation": 0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.101,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E043",
+  "niveau": "bon",
+  "theta": 0.54,
+  "forces_faiblesses": {
+   "conclusion": -0.62
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.073,
+  "p_resultat_sans_justification": 0.144
+ },
+ {
+  "id": "E044",
+  "niveau": "excellent",
+  "theta": 1.94,
+  "forces_faiblesses": {
+   "calcul": -0.47
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.044,
+  "p_resultat_sans_justification": 0.106
+ },
+ {
+  "id": "E045",
+  "niveau": "très bon",
+  "theta": 1.05,
+  "forces_faiblesses": {
+   "raisonnement": -0.86
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.023,
+  "p_resultat_sans_justification": 0.022
+ },
+ {
+  "id": "E046",
+  "niveau": "en grande difficulté",
+  "theta": -1.41,
+  "forces_faiblesses": {
+   "chimie": -0.57,
+   "unite": 0.69
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.135,
+  "p_resultat_sans_justification": 0.037
+ },
+ {
+  "id": "E047",
+  "niveau": "bon",
+  "theta": 0.63,
+  "forces_faiblesses": {
+   "conclusion": -0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.025,
+  "p_resultat_sans_justification": 0.112
+ },
+ {
+  "id": "E048",
+  "niveau": "moyen",
+  "theta": -0.35,
+  "forces_faiblesses": {
+   "calcul": 0.53,
+   "connaissance": 0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "recopie le début de la question avant de répondre",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.132,
+  "p_resultat_sans_justification": 0.038
+ },
+ {
+  "id": "E049",
+  "niveau": "très bon",
+  "theta": 1.05,
+  "forces_faiblesses": {
+   "unite": 0.94
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.048,
+  "p_resultat_sans_justification": 0.032
+ },
+ {
+  "id": "E050",
+  "niveau": "bon",
+  "theta": 0.32,
+  "forces_faiblesses": {
+   "connaissance": 0.5
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.042,
+  "p_resultat_sans_justification": 0.023
+ },
+ {
+  "id": "E051",
+  "niveau": "en grande difficulté",
+  "theta": -1.71,
+  "forces_faiblesses": {
+   "calcul": -0.95
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.192,
+  "p_resultat_sans_justification": 0.052
+ },
+ {
+  "id": "E052",
+  "niveau": "en grande difficulté",
+  "theta": -2.01,
+  "forces_faiblesses": {
+   "physique": -0.52,
+   "unite": -0.8,
+   "raisonnement": -0.79
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.151,
+  "p_resultat_sans_justification": 0.042
+ },
+ {
+  "id": "E053",
+  "niveau": "en grande difficulté",
+  "theta": -2.06,
+  "forces_faiblesses": {
+   "physique": -0.73,
+   "expression": 0.56
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.2,
+  "p_resultat_sans_justification": 0.047
+ },
+ {
+  "id": "E054",
+  "niveau": "faible",
+  "theta": -0.87,
+  "forces_faiblesses": {
+   "connaissance": 0.94,
+   "conclusion": 0.59
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.142,
+  "p_resultat_sans_justification": 0.052
+ },
+ {
+  "id": "E055",
+  "niveau": "excellent",
+  "theta": 1.84,
+  "forces_faiblesses": {
+   "expression": 0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.014,
+  "p_resultat_sans_justification": 0.04
+ },
+ {
+  "id": "E056",
+  "niveau": "bon",
+  "theta": 0.44,
+  "forces_faiblesses": {
+   "physique": -0.83,
+   "raisonnement": -0.55,
+   "conclusion": -0.84
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.053,
+  "p_resultat_sans_justification": 0.11
+ },
+ {
+  "id": "E057",
+  "niveau": "moyen",
+  "theta": 0.15,
+  "forces_faiblesses": {
+   "lecture": -0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.072,
+  "p_resultat_sans_justification": 0.039
+ },
+ {
+  "id": "E058",
+  "niveau": "faible",
+  "theta": -1.13,
+  "forces_faiblesses": {
+   "connaissance": 0.77
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.118,
+  "p_resultat_sans_justification": 0.079
+ },
+ {
+  "id": "E059",
+  "niveau": "moyen",
+  "theta": -0.34,
+  "forces_faiblesses": {
+   "chimie": 0.43,
+   "conclusion": 0.89,
+   "equation": 0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.091,
+  "p_resultat_sans_justification": 0.116
+ },
+ {
+  "id": "E060",
+  "niveau": "bon",
+  "theta": 0.3,
+  "forces_faiblesses": {
+   "lecture": -0.74,
+   "unite": 0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.099,
+  "p_resultat_sans_justification": 0.025
+ },
+ {
+  "id": "E061",
+  "niveau": "bon",
+  "theta": 0.69,
+  "forces_faiblesses": {
+   "calcul": 0.78
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "commence souvent par une phrase de cours générale",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.03,
+  "p_resultat_sans_justification": 0.149
+ },
+ {
+  "id": "E062",
+  "niveau": "moyen",
+  "theta": -0.21,
+  "forces_faiblesses": {
+   "connaissance": 0.82,
+   "equation": 0.9
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.061,
+  "p_resultat_sans_justification": 0.043
+ },
+ {
+  "id": "E063",
+  "niveau": "moyen",
+  "theta": -0.22,
+  "forces_faiblesses": {
+   "chimie": -0.61,
+   "equation": -0.54,
+   "expression": 0.66
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.094,
+  "p_resultat_sans_justification": 0.119
+ },
+ {
+  "id": "E064",
+  "niveau": "très bon",
+  "theta": 1.13,
+  "forces_faiblesses": {
+   "chimie": -0.76,
+   "raisonnement": 0.86,
+   "unite": 0.93
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.059,
+  "p_resultat_sans_justification": 0.119
+ },
+ {
+  "id": "E065",
+  "niveau": "faible",
+  "theta": -0.95,
+  "forces_faiblesses": {
+   "calcul": 0.43,
+   "conclusion": 0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.11,
+  "p_resultat_sans_justification": 0.013
+ },
+ {
+  "id": "E066",
+  "niveau": "moyen",
+  "theta": 0.08,
+  "forces_faiblesses": {
+   "conclusion": 0.54,
+   "calcul": 0.82
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.073,
+  "p_resultat_sans_justification": 0.023
+ },
+ {
+  "id": "E067",
+  "niveau": "faible",
+  "theta": -0.63,
+  "forces_faiblesses": {
+   "lecture": 0.69,
+   "expression": 0.54
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.088,
+  "p_resultat_sans_justification": 0.066
+ },
+ {
+  "id": "E068",
+  "niveau": "faible",
+  "theta": -0.71,
+  "forces_faiblesses": {
+   "chimie": -0.48,
+   "raisonnement": -0.5,
+   "expression": 0.66
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.108,
+  "p_resultat_sans_justification": 0.121
+ },
+ {
+  "id": "E069",
+  "niveau": "bon",
+  "theta": 0.46,
+  "forces_faiblesses": {
+   "physique": -0.53,
+   "unite": 0.75
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.079,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E070",
+  "niveau": "moyen",
+  "theta": -0.3,
+  "forces_faiblesses": {
+   "calcul": -0.56
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.07,
+  "p_resultat_sans_justification": 0.098
+ },
+ {
+  "id": "E071",
+  "niveau": "faible",
+  "theta": -1.28,
+  "forces_faiblesses": {
+   "expression": -0.77
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.169,
+  "p_resultat_sans_justification": 0.103
+ },
+ {
+  "id": "E072",
+  "niveau": "moyen",
+  "theta": -0.08,
+  "forces_faiblesses": {
+   "physique": 0.49,
+   "connaissance": 0.6,
+   "expression": 0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.059,
+  "p_resultat_sans_justification": 0.147
+ },
+ {
+  "id": "E073",
+  "niveau": "moyen",
+  "theta": -0.3,
+  "forces_faiblesses": {
+   "physique": 0.41,
+   "connaissance": 0.75,
+   "expression": 0.85
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.141,
+  "p_resultat_sans_justification": 0.029
+ },
+ {
+  "id": "E074",
+  "niveau": "bon",
+  "theta": 0.22,
+  "forces_faiblesses": {
+   "unite": 0.79
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.112,
+  "p_resultat_sans_justification": 0.012
+ },
+ {
+  "id": "E075",
+  "niveau": "très bon",
+  "theta": 1.66,
+  "forces_faiblesses": {
+   "connaissance": 0.44,
+   "calcul": -0.98
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.098
+ },
+ {
+  "id": "E076",
+  "niveau": "excellent",
+  "theta": 2.36,
+  "forces_faiblesses": {
+   "physique": 0.62,
+   "connaissance": 0.86,
+   "lecture": 0.6
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.091,
+  "p_resultat_sans_justification": 0.127
+ },
+ {
+  "id": "E077",
+  "niveau": "faible",
+  "theta": -1.12,
+  "forces_faiblesses": {
+   "connaissance": 0.56
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.145,
+  "p_resultat_sans_justification": 0.052
+ },
+ {
+  "id": "E078",
+  "niveau": "bon",
+  "theta": 0.36,
+  "forces_faiblesses": {
+   "chimie": -0.46,
+   "connaissance": 0.49
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.098,
+  "p_resultat_sans_justification": 0.137
+ },
+ {
+  "id": "E079",
+  "niveau": "bon",
+  "theta": 0.36,
+  "forces_faiblesses": {
+   "connaissance": 0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.097,
+  "p_resultat_sans_justification": 0.034
+ },
+ {
+  "id": "E080",
+  "niveau": "bon",
+  "theta": 0.37,
+  "forces_faiblesses": {
+   "lecture": 0.77,
+   "raisonnement": -0.42
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.087,
+  "p_resultat_sans_justification": 0.098
+ },
+ {
+  "id": "E081",
+  "niveau": "bon",
+  "theta": 0.86,
+  "forces_faiblesses": {
+   "calcul": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.045,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E082",
+  "niveau": "très bon",
+  "theta": 1.31,
+  "forces_faiblesses": {
+   "calcul": -0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "recopie le début de la question avant de répondre",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.025
+ },
+ {
+  "id": "E083",
+  "niveau": "en grande difficulté",
+  "theta": -1.96,
+  "forces_faiblesses": {
+   "physique": -0.72,
+   "connaissance": 0.98,
+   "unite": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.151,
+  "p_resultat_sans_justification": 0.132
+ },
+ {
+  "id": "E084",
+  "niveau": "faible",
+  "theta": -1.17,
+  "forces_faiblesses": {
+   "expression": 0.59
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.236,
+  "p_resultat_sans_justification": 0.111
+ },
+ {
+  "id": "E085",
+  "niveau": "faible",
+  "theta": -1.23,
+  "forces_faiblesses": {
+   "physique": -0.5,
+   "lecture": -0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.117,
+  "p_resultat_sans_justification": 0.008
+ },
+ {
+  "id": "E086",
+  "niveau": "moyen",
+  "theta": -0.4,
+  "forces_faiblesses": {
+   "connaissance": 0.89
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.138,
+  "p_resultat_sans_justification": 0.058
+ },
+ {
+  "id": "E087",
+  "niveau": "en grande difficulté",
+  "theta": -1.43,
+  "forces_faiblesses": {
+   "physique": -0.63,
+   "equation": -0.6
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.109,
+  "p_resultat_sans_justification": 0.108
+ },
+ {
+  "id": "E088",
+  "niveau": "moyen",
+  "theta": -0.48,
+  "forces_faiblesses": {
+   "raisonnement": -0.9
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.1,
+  "p_resultat_sans_justification": 0.087
+ },
+ {
+  "id": "E089",
+  "niveau": "bon",
+  "theta": 0.88,
+  "forces_faiblesses": {
+   "chimie": -0.41,
+   "lecture": -0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.095,
+  "p_resultat_sans_justification": 0.012
+ },
+ {
+  "id": "E090",
+  "niveau": "moyen",
+  "theta": 0.02,
+  "forces_faiblesses": {
+   "calcul": 0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.124,
+  "p_resultat_sans_justification": 0.035
+ },
+ {
+  "id": "E091",
+  "niveau": "bon",
+  "theta": 0.74,
+  "forces_faiblesses": {
+   "physique": 0.49,
+   "raisonnement": 0.7,
+   "equation": -0.96
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.099,
+  "p_resultat_sans_justification": 0.023
+ },
+ {
+  "id": "E092",
+  "niveau": "en grande difficulté",
+  "theta": -1.93,
+  "forces_faiblesses": {
+   "conclusion": 0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.157,
+  "p_resultat_sans_justification": 0.018
+ },
+ {
+  "id": "E093",
+  "niveau": "faible",
+  "theta": -1.03,
+  "forces_faiblesses": {
+   "chimie": -0.41,
+   "conclusion": -0.57
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.157,
+  "p_resultat_sans_justification": 0.136
+ },
+ {
+  "id": "E094",
+  "niveau": "moyen",
+  "theta": -0.45,
+  "forces_faiblesses": {
+   "connaissance": -0.67
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.097,
+  "p_resultat_sans_justification": 0.111
+ },
+ {
+  "id": "E095",
+  "niveau": "faible",
+  "theta": -0.93,
+  "forces_faiblesses": {
+   "conclusion": -0.41,
+   "lecture": 0.81
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit les unités entre crochets [m/s]",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.132,
+  "p_resultat_sans_justification": 0.006
+ },
+ {
+  "id": "E096",
+  "niveau": "moyen",
+  "theta": -0.0,
+  "forces_faiblesses": {
+   "physique": -0.72,
+   "unite": -0.84
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.126,
+  "p_resultat_sans_justification": 0.038
+ },
+ {
+  "id": "E097",
+  "niveau": "très bon",
+  "theta": 1.05,
+  "forces_faiblesses": {
+   "calcul": 0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.081,
+  "p_resultat_sans_justification": 0.036
+ },
+ {
+  "id": "E098",
+  "niveau": "moyen",
+  "theta": -0.49,
+  "forces_faiblesses": {
+   "chimie": -0.89,
+   "calcul": -0.65
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.08,
+  "p_resultat_sans_justification": 0.032
+ },
+ {
+  "id": "E099",
+  "niveau": "bon",
+  "theta": 0.52,
+  "forces_faiblesses": {
+   "chimie": -0.65,
+   "calcul": 0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.065,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E100",
+  "niveau": "en grande difficulté",
+  "theta": -1.82,
+  "forces_faiblesses": {
+   "physique": 0.59,
+   "calcul": -0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "arrondit tôt dans les calculs intermédiaires",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.183,
+  "p_resultat_sans_justification": 0.054
+ },
+ {
+  "id": "E101",
+  "niveau": "excellent",
+  "theta": 1.89,
+  "forces_faiblesses": {
+   "physique": -0.61,
+   "equation": 0.93,
+   "calcul": 0.89
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E102",
+  "niveau": "en grande difficulté",
+  "theta": -1.52,
+  "forces_faiblesses": {
+   "physique": 0.48,
+   "conclusion": -0.78,
+   "equation": -0.51
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.161,
+  "p_resultat_sans_justification": 0.035
+ },
+ {
+  "id": "E103",
+  "niveau": "faible",
+  "theta": -0.94,
+  "forces_faiblesses": {
+   "chimie": -0.47,
+   "unite": -0.54
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives",
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.273,
+  "p_resultat_sans_justification": 0.122
+ },
+ {
+  "id": "E104",
+  "niveau": "bon",
+  "theta": 0.87,
+  "forces_faiblesses": {
+   "chimie": -0.71,
+   "equation": -0.75
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.072,
+  "p_resultat_sans_justification": 0.068
+ },
+ {
+  "id": "E105",
+  "niveau": "faible",
+  "theta": -0.8,
+  "forces_faiblesses": {
+   "chimie": 0.78,
+   "connaissance": 0.75,
+   "equation": -0.82
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.159,
+  "p_resultat_sans_justification": 0.143
+ },
+ {
+  "id": "E106",
+  "niveau": "moyen",
+  "theta": -0.14,
+  "forces_faiblesses": {
+   "calcul": 0.82
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.096,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E107",
+  "niveau": "moyen",
+  "theta": -0.52,
+  "forces_faiblesses": {
+   "unite": 0.98
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.121,
+  "p_resultat_sans_justification": 0.118
+ },
+ {
+  "id": "E108",
+  "niveau": "moyen",
+  "theta": -0.39,
+  "forces_faiblesses": {
+   "expression": -0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.078,
+  "p_resultat_sans_justification": 0.083
+ },
+ {
+  "id": "E109",
+  "niveau": "faible",
+  "theta": -1.12,
+  "forces_faiblesses": {
+   "conclusion": -0.51,
+   "connaissance": -0.47
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.133,
+  "p_resultat_sans_justification": 0.078
+ },
+ {
+  "id": "E110",
+  "niveau": "faible",
+  "theta": -0.68,
+  "forces_faiblesses": {
+   "chimie": 0.83,
+   "calcul": 0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "recopie le début de la question avant de répondre",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.109,
+  "p_resultat_sans_justification": 0.141
+ },
+ {
+  "id": "E111",
+  "niveau": "bon",
+  "theta": 0.42,
+  "forces_faiblesses": {
+   "chimie": 0.68,
+   "lecture": -0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.095,
+  "p_resultat_sans_justification": 0.128
+ },
+ {
+  "id": "E112",
+  "niveau": "moyen",
+  "theta": -0.37,
+  "forces_faiblesses": {
+   "chimie": -0.43,
+   "calcul": 0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.131,
+  "p_resultat_sans_justification": 0.057
+ },
+ {
+  "id": "E113",
+  "niveau": "excellent",
+  "theta": 1.9,
+  "forces_faiblesses": {
+   "physique": -0.74,
+   "connaissance": 0.68,
+   "unite": -0.84
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.024
+ },
+ {
+  "id": "E114",
+  "niveau": "moyen",
+  "theta": -0.32,
+  "forces_faiblesses": {
+   "connaissance": -0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.12,
+  "p_resultat_sans_justification": 0.111
+ },
+ {
+  "id": "E115",
+  "niveau": "moyen",
+  "theta": 0.1,
+  "forces_faiblesses": {
+   "conclusion": 0.77,
+   "expression": 0.75
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.074,
+  "p_resultat_sans_justification": 0.01
+ },
+ {
+  "id": "E116",
+  "niveau": "bon",
+  "theta": 0.57,
+  "forces_faiblesses": {
+   "calcul": 0.87
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.088,
+  "p_resultat_sans_justification": 0.126
+ },
+ {
+  "id": "E117",
+  "niveau": "faible",
+  "theta": -0.96,
+  "forces_faiblesses": {
+   "physique": -0.75,
+   "equation": -0.44,
+   "calcul": 0.69
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.133,
+  "p_resultat_sans_justification": 0.051
+ },
+ {
+  "id": "E118",
+  "niveau": "bon",
+  "theta": 0.88,
+  "forces_faiblesses": {
+   "expression": 0.84,
+   "calcul": -0.96
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.062,
+  "p_resultat_sans_justification": 0.036
+ },
+ {
+  "id": "E119",
+  "niveau": "bon",
+  "theta": 0.3,
+  "forces_faiblesses": {
+   "connaissance": 0.64,
+   "conclusion": 0.9
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.098,
+  "p_resultat_sans_justification": 0.098
+ },
+ {
+  "id": "E120",
+  "niveau": "bon",
+  "theta": 0.67,
+  "forces_faiblesses": {
+   "physique": -0.5,
+   "unite": 0.59,
+   "lecture": -0.43
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.071,
+  "p_resultat_sans_justification": 0.13
+ },
+ {
+  "id": "E121",
+  "niveau": "bon",
+  "theta": 0.52,
+  "forces_faiblesses": {
+   "physique": 0.84,
+   "unite": -0.93,
+   "lecture": 0.63
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.095,
+  "p_resultat_sans_justification": 0.128
+ },
+ {
+  "id": "E122",
+  "niveau": "bon",
+  "theta": 0.22,
+  "forces_faiblesses": {
+   "physique": 0.49,
+   "connaissance": 0.6
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.09,
+  "p_resultat_sans_justification": 0.048
+ },
+ {
+  "id": "E123",
+  "niveau": "bon",
+  "theta": 0.38,
+  "forces_faiblesses": {
+   "connaissance": -0.7,
+   "unite": -0.54
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.091,
+  "p_resultat_sans_justification": 0.111
+ },
+ {
+  "id": "E124",
+  "niveau": "faible",
+  "theta": -1.1,
+  "forces_faiblesses": {
+   "calcul": 0.45,
+   "connaissance": -0.57
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.137,
+  "p_resultat_sans_justification": 0.14
+ },
+ {
+  "id": "E125",
+  "niveau": "bon",
+  "theta": 0.38,
+  "forces_faiblesses": {
+   "calcul": -0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.108,
+  "p_resultat_sans_justification": 0.124
+ },
+ {
+  "id": "E126",
+  "niveau": "bon",
+  "theta": 0.52,
+  "forces_faiblesses": {
+   "lecture": -0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.084,
+  "p_resultat_sans_justification": 0.024
+ },
+ {
+  "id": "E127",
+  "niveau": "faible",
+  "theta": -0.87,
+  "forces_faiblesses": {
+   "expression": 0.74,
+   "raisonnement": -0.63
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.106,
+  "p_resultat_sans_justification": 0.1
+ },
+ {
+  "id": "E128",
+  "niveau": "moyen",
+  "theta": 0.0,
+  "forces_faiblesses": {
+   "expression": -0.41,
+   "connaissance": 0.62
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.052,
+  "p_resultat_sans_justification": 0.12
+ },
+ {
+  "id": "E129",
+  "niveau": "bon",
+  "theta": 0.77,
+  "forces_faiblesses": {
+   "chimie": -0.41,
+   "raisonnement": 0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.099,
+  "p_resultat_sans_justification": 0.141
+ },
+ {
+  "id": "E130",
+  "niveau": "moyen",
+  "theta": -0.23,
+  "forces_faiblesses": {
+   "lecture": -0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.088,
+  "p_resultat_sans_justification": 0.05
+ },
+ {
+  "id": "E131",
+  "niveau": "très bon",
+  "theta": 1.06,
+  "forces_faiblesses": {
+   "physique": 0.42,
+   "raisonnement": -0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.055,
+  "p_resultat_sans_justification": 0.128
+ },
+ {
+  "id": "E132",
+  "niveau": "moyen",
+  "theta": 0.1,
+  "forces_faiblesses": {
+   "unite": 0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.096,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E133",
+  "niveau": "très bon",
+  "theta": 1.06,
+  "forces_faiblesses": {
+   "chimie": -0.66,
+   "unite": -0.4
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.014,
+  "p_resultat_sans_justification": 0.045
+ },
+ {
+  "id": "E134",
+  "niveau": "faible",
+  "theta": -1.19,
+  "forces_faiblesses": {
+   "lecture": -0.41,
+   "unite": -0.69
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.157,
+  "p_resultat_sans_justification": 0.047
+ },
+ {
+  "id": "E135",
+  "niveau": "moyen",
+  "theta": -0.39,
+  "forces_faiblesses": {
+   "physique": 0.68,
+   "connaissance": 0.76,
+   "raisonnement": -0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.092,
+  "p_resultat_sans_justification": 0.077
+ },
+ {
+  "id": "E136",
+  "niveau": "en grande difficulté",
+  "theta": -2.11,
+  "forces_faiblesses": {
+   "connaissance": -0.71
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.188,
+  "p_resultat_sans_justification": 0.05
+ },
+ {
+  "id": "E137",
+  "niveau": "très bon",
+  "theta": 1.65,
+  "forces_faiblesses": {
+   "lecture": 0.76
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.006,
+  "p_resultat_sans_justification": 0.129
+ },
+ {
+  "id": "E138",
+  "niveau": "faible",
+  "theta": -1.06,
+  "forces_faiblesses": {
+   "conclusion": -0.4
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.106,
+  "p_resultat_sans_justification": 0.144
+ },
+ {
+  "id": "E139",
+  "niveau": "bon",
+  "theta": 0.31,
+  "forces_faiblesses": {
+   "chimie": 0.76,
+   "connaissance": 0.97,
+   "lecture": 0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.063,
+  "p_resultat_sans_justification": 0.109
+ },
+ {
+  "id": "E140",
+  "niveau": "moyen",
+  "theta": -0.48,
+  "forces_faiblesses": {
+   "physique": -0.89,
+   "expression": 0.88
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "commence souvent par une phrase de cours générale",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.085,
+  "p_resultat_sans_justification": 0.095
+ },
+ {
+  "id": "E141",
+  "niveau": "bon",
+  "theta": 0.51,
+  "forces_faiblesses": {
+   "physique": 0.42,
+   "unite": 0.61
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.048,
+  "p_resultat_sans_justification": 0.031
+ },
+ {
+  "id": "E142",
+  "niveau": "en grande difficulté",
+  "theta": -1.74,
+  "forces_faiblesses": {
+   "expression": 0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.169,
+  "p_resultat_sans_justification": 0.026
+ },
+ {
+  "id": "E143",
+  "niveau": "moyen",
+  "theta": -0.37,
+  "forces_faiblesses": {
+   "physique": 0.72,
+   "expression": -0.64,
+   "conclusion": 0.62
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "utilise le « nous » (« nous avons »)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.107,
+  "p_resultat_sans_justification": 0.063
+ },
+ {
+  "id": "E144",
+  "niveau": "bon",
+  "theta": 0.87,
+  "forces_faiblesses": {
+   "conclusion": 0.65,
+   "raisonnement": -0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.075,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E145",
+  "niveau": "très bon",
+  "theta": 1.04,
+  "forces_faiblesses": {
+   "chimie": -0.86,
+   "connaissance": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.035,
+  "p_resultat_sans_justification": 0.131
+ },
+ {
+  "id": "E146",
+  "niveau": "moyen",
+  "theta": 0.06,
+  "forces_faiblesses": {
+   "connaissance": 0.51,
+   "unite": -0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.119,
+  "p_resultat_sans_justification": 0.088
+ },
+ {
+  "id": "E147",
+  "niveau": "bon",
+  "theta": 0.84,
+  "forces_faiblesses": {
+   "physique": -0.65,
+   "conclusion": 0.76
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.055,
+  "p_resultat_sans_justification": 0.013
+ },
+ {
+  "id": "E148",
+  "niveau": "en grande difficulté",
+  "theta": -1.76,
+  "forces_faiblesses": {
+   "unite": -0.68,
+   "conclusion": -0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.152,
+  "p_resultat_sans_justification": 0.006
+ },
+ {
+  "id": "E149",
+  "niveau": "moyen",
+  "theta": 0.17,
+  "forces_faiblesses": {
+   "physique": 0.41,
+   "unite": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.054,
+  "p_resultat_sans_justification": 0.08
+ },
+ {
+  "id": "E150",
+  "niveau": "moyen",
+  "theta": -0.31,
+  "forces_faiblesses": {
+   "equation": 0.53
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.085,
+  "p_resultat_sans_justification": 0.048
+ },
+ {
+  "id": "E151",
+  "niveau": "très bon",
+  "theta": 1.48,
+  "forces_faiblesses": {
+   "calcul": 0.42,
+   "conclusion": 0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.059,
+  "p_resultat_sans_justification": 0.017
+ },
+ {
+  "id": "E152",
+  "niveau": "faible",
+  "theta": -1.19,
+  "forces_faiblesses": {
+   "chimie": -0.66,
+   "calcul": 0.86
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit les unités entre crochets [m/s]",
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.123,
+  "p_resultat_sans_justification": 0.112
+ },
+ {
+  "id": "E153",
+  "niveau": "bon",
+  "theta": 0.36,
+  "forces_faiblesses": {
+   "chimie": 0.69,
+   "equation": -0.51
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "normal",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.065,
+  "p_resultat_sans_justification": 0.034
+ },
+ {
+  "id": "E154",
+  "niveau": "moyen",
+  "theta": -0.26,
+  "forces_faiblesses": {
+   "conclusion": 0.93,
+   "connaissance": 0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.099,
+  "p_resultat_sans_justification": 0.03
+ },
+ {
+  "id": "E155",
+  "niveau": "faible",
+  "theta": -0.83,
+  "forces_faiblesses": {
+   "unite": -0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.16,
+  "p_resultat_sans_justification": 0.01
+ },
+ {
+  "id": "E156",
+  "niveau": "en grande difficulté",
+  "theta": -2.12,
+  "forces_faiblesses": {
+   "chimie": -0.49,
+   "calcul": -0.79
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "très fautive, phonétique par endroits",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.207,
+  "p_resultat_sans_justification": 0.015
+ },
+ {
+  "id": "E157",
+  "niveau": "en grande difficulté",
+  "theta": -1.52,
+  "forces_faiblesses": {
+   "chimie": -0.52,
+   "connaissance": 0.97
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.136,
+  "p_resultat_sans_justification": 0.061
+ },
+ {
+  "id": "E158",
+  "niveau": "faible",
+  "theta": -1.0,
+  "forces_faiblesses": {
+   "conclusion": -0.5,
+   "unite": -0.81
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.157,
+  "p_resultat_sans_justification": 0.028
+ },
+ {
+  "id": "E159",
+  "niveau": "très bon",
+  "theta": 1.63,
+  "forces_faiblesses": {
+   "lecture": -0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.127,
+  "p_resultat_sans_justification": 0.118
+ },
+ {
+  "id": "E160",
+  "niveau": "en grande difficulté",
+  "theta": -1.77,
+  "forces_faiblesses": {
+   "physique": 0.63,
+   "expression": 0.92,
+   "connaissance": 0.98
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.152,
+  "p_resultat_sans_justification": 0.056
+ },
+ {
+  "id": "E161",
+  "niveau": "très bon",
+  "theta": 1.2,
+  "forces_faiblesses": {
+   "expression": 0.99
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.062,
+  "p_resultat_sans_justification": 0.02
+ },
+ {
+  "id": "E162",
+  "niveau": "faible",
+  "theta": -1.06,
+  "forces_faiblesses": {
+   "equation": 0.85
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)",
+   "recopie le début de la question avant de répondre",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.171,
+  "p_resultat_sans_justification": 0.021
+ },
+ {
+  "id": "E163",
+  "niveau": "moyen",
+  "theta": -0.22,
+  "forces_faiblesses": {
+   "connaissance": 0.91,
+   "unite": -0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.132,
+  "p_resultat_sans_justification": 0.035
+ },
+ {
+  "id": "E164",
+  "niveau": "moyen",
+  "theta": 0.16,
+  "forces_faiblesses": {
+   "connaissance": -0.78,
+   "calcul": 0.4
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.116,
+  "p_resultat_sans_justification": 0.113
+ },
+ {
+  "id": "E165",
+  "niveau": "bon",
+  "theta": 0.8,
+  "forces_faiblesses": {
+   "chimie": -0.72,
+   "unite": 0.96
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.059,
+  "p_resultat_sans_justification": 0.024
+ },
+ {
+  "id": "E166",
+  "niveau": "bon",
+  "theta": 0.67,
+  "forces_faiblesses": {
+   "chimie": 0.45,
+   "expression": -0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "utilise le « nous » (« nous avons »)",
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.032,
+  "p_resultat_sans_justification": 0.075
+ },
+ {
+  "id": "E167",
+  "niveau": "bon",
+  "theta": 0.85,
+  "forces_faiblesses": {
+   "physique": -0.8,
+   "lecture": -0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Conclusion : » à la fin de chaque question",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.076,
+  "p_resultat_sans_justification": 0.025
+ },
+ {
+  "id": "E168",
+  "niveau": "moyen",
+  "theta": 0.09,
+  "forces_faiblesses": {
+   "chimie": -0.77,
+   "connaissance": -0.83
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.063,
+  "p_resultat_sans_justification": 0.039
+ },
+ {
+  "id": "E169",
+  "niveau": "bon",
+  "theta": 0.52,
+  "forces_faiblesses": {
+   "raisonnement": -0.73,
+   "expression": -0.91
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [
+   "élève très lent : laisse souvent les dernières questions d'un exercice vides"
+  ],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.214,
+  "p_resultat_sans_justification": 0.03
+ },
+ {
+  "id": "E170",
+  "niveau": "en grande difficulté",
+  "theta": -1.71,
+  "forces_faiblesses": {
+   "raisonnement": 0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe dans les puissances de 10 à la calculatrice."
+   },
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.16,
+  "p_resultat_sans_justification": 0.045
+ },
+ {
+  "id": "E171",
+  "niveau": "très bon",
+  "theta": 1.02,
+  "forces_faiblesses": {
+   "lecture": -0.47
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit au « on » (« on calcule », « on sait que »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.051,
+  "p_resultat_sans_justification": 0.129
+ },
+ {
+  "id": "E172",
+  "niveau": "bon",
+  "theta": 0.24,
+  "forces_faiblesses": {
+   "equation": -0.71,
+   "unite": 0.42
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "commence souvent par une phrase de cours générale",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.05,
+  "p_resultat_sans_justification": 0.08
+ },
+ {
+  "id": "E173",
+  "niveau": "excellent",
+  "theta": 1.98,
+  "forces_faiblesses": {
+   "physique": -0.49,
+   "conclusion": 0.91,
+   "raisonnement": -0.51
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.033,
+  "p_resultat_sans_justification": 0.108
+ },
+ {
+  "id": "E174",
+  "niveau": "bon",
+  "theta": 0.28,
+  "forces_faiblesses": {
+   "physique": 0.74,
+   "expression": -0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.096,
+  "p_resultat_sans_justification": 0.104
+ },
+ {
+  "id": "E175",
+  "niveau": "excellent",
+  "theta": 1.72,
+  "forces_faiblesses": {
+   "chimie": -0.43,
+   "lecture": 0.91
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [
+   "élève allophone (français langue seconde) : syntaxe parfois maladroite, prépositions approximatives"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.047,
+  "p_resultat_sans_justification": 0.028
+ },
+ {
+  "id": "E176",
+  "niveau": "faible",
+  "theta": -1.02,
+  "forces_faiblesses": {
+   "equation": -0.58
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.148,
+  "p_resultat_sans_justification": 0.027
+ },
+ {
+  "id": "E177",
+  "niveau": "très bon",
+  "theta": 1.53,
+  "forces_faiblesses": {
+   "expression": -0.7
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.036,
+  "p_resultat_sans_justification": 0.078
+ },
+ {
+  "id": "E178",
+  "niveau": "moyen",
+  "theta": 0.09,
+  "forces_faiblesses": {
+   "unite": -0.89
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.073,
+  "p_resultat_sans_justification": 0.11
+ },
+ {
+  "id": "E179",
+  "niveau": "bon",
+  "theta": 0.46,
+  "forces_faiblesses": {
+   "calcul": -0.72,
+   "unite": -0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.101,
+  "p_resultat_sans_justification": 0.026
+ },
+ {
+  "id": "E180",
+  "niveau": "moyen",
+  "theta": -0.48,
+  "forces_faiblesses": {
+   "physique": 0.46,
+   "connaissance": 0.67,
+   "lecture": 0.96
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "écrit « Conclusion : » à la fin de chaque question"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.084,
+  "p_resultat_sans_justification": 0.038
+ },
+ {
+  "id": "E181",
+  "niveau": "bon",
+  "theta": 0.96,
+  "forces_faiblesses": {
+   "physique": 0.88,
+   "expression": 0.88
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.078,
+  "p_resultat_sans_justification": 0.144
+ },
+ {
+  "id": "E182",
+  "niveau": "faible",
+  "theta": -1.37,
+  "forces_faiblesses": {
+   "expression": -0.71
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)",
+   "recopie le début de la question avant de répondre",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.185,
+  "p_resultat_sans_justification": 0.123
+ },
+ {
+  "id": "E183",
+  "niveau": "moyen",
+  "theta": -0.37,
+  "forces_faiblesses": {
+   "physique": -0.41,
+   "lecture": -0.8
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "donne les résultats sans phrase, juste « x = valeur »"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.134,
+  "p_resultat_sans_justification": 0.074
+ },
+ {
+  "id": "E184",
+  "niveau": "en grande difficulté",
+  "theta": -1.58,
+  "forces_faiblesses": {
+   "physique": 0.78,
+   "equation": 0.7
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.125,
+  "p_resultat_sans_justification": 0.049
+ },
+ {
+  "id": "E185",
+  "niveau": "moyen",
+  "theta": 0.11,
+  "forces_faiblesses": {
+   "calcul": -0.9,
+   "raisonnement": 0.48
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.121,
+  "p_resultat_sans_justification": 0.021
+ },
+ {
+  "id": "E186",
+  "niveau": "excellent",
+  "theta": 1.87,
+  "forces_faiblesses": {
+   "physique": 0.8,
+   "equation": -0.51,
+   "conclusion": 0.66
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "p_question_vide": 0.0,
+  "p_resultat_sans_justification": 0.01
+ },
+ {
+  "id": "E187",
+  "niveau": "faible",
+  "theta": -1.0,
+  "forces_faiblesses": {
+   "calcul": 0.46,
+   "conclusion": -0.91
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation, mauvaise courbe)."
+   }
+  ],
+  "style": {
+   "soin": "ordinaire",
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.121,
+  "p_resultat_sans_justification": 0.051
+ },
+ {
+  "id": "E188",
+  "niveau": "très bon",
+  "theta": 1.04,
+  "forces_faiblesses": {
+   "physique": -0.7,
+   "calcul": -0.63,
+   "equation": 0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "écrit les unités entre crochets [m/s]"
+  ],
+  "particularites": [
+   "élève dyslexique : inversions de lettres, mots coupés, orthographe phonétique (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.087,
+  "p_resultat_sans_justification": 0.043
+ },
+ {
+  "id": "E189",
+  "niveau": "bon",
+  "theta": 0.62,
+  "forces_faiblesses": {
+   "chimie": 0.49,
+   "raisonnement": 0.57
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "concis",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.068,
+  "p_resultat_sans_justification": 0.073
+ },
+ {
+  "id": "E190",
+  "niveau": "bon",
+  "theta": 0.35,
+  "forces_faiblesses": {
+   "physique": -0.47,
+   "equation": -0.72
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "développé",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, donc → ∴, =>)"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.076,
+  "p_resultat_sans_justification": 0.087
+ },
+ {
+  "id": "E191",
+  "niveau": "en grande difficulté",
+  "theta": -1.63,
+  "forces_faiblesses": {
+   "calcul": 0.9,
+   "lecture": -0.86
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.192,
+  "p_resultat_sans_justification": 0.121
+ },
+ {
+  "id": "E192",
+  "niveau": "bon",
+  "theta": 0.42,
+  "forces_faiblesses": {
+   "physique": -0.42,
+   "conclusion": -0.93,
+   "connaissance": 0.66
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "arrondit tôt dans les calculs intermédiaires",
+   "utilise beaucoup d'abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.04,
+  "p_resultat_sans_justification": 0.126
+ },
+ {
+  "id": "E193",
+  "niveau": "bon",
+  "theta": 0.21,
+  "forces_faiblesses": {
+   "equation": -0.77
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1.a / 1.b (numérotation du sujet)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.058,
+  "p_resultat_sans_justification": 0.084
+ },
+ {
+  "id": "E194",
+  "niveau": "bon",
+  "theta": 0.3,
+  "forces_faiblesses": {
+   "physique": -0.65,
+   "conclusion": 0.51,
+   "raisonnement": -0.74
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2E-2 (notation calculatrice)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.094,
+  "p_resultat_sans_justification": 0.058
+ },
+ {
+  "id": "E195",
+  "niveau": "bon",
+  "theta": 0.59,
+  "forces_faiblesses": {
+   "raisonnement": 0.9
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "met « d'après le doc » ou « d'après l'énoncé » avant chaque donnée"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.072,
+  "p_resultat_sans_justification": 0.072
+ },
+ {
+  "id": "E196",
+  "niveau": "moyen",
+  "theta": -0.16,
+  "forces_faiblesses": {
+   "physique": -0.69,
+   "conclusion": 0.88,
+   "connaissance": 0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "soin": "très soigné (phrases complètes, tout est aligné et propre)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "concis",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit « Conclusion : » à la fin de chaque question",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.122,
+  "p_resultat_sans_justification": 0.122
+ },
+ {
+  "id": "E197",
+  "niveau": "très bon",
+  "theta": 1.61,
+  "forces_faiblesses": {
+   "physique": 0.41,
+   "connaissance": -0.67,
+   "expression": 0.44
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "souligne ses résultats en les écrivant entre deux traits (_résultat_)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.011,
+  "p_resultat_sans_justification": 0.108
+ },
+ {
+  "id": "E198",
+  "niveau": "moyen",
+  "theta": -0.12,
+  "forces_faiblesses": {
+   "conclusion": -1.0,
+   "calcul": -0.71
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "soin": "soigné",
+   "orthographe": "quelques fautes",
+   "accents": "oublie la plupart des accents",
+   "longueur": "bavard (redit les choses, ajoute du cours)",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "donne les résultats sans phrase, juste « x = valeur »",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.069,
+  "p_resultat_sans_justification": 0.068
+ },
+ {
+  "id": "E199",
+  "niveau": "très bon",
+  "theta": 1.34,
+  "forces_faiblesses": {
+   "physique": 0.87,
+   "connaissance": -0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "impeccable",
+   "accents": "met les accents",
+   "longueur": "normal",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "arrondit tôt dans les calculs intermédiaires"
+  ],
+  "particularites": [
+   "élève qui travaille au brouillon et ne recopie que les résultats"
+  ],
+  "ton": "assuré",
+  "p_question_vide": 0.045,
+  "p_resultat_sans_justification": 0.113
+ },
+ {
+  "id": "E200",
+  "niveau": "moyen",
+  "theta": -0.37,
+  "forces_faiblesses": {
+   "lecture": -0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "orthographe": "quelques fautes",
+   "accents": "met les accents",
+   "longueur": "très concis (le strict minimum)",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit les formules d'abord en toutes lettres puis en symboles",
+   "commence souvent par une phrase de cours générale"
+  ],
+  "particularites": [],
+  "ton": "assuré",
+  "p_question_vide": 0.082,
+  "p_resultat_sans_justification": 0.11
+ }
+]
