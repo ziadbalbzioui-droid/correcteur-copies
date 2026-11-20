@@ -97,6 +97,8 @@ def main():
     ap.add_argument("--prefixe", default="lot", help="préfixe des fichiers de lot et de sortie (ex. nuit)")
     ap.add_argument("--exclure-suffixes", default="", help="ex. 000,001 : ignore les fiches __000/__001 (déjà au pilote)")
     ap.add_argument("--relatif", action="store_true", help="chemin de sortie relatif à la racine (exécution cloud)")
+    ap.add_argument("--a-partir-de", type=int, default=0,
+                    help="n'écrit que les lots de numéro >= N (ex. 90 : régénère la 2e moitié sans toucher aux lots déjà faits)")
     args = ap.parse_args()
 
     exercises = P.load_exercises(ROOT)
@@ -111,7 +113,11 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     lots = [specs[i: i + args.taille] for i in range(0, len(specs), args.taille)]
+    for s in specs:
+        style_de(s)  # styles calculés pour toutes les fiches (styles_echanges.json complet même avec --a-partir-de)
     for k, lot in enumerate(lots):
+        if k < args.a_partir_de:
+            continue
         num = f"{k:03d}" if len(lots) > 100 else f"{k:02d}"
         sortie = f"data/copies_haiku/{args.prefixe}_{num}.json"
         cible = sortie if args.relatif else str(ROOT / sortie)  # relatif : à la racine du dépôt (cloud)
