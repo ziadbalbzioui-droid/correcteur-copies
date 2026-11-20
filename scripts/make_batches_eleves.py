@@ -21,7 +21,10 @@ import json
 import math
 import pathlib
 import random
+import re
+import statistics as st
 import sys
+from collections import Counter, defaultdict
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import pipeline as P  # noqa: E402
@@ -84,7 +87,60 @@ def logit(p):
     return math.log(p / (1 - p))
 
 
+# ---- calibration (voir data/eleves/HYPOTHESES.md) ----
+INTERCEPT = 0.95         # décalage global : moyenne ≈ 11,8/20 par sujet complet (notes officielles 2025)
+IMPASSE_BASE = -3.95     # logit de base d'une question laissée vide (≈ 9 % de réponses vides)
+
+CHAPITRE_MOTS = {
+    "acide_base_titrage": ["acide-base", "titrage", "ph", "dosage", "dilution", "conductim"],
+    "oxydoreduction": ["oxydoréduction", "pile", "électrolyse"],
+    "cinetique_equilibre": ["cinétique", "équilibre", "avancement"],
+    "organique_spectro": ["synthèse", "mécanisme", "nomenclature", "spectroscopie", "extraction", "rendement", "fluorescence"],
+    "mecanique": ["newton", "pesanteur", "chute", "cinématique", "frenet", "champ électrique", "gravitation", "satellite", "kepler"],
+    "fluides": ["fluide", "archimède", "pression", "gaz parfait"],
+    "thermo_energie": ["thermodynamique", "transferts thermiques", "énergie", "photovoltaïque"],
+    "ondes": ["onde", "doppler", "interférences", "diffraction", "sonore"],
+    "quantique_nucleaire": ["nucléaire", "photoélectrique", "photon"],
+    "electricite": ["circuit rc", "condensateur"],
+}
+FACILES = ("définir", "nommer", "rappeler", "citer", "donner", "identifier", "indiquer", "associer", "attribuer",
+           "compléter", "préciser", "représenter")
+DIFFICILES = ("proposer", "discuter", "estimer", "établir", "montrer", "démontrer")
+ETOURDERIES = {  # erreurs typiques d'un BON élève, par nature de critère
+    "calcul": ["Erreur d'inattention : une valeur de l'énoncé mal recopiée dans l'application numérique.",
+               "Arrondi trop tôt dans un calcul intermédiaire : résultat final faux."],
+    "unite": ["Conversion d'unité oubliée dans l'application numérique (mL/L, g/kg, min/s)."],
+    "expression": ["Erreur de signe dans la manipulation de l'expression.", "Facteur numérique oublié en route (½, 2)."],
+    "lecture": ["Lecture imprécise d'une graduation sur le document."],
+    "conclusion": ["Bonne démarche mais conclusion incomplète : ne répond pas exactement à la question posée."],
+    "raisonnement": ["Justification incomplète : un argument essentiel manque."],
+    "connaissance": ["Terme imprécis ou approximatif là où un mot précis du cours est attendu."],
+    "equation": ["Un coefficient stœchiométrique oublié."],
+}
+
+
+def chapitres_exercice(ex):
+    txt = (ex["theme"] + " " + ex["titre"]).lower()
+    return [c for c, mots in CHAPITRE_MOTS.items() if any(m in txt for m in mots)] or ["thermo_energie"]
+
+
+def difficulte_question(ex, q, k, n):
+    """Difficulté d'une question (logit) : position dans l'exercice, type de consigne, nombre d'étapes, Python, aléa
+    propre à la question (inconnu sans données réelles). Fixe pour tous les élèves."""
+    rng = random.Random(f"difficulte|{ex['id']}|{q['id']}")
+    mot = q["enonce"].split()[0].strip(",:").lower()
+    e = q["enonce"].lower()
+    b = 0.7 * (k / max(1, n - 1))
+    b += -0.4 if mot in FACILES else 0.3 if mot in DIFFICILES else 0
+    b += 0.9 if "résolution de problème" in e else 0
+    b += 0.3 if len(q["criteres"]) >= 4 else 0
+    b += 0.4 if ("python" in e or "programme" in e or "script" in e) else 0
+    return round(b + rng.gauss(0, 0.35), 2)
+
+
 def pick_error(rng, q, crit, generiques, eleve):
+    if eleve["theta"] > 0.5 and rng.random() < 0.5:
+        return rng.choice(ETOURDERIES[crit["nature"]])
     rec = [e["desc"] for e in eleve["erreurs_recurrentes"] if e["nature"] == crit["nature"]]
     if rec and rng.random() < 0.6:
         return rec[0]
@@ -96,29 +152,39 @@ def pick_error(rng, q, crit, generiques, eleve):
 
 def fiche(eleve, ex, generiques):
     rng = random.Random(f"fiche|{eleve['id']}|{ex['id']}")
-    forme_du_jour = rng.gauss(0, 0.35)  # un élève a de bons et de mauvais jours
+    forme_du_jour = rng.gauss(0, 0.3)  # un élève a de bons et de mauvais jours
+    chaps = chapitres_exercice(ex)
     qs = [q for q in ex["questions"] if q["textuel"]]
+    fil = 0.0  # « fil de l'exercice » : qui perd le fil à une question a du mal à la suivante (AR(1))
     out = []
     for k, q in enumerate(qs):
         pos = k / max(1, len(qs) - 1)
-        p_vide = eleve["p_question_vide"] * (0.4 + 1.6 * pos)  # plus de questions vides en fin d'exercice
+        b = difficulte_question(ex, q, k, len(qs))
+        e = q["enonce"].lower()
+        maitrise = st.mean(eleve["maitrise_chapitres"][c] for c in chaps)
+        if "python" in e or "programme" in e:
+            maitrise = (maitrise + eleve["maitrise_chapitres"]["python_mesure"]) / 2
+        fil = 0.5 * fil + rng.gauss(0, 0.45)
         natures = {c["nature"] for c in q["criteres"]}
+        p_vide = sigmoid(IMPASSE_BASE + eleve["tendance_impasse"] + 1.3 * pos + 0.6 * max(0.0, b - eleve["theta"])
+                         + (0.8 if "résolution de problème" in e else 0))
         cas = "standard"
         if rng.random() < p_vide:
             cas = "non_traitee"
+        elif eleve["theta"] < 0 and natures & {"connaissance", "raisonnement"} and rng.random() < 0.03:
+            cas = "hors_sujet"
         elif natures & RESULTAT and natures & DEMARCHE and rng.random() < eleve["p_resultat_sans_justification"]:
             cas = "resultat_sans_justification"
         crits = []
         for c in q["criteres"]:
-            if cas == "non_traitee":
+            z = (INTERCEPT + logit(BASE[c["nature"]]) + eleve["theta"] + maitrise + eleve["aptitudes"][c["nature"]]
+                 - b + forme_du_jour + fil + rng.gauss(0, 0.25)
+                 - (0.4 if any(er["nature"] == c["nature"] for er in eleve["erreurs_recurrentes"]) else 0))
+            if cas in ("non_traitee", "hors_sujet"):
                 ok = False
             elif cas == "resultat_sans_justification":
-                ok = c["nature"] in RESULTAT and rng.random() < sigmoid(logit(BASE[c["nature"]]) + eleve["theta"])
+                ok = c["nature"] in RESULTAT and rng.random() < sigmoid(z)
             else:
-                z = (logit(BASE[c["nature"]]) + eleve["theta"] + forme_du_jour
-                     + eleve["forces_faiblesses"].get(ex["discipline"], 0) + eleve["forces_faiblesses"].get(c["nature"], 0)
-                     - (0.5 if any(e["nature"] == c["nature"] for e in eleve["erreurs_recurrentes"]) else 0)
-                     + rng.gauss(0, 0.3))
                 ok = rng.random() < sigmoid(z)
             err = None
             if not ok and cas == "standard":
@@ -130,10 +196,10 @@ def fiche(eleve, ex, generiques):
         alt = None
         if cas == "standard" and q["alternatives"] and all(c["valide"] for c in crits) and rng.random() < 0.25:
             cas, alt = "methode_alternative", rng.choice(q["alternatives"])
-        out.append({"question_id": q["id"], "cas": cas, "methode_alternative": alt, "criteres": crits,
+        out.append({"question_id": q["id"], "cas": cas, "methode_alternative": alt, "difficulte": b, "criteres": crits,
                     "note_cible": round(sum(c["points"] for c in crits if c["valide"]), 2), "note_max": q["points"]})
     return {"fiche_id": f"{eleve['id']}__{ex['id']}", "eleve_id": eleve["id"], "exercice_id": ex["id"],
-            "discipline": ex["discipline"], "questions": out,
+            "discipline": ex["discipline"], "chapitres": chaps, "questions": out,
             "note_cible": round(sum(x["note_cible"] for x in out), 2), "note_max": round(sum(x["note_max"] for x in out), 2)}
 
 
@@ -144,8 +210,8 @@ def portrait(e):
               f"structure : {s['structure']}.",
               "Tics : " + " ; ".join(e["tics"]) + ".",
               f"Ton : {e['ton']}."]
-    if e["particularites"]:
-        lignes.append("Particularités : " + " ; ".join(e["particularites"]) + ".")
+    if e.get("particularites_ecriture"):
+        lignes.append("Particularités : " + " ; ".join(e["particularites_ecriture"]) + ".")
     return "\n".join(lignes)
 
 
@@ -153,6 +219,8 @@ def question_fiche(fq):
     if fq["cas"] == "non_traitee":
         return "NON TRAITÉE (réponse vide)."
     entete = ""
+    if fq["cas"] == "hors_sujet":
+        return "Situation : " + P.CONSIGNES_CAS["hors_sujet"] + "\n" + P.criteres_fiche(fq)
     if fq["cas"] == "resultat_sans_justification":
         entete = "Situation : l'élève donne le(s) résultat(s) sans démarche ni justification.\n"
     elif fq["cas"] == "methode_alternative":
@@ -211,16 +279,52 @@ def main():
         tailles.append(len(txt))
         (out / f"eleves_{num}.md").write_text(txt, encoding="utf-8")
 
-    notes = [fi["note_cible"] / fi["note_max"] for fi in fiches if fi["note_max"]]
-    print(f"{len(eleves)} élèves × {len(exercises)} exercices = {len(fiches)} copies complètes → {len(lots)} lots dans {out}")
-    print(f"≈ {sum(tailles) / len(tailles) / 3.5:.0f} tokens d'entrée par lot (max {max(tailles) / 3.5:.0f})")
-    print("Répartition de la note relative par exercice :")
-    for b in range(5):
-        c = sum(1 for x in notes if min(4, math.floor(5 * x)) == b)
-        print(f"  [{b * 20:3d} %–{(b + 1) * 20:3d} %] {'█' * round(60 * c / len(notes))} {c}")
-    vides = sum(fq["cas"] == "non_traitee" for fi in fiches for fq in fi["questions"])
-    tot = sum(len(fi["questions"]) for fi in fiches)
-    print(f"Réponses : {tot} dont {vides} non traitées ({vides / tot:.1%})")
+    rapport_calibration(fiches, exercises, eleves)
+
+
+def rapport_calibration(fiches, exercises, eleves):
+    """Comparaison aux repères réels (HYPOTHESES.md) : notes par sujet complet, dispersion, impasses, réussite par question."""
+    niveau = {e["id"]: e["niveau"] for e in eleves}
+    # sujets complets : regroupe les exercices par session (source Labolycée)
+    sujet = {}
+    for ex in exercises.values():
+        m = re.match(r"Labolycée — (Bac \d{4} .+?),? exercice", ex["source"])
+        sujet[ex["id"]] = m.group(1) if m else ex["id"]
+    par_sujet = defaultdict(set)
+    for ex_id, s in sujet.items():
+        par_sujet[s].add(ex_id)
+    complets = {s: exs for s, exs in par_sujet.items() if len(exs) == 3 and "SI" not in s}
+    idx = defaultdict(dict)
+    for fi in fiches:
+        idx[fi["eleve_id"]][fi["exercice_id"]] = fi
+    notes20 = []
+    for exs in complets.values():
+        for e in eleves:
+            fs = [idx[e["id"]][x] for x in exs]
+            notes20.append(20 * sum(f["note_cible"] for f in fs) / sum(f["note_max"] for f in fs))
+    q = st.quantiles(notes20, n=4)
+    print(f"Notes par SUJET COMPLET ({len(complets)} sujets × {len(eleves)} élèves) : moyenne {st.mean(notes20):.1f}/20, "
+          f"écart-type {st.pstdev(notes20):.1f}, quartiles {q[0]:.1f} / {q[1]:.1f} / {q[2]:.1f}  "
+          f"(repère officiel 2025 : moyenne 11,8, Q1 ≈ 9, Q3 ≈ 15)")
+    print(f"  notes < 5/20 : {sum(n < 5 for n in notes20) / len(notes20):.0%} — notes ≥ 16/20 : {sum(n >= 16 for n in notes20) / len(notes20):.0%}")
+    par_niv = defaultdict(list)
+    for fi in fiches:
+        par_niv[niveau[fi["eleve_id"]]].append(20 * fi["note_cible"] / fi["note_max"])
+    print("  moyenne par niveau (exercice ramené sur 20) : " + ", ".join(
+        f"{k} {st.mean(v):.1f}" for k, v in sorted(par_niv.items(), key=lambda kv: st.mean(kv[1]))))
+    rep = [fq for fi in fiches for fq in fi["questions"]]
+    vides = sum(fq["cas"] == "non_traitee" for fq in rep)
+    print(f"Réponses : {len(rep)} dont {vides} non traitées ({vides / len(rep):.1%}), "
+          f"{sum(fq['cas'] == 'hors_sujet' for fq in rep)} hors sujet, "
+          f"{sum(fq['cas'] == 'resultat_sans_justification' for fq in rep)} résultats sans justification, "
+          f"{sum(fq['cas'] == 'methode_alternative' for fq in rep)} méthodes alternatives")
+    reussite = defaultdict(list)
+    for fi in fiches:
+        for fq in fi["questions"]:
+            reussite[(fi["exercice_id"], fq["question_id"])].append(fq["note_cible"] / fq["note_max"] if fq["note_max"] else 0)
+    taux = sorted(st.mean(v) for v in reussite.values())
+    print(f"Taux de réussite moyen par question : min {taux[0]:.0%}, 10e centile {taux[len(taux) // 10]:.0%}, "
+          f"médiane {taux[len(taux) // 2]:.0%}, 90e centile {taux[9 * len(taux) // 10]:.0%}, max {taux[-1]:.0%}")
 
 
 if __name__ == "__main__":
