@@ -1,0 +1,508 @@
+[
+  {
+    "spec_id": "securite-acoustique__Q1__006",
+    "copie": "Formule : I = P/(4π×d²). Avec P = 503 et d1 = 1,00 m : I1 = 503/(4π×1,00²) ≈ 40. Cad l'intensité au point situé à 1 m du canon est d'environ 40.",
+    "justifications": {
+      "C1": "I1 ≈ 40 bien présent après le calcul 503/(4π×1,00²), résultat correct.",
+      "C2": "Unité W/m² absente de la copie (omission, pas d'unité en dB)."
+    },
+    "commentaire": "Ton calcul est juste et le résultat correct. Pense à écrire l'unité de l'intensité à la fin.",
+    "ajustement": "C2 est rattaché par omission et non par « unité en dB » : C1 VALIDÉ exige I1 ≈ 40 W/m², ce qui est incompatible avec une unité en dB."
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__007",
+    "copie": "I1 = P/d1² = 503/1,00² = 503 W/m². Donc à 1 m du canon l'intensité est de 503 W/m².",
+    "justifications": {
+      "C1": "4π oublié dans la formule appliquée, I1 écrit 503 W/m² au lieu de 40 W/m² : RATÉ.",
+      "C2": "Unité W/m² bien écrite à côté du résultat : VALIDÉ."
+    },
+    "commentaire": "La méthode est claire, mais la formule de l'intensité sur une sphère contient 4π. Vérifie-la.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__008",
+    "copie": "je fait vite. I1 = 503 / 1,00² = 503 dB donc le son est fort",
+    "justifications": {
+      "C1": "Le 4π est oublié, la valeur écrite est 503 et non 40.",
+      "C2": "Unité en dB écrite au lieu de W/m²."
+    },
+    "commentaire": "Reprends la formule complète et vérifie l'unité de l'intensité, qui ne s'exprime pas en dB.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__009",
+    "copie": "Formule : I = P/(4π×d²). d1 = 1,00 m = 100 cm donc d1² = 100² = 10^4. I1 = 503/100² = 0,0503 W/cm². Résultat cohérent pour un bruit de ce type.",
+    "justifications": {
+      "C1": "Le 4π disparaît du calcul, la valeur 0,0503 remplace 40 : RATÉ.",
+      "C2": "Résultat donné en W/cm², jamais converti en W/m² : RATÉ."
+    },
+    "commentaire": "Présentation très nette. Le 4π de ta formule n'apparaît plus dans le calcul, et l'unité finale doit être celle du cours.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__010",
+    "copie": "Le son se propage dans l'air à environ 340 m/s. C'est une onde mécanique donc il faut un milieu matériel pour la transmettre.",
+    "justifications": {
+      "C1": "Aucune intensité calculée, la copie parle de la vitesse du son : RATÉ.",
+      "C2": "Aucune unité W/m², la copie est hors sujet : RATÉ."
+    },
+    "commentaire": "Tu réponds à une autre question : il fallait calculer l'intensité sonore à 1 m du canon.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__011",
+    "copie": "Resultat I1 ≈ 40 W/m² dc. calcul: P=503W, d1=1m donc I1 = 503/(4π×1²) = 40 W/m² env ~~la formule~~ I = P/4πd² cad l'intensité sur une sphère de rayon d.",
+    "justifications": {
+      "C1": "I1 ≈ 40 W/m² écrit deux fois, en résultat puis dans le calcul : VALIDÉ.",
+      "C2": "Unité W/m² présente à côté du résultat et du calcul : VALIDÉ."
+    },
+    "commentaire": "Le fond est juste, mais range tes étapes dans l'ordre et soigne l'orthographe et les abréviations.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__012",
+    "copie": "I1 = P/(4π×d1²) avec P = 50,3 : I1 = 50,3/(4π×1,00²) = 4,00",
+    "justifications": {
+      "C1": "Puissance écrite 50,3 au lieu de 503, le résultat 4,00 n'est pas 40 : RATÉ.",
+      "C2": "Résultat final sans aucune unité : RATÉ."
+    },
+    "commentaire": "Vérifie la valeur de la puissance recopiée de l'énoncé et n'oublie pas l'unité du résultat.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__013",
+    "copie": "Dans le cours on a vu que le niveau sonore se mesure en décibels et que l'oreille humaine entend entre 20 Hz et 20 kHz. Pour un canon de ce type il faut donc faire attention aux sources fortes comme les explosions.",
+    "justifications": {
+      "C1": "Pas de calcul d'intensité à 1 m, la copie parle du niveau sonore et de l'audition : RATÉ.",
+      "C2": "Aucune unité W/m² écrite, le cours est recopié hors sujet : RATÉ."
+    },
+    "commentaire": "Tu réponds à une autre notion : la question demandait l'intensité à 1 m du canon, relis l'énoncé.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__014",
+    "copie": "calcul : I1 = 503/(4π×1,00²) ≈ 40 W/m² . on divise la puissance par la surface",
+    "justifications": {
+      "C1": "I1 ≈ 40 écrit après un calcul correct : VALIDÉ.",
+      "C2": "Unité W/m² écrite avec le résultat : VALIDÉ."
+    },
+    "commentaire": "Bon résultat. Justifie chaque étape et écris aussi les unités dans les calculs intermédiaires.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__015",
+    "copie": "I1 = 503/(4π×1,00²) = 40,0. on divise la puissance par la surface de la sphère donc I1 ≈ 40 env",
+    "justifications": {
+      "C1": "I1 ≈ 40 présent après un calcul correct : VALIDÉ.",
+      "C2": "Unité absente du résultat (omission), pas d'unité en dB : RATÉ par omission."
+    },
+    "commentaire": "Le calcul est bon. N'oublie pas l'unité quand tu donnes un résultat physique.",
+    "ajustement": "C2 est rattaché par omission et non par « unité en dB » : C1 VALIDÉ exige I1 ≈ 40 W/m², ce qui est incompatible avec une unité en dB."
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__016",
+    "copie": "I1 ≈ 40 W/m² pcq 503 / (4π × 1²). formule P/(4π d²) env 40 donc ok",
+    "justifications": {
+      "C1": "I1 ≈ 40 W/m² écrit, calcul présent : VALIDÉ.",
+      "C2": "Unité W/m² écrite à côté du résultat : VALIDÉ."
+    },
+    "commentaire": "Le résultat est juste. Écris des phrases complètes et évite les abréviations comme « pcq ».",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q1__017",
+    "copie": "I1 = 503 W/m². C'est la puissance du canon ramenée à la surface à 1 m donc on a bien I1 = 503 W/m².",
+    "justifications": {
+      "C1": "503 W/m² recopié depuis l'énoncé à la place de 40 W/m² : RATÉ.",
+      "C2": "Unité W/m² écrite à côté du résultat : VALIDÉ."
+    },
+    "commentaire": "503 est la puissance du canon, pas l'intensité à 1 m : refais la division par la surface.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__002",
+    "copie": "L = 10×log(I/I0) avec I = 40 W/m² et I0 = 10^-12 W/m². Donc L1 = 135 dB, cad un son très fort.",
+    "justifications": {
+      "C1": "Formule L = 10×log(I/I0) écrite correctement : VALIDÉ.",
+      "C2": "Valeur 135 dB recopiée de l'énoncé au lieu du niveau calculé (≈ 136 dB) : RATÉ."
+    },
+    "commentaire": "La formule est bonne. Termine le calcul au lieu de reprendre une valeur déjà donnée dans le document.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__003",
+    "copie": "Donc L1 ≈ 136 dB. C'est un bruit très fort pour l'oreille.",
+    "justifications": {
+      "C1": "Aucune formule du niveau sonore écrite : RATÉ par omission.",
+      "C2": "Résultat ≈ 136 dB écrit à la fin : VALIDÉ."
+    },
+    "commentaire": "Le résultat est juste, mais la question demande de le montrer : écris la formule qui y mène.",
+    "ajustement": "C1 est rattaché par omission et non par « ln » : une formule en ln ne peut pas donner 136 dB (C2 VALIDÉ), la copie n'écrit donc aucune formule."
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__004",
+    "copie": "On utilise L = log(I0/I) pour le niveau sonore. I0 = 10^-12 et I = 40 donc L = log(10^-12/40) = −13,6 dB. Le niveau est négatif donc le son est faible à 1 m.",
+    "justifications": {
+      "C1": "Rapport inversé I0/I écrit au lieu de I/I0 : RATÉ.",
+      "C2": "Coefficient 10 oublié, résultat −13,6 dB, le 136 dB n'apparaît pas : RATÉ."
+    },
+    "commentaire": "Vérifie l'ordre du rapport dans le logarithme et le coefficient 10 devant le log.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__005",
+    "copie": "L = ln(40/10^-12) = 31,3 dB. Calcul fait à la calculatrice, le son est donc fort.",
+    "justifications": {
+      "C1": "Utilise ln au lieu du log décimal, formule 10·log(I/I0) absente : RATÉ.",
+      "C2": "Facteur 10 oublié : résultat 31,3, le 136 dB n'apparaît pas : RATÉ."
+    },
+    "commentaire": "Le niveau sonore se calcule avec le logarithme décimal et un coefficient 10 devant le log.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__006",
+    "copie": "Le son est très fort à 1 m. On trouve L1 ≈ 136 dB, c'est un bruit dangereux pour l'oreille.",
+    "justifications": {
+      "C1": "Aucune formule du niveau sonore écrite (omission, pas de ln) : RATÉ par omission.",
+      "C2": "L1 ≈ 136 dB écrit : VALIDÉ."
+    },
+    "commentaire": "Le résultat est juste. Écris la formule utilisée pour le justifier.",
+    "ajustement": "C1 est rattaché par omission et non par « ln » : une formule en ln ne peut pas donner 136 dB (C2 VALIDÉ), donc aucune formule n'est écrite."
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__007",
+    "copie": "Formule : L = 10 x I. Je sais pas la suite.",
+    "justifications": {
+      "C1": "Expression L = 10·log(I/I0) absente, formule fausse L = 10 x I : RATÉ.",
+      "C2": "Aucune valeur ≈ 136 dB, la copie s'arrête : RATÉ."
+    },
+    "commentaire": "Reprends le cours sur le niveau sonore : c'est une fonction logarithmique de l'intensité.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__008",
+    "copie": "Niveau sonore : L = ln(I/I0), j'utilise le logarithme naturel. I = 40 W/m², I0 = 10^-12 W/m². L = ln(4,0×10^13) = 31,3 dB. Résultat cohérent avec un bruit très fort, je vérifie l'ordre de grandeur.",
+    "justifications": {
+      "C1": "Formule en ln, 10·log(I/I0) absente : RATÉ.",
+      "C2": "Facteur 10 oublié, résultat 31,3 dB au lieu de 136 dB : RATÉ."
+    },
+    "commentaire": "Bonne vérification de l'ordre de grandeur, mais le niveau sonore utilise le logarithme décimal multiplié par 10.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__009",
+    "copie": "L = 10·log(I/I0) avec I = 40 et I0 = 10^-12. L = log(40/10^-12) = 13,6 dB",
+    "justifications": {
+      "C1": "Formule L = 10·log(I/I0) correctement écrite : VALIDÉ.",
+      "C2": "Le coefficient 10 disparaît à l'application numérique, 13,6 dB au lieu de 136 : RATÉ."
+    },
+    "commentaire": "La formule est bonne. Regarde le coefficient 10 au moment de l'application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__010",
+    "copie": "Bruit très fort près du canon. Donc L1 ≈ 136 dB. Il faut le savoir pour les ouvriers.",
+    "justifications": {
+      "C1": "Aucune formule du niveau sonore écrite, pas de ln : RATÉ par omission.",
+      "C2": "L1 ≈ 136 dB écrit : VALIDÉ."
+    },
+    "commentaire": "Le résultat est juste, mais la question demande de le montrer : écris le calcul.",
+    "ajustement": "C1 est rattaché par omission et non par « ln » : une formule en ln ne peut pas donner 136 dB (C2 VALIDÉ), donc aucune formule n'est écrite."
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__011",
+    "copie": "Conclusion : L1 ≈ 136 dB, cad un son très fort près du canon.",
+    "justifications": {
+      "C1": "Aucune formule ni calcul du niveau sonore : RATÉ par omission.",
+      "C2": "136 dB écrit : VALIDÉ."
+    },
+    "commentaire": "Le bon résultat est là, mais il manque le raisonnement qui le justifie.",
+    "ajustement": "C1 est rattaché par omission et non par « ln » : une formule en ln ne peut pas donner 136 dB (C2 VALIDÉ), donc aucune formule n'est écrite."
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__012",
+    "copie": "Niveau sonore : L = 10·log(I/I0) avec I l'intensité en W/m² et I0 = 1,0×10^-12 W/m² le seuil d'audibilité. Application : I = 40,0 W/m² donc L = 10·log(40,0/1,0×10^-12) = 10 × log(4,0×10^13) = 10 × 13,6 = 136 dB. Conclusion : le niveau sonore à 1 m du canon est L1 ≈ 136 dB.",
+    "justifications": {
+      "C1": "Expression L = 10·log(I/I0) écrite avant l'application numérique : VALIDÉ.",
+      "C2": "Application correcte et conclusion L1 ≈ 136 dB : VALIDÉ."
+    },
+    "commentaire": "Excellent : expression littérale avant les nombres et conclusion claire.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__013",
+    "copie": "L = log(40/10^-12) = 13,6 dB. Au début j'ai L = 10·log(I/I0) avec I = 40 W/m² et I0 = 10^-12 W/m².",
+    "justifications": {
+      "C1": "Formule L = 10·log(I/I0) présente en fin de copie : VALIDÉ.",
+      "C2": "Le facteur 10 est oublié lors du calcul, 13,6 dB au lieu de 136 : RATÉ."
+    },
+    "commentaire": "Tu as la bonne formule. Ce qui manque, c'est le 10 dans le calcul : relis ton application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__014",
+    "copie": "Le canon fait une détonation, on a sqrt(2gH) pour la vitesse des gaz. L'énergie sonore se transmet par vibrations de l'air jusqu'aux habitations.",
+    "justifications": {
+      "C1": "Aucune expression du niveau sonore, la copie traite une vitesse hors sujet : RATÉ.",
+      "C2": "Aucune valeur de 136 dB ni de calcul de niveau : RATÉ."
+    },
+    "commentaire": "Tu traites une autre notion : la question porte sur le niveau sonore L1 à 1 m du canon.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__015",
+    "copie": "On part de la définition du niveau sonore L = 10·log(I/I0), où I0 = 1,00×10^-12 W/m² est le seuil de référence. Pour I = 40 W/m² : L = 10·log(40/1,00×10^-12) ≈ 136 dB. Ce résultat est plausible, car un bruit de 136 dB dépasse largement le seuil de douleur, situé vers 120 dB.",
+    "justifications": {
+      "C1": "Définition L = 10·log(I/I0) écrite au début : VALIDÉ.",
+      "C2": "Application numérique correcte, ≈ 136 dB obtenu : VALIDÉ."
+    },
+    "commentaire": "Très rigoureux, avec un regard critique sur l'ordre de grandeur. Continue ainsi.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__016",
+    "copie": "L = 10·log(I/I0). Données : I = 40 W/m², I0 = 10^-12 W/m². Application numérique : L = 10 × log(4 × 10^13) ≈ 10 × 13,60 ≈ 136 dB. Le niveau sonore à 1 m du canon est donc d'environ 136 dB.",
+    "justifications": {
+      "C1": "Formule L = 10·log(I/I0) donnée en début de copie : VALIDÉ.",
+      "C2": "136 dB obtenu après calcul et repris dans la conclusion : VALIDÉ."
+    },
+    "commentaire": "Bonne démarche : formule littérale d'abord, puis application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q2__017",
+    "copie": "L = 10 log(I/I0) ~~L = I/I0~~ avec I = 40 W/m2 et I0 = 10^-12 W/m2 donc 10 log(40/10^-12) ≈ 136 dB. C'est L1 ≈ 136 dB, dc un son très fort.",
+    "justifications": {
+      "C1": "Formule L = 10 log(I/I0) écrite au début, la rature ne l'enlève pas : VALIDÉ.",
+      "C2": "L1 ≈ 136 dB présent à la fin : VALIDÉ."
+    },
+    "commentaire": "Le fond est juste. Soigne la forme avec des phrases complètes, moins d'abréviations et des notations standard.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__002",
+    "copie": "Le travailleur doit faire attention. Dans le tableau, pour 8 h par jour c'est 80 dB, dc en dessous pas de souci. Le son c'est important pour l'entendre.",
+    "justifications": {
+      "C1": "Lit la colonne exposition quotidienne 8 h au lieu de la ligne bruits courts : RATÉ.",
+      "C2": "Aucun conseil (PICB, information, audiogramme), commentaire hors sujet : RATÉ."
+    },
+    "commentaire": "Le bon repère est la ligne des bruits courts, pas la colonne d'exposition sur 8 h.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__003",
+    "copie": "Bruits courts entre 130 et 134 dB : il faut des PICB mises à disposition, informer les travailleurs sur les risques et proposer un audiogramme.",
+    "justifications": {
+      "C1": "Ligne bruits courts lue entre 130 et 134 dB au lieu de 135 à 137 dB : RATÉ.",
+      "C2": "PICB, information et audiogramme cités comme conseils : VALIDÉ."
+    },
+    "commentaire": "Relis la graduation de l'axe : la ligne des bruits courts se situe entre 135 et 137 dB.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__004",
+    "copie": "Je sais pas quoi dire sur le document 1.",
+    "justifications": {
+      "C1": "Aucune ligne du tableau citée : RATÉ.",
+      "C2": "Aucun conseil, la phrase est abandonnée : RATÉ."
+    },
+    "commentaire": "Lis le document 1 et cherche la ligne qui correspond aux bruits courts.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__005",
+    "copie": "Dans le document 1, pour une exposition quotidienne de 8 h : sous 80 dB pas d'obligation, au-dessus il y a des règles selon les niveaux.",
+    "justifications": {
+      "C1": "Lit la colonne exposition quotidienne 8 h au lieu de la ligne bruits courts : RATÉ.",
+      "C2": "La copie ne se termine ni par une conclusion ni par des conseils : RATÉ."
+    },
+    "commentaire": "Ce passage est exact pour la colonne 8 h, mais la question porte sur les bruits courts : termine par tes conseils.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__006",
+    "copie": "Pour les bruits courts, à 1 m on lit une distance de 1 m sur l'axe horizontal donc il faut des PICB mises à disposition, informer les travailleurs sur les risques et faire un audiogramme.",
+    "justifications": {
+      "C1": "Lit une valeur sur l'axe horizontal (abscisse) : la ligne 135–137 dB n'est pas citée : RATÉ.",
+      "C2": "PICB, information et audiogramme présents : VALIDÉ."
+    },
+    "commentaire": "Les conseils sont justes, mais pour le niveau sonore il faut lire l'axe des ordonnées.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__007",
+    "copie": "Pour les bruits courts, le tableau donne un niveau entre 135 et 137 dB (ligne du document 1). Un travailleur à moins d'un mètre du canon doit porter des protections individuelles (PICB) mises à disposition, être informé des risques et passer un audiogramme préventif. Ces conseils correspondent bien à cette catégorie de bruit.",
+    "justifications": {
+      "C1": "Ligne bruits courts, 135 à 137 dB, citée avec exactitude : VALIDÉ.",
+      "C2": "PICB, information et audiogramme donnés comme conseils : VALIDÉ."
+    },
+    "commentaire": "Réponse complète et rigoureuse, qui relie bien le tableau aux conseils.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__008",
+    "copie": "Bruits courts 135–137 dB dans le tableau. Il faut : PICB, information des travailleurs, audiogramme. Pas de risque immédiat si on respecte ça.",
+    "justifications": {
+      "C1": "Ligne bruits courts et 135–137 dB citées : VALIDÉ.",
+      "C2": "PICB, information et audiogramme listés : VALIDÉ."
+    },
+    "commentaire": "C'est juste. Écris des phrases complètes pour la conclusion.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__009",
+    "copie": "Bruit court 135–137 dB. Il faut arrêter toute activité tout de suite dans le rayon de 1 m, zone à évacuer (1^2 m² env).",
+    "justifications": {
+      "C1": "Ligne bruits courts 135–137 dB citée correctement : VALIDÉ.",
+      "C2": "Conseil proposé : arrêt immédiat de toute activité, aucun PICB, information ni audiogramme : RATÉ."
+    },
+    "commentaire": "La ligne est bien lue. Le document ne demande pas d'arrêter l'activité : cherche les conseils associés à cette ligne.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__010",
+    "copie": "Colonne exposition 8 h : moins de 80 dB pas d'obligation. Donc le port est obligatoire, c'est la règle.",
+    "justifications": {
+      "C1": "Colonne exposition quotidienne 8 h utilisée au lieu des bruits courts : RATÉ.",
+      "C2": "La conclusion « port obligatoire » contredit le résultat « pas d'obligation » que la copie vient de tirer : RATÉ."
+    },
+    "commentaire": "Ta conclusion ne suit pas de ton propre résultat. Relis la colonne que tu as utilisée.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__011",
+    "copie": "Bruits courts 135 à 137 dB. Cad risque important. Arrêt immédiat de toute activité pour le travailleur dc.",
+    "justifications": {
+      "C1": "Ligne bruits courts 135 à 137 dB présente : VALIDÉ.",
+      "C2": "Conseil d'arrêt immédiat, sans PICB, information ni audiogramme : RATÉ."
+    },
+    "commentaire": "Le repérage est bon, mais le conseil proposé ne correspond pas à la catégorie bruits courts.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__012",
+    "copie": "bruit court entre 135 et 137 dB. il faut des PICB, informer sur les risques, faire un audiogramme",
+    "justifications": {
+      "C1": "Ligne bruits courts entre 135 et 137 dB citée : VALIDÉ.",
+      "C2": "PICB, information et audiogramme donnés : VALIDÉ."
+    },
+    "commentaire": "Bonne lecture et bons conseils. Développe un peu tes phrases pour être plus complet.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__013",
+    "copie": "Colonne exposition quotidienne 8 h pour le travailleur. Le bruit est dangereux pour l'oreille, c'est tout.",
+    "justifications": {
+      "C1": "Colonne exposition quotidienne 8 h lue, pas la ligne bruits courts : RATÉ.",
+      "C2": "Commentaire général hors sujet, aucun conseil : RATÉ."
+    },
+    "commentaire": "Ton commentaire est juste mais hors sujet : la question demande les conseils liés aux bruits courts.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__014",
+    "copie": "Dans le document 1, les bruits courts entre 135 et 137 dB correspondent à un niveau élevé pour un travailleur à moins d'un mètre. Il faut arrêter toute activité immédiatement pour éviter tout risque auditif.",
+    "justifications": {
+      "C1": "Ligne bruits courts 135–137 dB citée et bien lue : VALIDÉ.",
+      "C2": "Recommande l'arrêt immédiat, sans PICB, information ni audiogramme : RATÉ."
+    },
+    "commentaire": "Bonne lecture du tableau. Le conseil attendu est une protection et un suivi médical, pas un arrêt total.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__015",
+    "copie": "Document 1, ligne bruits courts : 135 à 137 dB. Pour un travailleur à 1 m du canon, je conseille de porter des protections individuelles (PICB) mises à disposition ; de s'informer sur les risques ; de faire un audiogramme préventif. Le niveau de 136 dB calculé à la question 2 est bien dans cette plage, ce qui justifie ces conseils.",
+    "justifications": {
+      "C1": "Ligne bruits courts 135 à 137 dB citée et reliée au niveau calculé : VALIDÉ.",
+      "C2": "PICB, information et audiogramme donnés : VALIDÉ."
+    },
+    "commentaire": "Très bonne réponse : tu relies le tableau au calcul précédent.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__016",
+    "copie": "Arrêt de toute activité recommandé. Bruits courts 135–137 dB pour à 1 m. Donc stop.",
+    "justifications": {
+      "C1": "Ligne bruits courts 135–137 dB présente, en seconde position : VALIDÉ.",
+      "C2": "Recommande l'arrêt immédiat, sans PICB, information ni audiogramme : RATÉ."
+    },
+    "commentaire": "Ligne bien repérée. Ton conseil d'arrêt ne correspond pas aux conseils du document.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q3__017",
+    "copie": "Exposition quotidienne 8 h : sous 80 dB pas d'obligation",
+    "justifications": {
+      "C1": "Lit la colonne exposition quotidienne 8 h, pas la ligne bruits courts : RATÉ.",
+      "C2": "Aucune conclusion ni conseil, la copie s'arrête au tableau : RATÉ."
+    },
+    "commentaire": "Il manque la conclusion : indique les conseils liés aux bruits courts.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__002",
+    "copie": "Sur le plan, HC = 11,4 cm et l'échelle est 1 cm pour 100 m, donc d2 = 11,4 × 100 = 1,14×10^3 m. Application : L2 = L1 − 20·log(d2/d1) avec L1 = 136 dB et d1 = 1,00 m : L2 = 136 − 20·log(1,14×10^3/1,00) = 136 − 61,1 = 74,9 dB, soit L2 ≈ 75 dB. Conclusion : la détonation est entendue à l'habitation avec un niveau d'environ 75 dB.",
+    "justifications": {
+      "C1": "d2 = 1,14×10^3 m obtenu avec l'échelle 1 cm pour 100 m : VALIDÉ.",
+      "C2": "Formule L2 = L1 − 20·log(d2/d1) écrite avant l'application : VALIDÉ.",
+      "C3": "L2 ≈ 75 dB obtenu et conclu : VALIDÉ."
+    },
+    "commentaire": "Excellent raisonnement : expression littérale puis application numérique, avec l'échelle bien utilisée.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__003",
+    "copie": "Je sais pas faire cette question, le plan est pas clair.",
+    "justifications": {
+      "C1": "Aucune distance d2 calculée : RATÉ.",
+      "C2": "Aucune formule de L2 : RATÉ.",
+      "C3": "Aucun niveau L2 écrit : RATÉ."
+    },
+    "commentaire": "Pars de la distance HC sur le plan, puis applique l'échelle indiquée.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__004",
+    "copie": "Sur le plan HC = 11,4 cm et 1 cm pour 10 m donc d2 = 11,4 × 10 ~~donc~~ = 114 m. L2 = L1 − 10·log(d2/d1) = 136 − 10·log(114/1,00) = 136 − 20,6 = 115,4 dB.",
+    "justifications": {
+      "C1": "Échelle lue 1 cm pour 10 m, d2 = 114 m au lieu de 1,14×10^3 m : RATÉ.",
+      "C2": "Coefficient 10·log au lieu de 20·log dans la formule : RATÉ.",
+      "C3": "115,4 dB calculé juste à partir de l'expression fausse (report d'erreur), et non 75 dB : RATÉ."
+    },
+    "commentaire": "Ton calcul est bien mené, mais l'échelle est 1 cm pour 100 m et le coefficient devant le log est 20 pour un rapport de distances.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__005",
+    "copie": "d2 = 11,4×100 = 1,14×10^3 m. L2 = L1 − 20·log(d2/d1) = 136 − 20·log(1,14×10^2/1) = 136 − 41,1 = 94,9 dB.",
+    "justifications": {
+      "C1": "d2 = 1,14×10^3 m écrit avec l'échelle : VALIDÉ.",
+      "C2": "Formule L2 = L1 − 20·log(d2/d1) écrite : VALIDÉ.",
+      "C3": "Puissance de 10 perdue dans l'application (1,14×10^2 au lieu de 10^3) : 94,9 dB au lieu de 75 dB : RATÉ."
+    },
+    "commentaire": "Distance et formule justes. Surveille les puissances de 10 quand tu remplaces d2 dans le logarithme.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__006",
+    "copie": "HC 11,4cm ech 1cm pour 100m donc d2 = 1,14×10^3 m. L2 = L1 - 20 log(d2/d1) = 136 - 61,1 = 74,9 env donc L2 ≈ 75 dB dc le bruit est moins fort ds l'habitation",
+    "justifications": {
+      "C1": "d2 = 1,14×10^3 m obtenu avec l'échelle appliquée : VALIDÉ.",
+      "C2": "Formule L2 = L1 − 20·log(d2/d1) écrite : VALIDÉ.",
+      "C3": "L2 ≈ 75 dB écrit en conclusion : VALIDÉ."
+    },
+    "commentaire": "Le fond est juste. Soigne l'orthographe, évite les abréviations et rédige des phrases complètes.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "securite-acoustique__Q4__007",
+    "copie": "Sur le plan la distance HC fait 11,4 cm, cad 1,14×10^3 m avec l'échelle 1 cm pour 100 m. Au niveau de l'habitation le son est plus faible, donc L2 ≈ 75 dB.",
+    "justifications": {
+      "C1": "d2 = 1,14×10^3 m obtenu avec l'échelle : VALIDÉ.",
+      "C2": "Aucune formule d'application écrite (omission, voir ajustement) : RATÉ par omission.",
+      "C3": "L2 ≈ 75 dB écrit : VALIDÉ."
+    },
+    "commentaire": "Bonne distance et bon résultat. Écris la formule de L2 pour justifier le calcul.",
+    "ajustement": "C2 est rattaché par omission et non par « rapport inversé » : une formule à rapport inversé ne donnerait pas 75 dB (C3 VALIDÉ), donc la copie n'écrit aucune formule."
+  }
+]
