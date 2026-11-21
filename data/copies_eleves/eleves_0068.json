@@ -1,0 +1,472 @@
+[
+  {
+    "eleve_id": "E011",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "2) Le groupe caractéristique est le groupe carboxyle (–COOH). Nous avons donc la famille des acides carboxyliques.",
+      "Q3": "3) La bande large vers 3 000 cm^-1 correspond à la bande O–H acide (2 500–3 200 cm^-1, large). Or la bande forte et fine vers 1 700 cm^-1 correspond à la bande C=O vers 1 700 cm^-1 : d'où un groupe compatible avec l'ibuprofène.",
+      "Q5": "5) Les réactifs sont R–COOH et HO−, d'où la réaction support : R–COOH(aq) + HO−(aq) →",
+      "Q6": "6) Le rouge de crésol est un indicateur coloré, il a une couleur différente selon le pH. Le virage repère l'équivalence, soit le volume équivalent.",
+      "Q7": "7) Or 8,1 ≠ 7, d'où l'indicateur n'est pas adapté.",
+      "Q8": "8) On retrouve bien ≈ 3,9.10^-4 mol dans 20 mL, ce qu'on attendait : nous avons donc n = 3,9.10^-4 mol. Or on prélève 20 mL sur 100 mL, d'où un facteur 5 (20 mL prélevés sur 100 mL). Dans 100 mL : n = 5 x 3,9.10^-4 = 1,94.10^-3 mol. Donc m = 1,94.10^-3 x 206,28 = 0,40 g soit m ≈ 400 mg.",
+      "Q9": "9) m ≈ 400 mg correspond à une forme commercialisée, or différent des 200 mg annoncés : erreur d'étiquetage."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Cite le groupe carboxyle (–COOH) comme groupe caractéristique.",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Cite la bande O–H acide, 2 500–3 200 cm^-1, large.",
+        "C2": "Cite la bande C=O vers 1 700 cm^-1, forte et fine."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs, correctement.",
+        "C2": "Aucun produit écrit : R–COO− et H2O absents, par omission."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur change selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Passe directement à la conclusion, sans parler de la zone de virage.",
+        "C2": "Conclut que l'indicateur n'est pas adapté, car 8,1 ≠ 7."
+      },
+      "Q8": {
+        "C1": "Justifie n par le résultat attendu lui-même, sans relation écrite.",
+        "C2": "Écrit ≈ 3,9.10^-4 mol dans 20 mL.",
+        "C3": "Applique le facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Obtient m ≈ 400 mg par calcul de n x M."
+      },
+      "Q9": {
+        "C1": "Affirme que 400 mg correspond à une forme commercialisée.",
+        "C2": "Conclut à une erreur d'étiquetage, car différent des 200 mg."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q5 : inverser réactifs et produits ferait apparaître R–COO− et H2O, contredisant C2 ; C2 raté par omission des produits."
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "Q2. Le groupe caracteristique de l'ibuprofene est le groupe carboxyle (–COOH). Donc il s'agit de la famille des acides carboxyliques (c'est-a-dire des acides organiques).",
+      "Q3": "Q3. La bande large vers 3 000 cm-1 correspond a la bande O–H acide (2 500–3 200 cm-1, large). La bande forte et fine vers 1 700 cm-1 correspond a la bande C=O vers 1 700 cm-1 (c'est-a-dire le groupe carbonyle). Conclusion : le spectre est compatible avec l'ibuprofene.",
+      "Q5": "Q5. La reaction support donne comme produits R–COO−(aq) et H2O(l). Donc on a bien la reaction du titrage.",
+      "Q6": "Q6. Le rouge de cresol est un indicateur colore : sa couleur est differente selon le pH. Donc le virage repere l'equivalence.",
+      "Q7": "Q7. Le pH a l'equivalence (c'est-a-dire 8,1) est dans la zone de virage 7,2–8,8. Conclusion : comme 8,1 ≠ 7, l'indicateur n'est pas adapte.",
+      "Q8": "Q8. Relation a l'equivalence : n(RCOOH) = Cb·Vb,eq = 2,5.10^-2 x 15,5.10^-3 ≈ 3,9.10^-4 mol dans 20 mL. Donc dans le comprimé il y a 1,94.10^-3 mol (c'est-a-dire le total). m = 1,94.10^-3 x 206,28 = 0,40 g donc m ≈ 400 mg.",
+      "Q9": "Q9. Conclusion : on trouve bien la masse du comprimé, donc il y a un defaut de fabrication."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Identifie le groupe carboxyle (–COOH) comme groupe caractéristique.",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Attribue la bande large à la bande O–H acide (2 500–3 200).",
+        "C2": "Attribue la bande forte et fine à la bande C=O vers 1 700."
+      },
+      "Q5": {
+        "C1": "Aucun réactif écrit : R–COOH et HO− absents.",
+        "C2": "Écrit R–COO− et H2O comme produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Écrit que le pH à l'équivalence est dans la zone de virage.",
+        "C2": "Conclut que l'indicateur n'est pas adapté, car 8,1 ≠ 7."
+      },
+      "Q8": {
+        "C1": "Écrit n(RCOOH) = Cb·Vb,eq à l'équivalence.",
+        "C2": "Écrit ≈ 3,9.10^-4 mol dans 20 mL.",
+        "C3": "Passe à 1,94.10^-3 mol sans aucun facteur ni justification.",
+        "C4": "Obtient m ≈ 400 mg par calcul de n x M."
+      },
+      "Q9": {
+        "C1": "Passe directement à la conclusion, sans comparaison à une forme commercialisée.",
+        "C2": "Conclut à un défaut de fabrication."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q5 : inverser réactifs et produits ferait apparaître R–COOH et HO−, contredisant C1 ; C1 raté par omission des réactifs."
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "2- je repere le groupe carboxyle (-COOH) : famille des acides carboxyliques",
+      "Q3": "3- je lis la bande large vers 3 000 cm-1, c'est un O–H d'alcool lie",
+      "Q5": "5- je ecris la reaction : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(l)",
+      "Q6": "6- je dis que la couleur est differente selon le pH, le virage repere l'equivalence",
+      "Q7": "7- je rappelle que pKA = -log(Ka), plus Ka est grand plus l'acide est fort",
+      "Q8": "8- je calcule n(RCOOH) = Cb·Vb,eq = 2,5.10^-2 x 15,5.10^-3 = 3,9.10^-3 mol dans 20 mL\n- j'utilise facteur 5 : 20 mL preleves sur 100 mL\n- n = 5 x 3,9.10^-3 = 1,95.10^-2 mol\n- m = 1,95.10^-2 x 206,28 = 4,0 g",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Identifie le groupe carboxyle -COOH.",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Attribue la bande large à un O–H d'alcool lié.",
+        "C2": "Ne cite qu'une seule bande, la large vers 3 000."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs.",
+        "C2": "Écrit R–COO− et H2O comme produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Rappel de cours sur le pKA, sans rapport avec le pH.",
+        "C2": "Aucun choix d'indicateur discuté : réponse hors sujet."
+      },
+      "Q8": {
+        "C1": "Écrit la relation n(RCOOH) = Cb·Vb,eq.",
+        "C2": "Écrit 3,9.10^-3 mol : mauvaise puissance de 10.",
+        "C3": "Applique le facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Trouve m = 4,0 g, valeur fausse."
+      },
+      "Q9": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "Q2.\n- Groupe carboxyle (–COOH)\n- Famille des alcools ou des cétones",
+      "Q3": "Q3.\n- Le spectre est compatible avec l'ibuprofène, qui possède un groupe carboxyle.\n- Les bandes du spectre confirment la présence de ce groupe.",
+      "Q5": "Q5.\n- Équation : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ)",
+      "Q6": "",
+      "Q7": "Q7.\n- Zone de virage : 7,2 à 8,8\n- On compare la zone de virage au pKA (4,91) : pKA hors zone\n- AN : 8,1 ≠ 7, donc l'indicateur est non adapté",
+      "Q8": "Q8.\n- Relation à l'équivalence : n(RCOOH) = Cb·Vb,eq\n- AN : n = 2,5×10-2 × 15,5 = 0,39 mol dans 20 mL\n- Facteur 5 : 20 mL prélevés sur 100 mL\n- AN : m = 200 mg (valeur de l'étiquette)",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Identifie correctement le groupe carboxyle (–COOH).",
+        "C2": "Donne alcools ou cétones comme famille, au lieu des acides."
+      },
+      "Q3": {
+        "C1": "Répond sans citer la bande O–H du tableau.",
+        "C2": "Ne cite aucune bande C=O, sans exploiter les documents."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs.",
+        "C2": "Écrit R–COO− et H2O comme produits."
+      },
+      "Q6": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q7": {
+        "C1": "Compare la zone de virage au pKA, pas au pH.",
+        "C2": "Conclut indicateur non adapté car 8,1 ≠ 7."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence n(RCOOH) = Cb·Vb,eq.",
+        "C2": "Calcule 0,39 mol : Vb gardé en mL, valeur fausse.",
+        "C3": "Écrit le facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Recopie 200 mg de l'énoncé au lieu d'un calcul."
+      },
+      "Q9": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "Q2. Identifier le groupe caractéristique de l'ibuprofène : il s'agit du groupe carboxyle (–COOH). Conclusion : cela correspond à la famille des acides carboxyliques, d'après le doc 1.",
+      "Q3": "Q3. Justifier que le spectre IR peut correspondre à celui de l'ibuprofène. D'après le doc 2, la bande large vers 3 000 cm-1 correspond à la bande O–H acide (2 500–3 200 cm-1, large). La bande forte et fine vers 1 700 cm-1 correspond à la bande C=O vers 1 700 cm-1. Conclusion : le spectre est compatible avec le groupe carboxyle.",
+      "Q5": "Q5. Écrire la réaction support du titrage. R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(ℓ). Conclusion : il s'agit bien d'une réaction acido-basique.",
+      "Q6": "Q6. Expliquer le rôle du rouge de crésol lors du titrage. Le rouge de crésol est un indicateur coloré : il présente une couleur différente selon le pH. Donc le virage repère l'équivalence, ce qui permet de trouver le volume équivalent.",
+      "Q7": "Q7. Discuter le choix de cet indicateur coloré. D'après le doc 2, le pH à l'équivalence (8,1) est dans la zone de virage 7,2–8,8. Un suivi pH-métrique serait cependant plus précis. Conclusion : indicateur adapté (avec éventuelle nuance).",
+      "Q8": "Q8. Calculer la masse d'ibuprofène contenue dans le comprimé.\nRelation à l'équivalence : n(RCOOH) = Cb·Vb,eq.\nApplication numérique : n ≈ 2,5×10-2 × 15,5×10-3 = 3,9×10-4 mol dans 20 mL.\nD'après le protocole, 20 mL sont prélevés sur 100 mL : facteur 5.\nDans 100 mL : n = 5 × 3,9×10-4 = 1,95×10-3 mol.\nm = n × M = 1,95×10-3 × 206,28 = 0,40 g.\nConclusion : m ≈ 400 mg.",
+      "Q9": "Q9. D'après le doc 1, 400 mg correspond bien à une forme commercialisée. Conclusion : la masse est bien celle attendue."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Nomme le groupe carboxyle (–COOH) comme groupe caractéristique.",
+        "C2": "Nomme la famille des acides carboxyliques, d'après le doc 1."
+      },
+      "Q3": {
+        "C1": "Cite la bande O–H acide 2 500–3 200 cm-1, large, d'après le doc 2.",
+        "C2": "Cite la bande C=O vers 1 700 cm-1, forte et fine."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs, dans l'équation.",
+        "C2": "Écrit R–COO− et H2O comme produits, dans l'équation."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Écrit que le pH à l'équivalence 8,1 est dans la zone de virage.",
+        "C2": "Conclut indicateur adapté, avec nuance pH-métrique."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence n(RCOOH) = Cb·Vb,eq.",
+        "C2": "Écrit ≈ 3,9×10-4 mol dans 20 mL, application numérique.",
+        "C3": "Écrit le facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Conclut m ≈ 400 mg après calcul de n × M."
+      },
+      "Q9": {
+        "C1": "Écrit que 400 mg correspond à une forme commercialisée, doc 1.",
+        "C2": "Conclut sans répondre à la question posée sur l'étiquetage."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "Q2. Groupe carboxyle (–COOH) ⇒ famille des acides carboxyliques",
+      "Q3": "Q3. Bande O–H acide (2 500–3 200 cm^-1, large) ⇒ groupe carboxyle ⇒ compatible avec l'ibuprofène",
+      "Q5": "Q5. R–COOH + HO− ⇒ R–COO− + H2O",
+      "Q6": "Q6. Rouge de crésol = indicateur coloré ⇒ couleur différente selon le pH ⇒ Donc le virage repère l'équivalence",
+      "Q7": "Q7. zone de virage 7,2–8,8 ⇒ pKA 4,91 hors zone ⇒ Conclusion : indicateur adapté, mais suivi pH-mètre plus précis",
+      "Q8": "Q8. ⇒ ≈ 3,9×10^-4 mol dans 20 mL ⇒ facteur 5 (20 mL prélevés sur 100 mL) ⇒ 1,94×10^-3 mol ⇒ m = 1,94×10^-3 × 206,28 = 0,40 g ⇒ Donc m ≈ 400 mg",
+      "Q9": "Q9. m ≈ 400 mg ⇒ correspond à une forme commercialisée. Conclusion : différent des 200 mg annoncés : erreur d'étiquetage"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Identifie le groupe carboxyle (–COOH).",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Cite la bande O–H acide 2 500–3 200 cm-1, large.",
+        "C2": "Ne cite qu'une seule bande, sans C=O."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− en réactifs.",
+        "C2": "Écrit R–COO− et H2O en produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Compare la zone de virage au pKA, au lieu du pH.",
+        "C2": "Conclut indicateur adapté, avec nuance pH-métrique."
+      },
+      "Q8": {
+        "C1": "Passe au résultat sans relation : argument essentiel manquant.",
+        "C2": "Écrit ≈ 3,9×10^-4 mol dans 20 mL.",
+        "C3": "Écrit facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Conclut m ≈ 400 mg."
+      },
+      "Q9": {
+        "C1": "Écrit que 400 mg correspond à une forme commercialisée.",
+        "C2": "Écrit différent des 200 mg annoncés : erreur d'étiquetage."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "2) Rép : groupe carboxyle (-COOH) dc famille des acides carboxyliques",
+      "Q3": "3) Rép : bande O–H acide (2 500–3 200 cm^-1, large) donc compatible avec l'ibuprofène",
+      "Q5": "5) Rép : R–COOH(aq) + HO−(aq) → R–COO−(aq) + H2O(l)",
+      "Q6": "6) Rép : il a une couleur différente selon le pH, cad il neutralise l'acide",
+      "Q7": "",
+      "Q8": "8) Rép : n = 3,9.10^-3 env dans 20 mL\nfacteur 70/20 pcq 50 mL d'eau ajoutés\nn = 1,365.10^-2 mol\nm = 1,365.10^-2 × 206,28 = 2,8 g",
+      "Q9": "9) Rép : 2,8 g soit 2 800 mg pcq différent des 200 mg annoncés : erreur d'étiquetage"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Cite le groupe carboxyle (-COOH).",
+        "C2": "Cite la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Cite la bande O–H acide 2 500–3 200 cm-1, large.",
+        "C2": "Ne cite qu'une seule bande : pas de C=O."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− en réactifs.",
+        "C2": "Écrit R–COO− et H2O en produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit qu'il neutralise l'acide, au lieu du virage."
+      },
+      "Q7": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q8": {
+        "C1": "Aucune relation écrite, passe directement au calcul.",
+        "C2": "Écrit 3,9.10^-3 mol : mauvaise puissance de 10.",
+        "C3": "Facteur 70/20 en comptant les 50 mL d'eau ajoutés.",
+        "C4": "Trouve m = 2,8 g, valeur fausse."
+      },
+      "Q9": {
+        "C1": "Aucune forme commercialisée citée : critère omis.",
+        "C2": "Écrit différent des 200 mg annoncés, erreur d'étiquetage, avec sa valeur."
+      }
+    },
+    "reports_erreur": ["Q9.C2"],
+    "ajustement": "Q9 C1 non réalisable avec la valeur fausse de Q8 (2,8 g) : critère raté par omission."
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "2. On sait que le groupe carboxyle (-COOH), je pense que c'est la famile des acides carboxyliques il me semble",
+      "Q3": "",
+      "Q5": "5. On a R–COOH(aq) + H3O+(aq) ⇒ R–COO−(aq) + H2O(l), je pense",
+      "Q6": "6. Je pense que le rouge de crésol a une couleur différente selon le pH, le virage repère l'équivalence il me semble",
+      "Q7": "7. On sait que le pKA = 4,91 et le pH = 8,1, je pense qu'il faut comparer, donc l'indicateur n'est pas adapté car 8,1 ≠ 7 il me semble",
+      "Q8": "8. On sait que l'ibuprofen est un anti-inflamatoire, je pense que ce qeu soulage la doulleur il me semble",
+      "Q9": "9. On a 400 mg, je pense que ça correspond à une forme commercialisée"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Cite le groupe carboxyle (-COOH), avec hésitation.",
+        "C2": "Nomme la famille des acides carboxyliques, avec hésitation."
+      },
+      "Q3": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q5": {
+        "C1": "Écrit H3O+ comme réactif à la place de HO−.",
+        "C2": "Écrit R–COO− et H2O comme produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Compare pKA et pH : argument faux, sans rapport.",
+        "C2": "Conclut indicateur non adapté car 8,1 ≠ 7."
+      },
+      "Q8": {
+        "C1": "Ne donne aucune relation : réponse hors sujet.",
+        "C2": "Aucune valeur de quantité : réponse hors sujet.",
+        "C3": "Aucun facteur de dilution : réponse hors sujet.",
+        "C4": "Aucune masse calculée : réponse hors sujet."
+      },
+      "Q9": {
+        "C1": "Dit que 400 mg correspond à une forme commercialisée.",
+        "C2": "Ne compare pas le résultat à la valeur annoncée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E019",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "Question 2 : Groupe carboxyle (–COOH). Donc famille des acides carboxyliques.",
+      "Q3": "Question 3 : nous avons bande O–H acide (2 500–3 200 cm-1, large) et bande C=O vers 1 700 cm-1. Donc compatible avec l'ibuprofène.",
+      "Q5": "Question 5 : nous avons R–COOH + HO− → R–COO− + H2O. Conclusion : réaction support.",
+      "Q6": "Question 6 : couleur différente selon le pH. Donc il accélère la réaction.",
+      "Q7": "",
+      "Q8": "Question 8 :\nn = 3,875000×10-4 mol dans 20 mL\nm = 3,875000×10-4 × 206,28 = 0,07993 g\nConclusion : m ≈ 80 mg",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Identifie le groupe carboxyle (–COOH).",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Cite la bande O–H acide 2 500–3 200 cm-1, large.",
+        "C2": "Cite la bande C=O vers 1 700 cm-1."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs.",
+        "C2": "Écrit R–COO− et H2O comme produits."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que l'indicateur accélère la réaction."
+      },
+      "Q7": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q8": {
+        "C1": "Écrit n directement, sans relation ni justification.",
+        "C2": "Recopie 3,875000×10-4 : décimales en trop.",
+        "C3": "Oublie le facteur 5 : m ≈ 80 mg.",
+        "C4": "m ≈ 400 mg absent, résultat faux à 80 mg."
+      },
+      "Q9": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q8 C4 non réalisable avec l'oubli du facteur 5 (C3) : m ≈ 400 mg omis."
+  },
+  {
+    "eleve_id": "E020",
+    "exercice_id": "controle-d-un-medicament",
+    "reponses": {
+      "Q2": "1.2\n- Rép : groupe carboxyle (-COOH), cf. doc 1\n- famille des acides carboxyliques",
+      "Q3": "1.3\n- Données : bande O–H acide (2 500–3 200 cm-1, large) ; bande C=O vers 1 700 cm-1\n- Rép : compatible avec l'ibuprofène d'après le doc 2",
+      "Q5": "2.1\n- Données : R–COOH, HO−\n- Rép : R–COOH + HO− → R–COO− + H2O",
+      "Q6": "2.2\n- couleur différente selon le pH (cf. doc 2)\n- le virage repère l'équivalence",
+      "Q7": "2.3\n- Données : pHéq = 8,1 ; zone de virage 7,2–8,8\n- pHéq dans la zone de virage\n- Rép : indicateur adapté (avec éventuelle nuance), d'après le doc 2",
+      "Q8": "2.4\n- Données : Cb = 2,5 x 10^-2 mol/L ; Vb,eq = 15,5 mL\n- Rép : relation à l'équivalence n(RCOOH) = Cb·Vb,eq\n- n = 2,5 x 10^-2 x 15,5 x 10^-3 ≈ 3,9 x 10^-4 mol dans 20 mL\n- facteur 5 : 20 mL prélevés sur 100 mL\n- n = 1,94 x 10^-3 mol, m = 1,94 x 10^-3 x 206,28 = 0,40 g\n- Rép : m ≈ 400 mg",
+      "Q9": "2.5\n- Rép : m ≈ 400 mg correspond à une forme commercialisée (cf. doc 1)\n- différent des 200 mg annoncés : erreur d'étiquetage"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Cite le groupe carboxyle (-COOH) d'après le document 1.",
+        "C2": "Nomme la famille des acides carboxyliques."
+      },
+      "Q3": {
+        "C1": "Recopie la bande O–H acide 2 500–3 200 cm-1, large.",
+        "C2": "Recopie la bande C=O vers 1 700 cm-1."
+      },
+      "Q5": {
+        "C1": "Écrit R–COOH et HO− comme réactifs, en équation.",
+        "C2": "Écrit R–COO− et H2O comme produits, en équation."
+      },
+      "Q6": {
+        "C1": "Dit que la couleur est différente selon le pH.",
+        "C2": "Dit que le virage repère l'équivalence."
+      },
+      "Q7": {
+        "C1": "Écrit pHéq dans la zone de virage, données recopiées.",
+        "C2": "Conclut indicateur adapté, avec éventuelle nuance."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence n(RCOOH) = Cb·Vb,eq.",
+        "C2": "Écrit ≈ 3,9 x 10^-4 mol dans 20 mL.",
+        "C3": "Écrit facteur 5, 20 mL prélevés sur 100 mL.",
+        "C4": "Conclut m ≈ 400 mg après calcul."
+      },
+      "Q9": {
+        "C1": "Écrit que 400 mg correspond à une forme commercialisée.",
+        "C2": "Écrit différent des 200 mg : erreur d'étiquetage."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
