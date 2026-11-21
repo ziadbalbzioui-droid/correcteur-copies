@@ -1,0 +1,428 @@
+[
+{
+"eleve_id": "E001",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1- On sait que V0 = 20,0 mL\nIl faut une pipette jaugée de 20,0 mL et une fiole jaugée de 100,0 mL\nÉtapes :\n- on prélève 20,0 mL d'eau commerciale à la pipette jaugée\n- on les verse dans la fiole jaugée de 100,0 mL\n- on complète avec de l'eau distilée jusqu'au trait de jauge\n- on agite pour homogénéiser",
+"Q2": "2- On a C0 = 19,4 / 35,5 = 0,546 mol/L\nC1 = C0 / 5 = 0,109 mol/L\nC1 ≈ 109 mmol/L\nDans l'intervalle : isotonique.",
+"Q3": "3- On sait que Ag+ + Cl− → AgCl(s)",
+"Q4": "4- On sait que nous avons A = Cl− car il est consommé et nul après l'équivalence\nB = Ag+ car il est nul avant l'équivalence puis en excès après\nC = NO3− car c'est un spectateur apporté en continu\nD = Na+ car il est présent dès le départ et reste constant",
+"Q5": "5- On a V_E = C_2*V_1/C_1",
+"Q6": "6- On sait que σ = Σ λi × [Xi] (loi de Kohlrausch)\nLa conductivité dépend des concentrations et des λ des ions présents\nAprès l'équivalence : ajout d'Ag+ et NO3−, donc σ augmente.",
+"Q7": "7- On a VE = 18,0 mL à l'intersection des deux droites\nC1 = C2 × VE / V1 = 0,300 × 18,0 / 10,0 = 0,540 mol/L (sans tenir compte des 200 mL)\nCm = 0,540 × 35,5 ≈ 19,2 g/L",
+"Q8": ""
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL, avec la dilution par 5 correctement appliquée.",
+"C2": "Cite pipette jaugée de 20,0 mL, fiole de 100,0 mL et les étapes."
+},
+"Q2": {
+"C1": "Divise par 5 et obtient C1 ≈ 109 mmol/L.",
+"C2": "Conclut que la valeur est dans l'intervalle, donc isotonique."
+},
+"Q3": {
+"C1": "Écrit l'équation Ag+ + Cl− → AgCl(s) sans ions spectateurs."
+},
+"Q4": {
+"C1": "Donne A = Cl− et B = Ag+ avec des arguments corrects.",
+"C2": "Donne C = NO3− et D = Na+ avec leurs justifications."
+},
+"Q5": {
+"C1": "Écrit V_E = C_2*V_1/C_1, rapport des concentrations inversé."
+},
+"Q6": {
+"C1": "Rappelle la loi de Kohlrausch sans l'appliquer à la situation.",
+"C2": "Explique que l'ajout d'Ag+ et NO3− fait augmenter σ après l'équivalence."
+},
+"Q7": {
+"C1": "Lit VE = 18,0 mL à l'intersection des deux droites.",
+"C2": "Calcule C1 = 0,540 mol/L sans compter les 200 mL.",
+"C3": "Calcule Cm ≈ 19,2 g/L à partir de C1 et de M."
+},
+"Q8": {}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E002",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1. On a V0 = 20,0 mL\nPipette jaugée de 20,0 mL, fiole jaugée de 100,0 mL\nétapes : prélever → verser → compléter à l'eau distillée jusqu'au trait → agiter",
+"Q2": "2. Données : M = 35,5 g/mol ; 19,4 g/L\nC0 = 19,4/35,5 = 0,546 mol/L → C1 = 0,546/5 = 0,109 mol/L\nC1 ≈ 109 mmol/L\nd'après le doc 2, intervalle 100 à 110\nDonc non isotonique.",
+"Q3": "3. On a Ag+ + Cl− → AgCl(s)",
+"Q4": "4. A = Cl− (consommé)\nB = Ag+ (nul puis en excès)\nC et D : la température change la conductivité donc ça marche",
+"Q5": "5. V_E = C_1*V_1/C_2",
+"Q6": "6. cf. document 1 : avant équivalence NO3− remplace Cl−, λ(NO3−) < λ(Cl−), donc σ diminue\nAprès : σ augmente comme le montre la courbe, donc ça marche",
+"Q7": "7. d'après le doc 2 on lit le point d'équivalence\nC1 = 0,540 mol/L (on ne compte pas les 200 mL)\nCm = 0,540 × 35,5 ≈ 19,2 g/L",
+"Q8": "8. z = |19,2 − 19,4| / 0,6 ≈ 0,3\nLes valeurs ne sont pas identiques : 19,2 ≠ 19,4"
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL en tête de la réponse.",
+"C2": "Donne la pipette de 20,0 mL, la fiole de 100,0 mL et les étapes."
+},
+"Q2": {
+"C1": "Calcule C1 ≈ 109 mmol/L en divisant par 5.",
+"C2": "Conclut non isotonique alors que 109 mmol/L est dans l'intervalle."
+},
+"Q3": {
+"C1": "Écrit correctement Ag+ + Cl− → AgCl(s)."
+},
+"Q4": {
+"C1": "Identifie A = Cl− et B = Ag+ avec un argument.",
+"C2": "Argument pour C et D hors sujet, sur la température."
+},
+"Q5": {
+"C1": "Écrit V_E = C_1*V_1/C_2 correctement."
+},
+"Q6": {
+"C1": "Explique qu'avant équivalence NO3− remplace Cl−, donc σ diminue.",
+"C2": "Justification circulaire : affirme que σ augmente parce qu'elle augmente."
+},
+"Q7": {
+"C1": "Aucune valeur de VE écrite, la lecture de l'équivalence est absente.",
+"C2": "Donne C1 = 0,540 mol/L sans les 200 mL.",
+"C3": "Calcule Cm ≈ 19,2 g/L à partir de C1."
+},
+"Q8": {
+"C1": "Pas d'incertitude u écrite, seule la division par 0,6 apparaît.",
+"C2": "Donne z ≈ 0,3 par le rapport de l'écart sur 0,6.",
+"C3": "Conclut que les valeurs ne sont pas identiques, 19,2 ≠ 19,4."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C1 et Q8.C1 rendus par omission : VE et u ne sont pas écrites, car une valeur fausse contredirait C2, C3 et z validés."
+},
+{
+"eleve_id": "E003",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "",
+"Q2": "2- - C0 = 19,4 / 35,5 = 0,546 mol/L\n- C1 = 0,546 / 5 = 0,109 mol/L soit 10,9 mmol/L\n- or on est dans l'intervalle donc isotonik",
+"Q3": "3- - Ag+ + Na+ + NO3- + Cl- ⇒ AgCl(s) + Na+ + NO3-",
+"Q4": "4- - A = Ag+ or il diminue\n- B = Cl- d'où il part\n- C = Na+\n- D = NO3-",
+"Q5": "5- - V_E = C_2/C_1*V_1",
+"Q6": "6- - Avant : σ diminue car les ions disparaissent tous\n- Après l'équivalence σ augmente or la loi de Kohlrausch : σ = Σ λi × Ci",
+"Q7": "7- - VE = 18,0 mL à l'intersection des deux droites\n- Cm = 0,300 × 18,0 / 10,0 × 35,5 ≈ 19,2 g/L",
+"Q8": "8- - u(CQuinton) ≈ 0,6 g/L\n- z = |19,2 - 19,4 / 0,6| ≈ 13,1\n- donc les valeurs sont différentes 19,2 ≠ 19,4"
+},
+"justifications": {
+"Q1": {},
+"Q2": {
+"C1": "Passe de 0,109 mol/L à 10,9 mmol/L, faute de puissance de 10.",
+"C2": "Conclut isotonique en disant qu'on est dans l'intervalle."
+},
+"Q3": {
+"C1": "Garde Na+ et NO3− comme produits, ce qui fait apparaître les spectateurs."
+},
+"Q4": {
+"C1": "Attribue A = Ag+ et B = Cl−, les deux ions sont inversés.",
+"C2": "Donne C = Na+ et D = NO3− sans aucun argument."
+},
+"Q5": {
+"C1": "Écrit V_E = C_2/C_1*V_1, rapport inversé sur les concentrations."
+},
+"Q6": {
+"C1": "Dit que σ diminue parce que tous les ions disparaissent.",
+"C2": "Redit la loi de Kohlrausch sans rien appliquer au dosage."
+},
+"Q7": {
+"C1": "Lit VE = 18,0 mL à l'intersection des deux droites.",
+"C2": "Pas de C1 écrit, passe directement au calcul de Cm en une ligne.",
+"C3": "Calcule Cm ≈ 19,2 g/L avec le calcul en une ligne."
+},
+"Q8": {
+"C1": "Donne u ≈ 0,6 g/L pour CQuinton.",
+"C2": "Calcule z ≈ 13,1 à cause d'une parenthèse mal placée.",
+"C3": "Conclut que les valeurs diffèrent, 19,2 ≠ 19,4."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C2 rendu par omission : C1 n'est pas écrit, Cm est calculé en une ligne, car la valeur fausse contredirait C3 validé."
+},
+{
+"eleve_id": "E004",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "Question 1 :\nV0 = 20,0 mL\nMatériel : pipette jaugée 20,0 mL, fiole jaugée 100,0 mL\nÉtapes : prélever 20,0 mL, verser dans la fiole, compléter à l'eau distillée jusqu'au trait, homogénéiser",
+"Q2": "Question 2 :\nDonnées : 19,4 g/L ; M(Cl) = 35,5 g/mol\nC0 = 19,4 / 35,5 = 0,546 mol/L ⇒ C1 = 0,546 / 5 = 0,109 mol/L\nC1 ≈ 109 mmol/L\n100 < 109 < 110 ⇒ Dans l'intervalle : isotonique.",
+"Q3": "Question 3 :\nAg+ + Na+ + NO3- + Cl- ⇒ AgCl(s) + Na+ + NO3-",
+"Q4": "Question 4 :\nA = Cl− : consommé, nul après l'équivalence\nB = Ag+ : nul avant, en excès après\nC = NO3− : spectateur apporté en continu\nD = Na+ : spectateur, présent au départ",
+"Q5": "Question 5 :\nV_E = C_1*V_1/C_2",
+"Q6": "Question 6 :\nAvant l'équivalence : NO3− remplace Cl−, λ(NO3−) < λ(Cl−), or σ diminue.\nAprès : ajout d'Ag+ et NO3−, d'où σ augmente.",
+"Q7": "Question 7 :\nVE = 18,37 mL (lecture sur la courbe)\nC1 = 0,300 × 18,37 / 10,0 = 0,551 mol/L (les 200 mL ne comptent pas)\nCm = 0,551 × 35,5 = 19,56 g/L",
+"Q8": "Question 8 :\nu ≈ 0,55 g/L\nz = |19,56 − 19,4| / 0,55 ≈ 0,3\n⇒ Accord."
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL en tête de la question 1.",
+"C2": "Liste pipette et fiole jaugées, puis les étapes de préparation."
+},
+"Q2": {
+"C1": "Calcule C1 ≈ 109 mmol/L après division par cinq.",
+"C2": "Conclut dans l'intervalle, donc isotonique."
+},
+"Q3": {
+"C1": "Ajoute Na+ et NO3− dans les produits, spectateurs maintenus."
+},
+"Q4": {
+"C1": "Justifie A = Cl− (consommé) et B = Ag+ (nul puis en excès).",
+"C2": "Justifie C = NO3− et D = Na+ comme spectateurs."
+},
+"Q5": {
+"C1": "Donne V_E = C_1*V_1/C_2, expression littérale correcte."
+},
+"Q6": {
+"C1": "Avant équivalence, NO3− remplace Cl−, σ diminue car λ plus faible.",
+"C2": "Après équivalence, ajout d'Ag+ et NO3−, σ augmente."
+},
+"Q7": {
+"C1": "Lit VE = 18,37 mL, lecture imprécise sur la courbe.",
+"C2": "Calcule C1 = 0,551 mol/L sans les 200 mL, à partir de sa VE.",
+"C3": "Calcule Cm ≈ 19,56 g/L à partir de son C1."
+},
+"Q8": {
+"C1": "Donne u ≈ 0,55 g/L, calculé avec ses propres valeurs.",
+"C2": "Donne z ≈ 0,3 avec |19,56 − 19,4| / 0,55.",
+"C3": "Conclut Accord, les valeurs sont compatibles."
+}
+},
+"reports_erreur": ["Q7.C2", "Q7.C3", "Q8.C1"],
+"ajustement": null
+},
+{
+"eleve_id": "E005",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1) ~~V0 = 10 mL~~ V0 = 20,0 mL\nPipette jaugée de 20,0 mL, fiole jaugée de 100,0 mL\nÉtapes : prélèvement, transfert, ajout d'eau jusqu'au trait de jauge, homogénéisation",
+"Q2": "2) ~~C0 × 5~~ C0 = 19,4/35,5 ≈ 0,546 mol/L ⇒ C1 = C0/5 ≈ 0,109 mol/L ⇒ C1 ≈ 109 mmol/L\nDans l'intervalle : isotonique.",
+"Q3": "3) ~~Ag + Cl → AgCl~~ Ag+ + Cl− → AgCl(s)",
+"Q4": "4) A = Cl− ⇒ consommé, nul après équivalence ; B = Ag+ ⇒ nul avant puis en excès\nC = NO3− ⇒ spectateur apporté en continu ; D = Na+ ⇒ spectateur présent dès le départ",
+"Q5": "5) ~~V_E = C_2*V_1/C_1~~ V_E = C_1*V_1/C_2",
+"Q6": "6) ~~σ augmente~~ Avant : NO3− prend la place de Cl−, λ(NO3−) plus faible, donc σ diminue ⇒ Après : ajout d'Ag+ et NO3−, donc σ augmente.",
+"Q7": "7) VE = 18,0 mL (intersection des deux droites) ⇒ C1 ≈ 0,540 mol/L (sans tenir compte des 200 mL)\nCm = 0,540 × 35,5 ≈ 19,2 g/L",
+"Q8": "8) u(CQuinton) ≈ 0,6 g/L\nz ≈ 0,3\n~~Pas le même~~ Accord."
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL après une rature sur une autre valeur.",
+"C2": "Cite pipette jaugée de 20,0 mL, fiole de 100,0 mL et les étapes."
+},
+"Q2": {
+"C1": "Donne C1 ≈ 109 mmol/L après division par 5.",
+"C2": "Conclut dans l'intervalle, donc isotonique."
+},
+"Q3": {
+"C1": "Écrit l'équation Ag+ + Cl− → AgCl(s) après une rature."
+},
+"Q4": {
+"C1": "Justifie A = Cl− et B = Ag+ par leur comportement pendant le dosage.",
+"C2": "Justifie C = NO3− et D = Na+ comme ions spectateurs."
+},
+"Q5": {
+"C1": "Écrit V_E = C_1*V_1/C_2 après avoir barré une autre expression."
+},
+"Q6": {
+"C1": "Explique qu'avant équivalence NO3− prend la place de Cl−, σ diminue.",
+"C2": "Explique qu'après équivalence l'ajout d'Ag+ et NO3− fait augmenter σ."
+},
+"Q7": {
+"C1": "Lit VE = 18,0 mL à l'intersection des deux droites.",
+"C2": "Calcule C1 ≈ 0,540 mol/L sans tenir compte des 200 mL.",
+"C3": "Calcule Cm ≈ 19,2 g/L à partir de C1."
+},
+"Q8": {
+"C1": "Donne u(CQuinton) ≈ 0,6 g/L.",
+"C2": "Donne z ≈ 0,3.",
+"C3": "Conclut Accord après avoir barré une autre conclusion."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E006",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "Q1. On prélève 5 mL d'eau de Quinton à la pipette jaugée de 20,0 mL et on verse dans une fiolle jaugée de 100,0 mL. On complète avec de l'eau distilé jusqu'au trait de jauge et on homogénéise.",
+"Q2": "Q2. Données : 19,4 g/L ; M(Cl) = 35,5 g/mol.\n19,4 / 35,5 = 0,546 mol/L soit 546 mmol/L.\nLe chlorure est présent dans l'eau de mer, c'est important pour les poissons.",
+"Q3": "Q3. Équation : Ag+ + Cl− → AgCl(s)",
+"Q4": "Q4. A = Ag+ car il est consommé. B = Cl− car il diminue. C = Na+ car il est dans l'eau. D = NO3− car il vient du nitrate.",
+"Q5": "",
+"Q6": "",
+"Q7": "",
+"Q8": ""
+},
+"justifications": {
+"Q1": {
+"C1": "Donne 5 mL prélevés au lieu du volume correct de 20,0 mL.",
+"C2": "Cite pipette jaugée de 20,0 mL, fiole de 100,0 mL et les étapes."
+},
+"Q2": {
+"C1": "Ne divise pas par 5 et donne 546 mmol/L.",
+"C2": "Ajoute un commentaire hors sujet sur le chlorure dans l'eau de mer."
+},
+"Q3": {
+"C1": "Écrit correctement Ag+ + Cl− → AgCl(s)."
+},
+"Q4": {
+"C1": "Inverse A et B : A = Ag+ et B = Cl−.",
+"C2": "Inverse C et D : C = Na+ et D = NO3−."
+},
+"Q5": {},
+"Q6": {},
+"Q7": {},
+"Q8": {}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E007",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1- Protocole pour preparer 100,0 mL d'eau de Quinton\nV0 = 20,0 mL\npipette jaugee de 20,0 mL\nfiole jaugee de 100,0 mL\netapes : je preleve 20,0 mL d'eau, je verse dans la fiole, je complete avec eau distillee jusqu'au trait, j'agite",
+"Q2": "2- Verifier le caractere isotonique\nC0 = 19,4/35,5 = 0,546 mol/L\nje divise par 5 : C1 = 0,109 mol/L\nC1 ≈ 109 mmol/L\nDans l'intervalle : isotonique.",
+"Q3": "3- j'ecris Ag+ + Cl− → AgCl(s)",
+"Q4": "4- Identifier les especes\nA = Cl− : j'utilise la consommation\nB = Ag+ : je regarde l'exces apres eq\nC = Na+\nD = NO3−",
+"Q5": "5- V_E = C_2*V_1/C_1",
+"Q6": "6- Avant : NO3- remplace Cl-, lambda(NO3-) < lambda(Cl-), donc σ diminue\nApres : ajout d'Ag+ et NO3-, donc σ augmente",
+"Q7": "7- je lis VE = 18,0 mL a l'intersection des deux droites\nC1 = 0,540 mol/L (sans les 200 mL)\nCm = 0,540 × 35,5 / 5 = 3,8 g/L",
+"Q8": "8- Calculer l'incertitude u(CQuinton)\nu(CQuinton) ≈ 0,6 g/L\nz ≈ 0,3"
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL en premier, sans phrase.",
+"C2": "Liste pipette jaugee de 20,0 mL, fiole de 100,0 mL et étapes."
+},
+"Q2": {
+"C1": "Donne C1 ≈ 109 mmol/L en calcul ligne par ligne.",
+"C2": "Conclut isotonique après comparaison à l'intervalle donné."
+},
+"Q3": {
+"C1": "Écrit Ag+ + Cl− → AgCl(s) correctement."
+},
+"Q4": {
+"C1": "Donne A = Cl− et B = Ag+ en s'appuyant sur consommation et excès.",
+"C2": "Inverse C et D : C = Na+ et D = NO3−."
+},
+"Q5": {
+"C1": "Écrit V_E = C_2*V_1/C_1, rapport inversé."
+},
+"Q6": {
+"C1": "Dit qu'avant équivalence NO3− remplace Cl−, donc σ diminue.",
+"C2": "Dit qu'après équivalence l'ajout d'Ag+ et NO3− fait augmenter σ."
+},
+"Q7": {
+"C1": "Lit VE = 18,0 mL à l'intersection des deux droites.",
+"C2": "Donne C1 = 0,540 mol/L sans les 200 mL.",
+"C3": "Divise par 5 en trop, Cm ≈ 3,8 g/L, expression fausse."
+},
+"Q8": {
+"C1": "Donne u(CQuinton) ≈ 0,6 g/L sans montrer le calcul.",
+"C2": "Donne z ≈ 0,3 sans montrer le calcul.",
+"C3": "Ne compare pas le résultat à la valeur de référence."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C3 rendu par une division par 5 en trop (Cm = 3,8 g/L) ; Q8.C1 valide (u ≈ 0,6 g/L) reste incohérent avec ce Cm."
+},
+{
+"eleve_id": "E008",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1.1 V0 = 20,0 mL\nPipette jaugée de 20,0 mL, fiole jaugée de 100,0 mL\nÉtapes : prélèvement, transvasement, complétion à l'eau distilée jusqu'au trait, agitation",
+"Q2": "1.2 Données : M(Cl) = 35,5 g/mol ; 19,4 g/L\nAN : C0 = 19,4 / 35,5 = 0,546 mol/L\nAN : C1 = 0,546 / 5 = 0,109 mol/L\nAN : C1 ≈ 109 mmol/L\nDans l'intervalle : isotonique.",
+"Q3": "1.3 Ag+ + Cl2 → AgCl(s)",
+"Q4": "1.4 A = Cl− car consomé, nul après eq\nB = Ag+ car nul avant eq puis en excès\nC = NO3− car spectateur apporté par la burette\nD = Na+ car spectateur présent au départ",
+"Q5": "1.5 V_E = C_1*V_1/C_2",
+"Q6": "1.6 Avant : NO3− remplace Cl−, λ(NO3−) < λ(Cl−) d'où σ diminue\nAprès : ajout d'Ag+ et NO3−, donc σ augmente",
+"Q7": "1.7 VE = 18,0 mL à l'intersection des deux droites\nAN : Cm = 0,300 × 18,0 / 10,0 × 35,5 ≈ 19,2 g/L",
+"Q8": "1.8 AN : u(CQuinton) ≈ 0,6 g/L\nAN : z = |19,2 − 19,4| / 0,6 ≈ 0,3\n⇒ Accord."
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit V0 = 20,0 mL en premier, en tête de réponse.",
+"C2": "Donne pipette et fiole jaugées de 20,0 et 100,0 mL, avec étapes."
+},
+"Q2": {
+"C1": "Calcule C1 ≈ 109 mmol/L, en AN ligne par ligne.",
+"C2": "Conclut dans l'intervalle : isotonique."
+},
+"Q3": {
+"C1": "Met Cl2 à la place de Cl−, mauvaise espèce dans l'équation."
+},
+"Q4": {
+"C1": "Donne A = Cl− et B = Ag+ avec leurs justifications.",
+"C2": "Donne C = NO3− et D = Na+ avec leurs justifications."
+},
+"Q5": {
+"C1": "Écrit V_E = C_1*V_1/C_2 correctement."
+},
+"Q6": {
+"C1": "Explique que NO3− remplace Cl−, donc σ diminue.",
+"C2": "Explique que l'ajout d'Ag+ et NO3− fait augmenter σ."
+},
+"Q7": {
+"C1": "Lit VE = 18,0 mL à l'intersection des deux droites.",
+"C2": "Pas de C1 écrit, Cm calculé directement en une seule ligne.",
+"C3": "Calcule Cm ≈ 19,2 g/L en une ligne."
+},
+"Q8": {
+"C1": "Donne u ≈ 0,6 g/L avec un calcul en AN.",
+"C2": "Donne z ≈ 0,3 à partir de la différence des valeurs.",
+"C3": "Conclut Accord, les valeurs sont compatibles."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C2 rendu par omission : C1 non écrit, Cm calculé en une ligne, pour rester cohérent avec C3 validé."
+},
+{
+"eleve_id": "E009",
+"exercice_id": "eau-de-quinton",
+"reponses": {
+"Q1": "1- Je prélève 5 mL d'eau de Quinton (V0 = 5 mL)\nJ'utilise une pipette jaugée de 20,0 mL et une fiole jaugée de 100,0 mL\nJe complète avec de l'eau distillée jusqu'au trait, j'agite",
+"Q2": "2- Je calcule C0 = 19,4 / 35,5 = 0,546 mol/L\nJe calcule C1 = 0,546 × 5 / 100 = 0,0273 mol/L soit 27,3 mmol/L\nDonc dans l'intervalle : isotonique.",
+"Q3": "3- Je mets Cl− + Ag+ + Na+ + NO3− → AgCl(s) + Na+ + NO3−",
+"Q4": "4- A = Cl−, B = Ag+\nC = NO3−, D = Na+",
+"Q5": "5- V_E = C_1*V_1/C_2",
+"Q6": "6- Avant : NO3− remplace Cl−, λ(NO3−) < λ(Cl−), donc σ diminue\nAprès l'équivalence σ augmente.",
+"Q7": "",
+"Q8": "8- z = |19,2 − 19,4 / 0,6| = 13,1\nDonc pas pareil : 19,2 ≠ 19,4."
+},
+"justifications": {
+"Q1": {
+"C1": "Prélève 5 mL au lieu du volume de 20,0 mL attendu.",
+"C2": "Cite pipette jaugée de 20,0 mL, fiole de 100,0 mL et étapes."
+},
+"Q2": {
+"C1": "Calcule 27,3 mmol/L à partir de son V0 de 5 mL.",
+"C2": "Conclut dans l'intervalle, donc isotonique, malgré sa valeur fausse."
+},
+"Q3": {
+"C1": "Fait apparaître Na+ et NO3− comme produits de la réaction."
+},
+"Q4": {
+"C1": "Donne A = Cl− et B = Ag+ sans aucune justification.",
+"C2": "Donne C = NO3− et D = Na+ sans aucune justification."
+},
+"Q5": {
+"C1": "Écrit V_E = C_1*V_1/C_2 correctement."
+},
+"Q6": {
+"C1": "Explique qu'avant équivalence NO3− remplace Cl−, donc σ diminue.",
+"C2": "Affirme qu'après équivalence σ augmente, sans justifier."
+},
+"Q7": {},
+"Q8": {
+"C1": "Aucune incertitude u écrite, seule la division par 0,6 apparaît.",
+"C2": "Calcule z = 13,1 à cause de parenthèses mal placées.",
+"C3": "Conclut que les valeurs diffèrent, 19,2 ≠ 19,4."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q2.C2 valide écrit malgré C1 faux (27,3 mmol/L) : la conclusion n'est pas déduite de sa valeur."
+}
+]
