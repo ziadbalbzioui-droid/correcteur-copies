@@ -1,0 +1,217 @@
+[
+{"eleve_id": "E001", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1- On a λ0 = c/f0 = 3,00×10⁸/217×10⁹ ≈ 1,38 mm\n2- Nous avons le domaine des micro ondes",
+  "Q2": "1- On a PCMB = 0,252·σ·T^4·S\n2- On calcule 0,252 × 5,67×10-8 × 2,725^4 × 9,93×10-8 ≈ 7,82×10-14 W",
+  "Q3": "1- On a PT = −(T − TT)/Rcontact\n2- On sait que T > TT",
+  "Q4": "1- On a Qtot = (PCMB − (T − TT)/Rcontact)·Δt",
+  "Q5": "1- On a ΔU = W + Q avec ΔU la variation d'énergie interne, W le travail et Q le transfert thermique reçus\n2- Nous avons toutes les grandeurs en joules (J)",
+  "Q6": "1- On a τ = Rcontact·Cbolo = 3,75×10⁹ × 0,40×10-12 = 1,5×10-3 s\n2- Comme τ = 1,5×10-3 s, c'est bien un temps",
+  "Q7": "1- On a T(t) = TT + T1·(1 − e^(−t/τ))\n2- Nous avons T1 = Rcontact·PCMB",
+  "Q8": "1- On a 5τ = 5 × 1,5 ms = 7,5 ms\n2- τ = 1,5 ms < 14 ms"
+ },
+ "justifications": {
+  "Q1": {"C1": "Calcul de λ0 par c/f0, résultat 1,38 mm écrit.", "C2": "Domaine des micro ondes nommé explicitement."},
+  "Q2": {"C1": "Expression littérale de PCMB avec le facteur 0,252 écrite.", "C2": "Application numérique aboutit à 7,82×10-14 W."},
+  "Q3": {"C1": "Expression de PT avec le signe moins et Rcontact.", "C2": "Comparaison T > TT écrite, sans en tirer de conclusion.", "C3": "Aucune conclusion sur le signe de PT ni commentaire."},
+  "Q4": {"C1": "Pas d'étape intermédiaire, Qtot écrit directement en conclusion.", "C2": "Qtot exprimé avec PCMB, T, TT, Rcontact et Δt."},
+  "Q5": {"C1": "ΔU = W + Q écrit avec les trois grandeurs nommées.", "C2": "Unité joule (J) précisée pour les grandeurs."},
+  "Q6": {"C1": "Aucune analyse des unités de Rcontact·Cbolo n'est écrite.", "C2": "Affirme que τ est un temps en partant du résultat à démontrer.", "C3": "Valeur τ = 1,5×10-3 s calculée et écrite correctement."},
+  "Q7": {"C1": "Rappelle la solution générale du cours, sans l'appliquer à la situation.", "C2": "Expression T1 = Rcontact·PCMB écrite correctement.", "C3": "Aucune valeur numérique de T1 donnée dans la copie."},
+  "Q8": {"C1": "5τ calculé à partir de τ = 1,5 ms, résultat 7,5 ms.", "C2": "Compare τ et non 5τ à la durée de balayage de 14 ms.", "C3": "Aucune conclusion sur la validité de la mesure."}
+ },
+ "reports_erreur": [],
+ "ajustement": "Q7.C3 raté par omission : erreur indiquée impossible, T1 juste et aucune valeur fausse reportée."},
+
+{"eleve_id": "E002", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "Données : f0 = 217 GHz\n1. λ0 = c/f0 = 3,00×10⁸/2,17×10⁹ = 0,138 m\n2. Domaine : micro-ondes (cf. doc 1)",
+  "Q2": "Données : σ = 5,67×10-8 ; T = 2,725 K ; S = 9,93×10-8 m² ; d'après le doc 2 filtre 25,2 %\n1. PCMB = 0,252·σ·T^4·S\n2. PCMB = 0,252×5,67×10-8×2,725^4×9,93×10-8 ≈ 7,82×10-14 W",
+  "Q3": "Données : T = 2,725 K ; TT = 0,100 K ; Rcontact = 3,75×10⁹ K/W\n1. PT = −2,625/3,75×10⁹ = −7,00×10-10 W\n2. PT < 0 : la partie sensible cède de l'énergie",
+  "Q4": "Données : PCMB = 7,82×10-14 W ; PT = −7,00×10-10 W\n1. Qtot = (PCMB + PT)·Δt\n2. Qtot = (7,82×10-14 − 7,00×10-10)·Δt ≈ −7,00×10-10·Δt",
+  "Q5": "1. ΔU = W + Q\nΔU : énergie interne ; W : travail ; Q : transfert thermique reçus\n2. grandeurs en watts (W)",
+  "Q6": "",
+  "Q7": "On sait que T1 = Rcontact·PCMB\nT1 ≈ 3,75×10⁹ × 7,82×10-14 ≈ 2,9×10-4 K",
+  "Q8": "Données : τ = 3,75×10⁹ × 0,40×10-12 = 1,5×10-3 s = 1,5 ms\n1. 5τ = 7,5 ms\n2. τ = 1,5 ms < 14 ms donc mesure fiable"
+ },
+ "justifications": {
+  "Q1": {"C1": "Donne λ0 = 0,138 m, valeur fausse issue d'une erreur de calcul.", "C2": "Domaine micro-ondes écrit, avec renvoi au document 1."},
+  "Q2": {"C1": "Expression littérale PCMB = 0,252·σ·T^4·S écrite.", "C2": "Application numérique aboutit à 7,82×10-14 W."},
+  "Q3": {"C1": "Passe au numérique, sans expression littérale de PT.", "C2": "Aucune comparaison de T et TT, conclusion donnée sans argument.", "C3": "Conclut PT < 0 : la partie sensible cède de l'énergie."},
+  "Q4": {"C1": "Écrit Qtot comme somme de PCMB et PT multipliée par Δt.", "C2": "Passe aux valeurs numériques, sans Qtot en fonction de T, TT, Rcontact."},
+  "Q5": {"C1": "ΔU = W + Q écrit avec ΔU, W et Q nommés.", "C2": "Unité indiquée en watts pour les grandeurs."},
+  "Q6": {},
+  "Q7": {"C1": "Ne mentionne pas le régime, passe directement au résultat.", "C2": "Expression T1 = Rcontact·PCMB écrite.", "C3": "Valeur T1 ≈ 2,9×10-4 K obtenue par application numérique."},
+  "Q8": {"C1": "5τ = 7,5 ms, avec τ calculé dans la question.", "C2": "Compare τ, et non 5τ, à 14 ms.", "C3": "Conclut que la mesure est fiable."}
+ },
+ "reports_erreur": [],
+ "ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1- λ0 = c/f0 = 3,00×10⁸/217×10⁹ ≈ 1,38 mm\n2- le domene est linfrarouge",
+  "Q2": "1- PCMB = σ·T^4·S / 0,252\n2- soit PCMB ≈ 7,82×10-14 W",
+  "Q3": "1- PT = −(T − TT)/Rcontact or T > TT (thermostat froid)\n2- d'où PT énergie reçue par la partie sensible",
+  "Q4": "",
+  "Q5": "1- ΔU = W − Q\n- unité : W (watts)",
+  "Q6": "1- τ = Rcontact × Cbolo = 3,75×10⁹ × 0,40×10-12 = 1,5×10-3 s\n2- rappel de cours : un temps s'exprime en secondes",
+  "Q7": "",
+  "Q8": "1- 5τ = 5×1,5×10-3 s = 0,075 s\n- rappel : il faut attendre 5τ avant de mesurer"
+ },
+ "justifications": {
+  "Q1": {"C1": "Calcul de λ0 par c/f0, résultat ≈ 1,38 mm donné.", "C2": "Donne l'infrarouge comme domaine de la fréquence."},
+  "Q2": {"C1": "Expression avec 0,252 au dénominateur, rapport inversé.", "C2": "Valeur ≈ 7,82×10-14 W donnée directement, sans calcul."},
+  "Q3": {"C1": "Expression PT = −(T − TT)/Rcontact écrite avec signe moins.", "C2": "Écrit T > TT et précise le thermostat plus froid.", "C3": "Interprète PT comme une énergie reçue par la partie sensible."},
+  "Q4": {},
+  "Q5": {"C1": "Écrit ΔU = W − Q, sans convention de signe.", "C2": "Unité indiquée en watts pour ΔU."},
+  "Q6": {"C1": "Aucune vérification des unités de Rcontact·Cbolo n'est écrite.", "C2": "Rappelle de mémoire que le temps s'exprime en secondes.", "C3": "τ = 1,5×10-3 s calculé et écrit correctement."},
+  "Q7": {},
+  "Q8": {"C1": "5τ calculé avec une puissance de 10 erronée, 0,075 s.", "C2": "Rappel sur le temps d'attente, sans comparaison au balayage.", "C3": "Aucune conclusion sur la validité de la mesure."}
+ },
+ "reports_erreur": [],
+ "ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "Question 1 :\nDonnées : f0 = 217 GHz ; c = 3,00.10^8 m/s\nλ0 = c/f0 = 3,00.10^8/217.10^9 ⇒ λ0 ≈ 1,38 mm\nDomaine des micro-ondes (1 à 300 mm)",
+  "Q2": "Question 2 :\nDonnées : σ = 5,67.10^-8 ; T = 2,725 K ; S = 9,93.10^-8 m² ; filtre 25,2 %\nPCMB = 0,252·σ·T^4·S\nPCMB = 0,252 × 5,67.10^-8 × 2,725^4 × 9,93.10^-8 ⇒ PCMB ≈ 7,82.10^-14 W",
+  "Q3": "Question 3 :\nPT = −(T − TT)/Rcontact\nT > TT ⇒ thermostat plus froid\nPT < 0 ⇒ énergie cédée par la partie sensible au thermostat",
+  "Q4": "Question 4 :\nQtot = (PCMB + PT)·Δt, on additionne les puissances reçues\nQtot = (PCMB − (T − TT)/Rcontact)·Δt",
+  "Q5": "Question 5 :\nΔU = W + Q\nΔU variation d'énergie interne, W travail reçu, Q transfert thermique reçu\nUnités : joule (J)",
+  "Q6": "Question 6 :\nRcontact : K·W^-1 ; Cbolo : J·K^-1 ⇒ K·W^-1·J·K^-1 = J/W\nd'où J/W ⇒ τ = 3,75.10^9 × 0,40.10^-12 = 1,5.10^-3 s",
+  "Q7": "Question 7 :\nRégime permanent (dT/dt = 0) ⇒ T(∞) = TT + T1\nT1 = Rcontact·PCMB\nT1 = 3,75.10^9 × 7,82.10^-14 ≈ 2,9.10^-4 K",
+  "Q8": "Question 8 :\n5τ = 5 × 1,5 ms = 7,5 ms\n7,5 ms < 14 ms ⇒ la température est stable pendant le balayage"
+ },
+ "justifications": {
+  "Q1": {"C1": "λ0 ≈ 1,38 mm obtenu par c/f0, avec flèche.", "C2": "Domaine des micro-ondes indiqué d'après l'intervalle de longueurs."},
+  "Q2": {"C1": "Expression littérale PCMB = 0,252·σ·T^4·S écrite.", "C2": "Application numérique donne PCMB ≈ 7,82.10^-14 W."},
+  "Q3": {"C1": "Expression de PT avec le signe moins et Rcontact.", "C2": "T > TT justifié par thermostat plus froid, avec flèche.", "C3": "PT < 0 interprété comme énergie cédée par la partie sensible."},
+  "Q4": {"C1": "Additionne PCMB et PT, multipliées par Δt.", "C2": "Qtot exprimé en fonction de PCMB, T, TT, Rcontact et Δt."},
+  "Q5": {"C1": "ΔU = W + Q écrit avec les grandeurs nommées.", "C2": "Unité joule (J) précisée pour toutes les grandeurs."},
+  "Q6": {"C1": "Unités de Rcontact et Cbolo vérifiées, aboutit à J/W.", "C2": "Pas de conclusion sur la seconde, s'arrête à J/W.", "C3": "τ = 1,5.10^-3 s calculé correctement."},
+  "Q7": {"C1": "Mentionne le régime permanent avec dT/dt = 0.", "C2": "Expression T1 = Rcontact·PCMB écrite.", "C3": "Application numérique T1 ≈ 2,9.10^-4 K."},
+  "Q8": {"C1": "5τ = 7,5 ms calculé à partir de τ = 1,5 ms.", "C2": "Compare 5τ = 7,5 ms à la durée de balayage 14 ms.", "C3": "Conclut sur la stabilité de T, sans répondre sur la mesure."}
+ },
+ "reports_erreur": [],
+ "ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1) ~~λ0 = c × f0~~ λ0 = c/f0 = 3,00×10^8/217×10^9 ≈ 1,38 mm\n2) ~~domaine des ondes radio~~ Domaine des micro-ondes",
+  "Q2": "1) ~~PCMB = σ·T^4·S~~ PCMB = 0,252·σ·T^4·S\n2) PCMB = 0,252 × 5,67×10^-8 × 2,725^4 × 9,93×10^-8 ⇒ PCMB ≈ 7,82×10^-14 W",
+  "Q3": "1) PT = −(T − TT)/Rcontact\n2) ~~T < TT~~ T > TT ⇒ thermostat plus froid\n3) PT < 0 ⇒ énergie cédée par la partie sensible",
+  "Q4": "1) ~~Qtot = PCMB·Δt~~ on additionne les puissances reçues : Qtot = (PCMB + PT)·Δt\n2) Qtot = (PCMB − (T − TT)/Rcontact)·Δt",
+  "Q5": "",
+  "Q6": "1) ~~[Rcontact] = K/W~~ Rcontact : K·W^-1 ; Cbolo : J·K^-1 ⇒ K·W^-1·J·K^-1 = J/W\n2) W = J/s donc unité s\n3) τ = 3,75×10^9 × 0,40×10^-12 ≈ 1,5×10^-3 s",
+  "Q7": "1) En injectant T(t) dans l'équation et en identifiant : T1 = Rcontact·PCMB ; pour t → ∞ (e^(−t/τ) → 0) on est en régime permanent\n2) T1 = 3,75×10^9 × 7,82×10^-14 ≈ 2,9×10^-4 K",
+  "Q8": "1) 5τ = 5×1,5 ms ≈ 7,5 ms\n2) ~~7,5 ms > 14 ms~~ 7,5 ms < 14 ms ⇒ mesure fiable"
+ },
+ "justifications": {
+  "Q1": {"C1": "Formule barrée puis λ0 ≈ 1,38 mm, sans rature sur le résultat.", "C2": "Domaine des micro-ondes écrit après correction."},
+  "Q2": {"C1": "Expression PCMB = 0,252·σ·T^4·S écrite après rature.", "C2": "Application numérique aboutit à PCMB ≈ 7,82×10^-14 W."},
+  "Q3": {"C1": "Expression de PT avec le signe moins.", "C2": "Rature puis T > TT, thermostat plus froid.", "C3": "PT < 0 : énergie cédée par la partie sensible."},
+  "Q4": {"C1": "Somme des puissances reçues multipliée par Δt, après rature.", "C2": "Qtot = (PCMB − (T − TT)/Rcontact)·Δt écrit en littéral."},
+  "Q5": {},
+  "Q6": {"C1": "Unités K·W^-1·J·K^-1 = J/W établies après rature.", "C2": "W = J/s donc unité s écrit explicitement.", "C3": "τ ≈ 1,5×10^-3 s calculé à partir de Rcontact et Cbolo."},
+  "Q7": {"C1": "Régime permanent identifié via t → ∞ dans la méthode.", "C2": "T1 = Rcontact·PCMB obtenu en identifiant l'équation.", "C3": "T1 ≈ 2,9×10^-4 K calculé numériquement."},
+  "Q8": {"C1": "5τ ≈ 7,5 ms calculé à partir de τ.", "C2": "Compare 5τ à 14 ms après rature d'un signe faux.", "C3": "Conclut mesure fiable après la comparaison."}
+ },
+ "reports_erreur": [],
+ "ajustement": null},
+
+{"eleve_id": "E006", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "",
+  "Q2": "Q2. Données : σ = 5,67.10^-8 ; T = 2,725 K ; S = 9,93.10^-8 m²\nOn calcul PCMB = 5,67.10^-8 × 2,725^2 × 9,93.10^-8 = 4,18.10^-14 W",
+  "Q3": "Q3. PT = (T − TT)/Rcontact. Donc PT < 0 : la partie sensible cède de l'énergie.",
+  "Q4": "Q4. Données : PCMB, T, TT, Rcontact, Δt\nOn a donc Qtot = (PCMB + (T − TT)/Rcontact)·Δt, ce qui est bien le transfert demandé.",
+  "Q5": "",
+  "Q6": "",
+  "Q7": "Q7. Car la sonde est bien isolée thermiquement, on a T1 = PCMB·Rcontact + TT = 3,75.10^9 × 4,18.10^-14 + 0,100 ≈ 0,100 K",
+  "Q8": "Q8. Données : τ = 3,75.10^9 × 0,40.10^-12 = 1,5.10^-3 s\nOn a 5τ = 5 × 1,5 ms = 7,5 ms\nOn compare τ = 1,5 ms à 14 ms, la mesure est non fiable"
+ },
+ "justifications": {
+  "Q1": {},
+  "Q2": {"C1": "Calcul de PCMB sans le facteur 0,252.", "C2": "T élevé au carré au lieu de la puissance 4, résultat 4,18.10^-14 W."},
+  "Q3": {"C1": "Expression de PT écrite sans le signe moins.", "C2": "Aucune comparaison de T et TT, passe directement à la conclusion.", "C3": "Conclut PT < 0 : la partie sensible cède de l'énergie."},
+  "Q4": {"C1": "Écrit Qtot directement en reprenant le résultat demandé.", "C2": "Signe plus devant le terme (T − TT)/Rcontact."},
+  "Q5": {},
+  "Q6": {},
+  "Q7": {"C1": "Argument d'isolation thermique sans rapport avec la question.", "C2": "Expression avec TT ajouté au produit PCMB·Rcontact.", "C3": "Valeur T1 ≈ 0,100 K calculée à partir de son PCMB faux."},
+  "Q8": {"C1": "5τ = 7,5 ms calculé après détermination de τ.", "C2": "Compare τ, et non 5τ, à la durée de 14 ms.", "C3": "Conclut que la mesure est non fiable."}
+ },
+ "reports_erreur": ["Q7.C3"],
+ "ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1- Calculer la longueur d'onde lambda0 associee a f0 : je calcule\nλ0 ≈ 1,38 mm (c/f0 = 3,00×10⁸/217×10⁹)\n2- le domaine : j'utilise le spectre, domaine des micro-ondes",
+  "Q2": "1- Montrer que la puissance recue a travers le filtre\nPCMB = 0,252·σ·T^4·S\n2- j'utilise 0,252×5,67×10-8×2,725^2×9,93×10-8 = 1,05×10-14 W",
+  "Q3": "",
+  "Q4": "1- Exprimer le transfert thermique total Qtot pendant Δt\nQtot = (PCMB − (T − TT)/Rcontact)·Δt",
+  "Q5": "1- Enoncer le premier principe de la thermodynamique\nΔU = W + Q\nΔU variation d'energie interne ; W travail ; Q transfert thermique\n2- unite : joule",
+  "Q6": "1- Calculer τ\nτ = Rcontact × Cbolo = 3,75×10⁹ × 0,40×10-12 = 1,5 s\n2- τ est un temps.",
+  "Q7": "1- Donner l'expression de T1\nRegime permanent (t → ∞) : dT/dt = 0\nT1 = Rcontact·PCMB\n2- T1 = 3,75×10⁹ × 1,05×10-14 = 3,94×10-5 K",
+  "Q8": "1- 5τ = 5 × 1,5 = 7,5 s\n2- 7,5 s > 14 ms donc non fiable"
+ },
+ "justifications": {
+  "Q1": {"C1": "Calcule λ0 par c/f0, résultat λ0 ≈ 1,38 mm.", "C2": "Domaine des micro-ondes nommé à partir du spectre."},
+  "Q2": {"C1": "Expression PCMB = 0,252·σ·T^4·S écrite littéralement.", "C2": "Application numérique avec T au carré, donne 1,05×10-14 W."},
+  "Q3": {},
+  "Q4": {"C1": "Donne l'expression finale sans argument ni étape intermédiaire.", "C2": "Qtot = (PCMB − (T − TT)/Rcontact)·Δt écrit correctement."},
+  "Q5": {"C1": "ΔU = W + Q avec les grandeurs nommées.", "C2": "Unité joule précisée, écrite sans accent."},
+  "Q6": {"C1": "Aucune analyse des unités de Rcontact et Cbolo.", "C2": "Affirme que τ est un temps sans justifier.", "C3": "Valeur écrite 1,5 s, puissance de 10 fausse."},
+  "Q7": {"C1": "Mentionne le régime permanent avec dT/dt = 0.", "C2": "Expression T1 = Rcontact·PCMB écrite.", "C3": "Valeur 3,94×10-5 K calculée à partir de son PCMB faux."},
+  "Q8": {"C1": "5τ = 7,5 s calculé à partir de son τ faux.", "C2": "Compare 5τ à 14 ms.", "C3": "Conclut que la mesure est non fiable."}
+ },
+ "reports_erreur": ["Q7.C3", "Q8.C1"],
+ "ajustement": null},
+
+{"eleve_id": "E008", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1.1 λ0 = c/f0\nAN : λ0 = 3,00×10^8/217×10^9 ≈ 1,38 mm\n1.2 domene : radio (lu dans le tablo)",
+  "Q2": "Données : σ = 5,67×10^-8 ; T = 2,725 K ; S = 9,93×10^-8 m²\n2.1 AN : PCMB ≈ 7,82×10^-14 W",
+  "Q3": "3.1 PT = −(T − TT)/Rcontact\n3.2 d'où PT énergie reçue par la partie sensible",
+  "Q4": "4.1 Qtot = (PCMB − (T − TT)/Rcontact)·Δt",
+  "Q5": "5.1 ΔU = W + Q, ΔU énergie interne, W travail, Q transfert thermique\n5.2 unités : joule (J)",
+  "Q6": "6.1 Rcontact : K·W^-1 ; Cbolo : J·K^-1 ⇒ K·W^-1·J·K^-1 = J/W\n6.2 W = J/s donc unité s\n6.3 AN : τ = 3,75×10^9/0,40×10^-12 = 9,38×10^21 s",
+  "Q7": "7.1 Régime permanent : dT/dt = 0\n7.2 T1 = Rcontact·PCMB\n7.3 AN : T1 = 3,75×10^9 × 7,82×10^-14 = 2,93×10^-5 K",
+  "Q8": "8.1 AN : 5τ = 5 × 9,38×10^21 = 4,69×10^22 s\n8.2 τ = 9,38×10^21 s > 14 ms\n8.3 d'où mesure fiable"
+ },
+ "justifications": {
+  "Q1": {"C1": "AN donne λ0 ≈ 1,38 mm après la formule λ0 = c/f0.", "C2": "Domaine radio retenu d'après le tableau, lecture erronée."},
+  "Q2": {"C1": "Pas d'expression littérale de PCMB, seule l'AN est écrite.", "C2": "AN écrite, résultat PCMB ≈ 7,82×10^-14 W."},
+  "Q3": {"C1": "Expression PT = −(T − TT)/Rcontact correcte.", "C2": "Aucune comparaison de T et TT avant la conclusion.", "C3": "Interprète PT comme une énergie reçue par la partie sensible."},
+  "Q4": {"C1": "Donne Qtot directement, sans argument.", "C2": "Qtot littéral en fonction de PCMB, T, TT, Rcontact et Δt."},
+  "Q5": {"C1": "ΔU = W + Q écrit avec grandeurs nommées.", "C2": "Unité joule (J) donnée pour les grandeurs."},
+  "Q6": {"C1": "Analyse des unités écrite : K·W^-1·J·K^-1 = J/W.", "C2": "W = J/s donc unité s, écrit explicitement.", "C3": "AN avec parenthèses mal placées, τ = 9,38×10^21 s."},
+  "Q7": {"C1": "Régime permanent écrit avec dT/dt = 0.", "C2": "T1 = Rcontact·PCMB écrit en littéral.", "C3": "AN aboutit à 2,93×10^-5 K, puissance de 10 fausse."},
+  "Q8": {"C1": "5τ = 4,69×10^22 s, calculé à partir de son τ faux.", "C2": "Compare τ, et non 5τ, à 14 ms.", "C3": "Conclut que la mesure est fiable."}
+ },
+ "reports_erreur": ["Q8.C1"],
+ "ajustement": "Q2.C1 raté par omission : oubli du facteur 0,252 incompatible avec la valeur 7,82×10^-14 W exigée en C2."},
+
+{"eleve_id": "E009", "exercice_id": "performances-des-bolometres-de-planck",
+ "reponses": {
+  "Q1": "1- je calcule λ0 ≈ 1,38 mm avec λ0 = c/f0 = 3,00.10^8/217.10^9\n2- j'utilise le tableau, le domaine est celui des micro-ondes\nDonc micro-ondes.",
+  "Q2": "1- je calcule PCMB = 0,252·σ·T^4·S\n2- PCMB = 0,252 × 5,67.10^-8 × 2,725^4 × 9,93.10^-8 ≈ 7,82.10^-14 W\nDonc PCMB ≈ 7,82.10^-14 W",
+  "Q3": "1- je calcule PT = −(T − TT)/Rcontact\n2- Donc PT < 0 : la partie sensible cède de l'énergie au thermostat",
+  "Q4": "1- j'utilise la somme des puissances reçues : Qtot = (PCMB + PT)·Δt\n2- Qtot = (PCMB − Rcontact/(T − TT))·Δt",
+  "Q5": "1- ΔU = W + Q avec ΔU énergie interne, W travail reçu et Q transfert thermique reçu\n2- Conclusion : unité joule",
+  "Q6": "1- je calcule τ = Rcontact·Cbolo = 3,75.10^9 × 0,40.10^-12 = 1,5 s\n2- Conclusion : τ en W",
+  "Q7": "1- je calcule T1 = Rcontact·PCMB = 3,75.10^9 × 7,82.10^-14 ≈ 2,9.10^-4 K\n2- Donc T1 ≈ 2,9.10^-4 K",
+  "Q8": "1- je calcule 5τ = 5 × 1,5 = 7,5 s\n2- je compare 5τ au balayage de 14 ms\nConclusion : mesure fiable."
+ },
+ "justifications": {
+  "Q1": {"C1": "Calcul de λ0 par c/f0, résultat λ0 ≈ 1,38 mm.", "C2": "Domaine des micro-ondes retenu d'après le tableau."},
+  "Q2": {"C1": "Expression PCMB = 0,252·σ·T^4·S écrite.", "C2": "Application numérique donne PCMB ≈ 7,82.10^-14 W."},
+  "Q3": {"C1": "Expression de PT avec le signe moins et Rcontact.", "C2": "Aucune comparaison de T et TT, conclusion sans argument.", "C3": "PT < 0 : la partie sensible cède de l'énergie au thermostat."},
+  "Q4": {"C1": "Somme de PCMB et PT multipliée par Δt, en première ligne.", "C2": "Rapports inversés dans l'expression finale, Rcontact/(T − TT)."},
+  "Q5": {"C1": "ΔU = W + Q écrit avec les trois grandeurs nommées.", "C2": "Unité joule indiquée pour les grandeurs."},
+  "Q6": {"C1": "Unité fausse pour τ, incohérente avec la grandeur.", "C2": "Unité affirmée sans démonstration ni justification.", "C3": "Calcul de τ = 1,5 s avec une puissance de 10 erronée."},
+  "Q7": {"C1": "Pas de justification du régime, valeur donnée directement.", "C2": "Expression T1 = Rcontact·PCMB écrite correctement.", "C3": "Application numérique T1 ≈ 2,9.10^-4 K correcte."},
+  "Q8": {"C1": "5τ = 7,5 s calculé à partir de son τ faux.", "C2": "Comparaison de 5τ au balayage de 14 ms écrite.", "C3": "Conclut que la mesure est fiable."}
+ },
+ "reports_erreur": ["Q8.C1"],
+ "ajustement": null}
+]
