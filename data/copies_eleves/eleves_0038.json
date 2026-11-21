@@ -1,0 +1,217 @@
+[
+{"eleve_id": "E001", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "1- On sait que les deux ondes ont la même fréquence car elles viennent de la même source (le haut-parleur)\n2- Nous avons un déphasage constant entre les deux ondes donc elles sont cohérentes",
+"Q2": "1- On sait que sur la figure 4 CH1 et CH2 ont une grande amplitude donc nous avons des interférences destructives\n2- On a une opposition de phase donc c'est l'expérience 1",
+"Q3": "1- On a δ = D car la différence de marche est égale au décalage D que l'on cherche à exprimer\n2- Donc nous avons δ = D",
+"Q4": "1- Pour des interférences constructives on a δ = k·λ avec k entier positif",
+"Q5": "",
+"Q6": "1- v = 2·Dk·f/k avec k = 1\n2- D1 = 4,35×10-2 m et f = 4032 Hz\n3- v = 2×4,35×10-2×4032 = 350,8 m/s ≈ 351 m/s\n4- Cette valeur est cohérente avec la célérité du son dans l'air (environ 340 m/s)",
+"Q7": "1- Les lignes 8 et 9 forment une boucle qui passe sur toutes les mesures\n2- Pour chaque couple (Dk, k) on calcule v et on l'ajoute à la liste puis on fait la moyenne des v pour avoir Vson",
+"Q8": "1- Ligne 16 : Lambda = Vson * f"
+},
+"justifications": {
+"Q1": {"C1": "Affirme même fréquence, justifiée par la même source.", "C2": "Affirme déphasage constant et ondes cohérentes."},
+"Q2": {"C1": "Lit CH2 comme de grande amplitude, information du document mal interprétée.", "C2": "Conclut à des interférences destructives.", "C3": "Associe opposition de phase et expérience 1."},
+"Q3": {"C1": "Justifie δ par le décalage D lui-même, raisonnement circulaire.", "C2": "Écrit δ = D, pas δ = 2D."},
+"Q4": {"C1": "Écrit δ = k·λ avec k entier positif."},
+"Q5": {"C1": "Question non traitée, égalité absente.", "C2": "Question non traitée, λ = v/f absente.", "C3": "Question non traitée, Dk non exprimé."},
+"Q6": {"C1": "Écrit v = 2·Dk·f/k avec k = 1.", "C2": "Obtient v ≈ 351 m/s avec D converti en mètres.", "C3": "Affirme que la valeur est cohérente avec le son."},
+"Q7": {"C1": "Mentionne la boucle sur toutes les mesures des lignes 8 et 9.", "C2": "Explique le calcul de v pour chaque Dk puis la moyenne."},
+"Q8": {"C1": "Écrit Lambda = Vson * f, produit au lieu du quotient.", "C2": "Utilise les noms Vson et f du programme."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E002", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "1. On a même source → même fréquence. Déphasage constant → ondes cohérentes.",
+"Q2": "1. On a d'après le doc 2 micro grand amplitude\n2. Interférences constructives\n3. Cf. document 1 : expérience 2",
+"Q3": "Données : tube tiré de D\n1. Chemin allongé de D de chaque côté du U\n2. δ = 2D",
+"Q4": "1. δ = k/λ (k entier positif)",
+"Q5": "1. 2Dk = k·λ\n2. λ = v·f\n3. Application : 340 × 4032 / 2 = 685440 m",
+"Q6": "1. Données : D1 = 4,35 cm, f = 4032 Hz\n2. 2×4,35×4032 ≈ 35000 m/s\n3. valeur cohérente avec la célérité du son dans l'air",
+"Q7": "1. Lignes 8-9 : boucle sur toutes les mesures, on stocke les v\n2. Ces lignes affichent le graphique",
+"Q8": "1. Vson = 35000 m/s, f = 4032 Hz\n2. Lambda = 35000 / 4032 = 8,68 m"
+},
+"justifications": {
+"Q1": {"C1": "Écrit même source donc même fréquence.", "C2": "Écrit déphasage constant donc ondes cohérentes."},
+"Q2": {"C1": "Lit le micro comme de grande amplitude, d'après le doc 2.", "C2": "Annonce des interférences constructives, erreur de type.", "C3": "Associe la figure à l'expérience 2, pas à la 1."},
+"Q3": {"C1": "Écrit le chemin allongé de D de chaque côté du U.", "C2": "Écrit δ = 2D."},
+"Q4": {"C1": "Écrit δ = k/λ, division à la place de la multiplication."},
+"Q5": {"C1": "Écrit 2Dk = k·λ.", "C2": "Écrit λ = v·f, produit au lieu du quotient.", "C3": "Passe aux valeurs numériques sans expression littérale de Dk."},
+"Q6": {"C1": "Pas de formule littérale, passe directement aux valeurs numériques.", "C2": "Garde D en cm : v ≈ 35000 m/s.", "C3": "Affirme que 35000 m/s est cohérent avec la célérité du son."},
+"Q7": {"C1": "Mentionne la boucle sur toutes les mesures, lignes 8-9.", "C2": "Dit que ces lignes affichent le graphique, sans calcul de v."},
+"Q8": {"C1": "Passe aux valeurs numériques, aucune relation littérale écrite.", "C2": "Utilise Vson et f, noms du programme, en valeurs numériques."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "- Les deux onde on la même fréquance, même source (le HP)\n- Déphasage constant, d'où ondes cohérentes",
+"Q2": "- amplitude du signal du micro quasi nulle, or le signal est presque plat sur CH2\n- on observe des interférences, à voir\n- c'est l'expérience 2",
+"Q3": "",
+"Q4": "- δ = k × λ, or k entier positif",
+"Q5": "- 2Dk = k × λ, or\n- soit lambda = v/T avec T la période\n- d'où Dk = k·v/f",
+"Q6": "",
+"Q7": "",
+"Q8": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit même fréquence et même source, avec fautes d'orthographe.", "C2": "Écrit déphasage constant et ondes cohérentes."},
+"Q2": {"C1": "Écrit amplitude du signal du micro quasi nulle, correctement.", "C2": "Évoque des interférences sans les qualifier ni comparer à la référence.", "C3": "Associe la figure à l'expérience 2, sans opposition de phase."},
+"Q3": {"C1": "Question non traitée, allongement du chemin absent.", "C2": "Question non traitée, δ = 2D absent."},
+"Q4": {"C1": "Écrit δ = k × λ avec k entier positif."},
+"Q5": {"C1": "Écrit 2Dk = k × λ.", "C2": "Écrit lambda = v/T en confondant avec la période.", "C3": "Écrit Dk = k·v/f, sans le facteur 2."},
+"Q6": {"C1": "Question non traitée, formule absente.", "C2": "Question non traitée, valeur absente.", "C3": "Question non traitée, appréciation absente."},
+"Q7": {"C1": "Question non traitée, boucle absente.", "C2": "Question non traitée, calcul de v absent."},
+"Q8": {"C1": "Question non traitée, relation absente.", "C2": "Question non traitée, noms de variables absents."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "Question 1 : Même source ⇒ même fréquence. Déphasage constant ⇒ ondes cohérentes.",
+"Q2": "Question 2 : Données : signal du microphone d'amplitude quasi nulle ⇒ interférences destructives ⇒ expérience 1 (opposition de phase).",
+"Q3": "Question 3 : Données : tube tiré de D ⇒ le chemin est allongé de D de chaque côté du U ⇒ δ = 2D.",
+"Q4": "Question 4 : interférences constructives ⇒ δ = k·λ (k entier positif).",
+"Q5": "Question 5 : 2Dk = k·λ ⇒ λ = v/f ⇒ Dk = k·v/f.",
+"Q6": "Question 6 : Données : D1 = 4,35.10^-2 m ; f = 4032 Hz ⇒ v = 2·Dk·f/k avec k = 1 ⇒ v = 2×4,35.10^-2×4032 ≈ 351 m/s ⇒ valeur cohérente avec le son dans l'air (environ 340 m/s).",
+"Q7": "Question 7 : Lignes 8 et 9 : une boucle parcourt toutes les mesures ; pour chaque couple (Dk, k) on calcule v et on le stocke, Vson est la moyenne de ces valeurs.",
+"Q8": "Question 8 : Lambda ⇒ ½ × v / freq, v lu sur la graduation ≈ 350 m/s."
+},
+"justifications": {
+"Q1": {"C1": "Écrit même source donc même fréquence.", "C2": "Écrit déphasage constant donc ondes cohérentes."},
+"Q2": {"C1": "Relève amplitude du signal du microphone quasi nulle.", "C2": "Conclut à des interférences destructives.", "C3": "Associe expérience 1 et opposition de phase."},
+"Q3": {"C1": "Écrit chemin allongé de D de chaque côté du U.", "C2": "Écrit δ = 2D."},
+"Q4": {"C1": "Écrit δ = k·λ avec k entier positif."},
+"Q5": {"C1": "Écrit 2Dk = k·λ.", "C2": "Écrit λ = v/f.", "C3": "Écrit Dk = k·v/f, facteur 2 perdu."},
+"Q6": {"C1": "Écrit v = 2·Dk·f/k avec k = 1.", "C2": "Obtient v ≈ 351 m/s, D converti en mètres.", "C3": "Affirme cohérence avec la célérité du son dans l'air."},
+"Q7": {"C1": "Mentionne la boucle qui parcourt toutes les mesures.", "C2": "Explique le calcul de v pour chaque couple, puis la moyenne."},
+"Q8": {"C1": "Écrit ½ × v / freq, facteur numérique parasite.", "C2": "N'utilise ni Vson ni f, lit v sur la graduation."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "1) ~~Les ondes ont la même~~ Les deux ondes ont la même fréquence, elles viennent de la même source\n2) Le déphasage est constant ⇒ les ondes sont cohérentes",
+"Q2": "1) amplitude du signal du microphone quasi nulle ⇒\n2) ~~interférences~~ interférences destructives ⇒\n3) expérience 1 (opposition de phase)",
+"Q3": "1) ~~Le trajet~~ Le chemin est allongé de D de chaque côté du U\n2) δ = 2D",
+"Q4": "1) δ = k·λ (k entier positif)",
+"Q5": "1) 2Dk = k·λ\n2) λ = v/f\n3) ~~Dk~~ Dk = k·v/f",
+"Q6": "1) v = 2·Dk·f/k avec k = 1\n2) v = 2×4,35×4032 ≈ 35 000 m/s\n3) ~~Pas~~ Valeur cohérente avec la célérité du son dans l'air",
+"Q7": "1) Lignes 8 et 9 : on lit sur la graduation Dk ≈ 4,3 cm\n2) Elles permettent d'obtenir Vson.",
+"Q8": "1) Relation : λ = v/f\n2) Ligne 16 : Lambda = Vson/f"
+},
+"justifications": {
+"Q1": {"C1": "Écrit même fréquence et même source, après une rature.", "C2": "Écrit déphasage constant et ondes cohérentes."},
+"Q2": {"C1": "Écrit amplitude du signal du microphone quasi nulle.", "C2": "Conclut à des interférences destructives, après rature.", "C3": "Associe expérience 1 et opposition de phase."},
+"Q3": {"C1": "Écrit le chemin allongé de D de chaque côté du U.", "C2": "Écrit δ = 2D."},
+"Q4": {"C1": "Écrit δ = k·λ avec k entier positif."},
+"Q5": {"C1": "Écrit 2Dk = k·λ.", "C2": "Écrit λ = v/f.", "C3": "Écrit Dk = k·v/f, sans le facteur 2."},
+"Q6": {"C1": "Écrit v = 2·Dk·f/k avec k = 1.", "C2": "Donne v ≈ 35 000 m/s, D gardé en cm.", "C3": "Affirme que la valeur est cohérente avec le son."},
+"Q7": {"C1": "Lit Dk ≈ 4,3 cm sur la graduation, sans parler de boucle.", "C2": "Dit seulement que ces lignes permettent d'obtenir Vson."},
+"Q8": {"C1": "Écrit λ = v/f comme relation.", "C2": "Écrit Lambda = Vson/f avec les noms du programme."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E006", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "Q1. Les deux onde on la même amplitude. Pour avoir des interférences il faut deux ondes qui se superposent.",
+"Q2": "Q2. Données : le micro a une grande amplitude sur le document. C'est un beau graphique. C'est l'expérience 2.",
+"Q3": "",
+"Q4": "",
+"Q5": "",
+"Q6": "",
+"Q7": "Q7. Les lignes 8 et 9 font une boucle sur toutes les mesures. Elles affichent le graphique.",
+"Q8": ""
+},
+"justifications": {
+"Q1": {"C1": "Parle seulement de même amplitude, sans fréquence ni source.", "C2": "Donne une réponse de cours qui ne répond pas à la question."},
+"Q2": {"C1": "Lit le micro comme ayant une grande amplitude.", "C2": "Ajoute un commentaire hors sujet, sans type d'interférences.", "C3": "Associe la figure à l'expérience 2."},
+"Q3": {"C1": "Question non traitée, réponse absente.", "C2": "Question non traitée, réponse absente."},
+"Q4": {"C1": "Question non traitée, relation absente."},
+"Q5": {"C1": "Question non traitée, égalité absente.", "C2": "Question non traitée, λ = v/f absente.", "C3": "Question non traitée, Dk non exprimé."},
+"Q6": {"C1": "Question non traitée, formule absente.", "C2": "Question non traitée, valeur absente.", "C3": "Question non traitée, appréciation absente."},
+"Q7": {"C1": "Mentionne la boucle sur toutes les mesures, lignes 8 et 9.", "C2": "Dit que ces lignes affichent le graphique."},
+"Q8": {"C1": "Question non traitée, relation absente.", "C2": "Question non traitée, noms de variables absents."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "Justifier en quoi le trombone de Koenig verifie les conditions\n1- je constate que les deux ondes ont la meme frequence (meme source)\n2- le dephasage est constant donc ondes coherentes",
+"Q2": "Preciser le type d'interferences observe sur la figure 4\n1- CH2 : amplitude du signal du microphone quasi nulle\n2- resultat : signal de type attendu ici\n3- c'est l'expérience 2",
+"Q3": "Exprimer la difference de marche delta en fonction de D\n1- je pose delta = 2D",
+"Q4": "Rappeler la relation entre delta et lambda pour des interferences constructives\n1- delta = k × lambda (k entier positif)",
+"Q5": "Montrer que\n1- Dk = k lambda (relation verifiee)\n2- lambda = v/f\n3- Dk = k v / f",
+"Q6": "En déduire la célérité de l'onde sonore\n1- v = 2·Dk·f/k avec k = 2\n2- Dk = 4,35 cm = 0,0435 m\n3- v = 2 × 0,0435 × 4032 / 2 = 175 m/s\n4- valeur coherente avec la vitesse du son dans l'air",
+"Q7": "Expliquer l'interet des lignes 8 et 9 du programme\n1- je lis les lignes 8 et 9 : boucle sur toutes les mesures\n2- elles affichent le graphique",
+"Q8": "Proposer a la ligne 16 une formule permettant de calculer la longueur d'onde Lambda\n1- lambda = c / freq\n2- j'utilise c pour la celerite"
+},
+"justifications": {
+"Q1": {"C1": "Affirme même fréquence car même source, sans accent.", "C2": "Affirme déphasage constant donc ondes cohérentes."},
+"Q2": {"C1": "Écrit amplitude du signal du microphone quasi nulle.", "C2": "Donne un résultat sans le comparer à la référence demandée.", "C3": "Affirme l'expérience 2 sans argument."},
+"Q3": {"C1": "Affirme δ = 2D sans justifier, pas de chemin allongé.", "C2": "Écrit δ = 2D."},
+"Q4": {"C1": "Écrit δ = k × λ avec k entier positif."},
+"Q5": {"C1": "Écrit Dk = k lambda sans facteur 2, affirmation non justifiée.", "C2": "Écrit lambda = v/f.", "C3": "Écrit Dk = k v / f, facteur 2 perdu."},
+"Q6": {"C1": "Écrit v = 2·Dk·f/k avec k = 2.", "C2": "Obtient 175 m/s, pas 351 m/s.", "C3": "Affirme que la valeur est cohérente avec le son."},
+"Q7": {"C1": "Mentionne la boucle sur toutes les mesures des lignes 8 et 9.", "C2": "Dit que ces lignes affichent le graphique, sans calcul de v."},
+"Q8": {"C1": "Écrit lambda = c / freq, c au lieu de v.", "C2": "Utilise c et freq, pas les noms Vson et f."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C2 (v ≈ 351 m/s) incompatible avec le k = 2 imposé par Q6.C1 : critère non satisfait par omission, la copie donne 175 m/s."},
+
+{"eleve_id": "E008", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "1.1 Même source donc même fréquance (la source émet la même fréquance). Déphasage constant, donc ondes cohérentes.",
+"Q2": "1.2 Données : CH2 amplitude quasi nulle\nInterférences constructives\nOpposition de phase d'où expérience 1",
+"Q3": "1.3 Soit δ = 2D",
+"Q4": "1.4 δ = k·λ avec k entier positif",
+"Q5": "1.5 2Dk = k·λ or λ = v/f d'où Dk = k·v/(2f)",
+"Q6": "1.6 Données : D1 = 4,35×10^-2 m ; f = 4032 Hz\nv = 2·Dk·f/k, k = 1\nAN : v = 2×4,35×10^-2×4032 ≈ 351 m/s",
+"Q7": "1.7 Ces lignes permettent d'afficher le graphique",
+"Q8": "1.8 Ligne 16 : lambda = v/f"
+},
+"justifications": {
+"Q1": {"C1": "Écrit même source donc même fréquence, avec fautes.", "C2": "Écrit déphasage constant et ondes cohérentes."},
+"Q2": {"C1": "Relève CH2 d'amplitude quasi nulle.", "C2": "Annonce des interférences constructives, erreur de type.", "C3": "Associe opposition de phase et expérience 1."},
+"Q3": {"C1": "Passe directement à la conclusion, pas de chemin allongé.", "C2": "Écrit δ = 2D."},
+"Q4": {"C1": "Écrit δ = k·λ avec k entier positif."},
+"Q5": {"C1": "Écrit 2Dk = k·λ.", "C2": "Écrit λ = v/f.", "C3": "Écrit Dk = k·v/(2f)."},
+"Q6": {"C1": "Écrit v = 2·Dk·f/k avec k = 1.", "C2": "Donne v ≈ 351 m/s, D converti en mètres.", "C3": "Aucune remarque sur la cohérence avec la célérité du son."},
+"Q7": {"C1": "Ne parle ni de boucle ni de mesures, répond sans le document.", "C2": "Dit que ces lignes affichent le graphique."},
+"Q8": {"C1": "Écrit lambda = v/f, relation correcte.", "C2": "Utilise v, nom inexistant à la place de Vson."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E009", "exercice_id": "le-trombone-de-koenig",
+"reponses": {
+"Q1": "1- J'ai les deux ondes de même fréquence car elles viennent de la même source\n2- Le déphasage est constant donc les ondes sont cohérentes\nConclusion : les conditions sont réunies.",
+"Q2": "1- Amplitude du signal du microphone quasi nulle, j'utilise CH2\n2- Interférences destructives\n3- C'est l'expérience 2",
+"Q3": "1- Je calcule : le trajet augmente de D de chaque côté du U\n2- Donc δ = D",
+"Q4": "1- J'utilise δ = k·λ avec k entier positif",
+"Q5": "1- Je conclus Dk = k·λ\n2- λ = v/f\n3- Dk = 2f/(k·v)",
+"Q6": "1- v = k/(2·Dk·f) avec k = 1\n2- D = 4,35.10^-2 m, f = 4032 Hz\n3- v = 1/(2×4,35.10^-2×4032) ≈ 0,0029 m/s\n4- Donc v = 0,0029 m/s",
+"Q7": "1- Je lis les lignes 8 et 9 : boucle sur toutes les mesures\n2- Elles affichent le graphique",
+"Q8": "1- λ = v/f\n2- Conclusion : Lambda = Vson/f à la ligne 16"
+},
+"justifications": {
+"Q1": {"C1": "Dit même fréquence car même source, à la première personne.", "C2": "Affirme déphasage constant donc ondes cohérentes."},
+"Q2": {"C1": "Relève amplitude du signal du microphone quasi nulle.", "C2": "Conclut à des interférences destructives.", "C3": "Associe la figure à l'expérience 2, sans justification."},
+"Q3": {"C1": "Dit que le trajet augmente de D de chaque côté du U.", "C2": "Écrit δ = D, pas δ = 2D."},
+"Q4": {"C1": "Écrit δ = k·λ avec k entier positif."},
+"Q5": {"C1": "Affirme Dk = k·λ sans justification, pas de 2Dk.", "C2": "Écrit λ = v/f.", "C3": "Écrit Dk = 2f/(k·v), rapports inversés."},
+"Q6": {"C1": "Écrit v = k/(2·Dk·f), rapports inversés.", "C2": "Obtient 0,0029 m/s, pas 351 m/s : critère non satisfait.", "C3": "Aucune remarque sur la cohérence de la valeur obtenue."},
+"Q7": {"C1": "Mentionne la boucle sur toutes les mesures des lignes 8 et 9.", "C2": "Dit que ces lignes affichent le graphique."},
+"Q8": {"C1": "Écrit λ = v/f comme relation.", "C2": "Écrit Lambda = Vson/f avec les noms du programme."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C2 (v ≈ 351 m/s) incompatible avec la formule inversée imposée par Q6.C1 : critère non satisfait par omission, la copie donne 0,0029 m/s."}
+]
