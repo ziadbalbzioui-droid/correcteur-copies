@@ -1,0 +1,209 @@
+[
+{"eleve_id": "E001", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1- On sait que pour des interférences constructives δ = k·λ, avec k entier.",
+"Q2": "",
+"Q3": "1- On a e = λ/(4×1,7) = 530/6,8\ne ≈ 78 nm\n2- Couleur verte",
+"Q4": "1- Mesurer plusieurs couches pour gagner en précision, nous avons 9 couches sur 1,9 cm.\n2- Utilisation de l'échelle (1 µm ↔ 2,6 cm)\n3- e = 1,9/(2,6/9) = 6,6 µm",
+"Q5": "1- Une source d'incertitude : la précision de la règle (graduation au mm).",
+"Q6": "1- On a d = 1,9 ± 0,1 cm, intervalle centré sur 1,9 cm\n2- Bornes 1,8 et 2,0 cm cohérentes avec la précision de lecture\nd_mes = rd.uniform(1.8, 2.0, Nsim)",
+"Q7": "1- Le cours : micro = 10-6 et nano = 10-9, ce sont les préfixes à connaître.",
+"Q8": "1- On a e_moyen = 75,48… nm\n2- u(e) = 2,557… nm\n3- Nous trouvons que le programme est très long, il faudrait plus de simulations.",
+"Q9": "1- Zone 2 : on mesure 9 couches sur 1,9 cm, échelle 1 µm ↔ 2,6 cm\n2- e = (1,9/9)/2,6 = 8,1×10-2 µm\n3- λ = 4·nfort·e = 4×1,7×8,1×10-2 = 0,55 µm\n4- Donc λ ≈ 5,5×10² nm, hypothèse vert ou jaune"
+},
+"justifications": {
+"Q1": {"C1": "Donne la condition δ = k·λ avec k entier."},
+"Q2": {},
+"Q3": {"C1": "Calcule e puis écrit e ≈ 78 nm.", "C2": "Écrit couleur verte pour λ = 530 nm."},
+"Q4": {"C1": "Dit qu'il faut mesurer plusieurs couches pour la précision.", "C2": "Écrit l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e = 6,6 µm : parenthèses mal placées, résultat aberrant."},
+"Q5": {"C1": "Cite la précision de la règle comme source d'incertitude."},
+"Q6": {"C1": "Intervalle centré sur 1,9 cm, d = 1,9 ± 0,1 cm.", "C2": "Bornes 1,8 et 2,0 cm liées à la précision de lecture."},
+"Q7": {"C1": "Récite les préfixes micro et nano sans les appliquer."},
+"Q8": {"C1": "Recopie e_moyen et u(e) avec toutes leurs décimales.", "C2": "Commentaire hors sujet sur la longueur du programme."},
+"Q9": {"C1": "Utilise l'échelle de la figure 3 (2,6 cm).", "C2": "Pas de e ≈ 1,2×10² nm : e = 8,1×10-2 µm.", "C3": "Écrit λ = 4·nfort·e avec ses valeurs.", "C4": "Pas de λ ≈ 800 nm rouge : λ ≈ 5,5×10² nm seulement."}
+},
+"reports_erreur": [],
+"ajustement": "Q9 : avec l'échelle 2,6 cm (C1 raté), e vaut 81 nm ; C2 (e ≈ 1,2×10² nm) et C4 (λ ≈ 800 nm, rouge) ne sont pas compatibles, donc omis."},
+
+{"eleve_id": "E002", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1. On sait que δ = k·λ avec k entier.",
+"Q2": "2. δ = 2·nfort·e − λ/2 = k·λ\n2·nfort·e = (k − ½)·λ\ne = (k − ½)·λ/(2·nfort)",
+"Q3": "3. Données : λ = 530 nm, k = 0, nfort = 1,7\ne = (0 − ½)·530/(2×1,7) = −78 nm\nOn garde 78 nm : e ≈ 78 nm\nCouleur verte (cf. document 1)",
+"Q4": "4. Mesurer plusieurs couches pour gagner en précision.\nÉchelle : 1 µm ↔ 2,6 cm (doc 1)\nDonnées : 9 couches = 1,9 cm\ne = (1,9/9)/2,6 = 8,1×10-2 µm\ne ≈ 81 nm",
+"Q5": "5. Source : précision de la règle (graduation au mm).",
+"Q6": "6. Données : d = 1,9 cm ± 0,1 cm\nIntervalle centré sur 1,9 cm\nBornes cohérentes avec la précision de lecture (1,8 et 2,0)",
+"Q7": "7. Conversion cm → m : 1 cm = 0,01 m",
+"Q8": "8. e = 75,48 ± 2,557\nz = |75,48 − 78|/2,557 ≈ 1\nz ≈ 1 < 2 : compatible",
+"Q9": "9. Données : 9 couches sur 1,9 cm ; échelle 1 µm ↔ 1,8 cm (doc 2)\ne = 1,9/9/1,8² = 6,5×10-2 µm\nλ = 6,8×6,5×10-2 = 0,44 µm = 4,4×10² nm\nDonc bleu"
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = k·λ avec k entier."},
+"Q2": {"C1": "Écrit δ = 2·nfort·e − λ/2 = k·λ.", "C2": "Isole e avec un signe faux : (k − ½)."},
+"Q3": {"C1": "Obtient −78 nm puis écrit e ≈ 78 nm.", "C2": "Écrit Couleur verte d'après le document 1."},
+"Q4": {"C1": "Écrit qu'il faut mesurer plusieurs couches.", "C2": "Écrit l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e ≈ 81 nm après division."},
+"Q5": {"C1": "Cite la précision de la règle comme source."},
+"Q6": {"C1": "Intervalle centré sur 1,9 cm, d = 1,9 ± 0,1 cm.", "C2": "Bornes 1,8 et 2,0 liées à la précision de lecture."},
+"Q7": {"C1": "Écrit une conversion cm → m, pas µm → nm."},
+"Q8": {"C1": "Écrit 75,48 ± 2,557 sans aucune unité.", "C2": "Écrit z ≈ 1 < 2 : compatible."},
+"Q9": {"C1": "Donne 9 couches sur 1,9 cm, échelle 1 µm ↔ 1,8 cm.", "C2": "Écrit e = 6,5×10-2 µm après mauvaise parenthèse.", "C3": "Passe aux valeurs numériques, sans λ = 4·nfort·e.", "C4": "Conclut bleu pour λ ≈ 4,4×10² nm."}
+},
+"reports_erreur": ["Q3.C1"],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1- Condition d'interférence : δ = (k + ½)·λ, k entié",
+"Q2": "2- - e = (k + ½)·λ/(2·nfort)\n- soit l'expression de e",
+"Q3": "3- - k = 0 d'où e = k·λ/(2·nfort) = 0\n- soit e = 0 nm\n- or λ = 530 nm donc Couleur verte",
+"Q4": "4- - cours : pour être précis il faut répéter la mesure et faire une moyenne\n- échelle 1 µm ↔ 2,6 cm\n- e = 1,9/(9/2,6) = 0,55 µm",
+"Q5": "5- - source : la lecture sur la règle (graduation), les couches pas réguliere",
+"Q6": "6- - cours : une valeur mesurée s'accompagne d'une incertitude\n- d = 1,9 cm\n- intervalle en nm : [18 000 000 ; 20 000 000] nm",
+"Q7": "7- - cours : micro = 10-6 et nano = 10-9\n- soit les préfixes",
+"Q8": "8- - e = 75 ± 3 nm\n- z = |75 − 0|/3 = 25\n- soit z ≈ 25 > 2 : incompatible",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = (k + ½)·λ au lieu de k·λ."},
+"Q2": {"C1": "Recopie e = (k + ½)·λ/(2·nfort) sans démonstration.", "C2": "Expression finale de e correctement isolée."},
+"Q3": {"C1": "Écrit e = 0 nm en oubliant le ½.", "C2": "Donne Couleur verte pour λ = 530 nm."},
+"Q4": {"C1": "Donne une règle du cours, sans l'appliquer.", "C2": "Écrit l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e = 0,55 µm : parenthèses mal placées."},
+"Q5": {"C1": "Cite la lecture sur la règle comme source d'incertitude."},
+"Q6": {"C1": "Parle du cours sur l'incertitude, sans intervalle centré.", "C2": "Donne un intervalle en nm au lieu de cm."},
+"Q7": {"C1": "Rappelle les préfixes micro et nano du cours."},
+"Q8": {"C1": "Écrit e = 75 ± 3 nm.", "C2": "z = 25 à partir de e = 0 : incompatible (report)."},
+"Q9": {}
+},
+"reports_erreur": ["Q8.C2"],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "Question 1 : δ = k·λ (k entier) ⇒ interférences constructives.",
+"Q2": "Question 2 : Données : δ = 2·nfort·e − λ/2 = k·λ\n⇒ 2·nfort·e = (k + ½)·λ\n=> e = (k + ½)·λ/(2·nfort)",
+"Q3": "Question 3 : Données : λ = 530 nm ; k = 0 ; nfort = 1,7\n⇒ e = 530/(4×1,7) = 78 nm soit e ≈ 78 nm\n⇒ Couleur verte",
+"Q4": "Question 4 : Mesurer plusieurs couches pour gagner en précision.\nÉchelle : 1 µm ↔ 2,6 cm\nDonnées : 9 couches sur 1,9 cm\n⇒ e = (1,9/9)/2,6 = 8,1.10^-2 µm\n⇒ e ≈ 81 nm",
+"Q5": "Question 5 : Source d'incertitude : précision de la règle (graduation au mm).",
+"Q6": "Question 6 : Données : d = 1,9 cm ± 0,1 cm ⇒ intervalle centré sur 1,9 cm\n=> bornes : −1,9 + 0,1 = −1,8 ; −1,9 − 0,1 = −2,0 cm",
+"Q7": "Question 7 : Conversion µm → nm : 1 µm = 1 000 nm donc e (µm) × 1 000 = e (nm)",
+"Q8": "Question 8 : e = 75 ± 3 nm\n⇒ z = |75 − 78|/3 = 1\n=> z ≈ 1 < 2 : compatible",
+"Q9": "Question 9 : Données : 9 couches sur 1,9 cm ; lecture 1 µm ↔ 1,75 cm\n⇒ e = (1,9/9)/1,75 = 1,2.10^-1 µm soit e ≈ 1,2.10^2 nm\n=> λ = 4·nfort·e"
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = k·λ avec k entier."},
+"Q2": {"C1": "Écrit δ = 2·nfort·e − λ/2 = k·λ.", "C2": "Isole e : e = (k + ½)·λ/(2·nfort)."},
+"Q3": {"C1": "Calcule e = 530/(4×1,7) puis écrit e ≈ 78 nm.", "C2": "Écrit Couleur verte pour 530 nm."},
+"Q4": {"C1": "Indique qu'il faut mesurer plusieurs couches.", "C2": "Écrit l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e ≈ 81 nm après calcul."},
+"Q5": {"C1": "Cite la précision de la règle comme source."},
+"Q6": {"C1": "Intervalle centré sur 1,9 cm, d = 1,9 ± 0,1 cm.", "C2": "Bornes −1,8 et −2,0 : erreur de signe."},
+"Q7": {"C1": "Écrit 1 µm = 1 000 nm pour convertir."},
+"Q8": {"C1": "Écrit e = 75 ± 3 nm.", "C2": "Écrit z ≈ 1 < 2 : compatible."},
+"Q9": {"C1": "Lit 1 µm ↔ 1,75 cm au lieu de 1,8 cm.", "C2": "Écrit e ≈ 1,2.10^2 nm.", "C3": "Écrit λ = 4·nfort·e.", "C4": "Ne conclut pas sur la couleur : réponse incomplète."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1) ~~δ = λ~~ δ = k·λ ⇒ interférences constructives (k entier)",
+"Q2": "2) ~~e = k·λ/(2·nfort)~~ ⇒ e = (k + ½)·λ/(2·nfort)",
+"Q3": "3) Données : λ = 530 nm, k = 0 ⇒ e = λ/(4×1,7) ≈ 78 nm\n⇒ couleur jaune",
+"Q4": "4) Mesurer plusieurs couches pour gagner en précision\n⇒ échelle 1 µm ↔ 2,6 cm\n⇒ e = (1,9/9)/2,6 = 8,1×10^-2 µm ⇒ e ≈ 81 nm",
+"Q5": "5) ~~Erreur de mesure~~ Une source d'incertitude : la précision de la règle (graduation au mm)",
+"Q6": "6) d ≈ 1,9 cm ⇒ intervalle centré sur 1,9 cm : [1,8 ; 2,0] cm\n⇒ bornes 1,8 et 2,0 cohérentes avec la précision de lecture",
+"Q7": "7) 1 000 correspond au nombre de simulations (Nsim)",
+"Q8": "8) e = 75 ± 3 nm\nz = |75 − 78|/3 ≈ 1\n⇒ z ≈ 1 < 2 : compatible",
+"Q9": "9) 9 couches sur 1,9 cm ; échelle 1 µm ↔ 1,8 cm\n⇒ e = (1,9/9)/1,8 ≈ 0,117 µm ⇒ e ≈ 1,2×10^2 nm\n⇒ λ = 4·nfort·e"
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = k·λ après une rature."},
+"Q2": {"C1": "Passe à la conclusion sans l'égalité de δ.", "C2": "Écrit e = (k + ½)·λ/(2·nfort) correctement."},
+"Q3": {"C1": "Calcule e = λ/(4×1,7) puis écrit e ≈ 78 nm.", "C2": "Répond couleur jaune, sans lire le document."},
+"Q4": {"C1": "Précise qu'il faut mesurer plusieurs couches.", "C2": "Indique l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e ≈ 81 nm après calcul."},
+"Q5": {"C1": "Cite la précision de la règle comme source d'incertitude."},
+"Q6": {"C1": "Intervalle [1,8 ; 2,0] cm centré sur 1,9 cm.", "C2": "Bornes 1,8 et 2,0 justifiées par la lecture."},
+"Q7": {"C1": "Dit que 1 000 est le nombre de simulations."},
+"Q8": {"C1": "Écrit e = 75 ± 3 nm.", "C2": "Calcule z ≈ 1 et conclut compatible."},
+"Q9": {"C1": "Utilise 9 couches sur 1,9 cm avec 1 µm ↔ 1,8 cm.", "C2": "Écrit e ≈ 1,2×10^2 nm.", "C3": "Écrit λ = 4·nfort·e.", "C4": "S'arrête à l'expression de λ, sans valeur ni couleur."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E006", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "Q1. Données : interférences constructives si δ = k·λ, k entier.",
+"Q2": "",
+"Q3": "Q3. Données : λ = 530 nm, nfort = 1,7. Donc e ≈ 78 nm. Couleur bleue.",
+"Q4": "Q4. Utilisation de l'échelle (1 µm ↔ 2,6 cm) : e = 2,1.10^-1 µm.",
+"Q5": "",
+"Q6": "",
+"Q7": "Q7. Le 1 000 est bon car on trouve bien le résultat de la question 8.",
+"Q8": "",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = k·λ avec k entier."},
+"Q2": {},
+"Q3": {"C1": "Écrit e ≈ 78 nm après calcul.", "C2": "Écrit couleur bleue pour λ = 530 nm."},
+"Q4": {"C1": "Pas de plusieurs couches, seul le résultat est écrit.", "C2": "Écrit l'échelle 1 µm ↔ 2,6 cm.", "C3": "Donne e = 2,1.10^-1 µm sans démarche."},
+"Q5": {},
+"Q6": {},
+"Q7": {"C1": "Justifie le 1 000 par le résultat à démontrer."},
+"Q8": {},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1- Condition d'interférences constructives : δ = k·λ (k entier)",
+"Q2": "2- je pars de δ = 2·nfort·e − λ/2 = k·λ\n   2·nfort·e = (k + ½)·λ\n   e = (k + ½)·λ/(2·nfort)",
+"Q3": "3- Recopie : e pour λ = 530 nm\n   e = 530/(4×1,7) = 530/6,8\n   e ≈ 78 nm\n   Couleur verte",
+"Q4": "4- Recopie : Mesurer plusieurs couches pour gagner en précision\n   j'utilise l'échelle (1 µm ↔ 2,6 cm)\n   1,9/9 = 0,211\n   0,211/2,6 = 0,0812 µm\n   e ≈ 81 nm",
+"Q5": "5- Source d'incertitude : précision de la règle (graduation au mm)",
+"Q6": "6- d ∈ [0 ; 1,9] cm\n   bornes 1,8 et 2,0 cm (précision de lecture)",
+"Q7": "7- Le 1 000 est nécessaire.",
+"Q8": "8- e = 75 ± 3 nm\n   z = |75 − 78|/3 = 1\n   z ≈ 1 < 2 : compatible",
+"Q9": "9- 9 couches sur 1,9 cm\n   j'utilise l'échelle de la figure 3 : 1 µm ↔ 2,6 cm\n   e = (1,9/9)/2,6 = 8,1×10-2 µm\n   e = 8,1×10-6 m\n   λ = 4·nfort·e = 4×1,7×8,1×10-2 = 0,55 µm\n   couleur bleue"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la condition δ = k·λ."},
+"Q2": {"C1": "Part de δ = 2·nfort·e − λ/2 = k·λ.", "C2": "Isole e correctement : e = (k + ½)·λ/(2·nfort)."},
+"Q3": {"C1": "Écrit e ≈ 78 nm après calcul.", "C2": "Écrit Couleur verte sans phrase."},
+"Q4": {"C1": "Écrit qu'il faut mesurer plusieurs couches.", "C2": "Utilise l'échelle 1 µm ↔ 2,6 cm.", "C3": "Écrit e ≈ 81 nm après deux divisions."},
+"Q5": {"C1": "Cite la précision de la règle comme source."},
+"Q6": {"C1": "Donne d ∈ [0 ; 1,9] cm, intervalle non centré.", "C2": "Écrit les bornes 1,8 et 2,0 cm."},
+"Q7": {"C1": "Affirme le 1 000 sans justification."},
+"Q8": {"C1": "Écrit e = 75 ± 3 nm.", "C2": "Écrit z ≈ 1 < 2 : compatible."},
+"Q9": {"C1": "Utilise l'échelle de la figure 3, 1 µm ↔ 2,6 cm.", "C2": "Écrit e = 8,1×10-6 m : mauvaise puissance de 10.", "C3": "Écrit λ = 4·nfort·e avec ses valeurs.", "C4": "Conclut couleur bleue pour λ = 0,55 µm."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E008", "exercice_id": "la-couleur-des-scarabees",
+"reponses": {
+"Q1": "1.1 Données : interférence constructive si δ = k·λ, k entié",
+"Q2": "1.2 Recopie : e = (k + ½)·λ/(2·nfort)",
+"Q3": "1.3 AN : e = 530/(4×1,7) = 7,8×10^1 µm\nd'où couleur verte",
+"Q4": "1.4 Données : 1 couche = 1,9 cm\nÉchelle : 1 cm ↔ 2,6 µm\nAN : e = 1,9 × 2,6 = 4,9 µm",
+"Q5": "1.5 Source : erreur de lecture sur la règle",
+"Q6": "1.6 Données : d = 1,9 cm ± 0,1 cm\nIntervalle centré sur 1,9 cm : [1,8 ; 2,0] cm\nBornes 1,8 et 2,0 cohérentes avec la précision de lecture",
+"Q7": "1.7 AN : 1 000 car le résultat doit donner 75 nm",
+"Q8": "1.8 AN : e = 75,48 ± 2,557 (sortie du programme)\nz = |75,48 − 78|/2,557 = 0,99\nz ≈ 1 < 2 : compatible",
+"Q9": "1.9 Données : abscisse 1,9 cm ; ordonnée 9\nAN : e = 2·(1,9/9)/1,8 = 2,35×10^-1 µm\nλ = 2·nfort·e = 2×1,7×0,235 = 0,80 µm\nλ ≈ 800 nm donc couleur rouge"
+},
+"justifications": {
+"Q1": {"C1": "Écrit δ = k·λ, k entier."},
+"Q2": {"C1": "Recopie le résultat e sans calcul.", "C2": "Écrit e = (k + ½)·λ/(2·nfort), bien isolé."},
+"Q3": {"C1": "Écrit e = 7,8×10^1 µm : puissance et unité fausses.", "C2": "Conclut couleur verte pour 530 nm."},
+"Q4": {"C1": "Mesure une seule couche de 1,9 cm.", "C2": "Échelle inversée : 1 cm ↔ 2,6 µm.", "C3": "Omis : e = 4,9 µm, pas e ≈ 81 nm (ajustement)."},
+"Q5": {"C1": "Cite la lecture sur la règle comme source."},
+"Q6": {"C1": "Intervalle centré sur 1,9 cm, [1,8 ; 2,0] cm.", "C2": "Bornes 1,8 et 2,0 justifiées par la lecture."},
+"Q7": {"C1": "Justifie le 1 000 par le résultat final attendu."},
+"Q8": {"C1": "Écrit e = 75,48 ± 2,557, sans unité.", "C2": "Conclut z ≈ 1 < 2 : compatible."},
+"Q9": {"C1": "Lit abscisse 1,9 cm et ordonnée 9, grandeurs inversées.", "C2": "Écrit e = 2,35×10^-1 µm, expression fausse.", "C3": "Écrit λ = 2·nfort·e au lieu de 4.", "C4": "Donne λ ≈ 800 nm, hypothèse rouge."}
+},
+"reports_erreur": [],
+"ajustement": "Q4 : une seule couche et échelle inversée donnent e = 4,9 µm ; e ≈ 81 nm (C3 VALIDÉ) ne peut donc pas être écrit, C3 est omis."}
+]
