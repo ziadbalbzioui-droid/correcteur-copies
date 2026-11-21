@@ -1,0 +1,430 @@
+[
+  {
+    "eleve_id": "E010",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "1.1\n- pH = -log[H3O+]\n- Conclusion : pH < 7 acide, pH > 7 bazik",
+      "Q2": "1.2\n- [CO3^2-] ≈ 0,22 mol/L",
+      "Q3": "",
+      "Q4": "1.4\n- [HO-] = Ke/10^(-pH) = 10^-14/10^-11,8\n- Donc [HO-] ≈ 6,3×10^-3 mol/L",
+      "Q5": "1.5\n- [HO-] = 6,3×10^-3 mol/L, sol tres basique (pH 11,8)\n- Conclusion : reaction non totale donc base faible",
+      "Q6": "1.6\n- CO3^2- + H+ → HCO3-\n- HCO3- + H+ → H2CO3\n- H3O+ → H2O + H+\n- Donc : on additionne les 2 etapes → CO3^2- + 2H3O+ → H2CO3 + 2H2O",
+      "Q7": "1.7\n- c1 = cA × Veq / V1 = 5,00×10^-3 × 17,0 / 10,0\n- c1 ≈ 8,5×10^-3 mol/L\n- c0 = 10 × c1 ≈ 8,5×10^-2 mol/L",
+      "Q8": "1.8\n- n entre 6,0×10^-3 et 1,0×10^-2 mol\n- V = n/c0 = 6,0×10^-3/8,5×10^-2 ≈ 0,71 L\n- 1,0×10^-2/8,5×10^-2 ≈ 1,18 L\n- Conclusion : bcp plus que la lessive du commerce"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Parle du pH sans définir l'espèce basique : aucun élément juste."
+      },
+      "Q2": {
+        "C1": "Donne 0,22 mol/L sans écrire l'expression littérale de la concentration.",
+        "C2": "Ne précise aucune stœchiométrie, seulement le résultat numérique."
+      },
+      "Q3": {},
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) avec le remplacement des valeurs.",
+        "C2": "Obtient 6,3×10^-3 mol/L, résultat correct."
+      },
+      "Q5": {
+        "C1": "Argument sur le pH de la solution, sans rapport avec la comparaison.",
+        "C2": "Conclut réaction non totale, donc base faible."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples du carbonate et de l'eau.",
+        "C2": "Additionne les deux étapes pour obtenir l'équation globale."
+      },
+      "Q7": {
+        "C1": "Écrit c1 = cA×Veq/V1 sans facteur 2 : relation fausse.",
+        "C2": "Trouve c1 = 8,5×10^-3 mol/L ; la valeur 4,25×10^-3 n'apparaît pas.",
+        "C3": "Écrit c0 = 10×c1 ≈ 8,5×10^-2, calcul juste sur sa valeur."
+      },
+      "Q8": {
+        "C1": "Donne l'encadrement de n pour une eau dure.",
+        "C2": "Calcule V avec une puissance de 10 fausse : 0,71 à 1,18 L.",
+        "C3": "Compare à la lessive du commerce : volume bien plus grand."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": "Q2.C1 (expression littérale absente, imposée par l'erreur) et Q7.C2 (c1 = 4,25×10^-3 impossible après oubli du facteur 2) : critères rattachés par omission."
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "1) Selon Brønsted, une espèce basique est une espèce qui peut fixer un proton H+. Nous retenons cette définition.",
+      "Q2": "2) Nous avons m = 3,0 g, M = 138,0 g/mol et V = 100,0 mL = 0,1000 L.\nOr C = m/(M·V) = 3,0/(138,0×0,1000), soit C ≈ 0,22 mol/L.\nOr K2CO3 → 2K+ + CO3^2-, donc une mole de K2CO3 donne une mole d'ions carbonate.\nD'où [CO3^2-] = 0,22 mol/L.",
+      "Q3": "3) L'équation de la réaction est : CO3^2- + H2O ⇄ HCO3- + HO-.\nOr il y a transfert d'un proton de H2O vers CO3^2-, soit une réaction acido-basique.",
+      "Q4": "4) Nous avons pH = 11,8, donc [H3O+] = 10^(-pH).\nOr [HO-] = Ke/[H3O+] = Ke/10^(-pH) = 10^-14/10^-11,8.\nD'où [HO-] ≈ 6,3.10^-3 mol/L.",
+      "Q5": "5) Nous avons [HO-] ≈ 6,3.10^-3 mol/L.\nD'où l'ion carbonate est une base forte.",
+      "Q6": "6) Demi-équations :\nCO3^2- + H+ = HCO3-\nHCO3- + H+ = H2CO3\nH3O+ = H2O + H+\nOr on additionne les deux étapes : CO3^2- + H3O+ → HCO3- + H2O, puis HCO3- + H3O+ → H2CO3 + H2O.\nSoit CO3^2- + 2H3O+ → H2CO3 + 2H2O.",
+      "Q7": "7) À l'équivalence : n(CO3^2-) = 2 × n(H3O+) versé, soit c1 × V1 = 2 × cA × Veq.\nOr c1 = 2 × cA × Veq / V1 = 2 × 5,00.10^-3 × 17,0 / 10,0.\nD'où c1 ≈ 1,7.10^-3 mol/L.\nSoit c0 = 10 × c1 = 10 × 1,7.10^-3 = 1,7.10^-2 mol/L.",
+      "Q8": "8) Pour une eau très dure : 1,5.10^-2 ≤ n ≤ 2,5.10^-2 mol.\nOr V = n/cA = 1,5.10^-2 / 5,00.10^-3 = 3,0 L, et 2,5.10^-2 / 5,00.10^-3 = 5,0 L.\nD'où V entre 3,0 L et 5,0 L."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique comme capable de fixer un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit C = m/(M·V) et l'application numérique, 0,22 mol/L.",
+        "C2": "Indique qu'une mole de K2CO3 libère une mole de carbonate."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O ⇄ HCO3- + HO- avec transfert de proton."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) puis remplace par les valeurs.",
+        "C2": "Trouve 6,3.10^-3 mol/L, résultat juste."
+      },
+      "Q5": {
+        "C1": "Passe directement à la conclusion, sans comparer [HO-] à C.",
+        "C2": "Conclut base forte, contradictoire avec la valeur de [HO-]."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Additionne les deux étapes pour retrouver l'équation globale."
+      },
+      "Q7": {
+        "C1": "Écrit n(CO3^2-) = 2×n(H3O+) : facteur 2 mal placé.",
+        "C2": "Calcule c1 ≈ 1,7.10^-3 mol/L, résultat faux par erreur de calcul.",
+        "C3": "Multiplie c1 par 10 : c0 ≈ 1,7.10^-2 mol/L."
+      },
+      "Q8": {
+        "C1": "Utilise l'intervalle d'une eau très dure, pas celui de l'eau dure.",
+        "C2": "Donne V entre 3,0 et 5,0 L en divisant par cA, valeur recopiée.",
+        "C3": "Ne compare pas le volume à la lessive commerciale."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "Q1. Une espece basique est une espece qui peut capter un proton H+ (c'est-a-dire un ion H+ en solution). Donc la base accepte des protons.",
+      "Q2": "Q2. La concentration C de la solution S se calcule par C = m/(M.V), soit C = 3,0/(138,0 × 0,1000) = 0,22 mol/L.\nChaque mole de K2CO3 dissoute apporte une mole d'ions carbonate (c'est-a-dire une mole de CO3^2- par mole de sel).\nDonc [CO3^2-] = 0,22 mol/L.",
+      "Q3": "Q3. L'equation de la reaction entre CO3^2- et H2O est : CO3^2- + H2O ⇄ HCO3- + HO- (c'est-a-dire une reaction acido-basique).",
+      "Q4": "Q4. [HO-] = [H3O+]/Ke, donc [HO-] = 10^-11,8 / 10^-14 = 10^2,2 soit 10^-2,2 ≈ 1,6.10^-2 mol/L.",
+      "Q5": "Q5. On a [HO-] ≈ 1,6.10^-2 mol/L ≪ C = 0,22 mol/L.\nDonc la reaction est non totale, donc l'ion carbonate est une base faible.",
+      "Q6": "Q6. Demi-equations : CO3^2- + H+ = HCO3- ; HCO3- + H+ = H2CO3 ; H3O+ = H2O + H+.\nOn additionne les deux etapes, donc l'equation globale : CO3^2- + 2H3O+ → H2CO3 + 2H2O.",
+      "Q7": "Q7. Pour demontrer la relation a l'equivalence, on part de c1 = cA × Veq / V1 (c'est le resultat qu'on veut trouver, donc on le suppose juste).\nDonc c1 = 5,00.10^-3 × 17,0 / 10,0 = 8,5.10^-3 mol/L.\nDilution : c0 = 10 × c1 = 10 × 8,5.10^-3 = 8,5.10^-2 mol/L.",
+      "Q8": "Q8. Pour l'eau dure, 6,0.10^-3 ≤ n ≤ 1,0.10^-2 mol.\nDonc V = n × c0 : 6,0.10^-3 × 8,5.10^-2 = 5,1.10^-4 L et 1,0.10^-2 × 8,5.10^-2 = 8,5.10^-4 L.\nSoit 5,1.10^-4 L ≤ V ≤ 8,5.10^-4 L."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique comme capable de capter un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit C = m/(M.V) puis 3,0/(138,0 × 0,1000) = 0,22 mol/L.",
+        "C2": "Précise qu'une mole de sel donne une mole de CO3^2-."
+      },
+      "Q3": {
+        "C1": "Écrit l'équation CO3^2- + H2O ⇄ HCO3- + HO-, bien équilibrée."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = [H3O+]/Ke : rapport inversé.",
+        "C2": "Obtient 1,6.10^-2 mol/L après un signe faux dans l'exposant."
+      },
+      "Q5": {
+        "C1": "Écrit [HO-] ≪ C avec ses valeurs, 1,6.10^-2 et 0,22.",
+        "C2": "Conclut réaction non totale, donc base faible."
+      },
+      "Q6": {
+        "C1": "Donne les demi-équations des couples carbonate et eau.",
+        "C2": "Additionne les deux étapes pour obtenir l'équation globale."
+      },
+      "Q7": {
+        "C1": "Part de c1 = cA×Veq/V1, en supposant le résultat à démontrer.",
+        "C2": "Calcule c1 = 8,5.10^-3 mol/L à partir de cette expression.",
+        "C3": "Écrit c0 = 10×c1 = 8,5.10^-2, calcul juste sur sa valeur."
+      },
+      "Q8": {
+        "C1": "Donne l'encadrement de n pour une eau dure.",
+        "C2": "Calcule V = n×c0 : 5,1.10^-4 à 8,5.10^-4 L.",
+        "C3": "Aucune comparaison avec la lessive commerciale n'est écrite."
+      }
+    },
+    "reports_erreur": ["Q5.C1", "Q7.C3"],
+    "ajustement": "Q8.C3 : avec V = n×c0 le volume reste inférieur à 50 mL, comparaison impossible : critère rattaché par omission."
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "1- Je retiens la definition de Bronsted : une espece basique est une espece qui capte un proton H+.",
+      "Q2": "2- Je calcule C :\nC = m/(M.V) = 3,0/(138,0 x 0,1000) ≈ 0,22 mol/L\nJ'utilise 1 CO3^2- par K2CO3 donc [CO3^2-] = 0,22 mol/L",
+      "Q3": "3- CO3^2- + H2O → HCO3 + HO-",
+      "Q4": "4- [HO-] = Ke/10^(-pH)\n= 10^-14 / 10^-11,8\n≈ 6,3.10^-2 mol/L",
+      "Q5": "5- [HO-] ≈ 6,3.10^-2 mol/L ≪ C = 0,22 mol/L\nJe conclus : reaction non totale, donc base faible",
+      "Q6": "6- Demi-eq : CO3^2- + H+ = HCO3-\nHCO3- + H+ = H2CO3\nH3O+ = H2O + H+\nJ'additionne les 2 etapes : CO3^2- + 2H3O+ → H2CO3 + 2H2O",
+      "Q7": "7- c1 ≈ 8,5.10^-3 mol/L\nc0 ≈ 8,5.10^-2 mol/L",
+      "Q8": "8- Eau dure : 6,0.10^-3 ≤ n ≤ 1,0.10^-2 mol\nV = n/c0 = 6,0.10^-3 / 8,5.10^-2 ≈ 0,0071 L\n1,0.10^-2 / 8,5.10^-2 ≈ 0,012 L\nIl faut bien rincer le linge apres."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique comme espèce qui capte un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit C = m/(M.V) ≈ 0,22 mol/L, calcul posé.",
+        "C2": "Indique 1 CO3^2- par K2CO3, stœchiométrie correcte."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O → HCO3 + HO-, charges non conservées."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) avec remplacement numérique.",
+        "C2": "Donne 6,3.10^-2 mol/L : puissance de 10 fausse."
+      },
+      "Q5": {
+        "C1": "Écrit [HO-] ≈ 6,3.10^-2 ≪ C = 0,22 avec ses valeurs.",
+        "C2": "Conclut réaction non totale, donc base faible."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Additionne les deux étapes pour l'équation globale."
+      },
+      "Q7": {
+        "C1": "Donne c1 sans relation ni expression littérale.",
+        "C2": "Donne c1 ≈ 8,5.10^-3 mol/L sans aucune démarche.",
+        "C3": "Donne c0 ≈ 8,5.10^-2 mol/L sans justifier le facteur."
+      },
+      "Q8": {
+        "C1": "Donne l'intervalle 6,0.10^-3 à 1,0.10^-2 mol pour l'eau dure.",
+        "C2": "Calcule V avec une puissance de 10 fausse : 0,0071 et 0,012 L.",
+        "C3": "Ajoute un conseil de rinçage, sans comparaison au commercial."
+      }
+    },
+    "reports_erreur": ["Q5.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "Q1.\n- Espèce basique (Brønsted) : espèce qui peut fixer un proton H+",
+      "Q2": "Q2.\n- AN : [CO3^2-] = 3,0 / (138,0 × 0,1000) = 2,2×10-3 mol/L\n- Il y a 2 K+ par K2CO3 donc on multiplie par 2\n- AN : [CO3^2-] = 2 × 2,2×10-3 = 4,4×10-3 mol/L",
+      "Q3": "Q3.\n- CO3^2- + H2O ⇄ HCO3- + HO-\n- Réaction acido-basique : H2O cède un proton à CO3^2-",
+      "Q4": "Q4.\n- AN : [HO-] = 10 (pKe - pH) = 10 (14,0 - 11,6) ≈ 2,5×102 mol/L",
+      "Q5": "Q5.\n- Cette réaction est non totale, donc l'ion carbonate est une base faible",
+      "Q6": "Q6.\n- CO3^2- + 2 e- = HCO3-\n- 2 H2O + 2 e- = H2 + 2 HO-\n- En additionnant les deux étapes : CO3^2- + 2 H3O+ → H2CO3 + 2 H2O",
+      "Q7": "",
+      "Q8": "Q8.\n- Eau dure : 6,0×10-3 ≤ n ≤ 1,0×10-2 mol\n- AN : V = n / c0 = 6,0×10-3 / 4,25×10-2 = 0,14 L\n- AN : V = 1,0×10-2 / 4,25×10-2 = 0,24 L\n- Donc V entre 0,14 et 0,24 L\n- Volume bien plus grand que les 50 à 150 mL de lessive commerciale"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique par la capture d'un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit 3,0/(138,0×0,1000) = 2,2×10-3 : puissance de 10 erronée.",
+        "C2": "Multiplie la concentration par 2 à cause des ions K+."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O ⇄ HCO3- + HO-, correcte."
+      },
+      "Q4": {
+        "C1": "Écrit 10 (pKe - pH) : signe inversé dans la manipulation.",
+        "C2": "Obtient 2,5×102 mol/L en recopiant pH = 11,6."
+      },
+      "Q5": {
+        "C1": "Aucune comparaison chiffrée de [HO-] à C.",
+        "C2": "Conclut réaction non totale, donc base faible."
+      },
+      "Q6": {
+        "C1": "Écrit des demi-équations avec électrons, sans H+ ni couples.",
+        "C2": "Additionne les deux étapes pour obtenir l'équation globale."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Donne l'intervalle 6,0×10-3 à 1,0×10-2 mol pour eau dure.",
+        "C2": "Donne V entre 0,14 et 0,24 L avec c0 = 4,25×10-2.",
+        "C3": "Compare au commercial : volume plus grand que 50 à 150 mL."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "Q1. Définir une espèce basique selon Brønsted : une espèce basique est une espèce qui peut capter un proton H+.\nConclusion : elle accepte un proton H+.",
+      "Q2": "Q2. Calculer la concentration en ions carbonate dans S.\nDonnées : m = 3,0 g, M = 138,0 g/mol, V = 100,0 mL = 0,1000 L.\nD'après le doc 2, C = m/(M·V) = 3,0/(138,0×0,1000) ≈ 0,22 mol/L.\nChaque K2CO3 donne un seul ion carbonate, donc [CO3^2-] = 0,22 mol/L.",
+      "Q3": "Q3. Écrire l'équation de la réaction entre CO3^2- et H2O.\nIl s'agit d'une réaction acido-basique : CO3^2- + H2O ⇄ HCO3- + HO-.",
+      "Q4": "Q4. En déduire la concentration en ions HO- dans S.\nAvec pH = 11,8 : [HO-] = Ke/10^(-pH) = 10^-14/10^-11,8.\nSoit [HO-] = 10^(-14+11,8) = 10^2,2 ≈ 1,6×10^2 mol/L.",
+      "Q5": "Q5. [HO-] et concentration apportée en carbonate.\nOn a [HO-] ≈ 1,6×10^2 mol/L.\nConclusion : l'ion carbonate est donc une base.",
+      "Q6": "Q6. Écrire les demi-équations acido-basiques.\nCO3^2- + H+ = HCO3- ; HCO3- + H+ = H2CO3 ; H3O+ = H2O + H+.\nÉquation support : CO3^2- + 2 H3O+ → H2CO3 + 2 H2O.",
+      "Q7": "",
+      "Q8": "Q8. Déterminer un encadrement du volume (d'après le doc 1, étiquette).\nEau dure : 6,0×10^-3 ≤ n ≤ 1,0×10^-2 mol.\nAvec c0 = 4,25×10^-2 mol/L, V = n/c0 donc 0,14 L ≤ V ≤ 0,24 L.\nConclusion : ce volume est bien plus grand que les 50 à 150 mL de lessive commerciale."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique comme capable de capter un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit C = m/(M·V) avec application numérique, 0,22 mol/L.",
+        "C2": "Chaque K2CO3 donne un seul ion carbonate, stœchiométrie correcte."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O ⇄ HCO3- + HO- comme réaction acido-basique."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH), puis remplace par les valeurs.",
+        "C2": "Obtient 1,6×10^2 mol/L : signe faux dans l'exposant."
+      },
+      "Q5": {
+        "C1": "Pose [HO-] sans la comparer à la concentration en carbonate.",
+        "C2": "Conclut à une base sans qualifier sa force : réponse incomplète."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Recopie l'équation globale sans justifier sa construction."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Donne l'intervalle 6,0×10^-3 à 1,0×10^-2 mol pour eau dure.",
+        "C2": "Donne 0,14 L ≤ V ≤ 0,24 L avec c0 = 4,25×10^-2.",
+        "C3": "Compare à la lessive commerciale : volume bien plus grand."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "Q1. espèce basique = espèce qui capte un proton H+ ⇒ Brønsted\nConclusion : base = accepteur de H+",
+      "Q2": "Q2. C = m/(M·V) = 3,0/(138,0 × 0,1000) ⇒ C ≈ 0,22 mol/L\nK2CO3 → 2 K+ + CO3^2- ⇒ 1 CO3^2- par K2CO3 ⇒ [CO3^2-] = 0,22 mol/L",
+      "Q3": "Q3. CO3^2- + H2O ⇄ HCO3- + HO-",
+      "Q4": "Q4. pH = 11,8 ⇒ [H3O+] = 10^-11,8\n[HO-] = Ke/10^(-pH) = 10^-14/10^-11,8 ⇒ [HO-] ≈ 6,3×10^-3 mol/L",
+      "Q5": "Q5. [HO-] = 6,3×10^-3 ≪ C = 0,22\nDonc : réaction non totale, donc base faible",
+      "Q6": "Q6. CO3^2- + H+ ⇒ HCO3-\nHCO3- + H+ ⇒ H2CO3\nH3O+ ⇒ H2O + H+\nDonc : CO3^2- + 2 H3O+ ⇒ H2CO3 + 2 H2O",
+      "Q7": "Q7. à l'équivalence : n(H3O+) versé = 2 × n(CO3^2-) ⇒ cA × Veq = 2 × c1 × V1\nc1 = 5,00×10^-3 × 7,0 / (2 × 10,0) ⇒ c1 ≈ 1,75×10^-3 mol/L",
+      "Q8": "Q8. eau très dure : 1,5×10^-2 ≤ n ≤ 2,5×10^-2 mol\nV = n/c0 avec c0 = 1,75×10^-2 mol/L ⇒ 0,86 L ≤ V ≤ 1,43 L\nvolume bien plus grand que 50-150 mL (lessive commerciale)"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit une espèce basique comme capable de capter un proton H+."
+      },
+      "Q2": {
+        "C1": "Écrit C = m/(M·V) ⇒ 0,22 mol/L, calcul correct.",
+        "C2": "Indique 1 CO3^2- par K2CO3 après la dissolution."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O ⇄ HCO3- + HO-, équation juste."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) avec pH = 11,8.",
+        "C2": "Trouve 6,3×10^-3 mol/L, résultat juste."
+      },
+      "Q5": {
+        "C1": "Écrit [HO-] = 6,3×10^-3 ≪ C = 0,22 avec le signe ≪.",
+        "C2": "Conclut réaction non totale, donc base faible."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Donne l'équation globale sans argument sur l'enchaînement."
+      },
+      "Q7": {
+        "C1": "Écrit n(H3O+) = 2×n(CO3^2-), relation avec facteur 2.",
+        "C2": "Calcule c1 ≈ 1,75×10^-3, Veq recopié faux (7,0 mL).",
+        "C3": "Aucune conversion en c0 : dilution absente de la copie."
+      },
+      "Q8": {
+        "C1": "Utilise l'intervalle d'une eau très dure, pas celui de l'eau dure.",
+        "C2": "Donne 0,86 à 1,43 L, avec c0 faux et intervalle très dur.",
+        "C3": "Compare le volume à 50-150 mL : volume bien plus grand."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q8.C2 : intervalle très dur et c0 faux rendent 0,14 à 0,24 L impossible : critère rattaché par omission."
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "",
+      "Q2": "2) Rép : 3,0/138,0 x 0,1000 = 2,2.10^-3 mol/L\n1 K2CO3 donne 1 CO3 pcq il y a 1 seul carbonate dc [CO3^2-] = 2,2.10^-3 mol/L",
+      "Q3": "3) CO3^2- + H2O ⇄ HCO3- + HO- pcq H2O cède un H+ au CO3 (réaction acido-basique)",
+      "Q4": "4) pH 11,8 dc [H3O+] = 10^-11,8\n[HO-] = Ke/10^(-pH) = 10^-14/10^-11,8\nRép : 6,3.10^-3 mol/L",
+      "Q5": "5) réaction non totale donc base faible, cad l'ion carbonate est une base faible",
+      "Q6": "6) demi-eq : CO3^2- + H+ = HCO3- ; HCO3- + H+ = H2CO3 ; H3O+ = H2O + H+\non additionne les 2 eq pour avoir l'eq globale CO3^2- + 2H3O+ → H2CO3 + 2H2O",
+      "Q7": "",
+      "Q8": "8) eau très dure : 1,5.10^-2 ≤ n ≤ 2,5.10^-2 mol\nV = n/c0 dc 1,5.10^-2/4,25.10^-2 = 3,53 L\n2,5.10^-2/4,25.10^-2 = 5,88 L\nRép : 3,53 L ≤ V ≤ 5,88 L, volume plus grand que la lessive du commerce (50 à 150 mL)"
+    },
+    "justifications": {
+      "Q1": {},
+      "Q2": {
+        "C1": "Écrit 3,0/138,0 x 0,1000 sans parenthèses : résultat 2,2.10^-3.",
+        "C2": "Indique 1 CO3 par K2CO3, pcq il n'y a qu'un carbonate."
+      },
+      "Q3": {
+        "C1": "Écrit CO3^2- + H2O ⇄ HCO3- + HO-, équilibrée."
+      },
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) avec remplacement des valeurs.",
+        "C2": "Donne 6,3.10^-3 mol/L, résultat juste."
+      },
+      "Q5": {
+        "C1": "Pas de comparaison chiffrée entre [HO-] et C.",
+        "C2": "Conclut réaction non totale donc base faible."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Additionne les deux équations pour obtenir l'équation globale."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Utilise l'intervalle d'eau très dure, pas celui de l'eau dure.",
+        "C2": "Écrit 3,53 à 5,88 L : puissance de 10 erronée.",
+        "C3": "Compare au commerce : volume plus grand que 50 à 150 mL."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "la-lessive-de-cendre",
+    "reponses": {
+      "Q1": "1. On sait que une espece basique est une espece qui peut fixer un proton H+, il me semble.",
+      "Q2": "2. Je pense que [CO3^2-] ≈ 0,22 mol/L",
+      "Q3": "",
+      "Q4": "4. On a [HO-] = Ke/10^(-pH) = 10^-14 / 10^-11,8 => il me semble ≈ 6,3 x 10^-3 mol/L",
+      "Q5": "5. On sait que la reaction est non totale, donc l'ion carbonate est une base faible, je pense.",
+      "Q6": "6. Nous avons les demi-equations : CO3^2- + H+ => HCO3- ; HCO3- + H+ => H2CO3 ; H3O+ => H2O + H+\nDonc CO3^2- + 2 H3O+ => H2CO3 + 2 H2O",
+      "Q7": "",
+      "Q8": "8. On sait que n est entre 6,0 x 10^-3 et 1,0 x 10^-2 mol (eau dure). On a V = n/c0 avec c0 = 4,25 x 10^-2 mol/L, il me semble donc V entre 0,14 et 0,24 L."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'espèce basique comme capable de fixer un proton H+."
+      },
+      "Q2": {
+        "C1": "Donne seulement ≈ 0,22 mol/L, sans expression ni démarche.",
+        "C2": "Ne précise pas la stœchiométrie du sel, seulement le résultat."
+      },
+      "Q3": {},
+      "Q4": {
+        "C1": "Écrit [HO-] = Ke/10^(-pH) avec remplacement des valeurs.",
+        "C2": "Obtient ≈ 6,3 x 10^-3 mol/L, résultat juste."
+      },
+      "Q5": {
+        "C1": "Pas de comparaison chiffrée de [HO-] à C.",
+        "C2": "Affirme réaction non totale, donc base faible, avec hésitation."
+      },
+      "Q6": {
+        "C1": "Écrit les demi-équations des couples carbonate et eau.",
+        "C2": "Donne l'équation globale, conclusion sans argument."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Donne l'intervalle 6,0 x 10^-3 à 1,0 x 10^-2 mol pour eau dure.",
+        "C2": "Donne V entre 0,14 et 0,24 L, avec c0 = 4,25 x 10^-2.",
+        "C3": "Aucune comparaison avec la lessive commerciale n'est écrite."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q2.C1 : expression littérale absente, imposée par l'erreur sans démarche : critère rattaché par omission."
+  }
+]
