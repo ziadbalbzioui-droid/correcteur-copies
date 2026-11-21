@@ -1,0 +1,421 @@
+[
+{
+"eleve_id": "E007",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "2- Préciser la famille qui contribue à l'acidité de la molécule : Acide carboxylique.",
+"Q3": "3- Donner la formule des espèces 1, 2 et 3 du diagramme de distribution\nEspèce 1 = H2CO3\nEspèce 2 = HCO3−\nEspèce 3 = CO3^2−",
+"Q4": "4- Préciser, en justifiant, le terme qualifiant le comportement acido-basique de l'espèce 2\nAmphotère (ampholyte). HCO3− est l'acide du couple HCO3−/CO3^2− et la base du couple H2CO3/HCO3−.",
+"Q5": "5- Donner l'expression de KA1\nJ'utilise KA1 = [HCO3−][H3O+]/([H2CO3]·c°)",
+"Q6": "6- En déduire pH = pKA1 + log([HCO3−]/[H2CO3])\npKA1 = −log([H2CO3]/([HCO3−]·[H3O+]))\nlog(a·b) = log a + log b donc je développe\npH = −log[H3O+] donc j'isole le pH\npH = pKA1 + log([HCO3−]/[H2CO3])",
+"Q7": "7- Estimer pKA1 avec la figure 2, en justifiant à partir de la relation précédente\nSi [HCO3−] = [H2CO3] alors log 1 = 0 donc pH = pKA1\nLes courbes 1 et 2 se coupent : intersection\npKA1 ≈ 6,4",
+"Q8": "8- Indiquer, en justifiant, l'espèce prédominante dans la terre de bruyère (pH ≈ 5)\nJe compare pH ≈ 5 < pKA1 ≈ 6,4\nH2CO3",
+"Q9": "9- Écrire l'équation de dissolution de Ca(OH)2(s) dans l'eau\nCa(OH)2 → Ca2+ + 2HO−",
+"Q10": "",
+"Q11": "11- [H3O+] = Ke/[HO−]\nJe calcule pH = −log[HO−] = 1,5",
+"Q12": "12- Déterminer la masse de Ca(OH)2 nécessaire pour amener le pH de la parcelle à 6,50\nJe calcule mc = 1,4×1,00×104/0,100 = 1,4×105 t\nJe lis pour pH = 5 : 1,0 mmol pour 100 g\nn(Ca2+) = 1,0×10-3 × 1,4×1011/100 = 1,4×106 mol\nn(Ca(OH)2) = n(Ca2+)\nm = 1,4×106 × 74,0 = 1,04×108 soit m ≈ 104 t\n104 t : quantité négligeable pour un hectare."
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille attendue.",
+"C2": "Réponse affirmée seule, aucune justification sur la cession de proton."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 écrite clairement.",
+"C2": "Espèce 2 = HCO3− écrite clairement.",
+"C3": "Espèce 3 = CO3^2− écrite clairement."
+},
+"Q4": {
+"C1": "Terme amphotère (ampholyte) nommé clairement.",
+"C2": "HCO3− présenté comme acide d'un couple et base de l'autre."
+},
+"Q5": {
+"C1": "Expression de KA1 écrite avec la bonne forme."
+},
+"Q6": {
+"C1": "pKA1 écrit avec le rapport [H2CO3]/[HCO3−] inversé.",
+"C2": "Propriété log(a·b) = log a + log b écrite et utilisée.",
+"C3": "pH = −log[H3O+] posé puis relation réarrangée."
+},
+"Q7": {
+"C1": "Concentrations égales donnent pH = pKA1 via log 1 = 0.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 6,4 écrit comme valeur lue."
+},
+"Q8": {
+"C1": "Comparaison pH ≈ 5 < pKA1 ≈ 6,4 écrite.",
+"C2": "H2CO3 donné comme espèce prédominante."
+},
+"Q9": {
+"C1": "Équation écrite avec 2HO− dans les produits."
+},
+"Q10": {},
+"Q11": {
+"C1": "Relation [H3O+] = Ke/[HO−] écrite en premier.",
+"C2": "pH ≈ 12,5 absent ; le calcul donne 1,5."
+},
+"Q12": {
+"C1": "Masse de sol 1,4×105 t : division mal placée, valeur erronée.",
+"C2": "Quantité lue à pH = 5, et non 2,5 mmol à pH 6,50.",
+"C3": "Aucune conversion des tonnes en grammes écrite explicitement.",
+"C4": "Résultat affirmé sans argument sur la proportionnalité.",
+"C5": "n(Ca2+) ≈ 1,4×106 mol, calculée à partir de sa masse.",
+"C6": "Égalité n(Ca(OH)2) = n(Ca2+) écrite explicitement.",
+"C7": "m ≈ 104 t, calculée à partir de sa valeur de n.",
+"C8": "Commentaire : 104 t jugé négligeable, contradictoire avec le résultat."
+}
+},
+"reports_erreur": ["Q12.C5", "Q12.C7"],
+"ajustement": "C3 : conversion des tonnes en grammes omise ; l'unité t reste écrite car C7 (VALIDÉ) l'exige, donc l'erreur d'unité n'est pas reproduite."
+},
+{
+"eleve_id": "E008",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "1.2 Famile : acide carboxylique. Justification : il cède un proton H+.",
+"Q3": "1.3 Données : diagramme fig 2\nEspèce 1 = H2CO3\nEspèce 2 = HCO3−\nEspèce 3 = CO3^2−",
+"Q4": "1.4 Amphotère (ampholyte). L'espèce 2 est l'acide du couple HCO3−/CO3^2− et la base du couple H2CO3/HCO3−.",
+"Q5": "1.5 Données : couple H2CO3/HCO3−\nKA1 = [HCO3−][H3O+]/([H2CO3]·c°)",
+"Q6": "1.6 pKA1 = −log KA1\nlog(a·b) = log a + log b\npH = −log[H3O+] d'où [H3O+] = 10^−pH\nsoit pH = pKA1 + log([HCO3−]/[H2CO3])",
+"Q7": "1.7 [HCO3−] = [H2CO3] donc log 1 = 0 d'où pH = pKA1\nintersection des courbes 1 et 2\nAN : pKA1 ≈ 6,4",
+"Q8": "1.8 Données : pH ≈ 5 ; pKA1 ≈ 6,4\npH < pKA1 donc H2CO3 prédomine",
+"Q9": "1.9 Ca(OH)2 → Ca2+ + HO−",
+"Q10": "",
+"Q11": "1.11 Ke = [H3O+][HO−] donc [H3O+] = Ke/[HO−]\nAN : pOH = −log(3,38×10^-2) = 1,47\nor pH = 14 − 1,47 soit pH ≈ 12,5",
+"Q12": "1.12 Données : pH 6,50 → 2,5 mmol Ca2+ pour 100 g ; e = 10,0 cm\nAN : mc = 1,4×10^4 × 0,010 = 1,4×10^2 t\nproportionnalité pour la parcelle entière : n(Ca2+) = 2,5 × 1,4×10^8/100 = 3,5×10^6 mmol soit 3,5×10^3 mol\nor n(Ca(OH)2) ≈ 1,75×10^3 mol\nAN : m = 1,75×10^3 × 74,0 = 1,3×10^5 g soit m ≈ 0,13 t\nOrdre de grandeur réaliste pour un hectare."
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille.",
+"C2": "Il cède un proton H+ donné comme justification."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 écrite clairement.",
+"C2": "Espèce 2 = HCO3− écrite clairement.",
+"C3": "Espèce 3 = CO3^2− écrite clairement."
+},
+"Q4": {
+"C1": "Amphotère (ampholyte) écrit comme terme attendu.",
+"C2": "HCO3− présenté comme acide d'un couple et base de l'autre."
+},
+"Q5": {
+"C1": "KA1 écrit avec numérateur et dénominateur corrects."
+},
+"Q6": {
+"C1": "pKA1 = −log KA1 écrit.",
+"C2": "Propriété log(a·b) = log a + log b écrite.",
+"C3": "pH = −log[H3O+] et réarrangement écrits."
+},
+"Q7": {
+"C1": "Concentrations égales donnent pH = pKA1 : écrit.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 6,4 écrit."
+},
+"Q8": {
+"C1": "Comparaison pH < pKA1 écrite avec les valeurs.",
+"C2": "H2CO3 donné comme espèce prédominante."
+},
+"Q9": {
+"C1": "Équation écrite sans coefficient 2 devant HO−."
+},
+"Q10": {},
+"Q11": {
+"C1": "[H3O+] = Ke/[HO−] écrit.",
+"C2": "pH ≈ 12,5 obtenu par la méthode du pOH."
+},
+"Q12": {
+"C1": "Masse de sol écrite 1,4×10^2 t : puissance de 10 erronée.",
+"C2": "2,5 mmol pour 100 g donné à pH 6,50 dans Données.",
+"C3": "Aucune conversion des tonnes en grammes explicitée.",
+"C4": "Proportionnalité appliquée à la parcelle entière, écrite.",
+"C5": "n(Ca2+) ≈ 3,5×10^3 mol, calculée à partir de sa masse.",
+"C6": "n(Ca(OH)2) donné sans relation avec n(Ca2+).",
+"C7": "m ≈ 0,13 t, calculée à partir de sa valeur.",
+"C8": "Commentaire : ordre de grandeur réaliste pour un hectare."
+}
+},
+"reports_erreur": ["Q12.C5", "Q12.C7"],
+"ajustement": "C3 : conversion des tonnes en grammes omise, l'unité t reste écrite car C7 (VALIDÉ) l'exige ; C6 : l'erreur n(Ca(OH)2) = n(Ca2+)/2 contient le critère exact, la relation est donc omise."
+},
+{
+"eleve_id": "E009",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "2- Préciser la famille qui contribue à l'acidité de la molécule : Acide carboxylique.\nConclusion : le groupe COOH cède un proton H+.",
+"Q3": "3- Espèce 1 = CO2 dissous\nEspèce 2 = H2CO3\nEspèce 3 = CO3^2−",
+"Q4": "4- Amphotère (ampholyte).\nDonc HCO3− est l'acide du couple HCO3−/CO3^2− et la base du couple H2CO3/HCO3−.",
+"Q5": "5- J'utilise KA1 = [H2CO3]·c°/([HCO3−]·[H3O+])",
+"Q6": "6- pKA1 = −log KA1\npH = −log[H3O+]\nDonc pH = pKA1 + log([H2CO3]/[HCO3−])",
+"Q7": "7- Les courbes 1 et 2 se coupent, je lis l'intersection.\nDonc pKA1 ≈ 0,5",
+"Q8": "8- Je compare pH ≈ 5 et pKA1 ≈ 0,5 : pH ≈ 5 > pKA1 ≈ 0,5\nDonc l'espèce prédominante est HCO3−",
+"Q9": "9- Écrire l'équation de dissolution de Ca(OH)2(s) dans l'eau\nCa(OH)2 → Ca2+ + 2HO−",
+"Q10": "10- n = M/m\nV = 0,2000000 L\nJe calcule [HO−] = 2×0,250/74,0×0,200 = 1,35.10^-3 mol/L",
+"Q11": "11- pOH = −log(1,35.10^-3) = 2,87\nDonc pH = 14 − 2,87 = 11,1",
+"Q12": "12- e = 10,0 m\nmc = 1,4.10^4 × 10,0 = 1,4.10^5 t\nJe lis à pH = 5 : 1,0 mmol pour 100 g\nDonc n(Ca2+) = 1,0.10^-3 × 1,4.10^11 = 1,4.10^8 mol\nDonc n(Ca(OH)2) = 1,4.10^8 mol\nm = 1,4.10^8 × 74,0 = 1,0360000.10^10 g\nIl faut bien mélanger le sol après le chaulage."
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille.",
+"C2": "Cède un proton H+ donné comme justification."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 non écrite : CO2 dissous proposé.",
+"C2": "Espèce 2 = HCO3− non écrite : H2CO3 proposé.",
+"C3": "Espèce 3 = CO3^2− écrite clairement."
+},
+"Q4": {
+"C1": "Amphotère (ampholyte) écrit.",
+"C2": "Acide d'un couple et base de l'autre écrit."
+},
+"Q5": {
+"C1": "Expression de KA1 avec rapports inversés."
+},
+"Q6": {
+"C1": "pKA1 = −log KA1 écrit.",
+"C2": "Propriété log(a·b) absente ; rapport inversé à la place.",
+"C3": "pH = −log[H3O+] et réarrangement écrits."
+},
+"Q7": {
+"C1": "Égalité des concentrations absente, conclusion donnée directement.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 0,5 écrit, et non 6,4."
+},
+"Q8": {
+"C1": "Comparaison pH > pKA1 juste avec sa valeur de pKA1 (report).",
+"C2": "HCO3− donné, H2CO3 absent."
+},
+"Q9": {
+"C1": "Équation écrite avec 2HO− dans les produits."
+},
+"Q10": {
+"C1": "Relation n(HO−) = 2·n(Ca(OH)2) absente, résultat sans argument.",
+"C2": "n = M/m écrit, rapport inversé.",
+"C3": "V = 0,2000000 L écrit avec sept chiffres significatifs.",
+"C4": "[HO−] = 1,35.10^-3 mol/L, différent de la valeur attendue."
+},
+"Q11": {
+"C1": "Relation [H3O+] = Ke/[HO−] absente, Ke ignoré.",
+"C2": "pH ≈ 11,1 calculé avec sa valeur de [HO−] (report)."
+},
+"Q12": {
+"C1": "Masse de sol 1,4×10^5 t : e = 10,0 m, centimètres non convertis.",
+"C2": "Lecture à pH = 5 : 1,0 mmol, non 2,5 mmol à pH 6,50.",
+"C3": "Résultat 1,0360000.10^10 g, aucune conversion des tonnes écrite.",
+"C4": "Proportionnalité non écrite, résultat donné sans argument.",
+"C5": "n(Ca2+) = 1,4.10^8 mol, erreur sur le calcul.",
+"C6": "n(Ca(OH)2) donné sans relation avec n(Ca2+).",
+"C7": "m = 1,036.10^10 g, et non 2,6 t.",
+"C8": "Commentaire hors sujet sur le mélange du sol."
+}
+},
+"reports_erreur": ["Q8.C1", "Q11.C2"],
+"ajustement": null
+},
+{
+"eleve_id": "E010",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "1.2 - famille : acide carboxylique\n- cède un proton H+\nConclusion : acide carboxylique",
+"Q3": "1.3 - Espèce 1 = H2CO3\n- Espèce 2 = HCO3−\n- Espèce 3 = HO−",
+"Q4": "1.4 - Amphotère (ampholyte)\n- acide d'un couple et base de l'autre (HCO3−)",
+"Q5": "1.5 - KA1 = [HCO3−][H3O+]/([H2CO3]·c°)",
+"Q6": "1.6 - pKA1 = −2 log KA1\n- log(a·b) = log a + log b\n- pH = −log[H3O+] → [H3O+] = 10^−pH\n- donc pH = pKA1 + log([HCO3−]/[H2CO3])",
+"Q7": "1.7 - intersection courbes 1 et 2\n- Conclusion : pKA1 ≈ 10,3",
+"Q8": "1.8 - pH ≈ 5 < pKA1 ≈ 10,3\n- donc H2CO3",
+"Q9": "1.9 - Ca(OH)2 → Ca2+ + HO−",
+"Q10": "1.10 - n(HO−) = n(Ca(OH)2)\n- n(Ca(OH)2) = 2·m/M\n- V = 200 L\n- [HO−] ≈ 3,83×10^-2 mol/L",
+"Q11": "",
+"Q12": "1.12 - mc ≈ 1,4×10^3 t (e = 0,100 m)\n- pH 5 → ≈ 1,5 mmol/100 g\n- n(Ca2+) ≈ 1,5×10^-3 × 1,4×10^9/100 ≈ 2,1×10^4 mol\n- la pluie acidifie le sol donc la chaux est lessivée\n- n(Ca(OH)2) ≈ 1,05×10^4 mol\n- m ≈ 1,05×10^4 × 74,0 ≈ 7,77×10^5 g ≈ 0,78\n- Conclusion : ordre de grandeur réaliste"
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille.",
+"C2": "Cède un proton H+ donné comme justification."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 écrite.",
+"C2": "Espèce 2 = HCO3− écrite.",
+"C3": "Espèce 3 = HO− écrite, et non CO3^2−."
+},
+"Q4": {
+"C1": "Amphotère (ampholyte) écrit.",
+"C2": "Acide d'un couple et base de l'autre écrit."
+},
+"Q5": {
+"C1": "Expression de KA1 correcte."
+},
+"Q6": {
+"C1": "pKA1 écrit avec un facteur 2 ajouté.",
+"C2": "Propriété log(a·b) = log a + log b écrite.",
+"C3": "pH = −log[H3O+] et réarrangement écrits."
+},
+"Q7": {
+"C1": "Égalité des concentrations absente, conclusion sans argument.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 10,3 lu, et non 6,4."
+},
+"Q8": {
+"C1": "Comparaison pH ≈ 5 < pKA1 ≈ 10,3 écrite (report).",
+"C2": "H2CO3 donné comme espèce prédominante."
+},
+"Q9": {
+"C1": "Équation écrite sans coefficient devant HO−."
+},
+"Q10": {
+"C1": "n(HO−) = n(Ca(OH)2) écrit, relation à 2 absente.",
+"C2": "n(Ca(OH)2) = 2·m/M écrit, facteur ajouté.",
+"C3": "V = 200 L écrit, et non 0,200 L.",
+"C4": "[HO−] ≈ 3,83×10^-2 mol/L, valeur fausse."
+},
+"Q11": {},
+"Q12": {
+"C1": "mc ≈ 1,4×10^3 t calculée avec e = 0,100 m.",
+"C2": "Lecture à pH = 5 : 1,5 mmol, et non 2,5 mmol.",
+"C3": "Aucune conversion écrite ; résultat final sans unité.",
+"C4": "Argument sur le lessivage de la chaux, sans rapport avec la question.",
+"C5": "n(Ca2+) ≈ 2,1×10^4 mol, différent de la valeur attendue.",
+"C6": "Relation entre n(Ca(OH)2) et n(Ca2+) non écrite, valeur donnée directement.",
+"C7": "m ≈ 0,78, et non 2,6 t.",
+"C8": "Conclusion : ordre de grandeur réaliste, commentaire présent."
+}
+},
+"reports_erreur": ["Q8.C1"],
+"ajustement": "C6 : l'erreur n(Ca(OH)2) = n(Ca2+)/2 contient le critère exact ; la relation est donc omise et la valeur donnée directement."
+},
+{
+"eleve_id": "E011",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "2) Nous cherchons la famille responsable de l'acidité. C'est la famille des acides carboxyliques. Le groupe COOH peut céder un proton H+, d'où son caractère acide.",
+"Q3": "3) Nous identifions les espèces du diagramme :\nEspèce 1 = CO3^2−\nEspèce 2 = HCO3−\nEspèce 3 = CO3^2−",
+"Q4": "4) L'espèce 2 est amphotère. Nous avons vérifié sur le diagramme qu'elle est présente à pH intermédiaire.",
+"Q5": "5) Nous écrivons la constante d'acidité du couple H2CO3/HCO3− :\nKA1 = [HCO3−][H3O+]/([H2CO3]·c°)",
+"Q6": "6) Nous avons pKA1 = −log KA1. Nous utilisons log(a·b) = log a + log b. Nous posons pH = −log[H3O+], d'où [H3O+] = 10^−pH. Soit pH = pKA1 + log([HCO3−]/[H2CO3]).",
+"Q7": "7) Les courbes 1 et 2 se croisent. Nous lisons pH = pKA1 à cet endroit, soit pKA1 ≈ 6,4.",
+"Q8": "8) Nous avons pH ≈ 5 < pKA1 ≈ 6,4. L'espèce majoritaire est HCO3−.",
+"Q9": "9) Ca(OH)2 → Ca2+ + 2HO−",
+"Q10": "10) Nous utilisons n = m/M soit n(Ca(OH)2) = 0,250/74,0 = 3,38×10^-3 mol.\nNous avons n(HO−) = 2·n(Ca(OH)2) = 6,76×10^-3 mol.\nNous prenons V = 200 L.\nSoit [HO−] = 6,76×10^-3/200 = 3,38×10^-5 mol/L.",
+"Q11": "11) Nous avons [H3O+] = Ke/[HO−] = 1,00×10^-14/3,38×10^-5 = 2,96×10^-9 mol/L.\nSoit pH = −log(2,96×10^-9) ≈ 8,5.",
+"Q12": ""
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille.",
+"C2": "Cède un proton H+ donné pour justifier."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 absente : CO3^2− proposé à la place.",
+"C2": "Espèce 2 = HCO3− écrite.",
+"C3": "Espèce 3 = CO3^2− écrite."
+},
+"Q4": {
+"C1": "Amphotère écrit.",
+"C2": "Aucune explication acide d'un couple et base de l'autre."
+},
+"Q5": {
+"C1": "KA1 écrit avec la bonne expression."
+},
+"Q6": {
+"C1": "pKA1 = −log KA1 écrit.",
+"C2": "log(a·b) = log a + log b écrite.",
+"C3": "pH = −log[H3O+] et réarrangement écrits."
+},
+"Q7": {
+"C1": "Lecture de pH = pKA1 sans égalité des concentrations.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 6,4 écrit."
+},
+"Q8": {
+"C1": "Comparaison pH ≈ 5 < pKA1 ≈ 6,4 écrite.",
+"C2": "HCO3− donné comme espèce prédominante."
+},
+"Q9": {
+"C1": "Équation écrite avec 2HO−."
+},
+"Q10": {
+"C1": "n(HO−) = 2·n(Ca(OH)2) écrit.",
+"C2": "n = m/M écrit avec les valeurs.",
+"C3": "V = 200 L écrit, et non 0,200 L.",
+"C4": "[HO−] = 3,38×10^-5 mol/L, calcul avec V = 200 L (report)."
+},
+"Q11": {
+"C1": "[H3O+] = Ke/[HO−] écrit.",
+"C2": "pH ≈ 8,5 : puissance de 10 erronée sur [H3O+]."
+},
+"Q12": {}
+},
+"reports_erreur": ["Q10.C4"],
+"ajustement": "Q3 : inversion des espèces 1 et 3 incompatible avec C3 VALIDÉ ; l'erreur est rendue par espèce 1 = CO3^2−, espèce 3 conservée."
+},
+{
+"eleve_id": "E012",
+"exercice_id": "acidite-des-sols",
+"reponses": {
+"Q2": "Q2. Preciser la famille qui contribue a l'acidite de la molecule : la famille des acides carboxyliques (c'est-a-dire le groupe COOH). Justification : il cede un proton H+.",
+"Q3": "Q3. Espece 1 = H2CO3 ; espece 2 = HCO3− ; espece 3 = CO3^2− (c'est-a-dire la forme la plus basique).",
+"Q4": "Q4. L'espece 2 est amphotere (ampholyte) : elle est l'acide du couple HCO3−/CO3^2− et la base du couple H2CO3/HCO3−.",
+"Q5": "Q5. KA1 = [H2CO3]/([HCO3−]·[H3O+]) (on fait le rapport des concentrations).",
+"Q6": "Q6. pKA1 = −log KA1 = −log([H2CO3]/([HCO3−]·[H3O+])). Avec log(a·b) = log a + log b, on obtient pKA1 = −log[H2CO3] + log[HCO3−] + log[H3O+].\nConclusion : pKA1 = log([HCO3−]/[H2CO3]) + log[H3O+].",
+"Q7": "Q7. Si les concentrations sont egales, log 1 = 0 donc pH = pKA1 (c'est-a-dire les deux valeurs se confondent). Les courbes 1 et 2 se coupent : c'est l'intersection, donc pKA1 ≈ 6,4.",
+"Q8": "Q8. pH ≈ 5 < pKA1 ≈ 6,4 donc H2CO3 predomine (c'est-a-dire la forme acide).",
+"Q9": "Q9. Ca(OH)2 → Ca2+ + 2HO−",
+"Q10": "Q10. Je calcule n(Ca(OH)2) : 0,250/74,0 = 3,38×10^-3 mol. Donc n(HO−) = 3,38×10^-3 mol (c'est-a-dire la quantite de HO− dans la solution S).\nLe volume est V = 0,200 L (c'est-a-dire 200 mL). Donc [HO−] = 3,38×10^-3/0,200 = 1,69×10^-2 mol/L.",
+"Q11": "",
+"Q12": "Q12. Masse de sol : e = 10,0 m (c'est-a-dire la hauteur de terre traitee). mc = 1,4 × 1,00×10^4 × 10,0 = 1,4×10^5 t.\nPour pH = 5, je lis 1,2 mmol d'ions Ca2+ pour 100 g de terre.\nConversion : 1,4×10^5 t = 1,4×10^11 g (1 t = 10^6 g).\nProportionnalite pour la parcelle entiere : n(Ca2+) = 1,2×10^-3 × 1,4×10^11/100 = 1,68×10^6 mol.\nDonc n(Ca(OH)2) = n(Ca2+) = 1,68×10^6 mol.\nm = 1,68×10^6 × 74,0 ≈ 1,24×10^8 g soit m ≈ 124 t.\nConclusion : 124 t de Ca(OH)2 pour un hectare, ordre de grandeur vraisemblable."
+},
+"justifications": {
+"Q2": {
+"C1": "Acide carboxylique écrit comme famille attendue.",
+"C2": "Cede un proton H+ donné comme justification."
+},
+"Q3": {
+"C1": "Espèce 1 = H2CO3 écrite.",
+"C2": "Espèce 2 = HCO3− écrite.",
+"C3": "Espèce 3 = CO3^2− écrite."
+},
+"Q4": {
+"C1": "Amphotère (ampholyte) écrit.",
+"C2": "Acide d'un couple et base de l'autre écrit."
+},
+"Q5": {
+"C1": "KA1 écrit avec rapports inversés."
+},
+"Q6": {
+"C1": "pKA1 = −log KA1 écrit.",
+"C2": "log(a·b) = log a + log b écrite.",
+"C3": "Pas d'identification pH = −log[H3O+] ; seulement log[H3O+]."
+},
+"Q7": {
+"C1": "Concentrations égales donnent pH = pKA1 : écrit.",
+"C2": "Intersection des courbes 1 et 2 citée.",
+"C3": "pKA1 ≈ 6,4 écrit."
+},
+"Q8": {
+"C1": "Comparaison pH < pKA1 écrite.",
+"C2": "H2CO3 donné comme espèce prédominante."
+},
+"Q9": {
+"C1": "Équation écrite avec 2HO−."
+},
+"Q10": {
+"C1": "n(HO−) = 3,38×10^-3 mol, facteur 2 absent.",
+"C2": "Calcul 0,250/74,0 sans relation n = m/M écrite.",
+"C3": "V = 0,200 L écrit.",
+"C4": "[HO−] = 1,69×10^-2 mol/L, différent de 3,38×10^-2."
+},
+"Q11": {},
+"Q12": {
+"C1": "Masse de sol 1,4×10^5 t : e = 10,0 m pris sans conversion.",
+"C2": "Lecture à pH = 5 : 1,2 mmol, et non 2,5 mmol à pH 6,50.",
+"C3": "Conversion 1,4×10^5 t = 1,4×10^11 g écrite.",
+"C4": "Proportionnalité pour la parcelle entière écrite.",
+"C5": "n(Ca2+) = 1,68×10^6 mol, calcul sur sa valeur (report).",
+"C6": "n(Ca(OH)2) = n(Ca2+) écrite explicitement.",
+"C7": "m ≈ 124 t, calculée à partir de sa valeur (report).",
+"C8": "Commentaire : 124 t jugés vraisemblables pour un hectare."
+}
+},
+"reports_erreur": ["Q12.C5", "Q12.C7"],
+"ajustement": "Q10 : la relation n = m/M est omise, car l'écrire avec inversion contredirait la valeur 1,69×10^-2 de l'erreur décrite."
+}
+]
