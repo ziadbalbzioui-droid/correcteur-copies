@@ -1,0 +1,202 @@
+[
+{"eleve_id": "E009", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "1- je calcule I1 = P/(4π·d1²) = 503/(4π×1,00²) ≈ 40 W/m²\nunité en dB",
+"Q2": "2- L = log(I0/I)\nje calcule L1 = log(1,0.10^-12/40) ≈ -13,6 dB",
+"Q3": "3- bruits courts entre 135 et 137 dB : c'est la ligne du tableau\nje conseille les PICB mises à disposition, l'information et la formation, un examen audiométrique (audiogramme)\nDonc je retiens ces conseils",
+"Q4": "4- d2 = 11,4 × 100 = 1,14.10^3 m (échelle 1 cm pour 100 m)\nj'utilise L2 = L1 − 20·log(d2/d1)\nje calcule L2 = -13,6 − 20·log(1,14.10^3/1,00) = -13,6 − 61,1 ≈ -74,7 dB",
+"Q5": "5- Conclusion : pas de danger pour l'audition des habitants",
+"Q6": "6- εS = L2 − LH = -74,7 − 65 = -139,7 dB",
+"Q7": "7- Conclusion : ce n'est pas conforme, il y a une gêne et du stress pour les habitants",
+"Q8": "8- à 1 000 Hz je lis les coefficients d'absorption\nje choisis la mousse faces lisses (b), le coefficient le plus élevé",
+"Q9": "9- niveau à 1 m réduit : L1 = -13,6 − 14 = -27,6 dB\nL2 = -27,6 − 61,1 = -88,7 dB\n-88,7 dB < 65 dB donc émergence négative\nConclusion : le silencieux réduit le bruit à l'habitation"
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 40 W/m² par le calcul posé avec P et d1.", "C2": "Indique l'unité en dB au lieu de W/m²."},
+"Q2": {"C1": "Écrit L = log(I0/I) : rapport inversé et sans facteur 10.", "C2": "Donne L1 ≈ -13,6 dB, sans le facteur 10."},
+"Q3": {"C1": "Cite la ligne bruits courts entre 135 et 137 dB.", "C2": "Donne PICB, information et formation, examen audiométrique comme conseils."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m avec l'échelle du plan.", "C2": "Écrit L2 = L1 − 20·log(d2/d1) avec ses valeurs.", "C3": "Donne L2 ≈ -74,7 dB, calcul fait à partir de son L1."},
+"Q5": {"C1": "Conclut sans seuil ni argument chiffré.", "C2": "Conclut à l'absence de danger pour l'audition des habitants."},
+"Q6": {"C1": "Écrit εS = -139,7 dB à partir de son L2 négatif."},
+"Q7": {"C1": "Conclut sans comparaison chiffrée aux limites.", "C2": "Conclut non conforme avec gêne et stress pour les habitants."},
+"Q8": {"C1": "Lit les coefficients d'absorption à 1 000 Hz.", "C2": "Retient la mousse faces lisses (b), coefficient le plus élevé."},
+"Q9": {"C1": "Écrit le niveau à 1 m réduit de 14 dB : -27,6 dB.", "C2": "Donne L2 ≈ -88,7 dB à l'habitation.", "C3": "Compare -88,7 dB à 65 dB : émergence négative.", "C4": "Conclut seulement à une réduction du bruit, sans risque."}
+},
+"reports_erreur": ["Q4.C3", "Q6.C1", "Q9.C1", "Q9.C2", "Q9.C3"], "ajustement": null},
+
+{"eleve_id": "E010", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "1.1 - I1 = 503/1² ≈ 503 W/m²",
+"Q2": "1.2 - L = 10·log(I/I0)\n- L1 = 10·log(503/1,0×10^-12) ≈ 147 dB",
+"Q3": "",
+"Q4": "1.4 - d2 = 11,4 × 100 ≈ 1,14×10^3 m (échelle)\n- L2 = L1 − 10·log(d2/d1)\n- L2 ≈ 116 dB",
+"Q5": "1.5 - niveau 116 dB, seuil 135 dB\n- Conclusion : danger auditif pour les habitants",
+"Q6": "",
+"Q7": "1.7 - non conforme, gêne ou stress pour les habitants\n- Donc à revoir",
+"Q8": "1.8 - lecture des coéfficients à 1 000 Hz\n- mousse mélamine",
+"Q9": "1.9 - niveau à 1 m avec silencieux = 147 − 14 = 133 dB\n- L2 = 133 − 20·log(1,14×10^3) ≈ 72 dB\n- Donc plus de risque d'émergence au moins le jour"
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 503 W/m² : le facteur 4π est absent.", "C2": "Écrit l'unité W/m² avec la valeur de I1."},
+"Q2": {"C1": "Écrit L = 10·log(I/I0), formule correcte.", "C2": "Donne L1 ≈ 147 dB à partir de son I1."},
+"Q3": {},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m avec l'échelle.", "C2": "Écrit L2 = L1 − 10·log(d2/d1), mauvais coefficient.", "C3": "Donne L2 ≈ 116 dB, résultat de sa formule."},
+"Q5": {"C1": "Compare 116 dB au seuil de 135 dB.", "C2": "Conclut à un danger auditif pour les habitants."},
+"Q6": {},
+"Q7": {"C1": "Conclut sans comparaison chiffrée aux limites.", "C2": "Conclut non conforme avec gêne ou stress."},
+"Q8": {"C1": "Lit les coefficients d'absorption à 1 000 Hz.", "C2": "Choisit la mousse mélamine, sans justifier son choix."},
+"Q9": {"C1": "Écrit 147 − 14 = 133 dB, niveau à 1 m réduit.", "C2": "Donne L2 ≈ 72 dB à partir de 133 dB.", "C3": "Aucune comparaison au niveau ambiant, résultat donné seul.", "C4": "Conclut à un risque d'émergence au moins le jour."}
+},
+"reports_erreur": ["Q2.C2"], "ajustement": null},
+
+{"eleve_id": "E011", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "1) Nous avons I1 = P/(4π·d1²) = 503/(4π × 1,00²). Soit I1 ≈ 40 W/m².",
+"Q2": "2) Nous utilisons L = 10·log(I/I0). Or I1 = 40 W/m², d'où L1 = 10·log(40/1,0.10^-12) ≈ 136 dB.",
+"Q3": "3) Nous sommes dans la ligne bruits courts, entre 135 et 137 dB. Soit les conseils suivants : utiliser les protections individuelles (PICB) mises à disposition, s'informer et se former aux risques, faire un examen audiométrique (audiogramme) préventif.",
+"Q4": "4) Nous avons d2 = 11,4 × 100 = 1,14.10^3 m, l'échelle étant de 1 cm pour 100 m.\nNous appliquons L2 = L1 − 20·log(d2/d1), soit L2 = 136 − 20·log(1,14.10^3/1,00).\nD'où L2 ≈ 75 dB.",
+"Q5": "5) Nous comparons 75 dB au seuil de 80 dB. Or 75 dB < 80 dB, donc la détonation ne présente pas de danger pour l'audition des habitants.",
+"Q6": "6) Nous avons εS = L2 − LH = 75 − 65 = 10 dB.",
+"Q7": "",
+"Q8": "8) À 1 000 Hz, nous lisons les coefficients d'absorption. La mousse faces lisses (b) a le coefficient le plus élevé, c'est donc notre choix.",
+"Q9": "9) Nous avons, avec le silencieux, un niveau à 1 m de L1 = 136 − 14 = 122 dB.\nD'où L2 = 122 − 20·log(1,14.10^3) ≈ 61 dB à l'habitation.\nDonc il y a plus de risque d'émergence, au moins le jour."
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 40 W/m² après le calcul posé avec 4π.", "C2": "Indique l'unité W/m² à côté du résultat."},
+"Q2": {"C1": "Écrit L = 10·log(I/I0), formule exacte.", "C2": "Obtient L1 ≈ 136 dB après calcul."},
+"Q3": {"C1": "Cite la ligne bruits courts, entre 135 et 137 dB.", "C2": "Donne PICB, information, formation et audiogramme comme conseils."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m avec l'échelle du plan.", "C2": "Applique L2 = L1 − 20·log(d2/d1) avec L1 = 136 dB.", "C3": "Donne L2 ≈ 75 dB après le calcul."},
+"Q5": {"C1": "Compare 75 dB au seuil de 80 dB.", "C2": "Conclut à l'absence de danger pour l'audition des habitants."},
+"Q6": {"C1": "Écrit εS = 10 dB, calcul posé avec L2 et LH."},
+"Q7": {},
+"Q8": {"C1": "Lit les coefficients d'absorption à 1 000 Hz.", "C2": "Retient la mousse faces lisses (b), coefficient le plus élevé."},
+"Q9": {"C1": "Écrit le niveau à 1 m réduit à 122 dB.", "C2": "Calcule L2 ≈ 61 dB à l'habitation.", "C3": "Aucune comparaison au niveau ambiant, résultat donné seul.", "C4": "Conclut à plus de risque d'émergence, au moins le jour."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E012", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "Q1. Le calcul de l'intensité donne I1 = P/(2pi.d1^2) = 503/(2pi x 1,00^2) = 80,1 dB, c'est-à-dire l'intensité sonore à 1,00 m du canon.",
+"Q2": "Q2. On a L = log(I0/I) (c'est-à-dire le rapport I0 sur I), soit L1 = log(1,0.10^-12/80,1) ≈ -13,9 dB.\nDonc le niveau sonore vaut -13,9 dB.",
+"Q3": "Q3. Pour les bruits courts entre 135 et 137 dB (c'est-à-dire la ligne du tableau), il faut arrêter immédiatement toute activité.\nDonc on arrête le chantier.",
+"Q4": "Q4. d2 = 11,4 × 100 = 1,14.10^3 m (c'est-à-dire 1 cm pour 100 m).\nOn applique L2 = L1 − 20·log(d2/d1) = -13,9 − 20·log(1,14.10^3/1,00) ≈ -75,0 dB.",
+"Q5": "Q5. Le niveau de -75,0 dB est inférieur au seuil de 80 dB (c'est-à-dire pas de danger).\nDonc le niveau ne présente pas de risque pour les habitants.",
+"Q6": "Q6. εS = L2 − LH = -75,0 − 65 = -140,0 dB.",
+"Q7": "Q7. Le résultat -140,0 dB est inférieur à +5 dB (jour) et +3 dB (nuit), donc conforme au code de la santé publique.",
+"Q8": "Q8. À 1 000 Hz (c'est-à-dire la fréquence du sujet), on lit les coefficients : la mousse faces lisses (b) a le plus grand coefficient.",
+"Q9": "Q9. Niveau à 1 m avec silencieux : -27,9 dB.\nNiveau à l'habitation : -89,0 dB.\nDonc il y a plus de risque d'émergence, au moins le jour."
+},
+"justifications": {
+"Q1": {"C1": "Calcule I1 avec 2pi au dénominateur : 80,1, expression fausse.", "C2": "Donne l'unité en dB pour I1."},
+"Q2": {"C1": "Écrit L = log(I0/I) : rapport inversé, sans facteur 10.", "C2": "Donne L1 ≈ -13,9 dB, sans le facteur 10."},
+"Q3": {"C1": "Cite la ligne bruits courts, entre 135 et 137 dB.", "C2": "Recommande l'arrêt immédiat de toute activité, sans autre conseil."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m à partir de l'échelle.", "C2": "Applique L2 = L1 − 20·log(d2/d1) avec sa valeur L1.", "C3": "Donne L2 ≈ -75,0 dB, calcul à partir de son L1."},
+"Q5": {"C1": "Compare -75,0 dB au seuil de 80 dB.", "C2": "Conclut que le niveau ne présente pas de risque."},
+"Q6": {"C1": "Écrit εS = -140,0 dB à partir de son L2."},
+"Q7": {"C1": "Compare -140,0 dB aux limites de +5 dB et +3 dB.", "C2": "Conclut conforme au code, sans gêne ni stress évoqués."},
+"Q8": {"C1": "Lit les coefficients d'absorption à 1 000 Hz.", "C2": "Retient la mousse faces lisses (b), coefficient le plus élevé."},
+"Q9": {"C1": "Donne -27,9 dB à 1 m, sans démarche ni expression littérale.", "C2": "Donne -89,0 dB à l'habitation, résultat seul.", "C3": "Aucune comparaison au niveau ambiant, résultat seul.", "C4": "Conclut à plus de risque d'émergence, au moins le jour."}
+},
+"reports_erreur": ["Q4.C3", "Q5.C1", "Q6.C1", "Q7.C1", "Q9.C2"], "ajustement": null},
+
+{"eleve_id": "E013", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "1-\nje calcule I1 = 503/(4pi x 1,00^2)\nI1 = 40 W/m2",
+"Q2": "",
+"Q3": "3-\nbruits courts 135 a 137 dB, bonne ligne\nje recommande l'arret immediat de toute activite",
+"Q4": "4-\nL2 ≈ 75 dB",
+"Q5": "5-\nles detonations sont tres breves, ca n'a rien a voir avec le son\nje conclus a un danger auditif pour les habitants",
+"Q6": "6-\nje calcule εS = 75 − 65 = 10 dB",
+"Q7": "7-\nje compare : 10 dB > 5 dB (jour) et 10 dB > 3 dB (nuit)\nje conclus que c'est conforme au code de la sante publique",
+"Q8": "8-\nje lis les coefficients a 1 000 Hz\nje choisis la mousse melamine",
+"Q9": "9-\nje calcule emergence = 10 − 14 = -4 dB\nje calcule L2 = 136 − 20·log(1,14.10^2) ≈ 95 dB\nje conclus qu'il y a plus de risque d'emergence au moins le jour"
+},
+"justifications": {
+"Q1": {"C1": "Calcule I1 = 40 W/m2 par calcul posé ligne par ligne.", "C2": "Donne l'unité W/m2 à côté de I1."},
+"Q2": {},
+"Q3": {"C1": "Cite la ligne bruits courts, entre 135 et 137 dB.", "C2": "Recommande l'arrêt immédiat de toute activité, sans protections."},
+"Q4": {"C1": "Donne seulement L2, sans calcul de d2.", "C2": "Aucune formule écrite, seulement le résultat L2.", "C3": "Donne L2 ≈ 75 dB, résultat correct."},
+"Q5": {"C1": "Argument sans rapport avec la question posée.", "C2": "Conclut à un danger auditif pour les habitants."},
+"Q6": {"C1": "Écrit εS = 10 dB, calcul posé à partir de L2."},
+"Q7": {"C1": "Compare 10 dB aux limites de 5 dB et 3 dB.", "C2": "Conclut conforme au code, contrairement au résultat obtenu."},
+"Q8": {"C1": "Lit les coefficients à 1 000 Hz.", "C2": "Choisit la mousse mélamine, sans argument."},
+"Q9": {"C1": "Soustrait 14 dB à l'émergence au lieu du niveau émis.", "C2": "Donne L2 ≈ 95 dB, erreur de puissance de 10.", "C3": "Aucune comparaison au niveau ambiant dans la copie.", "C4": "Conclut à plus de risque d'émergence, au moins le jour."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "Q1.\n- Formule : I1 = P/(4 × d1²)\n- AN : I1 = 503/(4 × 1,00²) ≈ 126",
+"Q2": "Q2.\n- L = 10·ln(I/I0)\n- AN : L1 = 10·ln(126/1,0×10-12) ≈ 325 dB",
+"Q3": "Q3.\n- Bruits courts, entre 135 et 137 dB : bonne ligne\n- Recommandation : arrêt immédiat de toute activité",
+"Q4": "Q4.\n- d2 = 11,4 × 100 = 1,14×103 m\n- Application : L2 = L1 − 20·log(d2/d1)\n- AN : L2 = 325 − 20·log(1,14×103/1,00) ≈ 264 dB",
+"Q5": "Q5.\n- AN : 264 dB > 80 dB\n- Danger auditif pour les habitants",
+"Q6": "",
+"Q7": "Q7.\n- Émergence supérieure à +5 dB (jour) et +3 dB (nuit)\n- Non conforme, avec nuisance ou stress pour les habitants",
+"Q8": "",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 126 : calcul fait sans le π.", "C2": "Écrit I1 ≈ 126 sans aucune unité."},
+"Q2": {"C1": "Écrit L = 10·ln(I/I0), logarithme népérien.", "C2": "Donne L1 ≈ 325 dB, à partir de son I1."},
+"Q3": {"C1": "Cite la ligne bruits courts entre 135 et 137 dB.", "C2": "Recommande l'arrêt immédiat de toute activité, rien d'autre."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m avec l'échelle.", "C2": "Applique L2 = L1 − 20·log(d2/d1) à ses valeurs.", "C3": "Donne L2 ≈ 264 dB, calcul à partir de son L1."},
+"Q5": {"C1": "Compare 264 dB au seuil de 80 dB.", "C2": "Conclut à un danger auditif pour les habitants."},
+"Q6": {},
+"Q7": {"C1": "Compare l'émergence aux limites de +5 dB et +3 dB.", "C2": "Conclut non conforme, avec nuisance ou stress pour les habitants."},
+"Q8": {},
+"Q9": {}
+},
+"reports_erreur": ["Q2.C2", "Q4.C3", "Q5.C1"], "ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "Q1. Calculer l'intensité sonore I1 à d1 = 1,00 m : nous avons I1 = P/(4π·d1²) = 503/(4π × 1,00²) ≈ 40 W/m².",
+"Q2": "Q2. Montrer que le niveau L1 est bien celui du sujet.\nNous utilisons L = 10·ln(I/I0). Soit L1 = 10·ln(40/1,0×10-12) ≈ 313 dB.\nConclusion : L1 ≈ 313 dB.",
+"Q3": "Q3. À l'aide du document 1, indiquer les conseils à donner à un travailleur exposé dans un rayon d'un mètre.\nD'après le doc 1, la ligne bruits courts (135 à 137 dB) est la bonne. Donc il faut surveiller le niveau sonore du travailleur.",
+"Q4": "Q4. À l'aide du plan, déterminer d2 et en déduire le niveau L2 d'une détonation entendue à l'habitation.\nD'après le plan, d2 = 11,4 × 100 = 1,14×103 m (échelle 1 cm pour 100 m).\nNous appliquons L2 = L1 − 20·log(d2/d1), soit L2 = 313 − 20·log(1,14×103/1,00).\nConclusion : L2 ≈ 252 dB.",
+"Q5": "Q5. Déterminer si les détonations présentent un risque sonore pour les habitants. Expliquer.\nCf. document 1 : le niveau est inférieur au seuil de 135 dB. Donc il n'y a aucun danger lié au niveau sonore.",
+"Q6": "Q6. Calculer l'émergence sonore εS à l'habitation.\nNous avons εS = L2 − LH = 252 − 65 = 187 dB.",
+"Q7": "Q7. Commenter ce résultat au regard du code de la santé publique.\nCf. document 1 : 187 dB dépasse +5 dB (jour) et +3 dB (nuit). Conclusion : non conforme, source de gêne et de stress pour les habitants.",
+"Q8": "Q8. Choisir le matériau le plus adapté pour le silencieux (son d'environ 1 000 Hz). Justifier.\nD'après le doc 2, à 1 000 Hz la mousse faces lisses (b) a le coefficient d'absorption le plus élevé. Donc on retient la mousse faces lisses (b).",
+"Q9": "Q9. Déterminer si le canon muni du silencieux (−14 dB) reste un facteur de risque à l'habitation selon le code de la santé publique. Justifier.\nD'après le doc 2, le silencieux retire 14 dB : émergence = 187 − 14 = 173 dB.\nNous calculons L2 = 313 − 14 − 20·log(1,14×103) ≈ 238 dB.\nDonc il reste un risque d'émergence, au moins le jour."
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 40 W/m² par calcul posé avec 4π.", "C2": "Indique l'unité W/m² pour I1."},
+"Q2": {"C1": "Écrit L = 10·ln(I/I0), logarithme népérien au lieu de log.", "C2": "Donne L1 ≈ 313 dB, erreur sur les puissances de 10."},
+"Q3": {"C1": "Cite la ligne bruits courts, 135 à 137 dB, d'après le doc 1.", "C2": "Conclut à une surveillance du niveau, conseils incomplets."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m à partir de l'échelle du plan.", "C2": "Applique L2 = L1 − 20·log(d2/d1) avec ses valeurs.", "C3": "Donne L2 ≈ 252 dB, calcul à partir de son L1."},
+"Q5": {"C1": "Compare le niveau au seuil de 135 dB du document 1.", "C2": "Conclut à l'absence de danger lié au niveau sonore."},
+"Q6": {"C1": "Écrit εS = 187 dB, calcul à partir de son L2."},
+"Q7": {"C1": "Compare 187 dB aux limites de +5 dB et +3 dB.", "C2": "Conclut non conforme, source de gêne et de stress."},
+"Q8": {"C1": "Cite le doc 2 et lit les coefficients à 1 000 Hz.", "C2": "Retient la mousse faces lisses (b), coefficient le plus élevé."},
+"Q9": {"C1": "Soustrait 14 dB à l'émergence, pas au niveau émis.", "C2": "Donne L2 ≈ 238 dB à l'habitation, à partir de ses valeurs.", "C3": "Aucune comparaison au niveau ambiant ; critère omis, voir ajustement.", "C4": "Conclut à un risque d'émergence, au moins le jour."}
+},
+"reports_erreur": ["Q4.C3", "Q6.C1", "Q7.C1", "Q9.C2"],
+"ajustement": "Q9.C3 impossible à respecter avec ses valeurs : 238 dB comparé à 65 dB ne donne pas émergence ≤ 0 ; critère omis."},
+
+{"eleve_id": "E016", "exercice_id": "securite-acoustique",
+"reponses": {
+"Q1": "Q1. I1 = 503/(4π×1²) ⇒ I1 ≈ 40 W/m²",
+"Q2": "Q2. L = 10·log(I/I0) ⇒ L1 = 10·log(40/1,0×10^-12) ≈ 136 dB",
+"Q3": "Q3. bruits 137 à 140 dB ⇒ PICB mises à disposition, information, examen audiométrique (audiogramme)",
+"Q4": "Q4. d2 = 11,4 × 100 = 1,14×10^3 m\nL2 = L1 + 20·log(d2/d1)\n20·log(1,14×10^3) ≈ 61 ⇒ L2 = 136 + 61 = 197 dB",
+"Q5": "Q5. 197 dB > 80 dB ⇒ Donc danger auditif pour les habitants",
+"Q6": "Q6. εS = L2 − LH = 197 − 65 = 132 dB",
+"Q7": "Q7. Non conforme ⇒ nuisance ou stress pour les habitants",
+"Q8": "Q8. coefficients lus à 500 Hz ⇒ mousse faces lisses (b), coefficient le plus haut",
+"Q9": "Q9. niveau à 1 m réduit : 136 − 14 = 122 dB ⇒ L2 = 122 − 20·log(1,41×10^3) ≈ 59 dB\nConclusion : L2 ≈ 59 dB à l'habitation"
+},
+"justifications": {
+"Q1": {"C1": "Donne I1 ≈ 40 W/m² après la flèche de calcul.", "C2": "Garde l'unité W/m² du résultat."},
+"Q2": {"C1": "Écrit L = 10·log(I/I0), formule exacte.", "C2": "Donne L1 ≈ 136 dB après le calcul."},
+"Q3": {"C1": "Cite la tranche 137 à 140 dB au lieu de 135 à 137.", "C2": "Donne PICB, information et audiogramme comme conseils."},
+"Q4": {"C1": "Calcule d2 ≈ 1,14×10^3 m avec l'échelle.", "C2": "Écrit L2 = L1 + 20·log(d2/d1), signe inversé.", "C3": "Donne L2 ≈ 197 dB, logarithme arrondi trop tôt."},
+"Q5": {"C1": "Compare 197 dB au seuil de 80 dB.", "C2": "Conclut à un danger auditif pour les habitants."},
+"Q6": {"C1": "Écrit εS = 132 dB à partir de son L2."},
+"Q7": {"C1": "Conclut seulement, sans comparaison chiffrée aux limites.", "C2": "Conclut non conforme, avec nuisance ou stress."},
+"Q8": {"C1": "Lit les coefficients à 500 Hz au lieu de 1 000 Hz.", "C2": "Retient la mousse faces lisses (b), coefficient le plus haut."},
+"Q9": {"C1": "Écrit 136 − 14 = 122 dB, niveau à 1 m réduit.", "C2": "Donne L2 ≈ 59 dB, valeur de d2 mal recopiée.", "C3": "Pas de comparaison au niveau ambiant dans la copie.", "C4": "Donne seulement un résultat, sans conclusion sur l'émergence."}
+},
+"reports_erreur": ["Q5.C1", "Q6.C1"], "ajustement": null}
+]
