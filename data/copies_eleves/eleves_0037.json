@@ -1,0 +1,425 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante",
+    "reponses": {
+      "Q1": "1- On sait que la molécule possède un groupe hydroxyle OH. Nous avons donc la famille des alcools, avec le suffixe -ol.",
+      "Q2": "2- On a une fluorescence verte en solution acidifiée, la quinine émet après absorption des UV. Nous avons donc la couleur verte.",
+      "Q3": "3- On a trois formes selon le pH. Pour pH < 4,4 c'est QH2^2+, entre 4,4 et 9,0 c'est QH+, et pour pH > 9,0 c'est Q. Nous avons donc : bleue, violette, puis aucune.",
+      "Q4": "4- On sait que la matière se conserve : C0·V0 = C4·V4. Nous avons V0 = 1,30×10-6×10,0/1,30×10-5 = 1,00 mL.",
+      "Q5": "5- On prélève avec une pipette jaugée de 1,00 mL. On verse dans une fiole jaugée de 10,0 mL, on ajoute de l'eau distillée, puis on complète au trait de jauge et on homogénéise.",
+      "Q6": "6- On sait que If = K·I0·C avec K et I0 constants, donc If est proportionnel à C. Nous avons une droite qui passe par l'origine.",
+      "Q7": "7- On lit Cf ≈ 2,2×10-6 mol/L sur la courbe pour If = 319. On a dilué 100 fois donc on multiplie par 100 : C = 2,2×10-6×100 = 2,2×10-5 mol/L.",
+      "Q8": "8- On sait que Cm = C×M = 2,2×10-5×324 = 7,1×10-3 g/L soit 7,1 mg/L. Nous avons Cm ≈ 7,1 mg/L, c'est inférieur à 100 mg/L donc respecté.",
+      "Q9": "9- On sait que 8×50 = 400 mg par prise. On a V = Cm/m, soit 400/7,1 ≈ 56 L par prise.",
+      "Q10": "10- On sait qu'un titrage repose sur une réaction entre un acide et une base, c'est le cours.",
+      "Q11": "11- On a le CO2 dissous qui est un acide. Il consommerait des HO−, donc le volume équivalent serait faussé.",
+      "Q12": "12- On sait que l'équivalence est le moment où on a versé assez de soude pour neutraliser l'acide. On lit VBéq = 13,2 mL au maximum de la dérivée. On a CA·VA = −CB·VBéq/3 donc nous avons CA = 0,100×13,2/(3×20,0) ≈ 2,2×10-2 mol/L.",
+      "Q13": "13- On a : Conforme.",
+      "Q14": "14- Il faut que pHéq se trouve dans la zone de virage, et pHéq ≈ 8,3. La quinine change de couleur à pH 4,4 donc elle convient bien en partie."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Mentionne le groupe hydroxyle OH présent dans la molécule.",
+        "C2": "Conclut à la famille des alcools grâce au suffixe -ol."
+      },
+      "Q2": {
+        "C1": "Ne cite aucun maximum d'émission ni lecture du spectre.",
+        "C2": "Annonce une fluorescence verte sans comparer à une référence."
+      },
+      "Q3": {
+        "C1": "Donne les frontières 4,4 et 9,0 du diagramme de prédominance.",
+        "C2": "Range QH2^2+, QH+ puis Q quand le pH augmente.",
+        "C3": "Associe bleue, violette puis aucune aux trois formes."
+      },
+      "Q4": {
+        "C1": "Écrit la conservation de la matière, C0·V0 = C4·V4.",
+        "C2": "Calcule V0 = 1,00 mL à partir de l'expression écrite."
+      },
+      "Q5": {
+        "C1": "Prélève avec une pipette jaugée de 1,00 mL.",
+        "C2": "Transvase dans une fiole jaugée de 10,0 mL.",
+        "C3": "Complète au trait de jauge puis homogénéise la solution."
+      },
+      "Q6": {
+        "C1": "Justifie la proportionnalité par K et I0 constants.",
+        "C2": "Conclut à une droite qui passe par l'origine."
+      },
+      "Q7": {
+        "C1": "Lit Cf ≈ 2,2×10-6 mol/L sur la courbe.",
+        "C2": "Multiplie par 100 pour tenir compte de la dilution.",
+        "C3": "Écrit C = 2,2×10-5 mol/L, décalage d'une puissance de 10."
+      },
+      "Q8": {
+        "C1": "Calcule Cm ≈ 7,1 mg/L à partir de sa valeur de C.",
+        "C2": "Compare à 100 mg/L et conclut que le critère est respecté."
+      },
+      "Q9": {
+        "C1": "Donne la masse par prise de 400 mg (8×50).",
+        "C2": "Écrit V = Cm/m au lieu de la bonne expression.",
+        "C3": "Obtient ≈ 56 L par prise à partir de sa valeur de Cm.",
+        "C4": "Ne tire aucune conclusion sur l'usage du Schweppes."
+      },
+      "Q10": {
+        "C1": "Récite un rappel de cours sans répondre à la question posée."
+      },
+      "Q11": {
+        "C1": "Identifie le CO2 dissous comme un acide.",
+        "C2": "Explique que les HO− consommés faussent le volume équivalent."
+      },
+      "Q12": {
+        "C1": "Définit l'équivalence de façon incomplète, sans la notion attendue.",
+        "C2": "Lit VBéq = 13,2 mL au maximum de la dérivée.",
+        "C3": "Écrit CA·VA = −CB·VBéq/3, erreur de signe.",
+        "C4": "Donne CA ≈ 2,2×10-2 mol/L après substitution numérique."
+      },
+      "Q13": {
+        "C1": "Donne seulement le résultat, sans comparaison écrite.",
+        "C2": "Conclut Conforme sur une seule ligne."
+      },
+      "Q14": {
+        "C1": "Écrit que pHéq doit être dans la zone de virage.",
+        "C2": "Donne pHéq ≈ 8,3 comme valeur de référence.",
+        "C3": "Utilise la frontière 4,4 au lieu du changement vers 9,0."
+      }
+    },
+    "reports_erreur": ["Q8.C1", "Q9.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante",
+    "reponses": {
+      "Q1": "",
+      "Q2": "2. Données : maximum vers 450 nm (doc 1). Lumière jaune, couleur complémentaire.",
+      "Q3": "3. Données : pKa 4,4 et 9,0 (doc 2). pH < 4,4 : QH2^2+ bleue. 4,4 < pH < 9,0 : QH+ violette. pH > 9,0 : Q aucune.",
+      "Q4": "4. Données : S0 = 1,30×10-5 mol/L ; S4 = 1,30×10-6 mol/L ; V4 = 10,0 mL. V0 = 1,30×10-6×10,0/1,30×10-5 = 1,00 mL.",
+      "Q5": "5. Pipette jaugée 1,00 mL de S0, fiole jaugée 10,0 mL. Ajouter eau distillée, compléter au trait de jauge, homogénéiser.",
+      "Q6": "",
+      "Q7": "7. Données : If = 319 (doc 2). Lecture Cf ≈ 2,2×10-6 mol/L. Dilué 100 fois : C = 2,2×10-6 × 100 = 2,2×10-3 mol/L.",
+      "Q8": "8. Cm = C×M = 2,2×10-3×324 = 0,71 g/L soit 713 mg/L.",
+      "Q9": "9. Données : 8 mg/kg, 50 kg. 8×50 = 400 mg. Volume ≈ 50 L par prise. 3 prises par jour : irréaliste, non.",
+      "Q10": "10. Données : titrage acide-base. C'est un phénomène physique, on voit le changement.",
+      "Q11": "11. Le CO2 dissous est un acide. Il consommerait des HO− : volume équivalent faussé.",
+      "Q12": "12. Équivalence : proportions stœchiométriques. Données : VBéq = 13,2 mL (doc 2, dérivée). 0,100×13,2/(3×20,0) ≈ 2,2×10-2 mol/L donc CA ≈ 2,2×10-2 mol/L.",
+      "Q13": "13. Données : CA ≈ 2,2×10-2 ; limite 7,8×10-2 mol/L. La limite est dépassée, c'est ce qu'il fallait démontrer.",
+      "Q14": "14. Données : loi de Beer-Lambert A = ε×l×C (doc 1). Absorbance proportionnelle à la concentration, donc courbe droite."
+    },
+    "justifications": {
+      "Q1": {},
+      "Q2": {
+        "C1": "Cite le maximum vers 450 nm du spectre (doc 1).",
+        "C2": "Annonce une lumière jaune, couleur complémentaire, au lieu de la bonne couleur."
+      },
+      "Q3": {
+        "C1": "Cite les frontières 4,4 et 9,0 avec le diagramme.",
+        "C2": "Range QH2^2+, QH+ puis Q dans l'ordre du pH croissant.",
+        "C3": "Associe bleue, violette puis aucune aux formes correspondantes."
+      },
+      "Q4": {
+        "C1": "Passe aux valeurs numériques sans écrire de relation littérale.",
+        "C2": "Trouve V0 = 1,00 mL par le calcul numérique."
+      },
+      "Q5": {
+        "C1": "Prélève S0 avec une pipette jaugée de 1,00 mL.",
+        "C2": "Verse dans une fiole jaugée de 10,0 mL.",
+        "C3": "Complète au trait de jauge puis homogénéise la solution."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Lit Cf ≈ 2,2×10-6 mol/L sur la courbe (doc 2).",
+        "C2": "Multiplie par 100 pour tenir compte de la dilution.",
+        "C3": "Écrit C = 2,2×10-3 mol/L sans voir que le résultat est aberrant."
+      },
+      "Q8": {
+        "C1": "Calcule Cm ≈ 713 mg/L à partir de sa valeur de C fausse.",
+        "C2": "Donne Cm sans le comparer à la limite demandée."
+      },
+      "Q9": {
+        "C1": "Donne 400 mg par prise avec 8×50.",
+        "C2": "Ne donne aucune expression littérale du volume, seulement des nombres.",
+        "C3": "Écrit ≈ 50 L par prise, valeur recopiée de l'énoncé.",
+        "C4": "Conclut que trois prises par jour sont irréalistes, donc non."
+      },
+      "Q10": {
+        "C1": "Répond par une formule vague, « phénomène physique », sans contenu exploitable."
+      },
+      "Q11": {
+        "C1": "Affirme que le CO2 dissous est un acide, sans détail.",
+        "C2": "Explique que les HO− seraient consommés, donc volume équivalent faussé."
+      },
+      "Q12": {
+        "C1": "Donne l'équivalence avec des proportions stœchiométriques.",
+        "C2": "Lit VBéq = 13,2 mL sur la dérivée (doc 2).",
+        "C3": "Passe aux valeurs numériques sans relation littérale pour CA.",
+        "C4": "Obtient CA ≈ 2,2×10-2 mol/L par le calcul."
+      },
+      "Q13": {
+        "C1": "Utilise la conclusion attendue comme argument, sans comparer les valeurs.",
+        "C2": "Conclut que la limite est dépassée, contrairement au corrigé."
+      },
+      "Q14": {
+        "C1": "Traite la loi de Beer-Lambert, ne mentionne pas de zone de virage.",
+        "C2": "Aucune valeur de pHéq donnée, réponse hors sujet.",
+        "C3": "Aucune comparaison à 9,0, réponse hors sujet."
+      }
+    },
+    "reports_erreur": ["Q8.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante",
+    "reponses": {
+      "Q1": "1- Il y a un groupe carbonile C=O. Le suffixe -ol indique des phénols ou des acides.",
+      "Q2": "2- fluorecense verte, soit une lumière verte. Or la solution est acide, d'où la couleur.",
+      "Q3": "3- - pKa de la quinine, dibase. Or la quinine est fluorescente en milieu acide. Quand le pH augmente on passe de QH2^2+ à QH+ puis à Q, d'où : bleue, violette, aucune.",
+      "Q4": "4- C0·V0 = C4·V4 soit V0 = C0·V4/C4 = 1,30×10-5×10,0/1,30×10-6 = 100 mL.",
+      "Q5": "5- - pipette jaugée de 1,00 mL - fiole jaugée de 10,0 mL - on remplit la fiole d'eau puis on ajoute la solution mère.",
+      "Q6": "",
+      "Q7": "7- Cf ≈ 2,2×10-6 mol/L donc C ≈ 2,2×10-4 mol/L.",
+      "Q8": "8- - Cm = C×M = 2,2×10-4×324 ≈ 7,1×10-2 g/L soit Cm ≈ 71 mg/L - inférieur à 100 mg/L donc respecté.",
+      "Q9": "9- ≈ 5,6 L par prise.",
+      "Q10": "10- - réacion rapide, unique et totale.",
+      "Q11": "11- - le CO2 dissous est un acide. Or en cours un acide réagit avec une base, d'où la neutralisation.",
+      "Q12": "12- - l'équivalense c'est quand on a versé assez de soude soit VBéq. - VBéq = 8,3 mL lu sur la courbe du pH. - CA = 0,100×8,3/20,0 = 4,2×10-2 mol/L.",
+      "Q13": "",
+      "Q14": "14- pHéq = 7 soit solution neutre. Or la quinine est fluorescente en milieu acide, d'où"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite un groupe carbonyle, pas le groupe attendu.",
+        "C2": "Associe le suffixe -ol aux phénols ou aux acides."
+      },
+      "Q2": {
+        "C1": "Ne lit pas le spectre, aucun maximum d'émission donné.",
+        "C2": "Annonce une lumière verte sans comparer à une valeur de référence."
+      },
+      "Q3": {
+        "C1": "Récite le cours sur les pKa sans donner les frontières demandées.",
+        "C2": "Range QH2^2+, QH+ puis Q quand le pH augmente.",
+        "C3": "Donne bleue, violette puis aucune pour les trois formes."
+      },
+      "Q4": {
+        "C1": "Écrit la conservation C0·V0 = C4·V4 avant de la transformer.",
+        "C2": "Trouve V0 = 100 mL à partir d'une expression inversée."
+      },
+      "Q5": {
+        "C1": "Cite une pipette jaugée de 1,00 mL pour prélever.",
+        "C2": "Cite une fiole jaugée de 10,0 mL.",
+        "C3": "Remplit la fiole d'eau avant d'ajouter la solution mère."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Donne Cf ≈ 2,2×10-6 mol/L sans démarche.",
+        "C2": "Ne montre aucune multiplication, résultat seul.",
+        "C3": "Donne C ≈ 2,2×10-4 mol/L, résultat seul."
+      },
+      "Q8": {
+        "C1": "Calcule Cm ≈ 71 mg/L avec M = 324 g/mol.",
+        "C2": "Compare à 100 mg/L et conclut que le critère est respecté."
+      },
+      "Q9": {
+        "C1": "Ne donne pas la masse par prise, résultat seul.",
+        "C2": "Aucune expression du volume, seulement le résultat.",
+        "C3": "Donne ≈ 5,6 L par prise, sans démarche.",
+        "C4": "Ne conclut pas sur l'usage du Schweppes, résultat seul."
+      },
+      "Q10": {
+        "C1": "Cite rapide, unique et totale, sans développer."
+      },
+      "Q11": {
+        "C1": "Affirme que le CO2 dissous est un acide.",
+        "C2": "Récite la neutralisation du cours au lieu de l'appliquer."
+      },
+      "Q12": {
+        "C1": "Donne l'équivalence comme « assez de soude », définition incomplète.",
+        "C2": "Lit VBéq = 8,3 mL sur la mauvaise grandeur de la courbe.",
+        "C3": "Calcule CA sans le facteur 3 de la stœchiométrie.",
+        "C4": "Aucune valeur de CA ≈ 2,2×10-2 écrite, omise (voir ajustement)."
+      },
+      "Q13": {},
+      "Q14": {
+        "C1": "Ne mentionne pas la zone de virage ni son contenu attendu.",
+        "C2": "Suppose pHéq = 7 au lieu de la valeur lue.",
+        "C3": "Aucune conclusion sur la quinine, réponse incomplète."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q12.C4 omis : garder CA ≈ 2,2×10-2 était incompatible avec l'oubli du facteur 3 (C3) et la lecture erronée de VBéq (C2)."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante",
+    "reponses": {
+      "Q1": "Question 1 : Données : la molécule contient un groupe hydroxyle OH => famille des alcools, suffixe -ol.",
+      "Q2": "Question 2 : Données : maximum vers 450 nm => lumière bleue.",
+      "Q3": "Question 3 : pH < 4,4 : QH2^2+ violet ; 4,4 < pH < 9,0 : QH+ bleu ; pH > 9,0 : Q aucune fluorescence.",
+      "Q4": "Question 4 : Il y a conservation de la quantité de matière => C0·V0 = C4·V4 => V0 = 1,30.10^-6×10,0/1,30.10^-5 = 1,00 mL.",
+      "Q5": "Question 5 : On prélève 1,00 mL de S0 avec une pipette jaugée de 1,00 mL, on verse dans une fiole jaugée de 10,0 mL, on complète au trait de jauge et on homogénéise.",
+      "Q6": "Question 6 : K et I0 constants => proportionnalité. Mais If = a.C + b avec b ≠ 0, droite affine qui ne passe pas par l'origine.",
+      "Q7": "Question 7 : Coef. S2 : 480/3,25.10^-6 ≈ 1,48.10^8 => Cf = 319/1,48.10^8 ≈ 2,2.10^-6 mol/L (lecture donnant la même valeur). Multiplication par 100 => C ≈ 2,2.10^-4 mol/L.",
+      "Q8": "Question 8 : Cm = C.M = 2,2.10^-4×324 = 7,1.10^-2 g/L = 71 mg/L => Cm ≈ 71 mg/L, inférieur à 100 mg/L donc respecté.",
+      "Q9": "Question 9 : Données : 8 mg/kg × 50 kg = 400 mg par prise. V = Cm/m => 400/71 ≈ 5,6 L par prise. Trois prises quotidiennes, c'est irréaliste, donc non.",
+      "Q10": "Question 10 : Rapide, unique et totale => les trois qualités sont requises.",
+      "Q11": "Question 11 : Le CO2 dissous joue le rôle d'acide => il consommerait des HO−, volume équivalent faussé.",
+      "Q12": "Question 12 : À l'équivalence, proportions stœchiométriques. VBéq = 13,2 mL (maximum de la dérivée). CA = CB·VBéq/(3·VA) = 0,100×13,2/(3×20,0) ≈ 2,2.10^-2 mol/L.",
+      "Q13": "Question 13 : 2,2.10^-2 < 7,8.10^-2 mol/L => Conforme.",
+      "Q14": "Question 14 : Il faut que pHéq se trouve dans la zone de virage ; pHéq ≈ 8,3. La fluorescence disparaît vers pH 9,0, au-dessus de 8,3, donc la quinine est moyennement adaptée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Repère le groupe hydroxyle OH dans les données.",
+        "C2": "Conclut à la famille des alcools via le suffixe -ol."
+      },
+      "Q2": {
+        "C1": "Lit le maximum d'émission vers 450 nm sur le spectre.",
+        "C2": "Conclut à une lumière bleue à partir de ce maximum."
+      },
+      "Q3": {
+        "C1": "Donne les frontières 4,4 et 9,0 du diagramme.",
+        "C2": "Range QH2^2+, QH+ et Q dans l'ordre du pH.",
+        "C3": "Attribue le violet à QH2^2+ et le bleu à QH+."
+      },
+      "Q4": {
+        "C1": "Écrit la conservation de la matière sous la forme C0·V0 = C4·V4.",
+        "C2": "Calcule V0 = 1,00 mL à partir de l'expression littérale."
+      },
+      "Q5": {
+        "C1": "Utilise une pipette jaugée de 1,00 mL pour prélever S0.",
+        "C2": "Verse dans une fiole jaugée de 10,0 mL.",
+        "C3": "Complète au trait de jauge puis homogénéise la solution."
+      },
+      "Q6": {
+        "C1": "Justifie la proportionnalité par K et I0 constants.",
+        "C2": "Parle d'une droite affine ne passant pas par l'origine."
+      },
+      "Q7": {
+        "C1": "Obtient Cf ≈ 2,2.10^-6 mol/L par proportionnalité avec S2.",
+        "C2": "Multiplie par 100 pour tenir compte de la dilution.",
+        "C3": "Donne C ≈ 2,2.10^-4 mol/L, juste par une autre méthode."
+      },
+      "Q8": {
+        "C1": "Calcule Cm ≈ 71 mg/L avec M = 324 g/mol.",
+        "C2": "Compare à 100 mg/L et conclut au respect du critère."
+      },
+      "Q9": {
+        "C1": "Calcule 400 mg par prise avec 8 mg/kg et 50 kg.",
+        "C2": "Écrit V = Cm/m au lieu de l'expression correcte.",
+        "C3": "Obtient ≈ 5,6 L par prise par une division numérique.",
+        "C4": "Conclut que trois prises par jour sont irréalistes, donc non."
+      },
+      "Q10": {
+        "C1": "Retient rapide, unique et totale parmi les qualités proposées."
+      },
+      "Q11": {
+        "C1": "Identifie le CO2 dissous comme un acide.",
+        "C2": "Explique que les HO− consommés faussent le volume équivalent."
+      },
+      "Q12": {
+        "C1": "Définit l'équivalence par les proportions stœchiométriques.",
+        "C2": "Lit VBéq = 13,2 mL au maximum de la dérivée.",
+        "C3": "Écrit CA = CB·VBéq/(3·VA) avant le calcul numérique.",
+        "C4": "Donne CA ≈ 2,2.10^-2 mol/L après substitution."
+      },
+      "Q13": {
+        "C1": "Compare explicitement 2,2.10^-2 et 7,8.10^-2 mol/L.",
+        "C2": "Conclut Conforme, la limite n'est pas dépassée."
+      },
+      "Q14": {
+        "C1": "Demande que pHéq soit dans la zone de virage.",
+        "C2": "Donne pHéq ≈ 8,3.",
+        "C3": "Situe la disparition vers 9,0, au-dessus de 8,3, et conclut à une adaptation moyenne."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "le-schweppes-un-bon-antipaludique-sans-risque-pour-la-sante",
+    "reponses": {
+      "Q1": "1) ~~famille des phénols~~ La molécule possède un groupe hydroxyle OH ⇒ famille des alcools (suffixe -ol).",
+      "Q2": "2) ~~Lumière verte~~ Maximum vers 450 nm ⇒ lumière bleue.",
+      "Q3": "3) pH < 4,4 : QH2^2+ bleue ; 4,4 < pH < 9,0 : QH+ violette ; pH > 9,0 : Q aucune. Ordre : QH2^2+ puis QH+ puis Q quand le pH augmente.",
+      "Q4": "4) ~~C0·V4 = C4·V0~~ C0·V0 = C4·V4 ⇒ V0 ≈ 1,00 mL.",
+      "Q5": "5) Pipette jaugée de 1,00 mL pour prélever S0 ⇒ fiole jaugée de 10,0 mL, on ajoute de l'eau ~~et on secoue~~ puis on complète au trait de jauge et on homogénéise.",
+      "Q6": "6) If = K·I0·C avec K et I0 constants ⇒ proportionnel. ~~Droite~~ La courbe est une droite qui part de l'origine.",
+      "Q7": "7) Lecture : Cf ≈ 1,6×10^-6 mol/L (lu sur la courbe pour If = 319). ~~Cf ≈ 1,6×10^-5~~ On multiplie par 100 (dilution) ⇒ C ≈ 1,6×10^-4 mol/L.",
+      "Q8": "8) Cm = C×M = 1,6×10^-4×324 ≈ 5,2×10^-2 g/L = 52 mg/L ⇒ Cm ≈ 52 mg/L. Inférieur à 100 mg/L donc respecté.",
+      "Q9": "9) 400 mg par prise ; ≈ 7,7 L par prise ; 3 prises par jour : irréaliste, non.",
+      "Q10": "10) Rapide, unique et totale ⇒ les trois qualités.",
+      "Q11": "11) Le CO2 dissous joue le rôle d'un acide ⇒ il consommerait des HO−, donc le volume équivalent serait faussé.",
+      "Q12": "12) L'équivalence correspond aux proportions stœchiométriques des réactifs. VBéq ≈ 13,2 mL (maximum de la dérivée). CA = CB·VBéq/(3·VA) = 0,100×13,2/(3×20,0), donc CA ≈ 2,2×10^-2 mol/L.",
+      "Q13": "13) 2,2×10^-2 < 7,8×10^-2 mol/L ⇒ Conforme.",
+      "Q14": "14) pHéq ≈ 8,3 doit se trouver dans la zone de virage. La quinine ne change de couleur qu'à pH 9,0, au-dessus de 8,3 ⇒ elle convient moyennement."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Affirme que la molécule possède un groupe hydroxyle OH.",
+        "C2": "Conclut à la famille des alcools via le suffixe -ol."
+      },
+      "Q2": {
+        "C1": "Donne un maximum vers 450 nm après avoir barré une couleur.",
+        "C2": "Conclut à une lumière bleue à partir du maximum."
+      },
+      "Q3": {
+        "C1": "Donne les frontières 4,4 et 9,0 de pH.",
+        "C2": "Ordonne QH2^2+, QH+, Q avec l'augmentation du pH.",
+        "C3": "Associe bleue, violette puis aucune couleur aux formes."
+      },
+      "Q4": {
+        "C1": "Écrit C0·V0 = C4·V4 après avoir barré une mauvaise relation.",
+        "C2": "Obtient V0 ≈ 1,00 mL par le calcul."
+      },
+      "Q5": {
+        "C1": "Prélève S0 avec une pipette jaugée de 1,00 mL.",
+        "C2": "Introduit dans une fiole jaugée de 10,0 mL.",
+        "C3": "Complète au trait de jauge puis homogénéise la solution."
+      },
+      "Q6": {
+        "C1": "Justifie la proportionnalité avec K et I0 constants.",
+        "C2": "Affirme que la courbe est une droite partant de l'origine."
+      },
+      "Q7": {
+        "C1": "Lit Cf ≈ 1,6×10^-6 mol/L sur la mauvaise grandeur.",
+        "C2": "Multiplie par 100 pour tenir compte de la dilution.",
+        "C3": "Calcule C ≈ 1,6×10^-4 mol/L à partir de sa valeur lue."
+      },
+      "Q8": {
+        "C1": "Calcule Cm ≈ 52 mg/L à partir de sa concentration fausse.",
+        "C2": "Compare à 100 mg/L et conclut que le critère est respecté."
+      },
+      "Q9": {
+        "C1": "Donne 400 mg par prise, sans démarche écrite.",
+        "C2": "Pas d'expression pour V, seulement les résultats.",
+        "C3": "Donne ≈ 7,7 L par prise, issu de sa Cm fausse.",
+        "C4": "Conclut irréaliste pour 3 prises par jour, donc non."
+      },
+      "Q10": {
+        "C1": "Retient les trois qualités rapide, unique et totale."
+      },
+      "Q11": {
+        "C1": "Dit que le CO2 dissous joue le rôle d'un acide.",
+        "C2": "Explique que les HO− consommés fausseraient le volume équivalent."
+      },
+      "Q12": {
+        "C1": "Définit l'équivalence par des proportions stœchiométriques.",
+        "C2": "Lit VBéq ≈ 13,2 mL au maximum de la dérivée.",
+        "C3": "Écrit CA = CB·VBéq/(3·VA) puis remplace par les valeurs.",
+        "C4": "Obtient CA ≈ 2,2×10^-2 mol/L."
+      },
+      "Q13": {
+        "C1": "Compare explicitement 2,2×10^-2 à 7,8×10^-2 mol/L.",
+        "C2": "Conclut Conforme, la limite n'est pas dépassée."
+      },
+      "Q14": {
+        "C1": "Exige que pHéq soit dans la zone de virage.",
+        "C2": "Donne pHéq ≈ 8,3.",
+        "C3": "Situe le changement à pH 9,0, au-dessus de 8,3, et conclut moyennement."
+      }
+    },
+    "reports_erreur": ["Q7.C3", "Q8.C1", "Q9.C3"],
+    "ajustement": null
+  }
+]
