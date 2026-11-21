@@ -1,0 +1,402 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+    "reponses": {
+      "Q2": "1- On sait que les solvants polaires dissolvent bien les espèces polaires, et que l'eau est un solvant polaire. Nous avons NH3 apolaire car la molécule est symétrique, donc elle ne se dissout pas bien dans l'eau.",
+      "Q3": "1- On sait qu'une base est une espèce qui accepte un proton H+.",
+      "Q4": "1- On a NH3 + H2O → NH4+ + H3O+",
+      "Q5": "1- On a ajouté le BBT à la solution.\nCouleur observée : verte.\nNous avons donc une solution verte.",
+      "Q6": "1- On a pKA = 9,2\nDiagramme : NH4+ pour pH < 9,2, NH3 pour pH > 9,2\n2- pH 11,0 > 9,2 donc NH3 prédomine.",
+      "Q7": "1- NH3 + H3O+ → NH4+ + H2O",
+      "Q8": "",
+      "Q9": "1- On a Véq = 10,0 mL\n2- À l'équivalence nNH3 = nHCl donc rapport 1:1\n3- CB = CA × VB / Véq = 0,100 × 20,0 / 10,0 = 0,200 mol/L",
+      "Q10": "1- N2 + 3H2 → 2NH3",
+      "Q11": "1- On a 2xf = 0,80 donc xf = 0,40 mol\n2- H2 limitant : 6,0/3 = 2,0 mol donc xmax = 2,0 mol\n3- xf < xmax donc réaction non totale",
+      "Q13": "1- A : O2\n2- B : O2",
+      "Q14": "",
+      "Q15": "1- Δt = 3 min 20 s = 200 s\nQ = 0,16 × 200 = 32 C\n2- ne = Q × NA × e = 32 × 6,02×1023 × 1,6×10-19 = 3,1×106 mol",
+      "Q16": "",
+      "Q17": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Récite le cours sur les solvants polaires sans l'appliquer à NH3.",
+        "C2": "Affirme NH3 apolaire car symétrique, donc peu soluble."
+      },
+      "Q3": {
+        "C1": "Définit la base comme espèce acceptant un proton H+."
+      },
+      "Q4": {
+        "C1": "Équation écrite avec H3O+ comme produit, en flèche simple."
+      },
+      "Q5": {
+        "C1": "Pas de justification : constate seulement une couleur verte.",
+        "C2": "Ne compare la couleur à aucune valeur de référence."
+      },
+      "Q6": {
+        "C1": "Diagramme : NH4+ pour pH < 9,2, NH3 au-delà.",
+        "C2": "Conclut NH3 prédominant à pH 11,0."
+      },
+      "Q7": {
+        "C1": "Équation de titrage correcte avec H3O+ et NH4+."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Véq = 10,0 mL relevé et posé dans le calcul.",
+        "C2": "Écrit la relation à l'équivalence, rapport 1:1.",
+        "C3": "Expression VB/Véq inversée, résultat 0,200 mol/L."
+      },
+      "Q10": {
+        "C1": "Équation de synthèse équilibrée, coefficients 1, 3 et 2."
+      },
+      "Q11": {
+        "C1": "Calcule xf = 0,40 mol à partir de 0,80 mol.",
+        "C2": "Identifie H2 limitant avec xmax = 2,0 mol.",
+        "C3": "Compare 0,40 et 2,0, conclut réaction non totale."
+      },
+      "Q13": {
+        "C1": "Aucune démarche : ne donne ni borne ni réaction.",
+        "C2": "Donne O2 pour l'électrode A, sans démarche.",
+        "C3": "Donne B : O2, sans démarche écrite."
+      },
+      "Q14": {},
+      "Q15": {
+        "C1": "Δt converti en 200 s, Q = 32 C correctement calculé.",
+        "C2": "Multiplie Q par NA·e, obtient 3,1×106 mol."
+      },
+      "Q16": {},
+      "Q17": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+    "reponses": {
+      "Q2": "",
+      "Q3": "1. On sait qu'une base capte H+ (un proton).",
+      "Q4": "1. On a NH3 + H2O → NH4+ + H3O+",
+      "Q5": "1. On sait que pH = 11,0 → couleur jaune.",
+      "Q6": "1. d'après le doc 2 : NH4+ si pH < 9,2, au-dessus l'autre forme (sans H+)\n2. pH 11,0 > 9,2 → NH4+ prédomine.",
+      "Q7": "",
+      "Q8": "1. On sait que pHéq ≈ 5,5 → rouge de méthyle.",
+      "Q9": "1. Données : CA = 0,100 mol/L ; VB = 20,0 mL ; Véq = 10,0 mL\n2. À l'équivalence (1:1) : CB·VB = CA·Véq\nCB = 0,100×10,0/20,0 = 5,0×10-3 mol/L",
+      "Q10": "1. N2 + H2 → NH3",
+      "Q11": "1. On a 2xf = 0,80 → xf = 0,40 mol\n2. H2 limitant, xmax = 2,0 mol\n3. Réaction totale.",
+      "Q13": "1. A : H2\n2. B : H2 → même gaz qu'en A, cohérent avec 2 H2.",
+      "Q14": "1. 2H2O → 2H2 + O2\n2. cf. document 1 : V(H2) = 4,0 mL ; V(O2) = 2,0 mL ; rapport 2:1, conforme aux coefficients.",
+      "Q15": "1. Données : I = 0,16 A ; Δt = 3,20 min\n2. Q = 0,16 × 3,20 × 60 = 30,72 C\n3. ne = Q/(NA × e) = 30,72/(6,02×1023 × 1,6×10-19) = 3,2×10-4 mol",
+      "Q16": "",
+      "Q17": "1. Données : M(H) = 1,0 ; M(N) = 14,0 g/mol ; H2 = 640 t\n2. m(NH3) = 17,0 × 640×106/2,0 × 3 = 1,6×104 t\n3. Avec rendement : 1,6×104 / 0,20 = 8,2×104 t"
+    },
+    "justifications": {
+      "Q2": {},
+      "Q3": {
+        "C1": "Définit la base : espèce qui capte H+, un proton."
+      },
+      "Q4": {
+        "C1": "Écrit H3O+ comme produit, équation en flèche simple."
+      },
+      "Q5": {
+        "C1": "Conclut la couleur à partir du résultat même à démontrer.",
+        "C2": "Écrit pH 11,0 puis jaune : conclusion contradictoire."
+      },
+      "Q6": {
+        "C1": "Diagramme NH4+ sous 9,2 ; forme au-dessus non nommée (NH3 omis).",
+        "C2": "Répond NH4+ pour pH 11,0, sans écrire NH3."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Écrit pHéq ≈ 5,5 comme valeur de l'équivalence.",
+        "C2": "Passe directement à la conclusion, sans comparer aux zones."
+      },
+      "Q9": {
+        "C1": "Véq = 10,0 mL recopié dans les données.",
+        "C2": "Écrit la relation à l'équivalence, rapport 1:1.",
+        "C3": "Puissance de 10 fausse : 5,0×10-3 mol/L."
+      },
+      "Q10": {
+        "C1": "Écrit N2 + H2 → NH3, équation non équilibrée."
+      },
+      "Q11": {
+        "C1": "Calcule xf = 0,40 mol à partir de 0,80 mol.",
+        "C2": "Identifie H2 limitant, xmax = 2,0 mol.",
+        "C3": "Conclut réaction totale, contradictoire avec ses valeurs."
+      },
+      "Q13": {
+        "C1": "Pas de justification, résultats donnés sans démarche.",
+        "C2": "Donne A : H2, résultat correct sans justification.",
+        "C3": "Attribue H2 à B, conclusion contradictoire avec les volumes."
+      },
+      "Q14": {
+        "C1": "Équation d'électrolyse 2H2O → 2H2 + O2 correctement écrite.",
+        "C2": "Rapport 4,0/2,0 = 2:1, conforme aux coefficients."
+      },
+      "Q15": {
+        "C1": "Écrit Δt = 3,20 min au lieu de 3 min 20 s.",
+        "C2": "ne = 3,2×10-4 mol, calcul juste à partir de sa valeur de Q."
+      },
+      "Q16": {},
+      "Q17": {
+        "C1": "Passe au calcul sans écrire la relation de stœchiométrie.",
+        "C2": "Parenthèses mal placées : 1,6×104 t, non vérifié.",
+        "C3": "Divise par 0,20 : 8,2×104 t avec rendement."
+      }
+    },
+    "reports_erreur": [
+      "Q15.C2"
+    ],
+    "ajustement": "Q6 : C1 (NH3 au-dessus) et C2 (NH3 interdit) se contredisent ; NH3 omis du diagramme, C1 raté par omission."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+    "reponses": {
+      "Q2": "1- Liaisons N–H polarizées (diférence d'éléctronégativité 0,84) or 3,04 − 2,20 = 0,84\n- géométrie pyramidale d'où molécule polère comme l'o (afinité ou liaisons hydrogène)",
+      "Q3": "1- une base c'est une espece qui prend un ptoton H+",
+      "Q4": "1- NH3 + H2O ⇄ NH4+ + HO−",
+      "Q5": "1- le cours dit que le BBT change de couleur selon le ph ; en milieu acide il est jaune et en milieu neutre il est vert\n- donc on a juste à lire la couleur du cours",
+      "Q6": "1- diagramme de predominence : NH4+ et NH3 sont le couple acide base\n- à pH 11 c'est NH3 qui predomine",
+      "Q7": "1- NH3 + H3O+ → NH4+ + H2O",
+      "Q8": "1- on suppose pHéq = 7 (neutre)\n- donc rouge de méthyle, car il vire au pHéq du titrage",
+      "Q9": "",
+      "Q10": "1- N2 + H2 → NH3 non equilibrée",
+      "Q11": "1- xf = 0,80 mol car on a 0,80 mol de NH3 formé\n- xmax = 6,0 mol (N2 limitant) soit 6,0 mol de N2\n- donc réaction totale",
+      "Q13": "- A : O2\n- B : H2\n- l'eau c'est important pour la vie",
+      "Q14": "",
+      "Q15": "1- Δt = 3,20 min\n- Q = 0,16 × 3,20 × 60 = 30,72 C\n- ne = Q / (NA × e) = 30,72 / (6,02×1023 × 1,6×10-19) = 3,2×10-4 mol",
+      "Q16": "1- n(H2) = ne (3,2×10-4 mol)\n- V = n × Vm = 3,2×10-4 × 24 = 7,7×10-3 L = 7,7 mL\n- d'où 7,7 mL, plus que les 4,0 mL mesurés : écart",
+      "Q17": "- l'ammoniac sert aussi pour les engrais, c'est pour ça qu'il en faut beaucoup\n- M(NH3) = 17,0 g/mol donc masse théorique ≈ 3,6×103 t\n- rendement : 3,6×103 / 0,20 = 1,8×104 t"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Liaisons N–H polarisées, différence d'électronégativité 0,84 calculée.",
+        "C2": "Géométrie pyramidale, molécule polaire comme l'eau, liaisons hydrogène."
+      },
+      "Q3": {
+        "C1": "Définit la base comme espèce qui prend un proton H+."
+      },
+      "Q4": {
+        "C1": "Équation d'équilibre correcte, produits NH4+ et HO−."
+      },
+      "Q5": {
+        "C1": "Récite le cours sur le BBT sans appliquer à la solution.",
+        "C2": "Ne compare pas le résultat à la valeur de référence."
+      },
+      "Q6": {
+        "C1": "Diagramme sans seuil de pH, définition incomplète.",
+        "C2": "Conclut NH3 à pH 11, espèce prédominante correcte."
+      },
+      "Q7": {
+        "C1": "Équation de titrage correcte, NH3 et H3O+ en réactifs."
+      },
+      "Q8": {
+        "C1": "Suppose pHéq = 7 sans calcul ni mesure.",
+        "C2": "Justification circulaire : indicateur choisi car il vire au pHéq."
+      },
+      "Q9": {},
+      "Q10": {
+        "C1": "Écrit N2 + H2 → NH3, équation non équilibrée."
+      },
+      "Q11": {
+        "C1": "Pose xf = 0,80 mol, lu sur la quantité de NH3 formée.",
+        "C2": "xmax = 6,0 mol, avec N2 comme réactif limitant.",
+        "C3": "Conclut réaction totale, contradictoire avec ses valeurs."
+      },
+      "Q13": {
+        "C1": "Aucune justification de la borne négative ni de la réaction.",
+        "C2": "Donne O2 pour A, sans comparer à la valeur attendue.",
+        "C3": "Donne H2 pour B, suivi d'un commentaire hors sujet."
+      },
+      "Q14": {},
+      "Q15": {
+        "C1": "Écrit Δt = 3,20 min au lieu de 3 min 20 s.",
+        "C2": "ne = 3,2×10-4 mol, calcul juste à partir de son Q."
+      },
+      "Q16": {
+        "C1": "Pose n(H2) = ne, sans le facteur 1/2 de stœchiométrie.",
+        "C2": "V = 7,7 mL comparé aux 4,0 mL mesurés, à partir de son ne."
+      },
+      "Q17": {
+        "C1": "Argument sur les engrais, sans relation de stœchiométrie.",
+        "C2": "Masse théorique ≈ 3,6×103 t, sans écrire la relation.",
+        "C3": "Divise par 0,20 au lieu de multiplier, 1,8×104 t."
+      }
+    },
+    "reports_erreur": [
+      "Q15.C2",
+      "Q16.C2"
+    ],
+    "ajustement": "Q17 : C2 (3,6×103 t) suppose la relation de stœchiométrie 2/3, omise ; C1 raté par omission."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+    "reponses": {
+      "Q2": "Question 2 : Données : χ(N) = 3,04 ; χ(H) = 2,20\nLiaisons N–H polarisées car 3,04 − 2,20 = 0,84 => polarité\nGéométrie pyramidale => molécule polaire, comme l'eau, d'où affinité et liaisons hydrogènes avec H2O.",
+      "Q3": "Question 3 : Base selon Brönsted => espèce qui accepte un proton H+.",
+      "Q4": "Question 4 : NH3 + H2O ⇄ NH4+ + HO−",
+      "Q5": "Question 5 : HO− formés, donc pH > 7,6 => solution basique.\nLe BBT est donc bleu.",
+      "Q6": "Question 6 : Diagramme : NH4+ si pH < 9,2 ; NH3 au-dessus.\nSoit pH = 11,0 > 9,2 => NH3 prédomine.",
+      "Q7": "Question 7 : NH3 + H3O+ → NH4+ + H2O",
+      "Q8": "Question 8 : pHéq ≈ 5,5 ; zone de virage du rouge de méthyle (4,2 – 6,2) contenant pHéq => rouge de méthyle adapté.",
+      "Q9": "Question 9 : Données : CA = 0,100 mol/L ; VB = 20,0 mL ; Véq = 10,0 mL\nÀ l'équivalence (1:1) : CB·VB = CA·Véq\nCB = 0,100×10,0/20,0 = 5,0.10^-2 mol/L",
+      "Q10": "Question 10 : N2 + 3H2 → 2NH3",
+      "Q11": "Question 11 : 2xf = 0,80 => xf = 0,40 mol\nH2 limitant : 6,0/3 = 2,0 mol donc xmax = 2,0 mol\nxf < xmax => réaction non totale.",
+      "Q13": "Question 13 : Électrode A, borne − : apport d'électrons => réduction, 2H+ + 2e− → H2, donc A : H2 (dihydrogène).\nÉlectrode B, borne + : oxydation, B : O2 (dioxygène).",
+      "Q14": "Question 14 : 2H2O → 2H2 + O2\nVolumes 4,0 mL de H2 et 2,0 mL de O2, soit 2:1 => conforme aux coefficients.",
+      "Q15": "Question 15 : Données : I = 0,16 A ; Δt = 3 min 20 s = 200 s\nQ = I·Δt = 0,16×200 = 32 C\nne = Q/(NA·e) = 32/(6,02.10^23 × 1,6.10^-19) ≈ 3,3.10^-4 mol",
+      "Q16": "Question 16 : n(H2) = ne/2 ≈ 1,66.10^-4 mol\nV = n·Vm = 1,66.10^-4 × 24 ≈ 4,0.10^-3 L = 4,0 mL => conforme à l'expérience.",
+      "Q17": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Liaisons N–H polarisées, Δχ = 0,84 calculé à partir des données.",
+        "C2": "Géométrie pyramidale donne molécule polaire, affinité avec l'eau."
+      },
+      "Q3": {
+        "C1": "Définition de la base : accepte un proton H+."
+      },
+      "Q4": {
+        "C1": "Équation d'équilibre correcte avec NH4+ et HO− produits."
+      },
+      "Q5": {
+        "C1": "HO− formés donnent pH > 7,6, solution basique.",
+        "C2": "Conclut BBT bleu, couleur correcte."
+      },
+      "Q6": {
+        "C1": "Diagramme NH4+ sous 9,2, NH3 au-dessus, bien tracé.",
+        "C2": "Conclut NH3 prédominant à pH 11,0."
+      },
+      "Q7": {
+        "C1": "Équation de titrage correcte avec NH3 et H3O+."
+      },
+      "Q8": {
+        "C1": "Donne pHéq ≈ 5,5 comme valeur d'équivalence.",
+        "C2": "Montre que pHéq est dans la zone 4,2–6,2."
+      },
+      "Q9": {
+        "C1": "Véq = 10,0 mL relevé dans les données.",
+        "C2": "Relation d'équivalence écrite avec rapport 1:1.",
+        "C3": "CB = 5,0.10^-2 mol/L, calcul juste."
+      },
+      "Q10": {
+        "C1": "Équation de synthèse équilibrée, coefficients 1, 3, 2."
+      },
+      "Q11": {
+        "C1": "Calcule xf = 0,40 mol à partir de 0,80 mol.",
+        "C2": "Identifie H2 limitant, xmax = 2,0 mol.",
+        "C3": "Compare xf et xmax, conclut réaction non totale."
+      },
+      "Q13": {
+        "C1": "Borne négative : apport d'électrons, réduction, bien identifié.",
+        "C2": "A : H2 (dihydrogène) à l'électrode A.",
+        "C3": "B : O2 (dioxygène) à la borne positive."
+      },
+      "Q14": {
+        "C1": "Équation d'électrolyse correctement équilibrée.",
+        "C2": "Rapport des volumes 2:1, conforme aux coefficients."
+      },
+      "Q15": {
+        "C1": "Q = 32 C calculée avec Δt = 200 s.",
+        "C2": "ne ≈ 3,3.10^-4 mol, obtenu par division par NA·e."
+      },
+      "Q16": {
+        "C1": "n(H2) = ne/2 écrit, avec la stœchiométrie 2:1.",
+        "C2": "V ≈ 4,0 mL, conforme à la mesure expérimentale."
+      },
+      "Q17": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "l-ammoniac-un-futur-carburant-pour-les-transports",
+    "reponses": {
+      "Q2": "1) Liaisons N–H polarisées (3,04 − 2,20 ≈ 0,84) ⇒ grande solubilité dans l'eau.",
+      "Q3": "1) ~~Une base est une espèce~~ Base selon Brönsted ⇒ espèce qui accepte un proton H+.",
+      "Q4": "1) NH3 + H2O ⇄ NH4+ + HO−",
+      "Q5": "1) ~~La solution est verte~~ La solution est bleue.",
+      "Q6": "1) Diagramme : NH4+ pour pH < 9,2, NH3 pour pH > 9,2 ⇒ à pH = 11,0, NH3 prédomine.",
+      "Q7": "1) NH3 + H3O+ → NH4+ + H2O",
+      "Q8": "1) pHéq ≈ 5,5 ⇒ zone de virage du rouge de méthyle (4,2 – 6,2) contenant pHéq ⇒ indicateur adapté.",
+      "Q9": "1) Véq = 10,0 mL\n2) À l'équivalence, relation 1:1 ⇒ CB·VB = CA·Véq\n3) ~~CB = 0,100 × 20,0/10,0~~ CB = 0,100 × 10,0/20,0 ≈ 5,0×10^-2 mol/L",
+      "Q10": "1) N2 + 3H2 → 2NH3",
+      "Q11": "1) 2xf = 0,80 ⇒ xf ≈ 0,40 mol\n2) ~~6,0/3 ≈ 2,0~~ H2 : 6,0 × 0,3 ≈ 1,8 mol ⇒ xmax ≈ 1,8 mol\n3) 0,40 < 1,8 ⇒ réaction non totale",
+      "Q13": "1) ~~A : O2~~ A : H2 (dihydrogène)\n2) B : O2 (dioxygène)",
+      "Q14": "1) 2H2O → 2H2 + O2\n2) 4,0 / 2,0 = 2 : rapport des volumes 2:1, conforme",
+      "Q15": "1) Δt = 200 s (3 min 20 s)\n2) Q = 0,16 × 200 = 32 C\n3) ne = Q/(NA·e) ≈ 3,3×10^-4 mol",
+      "Q16": "1) n(H2) = ne/2 ≈ 1,7×10^-4 mol\n2) V = n × Vm = 1,7×10^-4 × 24 ≈ 4,1×10^-3 L ≈ 4,1 mL, en accord avec la mesure faite.",
+      "Q17": "1) n(NH3) = 2/3·n(H2) ⇒ n(H2) = 640×10^6/2,0 ≈ 3,2×10^8 mol\n2) ~~m = 17 × 3,2×10^8~~ m(NH3) ≈ 3,2×10^8 × 2/3 × 17,0 ≈ 3,6×10^9 g = 3,6×10^3 t\n3) Avec rendement : ≈ 720 t ; c'est peu face aux 180 millions de tonnes mondiales."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Liaisons N–H polarisées, 3,04 − 2,20 ≈ 0,84 bien calculé.",
+        "C2": "Justification incomplète, géométrie et polarité de la molécule absentes."
+      },
+      "Q3": {
+        "C1": "Définit la base : espèce qui accepte un proton H+."
+      },
+      "Q4": {
+        "C1": "Équation d'équilibre correcte, produits NH4+ et HO−."
+      },
+      "Q5": {
+        "C1": "Passe directement à la conclusion, sans étape intermédiaire.",
+        "C2": "Donne la couleur bleue du BBT."
+      },
+      "Q6": {
+        "C1": "Diagramme avec seuil 9,2, NH4+ puis NH3.",
+        "C2": "Donne NH3 comme espèce prédominante."
+      },
+      "Q7": {
+        "C1": "Équation de titrage juste, NH3 et H3O+ en réactifs."
+      },
+      "Q8": {
+        "C1": "pHéq ≈ 5,5 donné, valeur correcte.",
+        "C2": "Zone 4,2–6,2 contient pHéq, indicateur adapté."
+      },
+      "Q9": {
+        "C1": "Véq = 10,0 mL écrit en première ligne.",
+        "C2": "Relation 1:1 à l'équivalence écrite.",
+        "C3": "CB ≈ 5,0×10^-2 mol/L, calcul correct après rature."
+      },
+      "Q10": {
+        "C1": "Équation de synthèse équilibrée, coefficients corrects."
+      },
+      "Q11": {
+        "C1": "2xf = 0,80 bien posé, xf ≈ 0,40 mol.",
+        "C2": "xmax ≈ 1,8 mol par arrondi trop tôt, valeur fausse.",
+        "C3": "Compare 0,40 à 1,8, conclut réaction non totale."
+      },
+      "Q13": {
+        "C1": "Pas de justification : résultats donnés sans borne ni réaction.",
+        "C2": "A : H2 identifié, dihydrogène.",
+        "C3": "B : O2 identifié, dioxygène."
+      },
+      "Q14": {
+        "C1": "Équation d'électrolyse correcte, bien équilibrée.",
+        "C2": "Rapport des volumes 2:1, conforme aux coefficients."
+      },
+      "Q15": {
+        "C1": "Q = 32 C avec Δt = 200 s.",
+        "C2": "ne ≈ 3,3×10^-4 mol, division par NA·e."
+      },
+      "Q16": {
+        "C1": "n(H2) = ne/2 écrit, ne arrondi à 1,7×10^-4.",
+        "C2": "V ≈ 4,1 mL en accord avec la mesure, résultat faux à cause de l'arrondi."
+      },
+      "Q17": {
+        "C1": "Stœchiométrie n(NH3) = 2/3·n(H2) écrite clairement.",
+        "C2": "Masse théorique ≈ 3,6×10^3 t, calcul correct.",
+        "C3": "Rendement 20 % : ≈ 720 t, avec commentaire."
+      }
+    },
+    "reports_erreur": [
+      "Q11.C3"
+    ],
+    "ajustement": null
+  }
+]
