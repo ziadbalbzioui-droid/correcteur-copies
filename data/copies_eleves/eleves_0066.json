@@ -1,0 +1,434 @@
+[
+  {
+    "eleve_id": "E009",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "1- Espèce formée puis consommée au cours du mécanisme, elle n'apparaît pas dans le bilan.\nDonc : intermédiaire réactionnel.",
+      "Q3": "3- Étape 1 :\nSite donneur : doublet non liant de O− (riche en électrons)\nSite accepteur : H+ (lacune)",
+      "Q5": "5- n(acide sulfanilique) = 0,87/173,2 = 5,0.10^-3 mol\nn(β-naphtol) = 0,72/144,2 = 5,0.10^-3 mol\nQuantités initiales ≈ 5,0.10^-3 mol chacune.\nLes proportions sont stœchiométriques 1:1:1.\nmmax = 5,0.10^-3 × 328,3 = 1,64 g soit mmax ≈ 1,6 g.",
+      "Q6": "6- ρ = mexp/mmax = 1,53/1,64 ≈ 0,93\nConclusion : rendement ≈ 93 %.",
+      "Q7": "7- Maximum d'absorption vers 480 nm (bleu) d'après le spectre.\nCouleur complémentaire : orange.\nConclusion : le colorant apparaît orange.",
+      "Q8": "8- Équivalence : C.VA = CB.VE (stœchiométrie 1:1)\nC = CB.VE/VA = 0,10 × 13,50 / 10,0 = 0,135 mol/L",
+      "Q9": "9- Je choisis Cmoy = 1,3621 mol/L et σ = 0,009 mol/L.",
+      "Q10": "10- u = σ/12 = 0,009/12 = 7,5.10^-4 mol/L\nDonc C = 1,362 mol/L.",
+      "Q11": "11- Je calcule z = |1,362 − 1,360| / 7,5.10^-4 = 2,7\nDonc désaccord : les valeurs diffèrent."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire comme espèce formée puis consommée pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme site donneur, riche en électrons.",
+        "C2": "Donne H+ comme site accepteur, avec sa lacune."
+      },
+      "Q5": {
+        "C1": "Calcule les deux quantités initiales, toutes deux ≈ 5,0.10^-3 mol.",
+        "C2": "Affirme des proportions stœchiométriques 1:1:1 entre les réactifs.",
+        "C3": "Calcule mmax = 5,0.10^-3 × 328,3, soit ≈ 1,6 g."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax et applique avec 1,53 et 1,64.",
+        "C2": "Obtient un rendement ≈ 93 % à partir de ces valeurs."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, qualifié de bleu.",
+        "C2": "Donne orange comme couleur complémentaire du bleu."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence avec une stœchiométrie 1:1.",
+        "C2": "Oublie la dilution et obtient 0,135 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient la moyenne 1,3621 mol/L et l'écart-type 0,009 mol/L."
+      },
+      "Q10": {
+        "C1": "Divise l'écart-type par 12 au lieu de √12, obtient 7,5.10^-4 mol/L.",
+        "C2": "Écrit C = 1,362 mol/L, moyenne arrondie."
+      },
+      "Q11": {
+        "C1": "Calcule z ≈ 2,7 avec son u faux, report d'erreur.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": ["Q11.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "1.1 - espèce formée puis consommée pendant le mécanisme ⇒ absente du bilan\nConclusion : intermédiaire réactionnel",
+      "Q3": "1.2 - site donneur : doublet non liant de O− (riche en électrons)\n- site accepteur : H+ (lacune)",
+      "Q5": "2.1 - n acide = 0,87 mol\n- n naphtol = 0,72 mol\n- proportions stœchiométriques 1:1:1\n- masse max = 0,87 + 0,72 = 1,59 g",
+      "Q6": "2.2 - rendement = mmax/mexp = 1,64/1,53 ≈ 1,07 soit 107 %\n- 100 − 7 ≈ 93 %\nConclusion : rendement ≈ 93 %",
+      "Q7": "2.3 - couleur complémentaire : orange.",
+      "Q8": "3.1 - équivalence : C.VA = CB.VE (stœchiométrie 1:1)\n- facteur 10 car dilué 10 fois\nC = 10 × 0,10 × 13,50 / 10,0 ≈ 1,35 mol/L",
+      "Q9": "3.2 - Cmoy ≈ 1,3750 mol/L (la plus grande)\n- σ ≈ 0,237 mol/L",
+      "Q10": "",
+      "Q11": "3.4 - z = |1,362 − 1,360| / 0,003 ≈ 0,7\nConclusion : désaccord, les valeurs diffèrent"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire : formé puis consommé pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme site donneur, riche en électrons.",
+        "C2": "Donne H+ comme site accepteur, avec sa lacune."
+      },
+      "Q5": {
+        "C1": "Recopie 0,87 et 0,72 de l'énoncé comme quantités en mol.",
+        "C2": "Évoque des proportions stœchiométriques 1:1:1.",
+        "C3": "Additionne les masses des deux réactifs : 1,59 g."
+      },
+      "Q6": {
+        "C1": "Écrit le rapport inversé mmax/mexp, soit 107 %.",
+        "C2": "Donne 93 % comme rendement, obtenu par 100 − 7."
+      },
+      "Q7": {
+        "C1": "Ne cite aucune longueur d'onde du spectre, réponse sans document.",
+        "C2": "Donne orange comme couleur complémentaire."
+      },
+      "Q8": {
+        "C1": "Écrit C.VA = CB.VE avec stœchiométrie 1:1.",
+        "C2": "Applique le facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient 1,3750 mol/L comme moyenne, la plus grande valeur proposée."
+      },
+      "Q10": {
+        "C1": "Question non traitée.",
+        "C2": "Question non traitée."
+      },
+      "Q11": {
+        "C1": "Calcule z ≈ 0,7 avec u = 0,003 mol/L.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6 : mmax = 1,64 g utilisée au lieu de la somme 1,59 g de Q5, sinon le 107 % de la fiche est impossible."
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "1) Nous en concluons qu'il s'agit d'une espèce formée puis consommée au cours du mécanisme, absente du bilan.",
+      "Q3": "3) Étape 1 : nous repérons les sites.\nSite donneur : doublet non liant de O− (riche en électrons).\nSite accepteur : H+ (lacune).",
+      "Q5": "5) Quantités initiales ≈ 5,0.10^-3 mol chacune.\nD'où mmax ≈ 1,6 g.",
+      "Q6": "6) Nous avons ρ = mexp/mmax avec mmax = 1,64 g, d'où ρ = 1,53/1,64 ≈ 0,93 soit ≈ 93 %.",
+      "Q7": "7) Maximum d'absorption vers 480 nm (bleu). Le colorant absorbe le bleu, soit il apparaît bleu.",
+      "Q8": "8) Équivalence : C.VA = CB.VE, stœchiométrie 1:1.\nFacteur 10 car dilué 10 fois, d'où C = 10 × 0,10 × 13,50 / 10,0 soit C ≈ 1,35 mol/L.",
+      "Q9": "9) Nous choisissons Cmoy = 1,3621 mol/L et σ = 0,009 mol/L.",
+      "Q10": "10) Nous avons u = 0,009/3,46 = 2,6.10^-2 mol/L.\nOr C = 1,362 mol/L.",
+      "Q11": "11) z = |1,362 − 1,350| / 2,6.10^-2 = 0,46\nLes valeurs diffèrent, soit désaccord."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire comme espèce formée puis consommée pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme donneur, riche en électrons.",
+        "C2": "Donne H+ comme accepteur, avec sa lacune électronique."
+      },
+      "Q5": {
+        "C1": "Donne les quantités initiales ≈ 5,0.10^-3 mol, sans calcul détaillé.",
+        "C2": "Ne donne que le résultat, sans justification ni expression littérale.",
+        "C3": "Donne mmax ≈ 1,6 g, sans démarche écrite."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax avant d'appliquer les valeurs.",
+        "C2": "Obtient un rendement ≈ 93 % avec mmax = 1,64 g."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu.",
+        "C2": "Répond que le colorant apparaît bleu, couleur absorbée."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence avec stœchiométrie 1:1.",
+        "C2": "Applique un facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Choisit la moyenne 1,3621 mol/L et l'écart-type 0,009 mol/L."
+      },
+      "Q10": {
+        "C1": "Calcule u = 0,009/3,46 et écrit 2,6.10^-2 mol/L, puissance erronée.",
+        "C2": "Écrit C = 1,362 mol/L, moyenne issue de sa Q9."
+      },
+      "Q11": {
+        "C1": "Calcule z ≈ 0,46 avec 1,350 recopié au lieu de 1,360.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "Q1. Espece formee puis consommee au cours du mecanisme (c'est-a-dire absente du bilan).\nConclusion : intermediaire reactionnel.",
+      "Q3": "Q3. Site donneur : l'azote N de NO2- (c'est-a-dire l'atome central).\nSite accepteur : H+ (lacune electronique).",
+      "Q5": "Q5. Quantites initiales ≈ 5,0.10^-3 mol chacune (0,87/173,2 et 0,72/144,2).\nLes proportions sont stoechiometriques (c'est-a-dire 1:1:1), donc aucun reactif n'est en exces.\nmmax = 5,0.10^-3 × 328,3 ≈ 1,6 g.",
+      "Q6": "Q6. ρ = mexp/mmax = 1,53/1,6 ≈ 0,96 soit 96 %.\nConclusion : rendement de 96 %.",
+      "Q7": "Q7. Maximum d'absorption vers 480 nm (bleu) (c'est-a-dire dans le bleu).\nDonc la couleur du colorant est le bleu.",
+      "Q8": "Q8. Equivalence : CA.VA = CB.VE (stoechiometrie 1:1).\nDilution par 10 donc facteur 10 : C = 10 × 0,10 × 13,50 / 10,0 = 1,35 mol/L.\nDonc C ≈ 1,35 mol/L.",
+      "Q9": "Q9. Cmoy = 1,3621 mol/L et sigma = 0,009 mol/L.",
+      "Q10": "Q10. u = 0,009/√12 ≈ 0,003 mol/L.\nDonc C = 1,3621 ± 0,003 mol/L.",
+      "Q11": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire comme espèce formée puis consommée pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Désigne l'azote N de NO2- comme site donneur.",
+        "C2": "Désigne H+ comme site accepteur, pour sa lacune électronique."
+      },
+      "Q5": {
+        "C1": "Calcule les quantités initiales, ≈ 5,0.10^-3 mol chacune.",
+        "C2": "Affirme des proportions stoechiometriques 1:1:1, donc pas d'excès.",
+        "C3": "Calcule mmax = 5,0.10^-3 × 328,3, soit ≈ 1,6 g."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax comme rapport du rendement.",
+        "C2": "Obtient 96 % avec mmax ≈ 1,6 g, calcul juste mais report d'erreur."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu.",
+        "C2": "Donne bleu comme couleur du colorant, couleur absorbée."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence, stoechiometrie 1:1.",
+        "C2": "Applique le facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient la moyenne 1,3621 mol/L et l'écart-type 0,009 mol/L."
+      },
+      "Q10": {
+        "C1": "Calcule u = 0,009/√12 et obtient ≈ 0,003 mol/L.",
+        "C2": "Écrit 1,3621 ± 0,003 mol/L au lieu de la valeur arrondie."
+      },
+      "Q11": {
+        "C1": "Question non traitée.",
+        "C2": "Question non traitée."
+      }
+    },
+    "reports_erreur": ["Q6.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "1- Intermediaire : forme puis consomme au cours du mecanisme, je ne le retrouve pas dans le bilan.",
+      "Q3": "3-\nSite donneur : doublet non liant de O− (riche en électrons)\nSite accepteur : H+ (lacune)\nJe repère les deux sites sur l'étape 1.",
+      "Q5": "5-\nn(acide) = 0,87/173,2 = 5,02.10^-2 mol\nn(naphtol) = 0,72/144,2 = 4,99.10^-3 mol\nJe compare les masses : 0,87 g > 0,72 g\nmmax = 4,99.10^-3 × 328,3 = 1,64 g soit ≈ 1,6 g",
+      "Q6": "6-\nmmax/mexp = 1,64/1,53 ≈ 1,07 soit 107 %\nje calcule 100 - 7 ≈ 93 %",
+      "Q7": "7-\nMaximum d'absorption vers 480 nm (bleu)\ndonc le colorant est bleu",
+      "Q8": "8-\nC.VA = CB.VE (stoechiometrie 1:1)\nC = 0,10 × 13,50 / 10,0 = 1,35.10^-2 mol/L",
+      "Q9": "9-\nCmoy = 1,3621 mol/L\nsigma = 0,009 mol/L",
+      "Q10": "",
+      "Q11": "11-\nje calcule z = |1,362 - 1,360| / 0,003 = 6,7.10^-2\nles valeurs different, donc desaccord"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire : formé puis consommé pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme donneur, riche en électrons.",
+        "C2": "Donne H+ comme accepteur, lacune électronique."
+      },
+      "Q5": {
+        "C1": "Écrit n(acide) = 5,02.10^-2 mol, puissance de 10 fausse.",
+        "C2": "Compare les masses 0,87 g et 0,72 g, argument sans rapport.",
+        "C3": "Calcule mmax = 4,99.10^-3 × 328,3, soit ≈ 1,6 g."
+      },
+      "Q6": {
+        "C1": "Écrit le rapport inversé mmax/mexp, soit 107 %.",
+        "C2": "Obtient ≈ 93 % en retranchant 7 à 100."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu.",
+        "C2": "Donne bleu comme couleur du colorant, couleur absorbée."
+      },
+      "Q8": {
+        "C1": "Écrit C.VA = CB.VE avec stœchiométrie 1:1.",
+        "C2": "Calcule C = 1,35.10^-2 mol/L, puissance de 10 fausse."
+      },
+      "Q9": {
+        "C1": "Choisit la moyenne 1,3621 mol/L et l'écart-type 0,009 mol/L."
+      },
+      "Q10": {
+        "C1": "Question non traitée.",
+        "C2": "Question non traitée."
+      },
+      "Q11": {
+        "C1": "Calcule z avec une puissance de 10 fausse, soit 6,7.10^-2.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "Q1.\n- Formée puis consommée au cours du mécanisme, donc absente du bilan.",
+      "Q3": "Q3.\n- Site donneur : doublet non liant de O− (riche en électrons)\n- Site accepteur : H+ (lacune)",
+      "Q5": "Q5.\n- AN : n(acide) = 0,87 / 173,2 = 5,0×10-3 mol ; n(naphtol) = 0,72 / 144,2 = 5,0×10-3 mol\n- Quantités initiales ≈ 5,0×10-3 mol chacune\n- Réactif limitant ou proportions stœchiométriques : 1:1:1\n- AN : mmax = 5,0×10-3 × 328,3 = 1,64 g soit mmax ≈ 1,6 g",
+      "Q6": "Q6.\n- AN : ρ = mexp/mmax = 1,53 / 1,64 ≈ 0,93\n- Soit ≈ 93 %",
+      "Q7": "Q7.\n- Maximum d'absorption vers 480 nm (bleu)\n- Le colorant absorbe le bleu, il apparaît bleu.",
+      "Q8": "Q8.\n- Relation à l'équivalence : Cdiluée × VA = CB × VE (stœchiométrie 1:1)\n- Facteur 10 (dilution au 10e)\n- AN : C = 10 × 0,10 × 13,50 / 10,0 ≈ 1,35 mol/L",
+      "Q9": "Q9.\n- Cmoy = 1,3750 mol/L (valeur maximale)\n- σ = 0,009 mol/L",
+      "Q10": "Q10.\n- AN : u = σ/√12 = 0,009/√12 ≈ 0,003 mol/L\n- C = 1,375 ± 0,003",
+      "Q11": "Q11.\n- AN : z = 1,375 − 1,360 / 0,003 ≈ −452\n- Désaccord : les valeurs diffèrent."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire, formé puis consommé pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme donneur, riche en électrons.",
+        "C2": "Donne H+ comme accepteur, car il présente une lacune."
+      },
+      "Q5": {
+        "C1": "Donne les quantités initiales ≈ 5,0×10-3 mol pour chaque réactif.",
+        "C2": "Cite les proportions stœchiométriques 1:1:1 et le réactif limitant.",
+        "C3": "Calcule mmax = 5,0×10-3 × 328,3, soit ≈ 1,6 g."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax puis applique avec 1,53 et 1,64.",
+        "C2": "Donne un rendement ≈ 93 %."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu.",
+        "C2": "Répond bleu comme couleur perçue, c'est la couleur absorbée."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence avec stœchiométrie 1:1.",
+        "C2": "Ajoute le facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient 1,3750 mol/L comme moyenne, la valeur maximale ; σ = 0,009."
+      },
+      "Q10": {
+        "C1": "Applique u = σ/√12 avec σ = 0,009, soit ≈ 0,003 mol/L.",
+        "C2": "Écrit C = 1,375 ± 0,003, résultat sans unité."
+      },
+      "Q11": {
+        "C1": "Écrit z = 1,375 − 1,360 / 0,003 ≈ −452, parenthèses mal placées.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "Q1. Définir un intermédiaire réactionnel.\nUne espèce formée puis consommée au cours du mécanisme, absente du bilan.\nConclusion : c'est un intermédiaire réactionnel.",
+      "Q3": "Q3. Identifier les sites donneur et accepteur de l'étape 1.\nSite donneur : doublet non liant de O− (riche en électrons), d'après le doc 1.\nSite accepteur : H+ (lacune).",
+      "Q5": "Q5. Déterminer la masse maximale de colorant.\nQuantités initiales ≈ 5,0×10-3 mol chacune (cf. document 1).\nRéactif limitant ou proportions stœchiométriques : les réactifs sont en proportions 1:1:1.\nmmax = 5,0×10-3 × 328,3 = 1,64 g, soit mmax ≈ 1,6 g.\nConclusion : mmax ≈ 1,6 g.",
+      "Q6": "Q6. Déterminer le rendement.\nρ = mexp/mmax = 1,53/1,64 ≈ 9,3×10-2, soit 9,3 %.\nConclusion : rendement de 9,3 %.",
+      "Q7": "Q7. Déterminer la couleur du colorant à l'aide de son spectre.\nD'après le doc 2, maximum d'absorption vers 480 nm (bleu).\nCouleur complémentaire : orange.\nConclusion : le colorant apparaît orange.",
+      "Q8": "Q8. Démontrer comment obtenir C pour le titrage n°1.\nÉquivalence : CA × VA = CB × VE (stœchiométrie 1:1).\nFacteur 10 car la dilution est de 10 fois : C = 10 × 0,10 × 13,50 / 10,0 = 1,35 mol/L.\nDonc C ≈ 1,35 mol/L.",
+      "Q9": "Q9. Choisir la moyenne Cmoy et l'écart-type σ.\nCmoy = 1,3621 mol/L ; σ = 9×10-2 mol/L.",
+      "Q10": "Q10. Montrer que u(Cmoy) et écrire le résultat avec le bon nombre de chiffres significatifs.\nu(Cmoy) = σ/√12 = 0,09/√12 ≈ 0,026 mol/L.\nRésultat : C = 1,362 mol/L avec u ≈ 0,026 mol/L.",
+      "Q11": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire : formé puis consommé au cours du mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme site donneur, riche en électrons.",
+        "C2": "Donne H+ comme site accepteur, avec sa lacune électronique."
+      },
+      "Q5": {
+        "C1": "Donne les quantités initiales ≈ 5,0×10-3 mol pour chaque réactif.",
+        "C2": "Justifie par des proportions stœchiométriques 1:1:1.",
+        "C3": "Calcule mmax = 5,0×10-3 × 328,3, soit ≈ 1,6 g."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax avant d'appliquer 1,53 et 1,64.",
+        "C2": "Donne 9,3 % à cause d'une puissance de 10 erronée."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu, d'après le doc 2.",
+        "C2": "Donne orange comme couleur complémentaire du bleu."
+      },
+      "Q8": {
+        "C1": "Écrit la relation à l'équivalence avec stœchiométrie 1:1.",
+        "C2": "Applique le facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient 1,3621 mol/L et σ = 9×10-2 mol/L, erreur de puissance."
+      },
+      "Q10": {
+        "C1": "Calcule u = σ/√12 avec σ = 0,09, soit ≈ 0,026 mol/L (report d'erreur).",
+        "C2": "Écrit C = 1,362 mol/L comme résultat."
+      },
+      "Q11": {
+        "C1": "Question non traitée.",
+        "C2": "Question non traitée."
+      }
+    },
+    "reports_erreur": ["Q10.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "coloration-de-la-laine",
+    "reponses": {
+      "Q1": "Q1. Espèce formée puis consommée au cours du mécanisme ⇒ absente du bilan.\nConclusion : intermédiaire réactionnel.",
+      "Q3": "Q3. Site donneur : doublet non liant de O− (riche en électrons) ⇒ étape 1.\nSite accepteur : H+ (lacune).",
+      "Q5": "Q5. n(acide) = 0,87/173,2 = 5,0×10^-3 mol ; n(naphtol) = 0,72/144,2 = 5,0×10^-3 mol\n⇒ Quantités initiales ≈ 5,0×10^-3 mol chacune\n⇒ réactif limitant ou proportions stœchiométriques 1:1:1\nmmax = 5,0×10^-3 × 382,3 = 1,91 g",
+      "Q6": "Q6. ρ = mexp/mmax = 1,53/1,91 ≈ 0,80 ⇒ 80 %",
+      "Q7": "Q7. Maximum d'absorption vers 480 nm (bleu) ⇒ le colorant absorbe dans le bleu.",
+      "Q8": "Q8. C.VA = CB.VE (stœchiométrie 1:1) ⇒ C = 10 × 0,10 × 13,50 / 10,0 = 1,35 mol/L\nFacteur 10 (dilution) ⇒ C ≈ 1,35 mol/L",
+      "Q9": "Q9. Cmoy = 1,3621 mol/L ⇒ σ = 0,009 mol/L",
+      "Q10": "Q10. √12 ≈ 3,5 ⇒ u = 0,009/3,5 ≈ 0,002 mol/L\nC = 1,362 ± 0,002 mmol/L",
+      "Q11": "Q11. z = |1,362 − 1,360| / 0,002 ≈ 1,0\nConclusion : désaccord, les valeurs diffèrent."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit l'intermédiaire : formé puis consommé pendant le mécanisme."
+      },
+      "Q3": {
+        "C1": "Donne le doublet non liant de O− comme site donneur, riche en électrons.",
+        "C2": "Donne H+ comme site accepteur, avec sa lacune électronique."
+      },
+      "Q5": {
+        "C1": "Donne les quantités initiales ≈ 5,0×10^-3 mol pour chaque réactif.",
+        "C2": "Cite le réactif limitant ou les proportions stœchiométriques 1:1:1.",
+        "C3": "Calcule mmax avec 382,3 au lieu de 328,3, soit 1,91 g."
+      },
+      "Q6": {
+        "C1": "Écrit ρ = mexp/mmax avec les valeurs 1,53 et 1,91.",
+        "C2": "Donne 80 % avec mmax = 1,91 g, report d'erreur."
+      },
+      "Q7": {
+        "C1": "Cite le maximum d'absorption vers 480 nm, dans le bleu.",
+        "C2": "Conclut à une absorption dans le bleu, sans donner la couleur perçue."
+      },
+      "Q8": {
+        "C1": "Écrit C.VA = CB.VE avec stœchiométrie 1:1.",
+        "C2": "Applique le facteur 10 et obtient C ≈ 1,35 mol/L."
+      },
+      "Q9": {
+        "C1": "Retient la moyenne 1,3621 mol/L et l'écart-type 0,009 mol/L."
+      },
+      "Q10": {
+        "C1": "Arrondit √12 à 3,5 puis obtient u ≈ 0,002 mol/L.",
+        "C2": "Écrit 1,362 ± 0,002 mmol/L, unité non convertie."
+      },
+      "Q11": {
+        "C1": "Calcule z ≈ 1,0 avec u = 0,002 mol/L, report d'erreur.",
+        "C2": "Conclut au désaccord parce que les valeurs diffèrent."
+      }
+    },
+    "reports_erreur": ["Q6.C2", "Q11.C1"],
+    "ajustement": null
+  }
+]
