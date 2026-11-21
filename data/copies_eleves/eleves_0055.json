@@ -1,0 +1,189 @@
+[
+{"eleve_id": "E001", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "",
+  "Q2": "On sait que :\n1- bande forte et fine vers 1 740 cm-1 : C=O\n2- absence de bande O-H (3 200 à 3 700 cm-1)\nNous avons donc l'éthanoate de géranyle.",
+  "Q3": "On a :\n1- un catalyseur accélère la réaction, il est consommé puis régénéré et il est absent du bilant.\n2- ici le catalyseur est H+ : consommé à l'étape 1, régénéré à l'étape 5.",
+  "Q5": "On a :\n1- A = H2O (eau), formée à l'étape 4\n2- CH3CO2H + R-OH ⇄ CH3COO-R + H2O",
+  "Q6": "On sait que chauffer accélère la réaction : la température est un facteur cinétique.",
+  "Q7": "On sait que deux liquides non miscibles forment deux phases après décantation.\n1- phase organique en bas\n2- phase aqueuse au-dessus",
+  "Q8": "On a :\n1- n(acide) = CA × VA = 1,0 × 50 × 10-3 = 5,0×10-2 mol\n2- n(G) = mG / MG = 7,7 / 154,25 = 5,0×10-2 mol\nNous avons 1 mol d'acide pour 1 mol de géraniol, stœchiométrie 1:1 donc proportions stœchiométriques.",
+  "Q9": "On a l'équation support :\nCH3CO2H + HO- → CH3CO2- + H2O\nAu point où pH = 7, on lit VE = 28,0 mL.\nNous avons n = 1,0 × 28,0 × 10-3 = 2,8×10-2 mol.",
+  "Q10": "On a :\nacide consommé = 5,0×10-2 - 2,8×10-2 = 2,2×10-2 mol\nrendement = 2,2×10-2 / 5,0×10-2 = 44 %",
+  "Q11": ""
+ },
+ "justifications": {
+  "Q2": {"C1": "Cite la bande C=O vers 1 740 cm-1 et l'absence de bande O-H.", "C2": "Conclut à l'éthanoate de géranyle à partir du spectre."},
+  "Q3": {"C1": "Définit le catalyseur : accélère la réaction, régénéré, absent du bilan.", "C2": "Identifie H+, consommé à l'étape 1 et régénéré à l'étape 5."},
+  "Q5": {"C1": "Donne A = H2O et l'équation d'estérification correctement écrite."},
+  "Q6": {"C1": "Explique que la chaleur accélère la réaction (facteur cinétique)."},
+  "Q7": {"C1": "Récite le cours sans comparer les densités de la situation.", "C2": "Place la phase organique en bas, phase aqueuse au-dessus : inversé."},
+  "Q8": {"C1": "Calcule n(acide) = 5,0×10-2 mol à partir de CA et VA.", "C2": "Calcule n(G) = 5,0×10-2 mol et conclut à la stœchiométrie 1:1."},
+  "Q9": {"C1": "Écrit l'équation support correcte du titrage acide-base.", "C2": "Lit VE à pH = 7 : n = 2,8×10-2 mol, valeur fausse, corrigé absent."},
+  "Q10": {"C1": "Calcule 44 % à partir de sa valeur fausse ; 34 % absent."}
+ },
+ "reports_erreur": [],
+ "ajustement": null
+},
+{"eleve_id": "E002", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "1. Groupe carboxyle entouré → G\n2. EG → cétone (cf. document 1)",
+  "Q2": "Données : bande C=O 1 740 cm-1 (forte, fine) ; O–H alcool 3 200–3 700.\nOn a C=O présent, absence de bande O–H cf. document 1 → éthanoate de géranyle",
+  "Q3": "On sait que le catalyseur augmente le rendement de la réaction.\nIci c'est l'acide sulfurique (deux gouttes).",
+  "Q5": "Données : étape 4 libère A.\nA = H3O+ (d'après le doc 2)",
+  "Q6": "",
+  "Q7": "Données : d(org) ≈ 0,9 ; d(aq) ≈ 1,0\n0,9 < 1,0 → organique en bas, aqueuse en haut",
+  "Q8": "Données : VA = 50 mL ; CA = 1,0 mol/L ; mG = 7,7 g ; M = 196,29 g/mol\nn(acide) = 1,0 × 50 = 50 mol\nn(G) = 7,7 / 196,29 = 3,9×10-2 mol\nproportions pas égales",
+  "Q9": "n = 3,3×10-2 mol",
+  "Q10": "Données : n restant = 3,3×10-2 mol ; n max = 5,0×10-2 mol\n3,3 / 5,0 = 66 %",
+  "Q11": "Données : dose sans risque 17,75 mg/kg ; m = 65 kg\n65 × 17,75 = 1153,75 mg ≈ 1,15 g\nparfum/pulv. : 0,84 × 0,15 = 0,126 g\ngéraniol/pulv. : 0,126 × 0,001 = 1,3×10-4 g\nN = 1,15 / 1,3×10-4 ≈ 8,8×103 pulv."
+ },
+ "justifications": {
+  "Q1": {"C1": "Nomme groupe carboxyle : groupe hydroxyle et famille des alcools absents.", "C2": "Classe EG dans les cétones : ester absent."},
+  "Q2": {"C1": "Cite C=O vers 1 740 cm-1 et absence de bande O-H.", "C2": "Conclut à l'éthanoate de géranyle."},
+  "Q3": {"C1": "Dit que le catalyseur augmente le rendement : définition absente.", "C2": "Désigne l'acide sulfurique, sans H+ ni étapes du mécanisme."},
+  "Q5": {"C1": "Donne A = H3O+ : A = H2O et équation absentes."},
+  "Q7": {"C1": "Compare les densités 0,9 et 1,0 avant de conclure.", "C2": "Place la phase organique en bas : position inversée."},
+  "Q8": {"C1": "Garde VA en mL : n(acide) = 50 mol, valeur fausse.", "C2": "Utilise la masse molaire de l'ester : n(G) = 3,9×10-2 mol."},
+  "Q9": {"C1": "Donne seulement le résultat, sans équation support.", "C2": "Donne n = 3,3×10-2 mol, valeur correcte, sans démarche."},
+  "Q10": {"C1": "Calcule 66 % avec l'acide restant : 34 % absent."},
+  "Q11": {"C1": "Donne la dose maximale ≈ 1,15 g.", "C2": "Utilise 0,001 sans le %, géraniol 1,3×10-4 g.", "C3": "Donne N ≈ 8,8×103 sans aucun commentaire."}
+ },
+ "reports_erreur": [],
+ "ajustement": "Q10 : la fiche (3,3 / 5,0) contredit la valeur fausse de Q8 (50 mol) ; reprise telle quelle, critère RATÉ conservé."
+},
+{"eleve_id": "E003", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "- G : groupe carboxyle (entouré)\n- EG : les groupe fonctionnels donnent les propriétés chimiques des molécules, d'où la réactivité",
+  "Q2": "- bande forte vers 1 740 cm-1 donc C=O\n- or c'est le géraniol",
+  "Q3": "- un catalyseur augmente le rendement\n- or le catalyseur c'est le géraniol",
+  "Q5": "- étape 4 : A = H3O+",
+  "Q6": "- sa accélère la réaction, la température est un facteur cinétique",
+  "Q7": "- 2 phases, d'où séparation",
+  "Q8": "- n(acide) = CA × VA = 1,0 × 50 = 50 mol\n- n(G) = 7,7 / 196,29 = 3,9×10-2 mol, d'où soit pas les mêmes quantités",
+  "Q9": "- soit n = 3,3×10-2 mol",
+  "Q10": "- 3,3 / 5,0 = 66 %, d'où rendement élevé",
+  "Q11": ""
+ },
+ "justifications": {
+  "Q1": {"C1": "Nomme G « groupe carboxyle » : hydroxyle et alcool absents.", "C2": "Récite un cours sans répondre à la question : ester absent."},
+  "Q2": {"C1": "Justifie par une seule bande, sans l'absence de O-H.", "C2": "Attribue au géraniol sans comparaison : éthanoate de géranyle absent."},
+  "Q3": {"C1": "Dit que le catalyseur augmente le rendement : définition absente.", "C2": "Désigne le géraniol comme catalyseur : H+ absent."},
+  "Q5": {"C1": "Donne A = H3O+ : A = H2O et équation absentes."},
+  "Q6": {"C1": "Écrit que la température accélère la réaction, facteur cinétique."},
+  "Q7": {"C1": "Donne seulement un résultat : comparaison des densités absente.", "C2": "Donne seulement un résultat : positions des phases absentes."},
+  "Q8": {"C1": "Laisse VA en mL : n(acide) = 50 mol, valeur fausse.", "C2": "Utilise la masse molaire de l'ester : n(G) = 3,9×10-2 mol."},
+  "Q9": {"C1": "Donne seulement le résultat : équation support absente.", "C2": "Donne n = 3,3×10-2 mol, valeur correcte sans démarche."},
+  "Q10": {"C1": "Calcule 66 % avec l'acide restant : 34 % absent."}
+ },
+ "reports_erreur": [],
+ "ajustement": "Q10 : la fiche (3,3 / 5,0) contredit la valeur fausse de Q8 (50 mol) ; reprise telle quelle, critère RATÉ conservé."
+},
+{"eleve_id": "E004", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "Question 1 :\nDonnées : G porte un groupe hydroxyle ⇒ famille des alcools\nEG = éthanoate de géranyle : ester",
+  "Q2": "Question 2 :\nDonnées : bande forte et fine vers 1 740 cm-1 (C=O) ; pas de bande O-H entre 3 200 et 3 700\nDonc ⇒ éthanoate de géranyle",
+  "Q3": "Question 3 :\nCatalyseur : espèce qui accélère la réaction, consommée puis régénérée, absente du bilan\nd'où H+ : consommé étape 1, régénéré étape 5",
+  "Q5": "Question 5 :\nDonnées : étape 4 libère A\nA = H2O\nCH3CO2H + R-OH ⇄ CH3COO-R + H2O",
+  "Q6": "Question 6 :\nChauffer ⇒ ça va plus vite, d'où réaction plus rapide",
+  "Q7": "Question 7 :\nDonnées : organique 0,89 à 0,92 ; aqueuse ≈ 1,0 ⇒ organique moins dense\nPhase organique en haut (ester + géraniol restant)\nPhase aqueuse en bas (acide restant)",
+  "Q8": "Question 8 :\nDonnées : CA = 1,0 mol/L ; VA = 50 mL ; mG = 7,7 g ; MG = 154,25 g/mol\nn(acide) = CA × VA = 1,0 × 50.10^-3 = 5,0.10^-2 mol\nn(G) = mG / MG = 7,7 / 154,25 = 5,0.10^-2 mol\n⇒ n(acide) = n(G), soit proportions stoechiométriques 1:1",
+  "Q9": "Question 9 :\nÉquation : CH3CO2H + HO- → CH3CO2- + H2O\nDonnées : VE = 32,8 mL\nn = CB × VE = 1,0 × 32,8.10^-3 ≈ 3,3.10^-2 mol",
+  "Q10": "Question 10 :\nAcide consommé = 5,0.10^-2 - 3,3.10^-2 = 1,7.10^-2 mol = n(ester)\nn max = 5,0.10^-2 mol\nRendement = 1,7.10^-2 / 5,0.10^-2 ≈ 34 %",
+  "Q11": "Question 11 :\nDonnées : 17,75 mg/kg ; m = 65 kg\nDose max = 65 × 17,75 = 1,15.10^3 mg = 1,15 g\nParfum par pulvérisation = 0,84 × 0,15 = 0,126 g\nGéraniol par pulvérisation = 0,126 × 0,001 = 1,3.10^-4 g\nN = 1,15 / 1,3.10^-4 ≈ 8,8.10^3 pulvérisations\nValeur énorme, donc aucun risque en usage normal."
+ },
+ "justifications": {
+  "Q1": {"C1": "Écrit groupe hydroxyle et famille des alcools pour G.", "C2": "Nomme éthanoate de géranyle et la famille ester."},
+  "Q2": {"C1": "Cite la bande C=O vers 1 740 cm-1 et l'absence de O-H.", "C2": "Conclut à l'éthanoate de géranyle à partir du spectre."},
+  "Q3": {"C1": "Définit le catalyseur : accélère, régénéré, absent du bilan.", "C2": "Identifie H+, consommé étape 1, régénéré étape 5."},
+  "Q5": {"C1": "Donne A = H2O et l'équation correcte."},
+  "Q6": {"C1": "Dit « plus vite » : terme imprécis, accélération absente."},
+  "Q7": {"C1": "Compare les densités organique et aqueuse avant de conclure.", "C2": "Place organique en haut, aqueuse en bas, avec contenus précisés."},
+  "Q8": {"C1": "Calcule n(acide) = 5,0.10^-2 mol à partir de CA et VA.", "C2": "Calcule n(G) = 5,0.10^-2 mol et conclut stœchiométrie 1:1."},
+  "Q9": {"C1": "Écrit l'équation support correcte du titrage.", "C2": "Calcule n = CB × VE ≈ 3,3.10^-2 mol."},
+  "Q10": {"C1": "Calcule ≈ 34 % à partir de l'acide consommé et n max."},
+  "Q11": {"C1": "Donne la dose maximale ≈ 1,15 g.", "C2": "Utilise 0,001 sans %, géraniol 1,3.10^-4 g : valeur fausse.", "C3": "Donne N ≈ 8,8.10^3 à partir de sa valeur, avec commentaire."}
+ },
+ "reports_erreur": ["Q11.C3"],
+ "ajustement": null
+},
+{"eleve_id": "E005", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "1) G : groupe hydroxyle, ~~c'est un~~ famille des alcools\n2) EG : éthanoate de géranyle : ester",
+  "Q2": "1) Bande forte et fine vers 1 740 cm-1 => C=O\n2) Absence de bande O-H (3 200 à 3 700 cm-1) => ~~pas un~~ pas de géraniol\n3) Donc éthanoate de géranyle",
+  "Q3": "1) Catalyseur : espèce qui ~~diminue~~ accélère la réaction, est régénérée et absente du bilan\n2) H+ : consommé à l'étape 1 et régénéré à l'étape 5 => catalyseur de l'estérification",
+  "Q5": "1) A = ~~H3O+~~ H2O (étape 4)\n2) CH3CO2H + R-OH ⇄ CH3COO-R + H2O",
+  "Q6": "1) Chauffer permet que ça avance plus vite",
+  "Q7": "1) d(org) = 0,89 à 0,92 ; d(aq) ≈ 1,0 => d(org) < d(aq)\n2) ~~Phase organique en bas~~ Phase organique en haut (ester + géraniol restant)\n3) Phase aqueuse en bas (acide restant)",
+  "Q8": "1) n(acide) = ~~5,0×10^-3~~ 5,0×10^-2 mol (CA × VA)\n2) n(G) = mG / MG = 7,7 / 154,25 ≈ 5,0×10^-2 mol\n=> stœchiométrie 1:1, proportions stœchiométriques",
+  "Q9": "1) Équation : CH3CO2H + HO- → CH3CO2- + H2O\n2) n = CB × VE ≈ 1,0 × 32,8 × 10^-3 ≈ 3,3×10^-2 mol",
+  "Q10": "1) Acide consommé = 5,0×10^-2 - 3,3×10^-2 ≈ 1,7×10^-2 mol\n2) Rendement = 1,7×10^-2 / 5,0×10^-2 ≈ 34 %",
+  "Q11": "1) Dose max = 65 × 17,75 ≈ 1,15×10^3 mg ≈ 1,15 g\n2) Parfum par pulvérisation = 0,84 × 0,15 ≈ ~~0,126~~ 0,1 g\n3) Géraniol par pulvérisation = 0,1 × 0,001 % ≈ 1,0×10^-6 g\n4) N = 1,15 / 1,0×10^-6 ≈ 1,2×10^6 pulvérisations"
+ },
+ "justifications": {
+  "Q1": {"C1": "Écrit groupe hydroxyle, famille des alcools, avec une rature.", "C2": "Écrit éthanoate de géranyle : ester."},
+  "Q2": {"C1": "Cite la bande C=O vers 1 740 cm-1 et l'absence de O-H.", "C2": "Conclut à l'éthanoate de géranyle."},
+  "Q3": {"C1": "Définit le catalyseur : accélère, régénéré, absent du bilan.", "C2": "Identifie H+, consommé étape 1 et régénéré étape 5."},
+  "Q5": {"C1": "Donne A = H2O après rature et équation correcte."},
+  "Q6": {"C1": "Écrit « avance plus vite » : terme imprécis, facteur cinétique absent."},
+  "Q7": {"C1": "Compare les densités 0,89-0,92 et 1,0 : organique plus léger.", "C2": "Place organique en haut, aqueuse en bas, contenus précisés."},
+  "Q8": {"C1": "Calcule n(acide) ≈ 5,0×10^-2 mol après rature.", "C2": "Calcule n(G) ≈ 5,0×10^-2 mol, stœchiométrie 1:1 conclue."},
+  "Q9": {"C1": "Écrit l'équation support correcte du titrage.", "C2": "Donne n ≈ 3,3×10^-2 mol avec CB × VE."},
+  "Q10": {"C1": "Donne ≈ 34 % : acide consommé sur n max."},
+  "Q11": {"C1": "Donne la dose maximale ≈ 1,15 g.", "C2": "Arrondit 0,126 à 0,1 : géraniol ≈ 1,0×10^-6 g, faux.", "C3": "Donne N ≈ 1,2×10^6 sans commentaire ni conclusion."}
+ },
+ "reports_erreur": [],
+ "ajustement": null
+},
+{"eleve_id": "E006", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "Q1. Le groupe entouré est un groupe carboxyle. L'EG est une cétone.",
+  "Q2": "Q2. Données : bande C=O vers 1 740 cm-1 et absence de O-H. Donc le spectre n'est pas celui du géraniol.",
+  "Q3": "Q3. Le catalyseur accélère la réaction, il est régénéré et absente du bilan. Le géraniol est le catalyseur.",
+  "Q5": "Q5. A = H3O+ (étape 4).",
+  "Q6": "",
+  "Q7": "Q7. La phase organique est en bas et la phase aqueuse est au dessus.",
+  "Q8": "",
+  "Q9": "",
+  "Q10": "Q10. Données : n restant = 3,3.10^-2 mol ; acide consommé = 5,0.10^-2 - 3,3.10^-2 = 1,7.10^-2 mol. Rendement = 1,7.10^-2 / 5,0.10^-2 ≈ 34 %.",
+  "Q11": ""
+ },
+ "justifications": {
+  "Q1": {"C1": "Écrit groupe carboxyle : hydroxyle et famille des alcools absents.", "C2": "Classe EG dans les cétones : ester absent."},
+  "Q2": {"C1": "Cite la bande C=O vers 1 740 cm-1 et l'absence de O-H.", "C2": "Donne le résultat sans comparaison : éthanoate de géranyle absent."},
+  "Q3": {"C1": "Définit le catalyseur : accélère, régénéré, absent du bilan.", "C2": "Désigne le géraniol comme catalyseur : H+ absent."},
+  "Q5": {"C1": "Donne A = H3O+ : A = H2O et équation absentes."},
+  "Q7": {"C1": "Ne justifie pas par la densité : comparaison absente.", "C2": "Place la phase organique en bas : position inversée."},
+  "Q10": {"C1": "Calcule ≈ 34 % à partir de l'acide consommé et n max."}
+ },
+ "reports_erreur": [],
+ "ajustement": null
+},
+{"eleve_id": "E007", "exercice_id": "un-parfum-de-rose",
+ "reponses": {
+  "Q1": "Nommer le groupe caractéristique :\n1- groupe hydroxyle entoure sur G = famille des alcools\n2- EG : ethanoate de geranyle : ester",
+  "Q2": "Attribuer le spectre IR :\n1- j'utilise la table IR : bande forte et fine vers 1 740 cm-1 = C=O\n2- absence de bande O-H entre 3 200 et 3 700 cm-1\n=> ethanoate de geranyle",
+  "Q3": "Définition d'un catalyseur :\n1- catalyseur : augmente le rendement de la reaction\n2- j'identifie H+ : consomme etape 1, regenere etape 5",
+  "Q5": "Formule brute de A :\n1- A = H2O (etape 4)\n2- CH3CO2H + R-OH <=> CH3COO-R + H2O",
+  "Q6": "Intérêt de chauffer :\nj'utilise : la temperature est un facteur cinetique, elle accelere la reaction",
+  "Q7": "Position des phases :\n1- je regarde la couleur des phases\n2- phase organique en haut (ester + geraniol restant)\n3- phase aqueuse en bas (acide restant)",
+  "Q8": "Vérifier les proportions :\n1- n(acide) = 5,0×10-2 mol (je calcule CA x VA = 1,0 x 50×10-3)\n2- n(G) = 7,7 / 154,25 = 5,0×10-2 mol\n=> meme nombre de mol, stoechiometrie 1:1",
+  "Q9": "Équation support du titrage :\n1- CH3CO2H + HO- -> CH3CO2- + H2O\n2- je lis VE a pH = 7 : VE = 28,0 mL\n3- n = 2,8×10-2 mol",
+  "Q10": "Déterminer le rendement :\n1- acide restant = 2,8×10-2 mol\n2- x = 2,8×10-2 / 5,0×10-2 = 56 %",
+  "Q11": ""
+ },
+ "justifications": {
+  "Q1": {"C1": "Écrit groupe hydroxyle, famille des alcools pour G.", "C2": "Nomme ethanoate de geranyle, famille ester."},
+  "Q2": {"C1": "Cite bande C=O vers 1 740 cm-1 et absence de O-H.", "C2": "Conclut à l'ethanoate de geranyle."},
+  "Q3": {"C1": "Dit que le catalyseur augmente le rendement : définition absente.", "C2": "Identifie H+ consommé étape 1 et régénéré étape 5."},
+  "Q5": {"C1": "Donne A = H2O et équation correcte."},
+  "Q6": {"C1": "Écrit que la chaleur accélère la réaction, facteur cinétique."},
+  "Q7": {"C1": "Donne un argument sans rapport : couleur, comparaison des densités absente.", "C2": "Place organique en haut, aqueuse en bas, contenus précisés."},
+  "Q8": {"C1": "Calcule n(acide) = 5,0×10-2 mol.", "C2": "Calcule n(G) = 5,0×10-2 mol, conclut stoechiometrie 1:1."},
+  "Q9": {"C1": "Écrit l'équation support correcte.", "C2": "Lit VE à pH = 7 : n = 2,8×10-2 mol, valeur fausse."},
+  "Q10": {"C1": "Calcule 56 % avec l'acide restant ; 34 % absent."}
+ },
+ "reports_erreur": [],
+ "ajustement": null
+}
+]
