@@ -1,0 +1,450 @@
+[
+{
+"eleve_id": "E008",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "1.1 P + A + F = m·a (vecteurs)",
+"Q2": "1.2 m·g − ρF·VF·g − k·v = m·az\nor az = dv/dt, d'où l'équation (1) : m·dv/dt = −k·v + m·g − ρF·VF·g",
+"Q3": "1.3 Mouvement rectiligne uniforme, soit a = 0",
+"Q4": "1.4 dv/dt = 0 en régime permanent\nsoit 0 = −k·vlim + m·g − ρF·VF·g\nd'où k = g(m − ρF·VF)/vlim",
+"Q5": "1.5 à partir de F = k·v : k = F/v\nunitée : kg·m·s^−2 ÷ (m·s^−1)\ndonc k en kg·s^−1",
+"Q6": "1.6 Égalité des deux expressions de k : 6π·η·R = g(m − ρF·VF)/vlim\nd'où η = g(m − ρF·VF)/(6π·R·vlim)",
+"Q7": "1.7 Données : L = 0,50 m ; Δt = 50,9 s\nMouvement uniforme entre les graduations, donc v = L/Δt\nAN : v = 0,50 / 50,9 = 9,82×10^-2 m/s",
+"Q8": "1.8 Données : VF = Vbille = 4,19×10^-9 m³ ; ρ = 1 260 kg/m³ ; m = 3,30×10^-5 kg ; g = 9,81 m/s² ; vlim = 9,82×10^-2 m/s\nAN : η = 9,81 × (3,30×10^-5 − 1 260 × 4,19×10^-9) / (6π × 1,00×10^-3 × 9,82×10^-2)\nη ≈ 0,147 kg·s^−1",
+"Q9": "1.9 Données : 1,47 ; 1,50 ; 1,48 ; 1,45 ; 1,52 ; 1,46 ; σ = 2,6×10^-2 ; N = 6\nAN : η̄ = (1,47 + 1,50 + 1,48 + 1,45 + 1,52 + 1,46) / 6 = 8,88 / 6 ≈ 1,48\nAN : u = σ/√N = 2,6×10^-2 / √6 ≈ 0,011\nη = 1,48 ± 0,01 kg·m^−1·s^−1",
+"Q10": "1.10 AN : |1,48 − 1,49| / 0,011 ≈ 0,9\nMesures compatibles, viscosimètre fiable car la bille est en métal et bien lisse"
+},
+"justifications": {
+"Q1": {
+"C1": "Aucune mention du système ni du référentiel, seulement la relation de Newton.",
+"C2": "Relation écrite avec vecteurs : P + A + F = m·a."
+},
+"Q2": {
+"C1": "Pas de projection sur Oz : la relation sort directement, sans étape intermédiaire.",
+"C2": "Signes donnés dans la somme : P positif, A et F négatifs.",
+"C3": "az = dv/dt écrit, puis équation (1) annoncée avec la bonne expression."
+},
+"Q3": {
+"C1": "Nature du mouvement donnée : rectiligne uniforme, vitesse constante.",
+"C2": "Accélération nulle écrite : a = 0."
+},
+"Q4": {
+"C1": "dv/dt = 0 écrit comme condition du régime permanent.",
+"C2": "Expression de k isolée : g(m − ρF·VF)/vlim."
+},
+"Q5": {
+"C1": "Analyse des unités faite à partir de F = k·v, avec division.",
+"C2": "Unité finale écrite : kg·s^−1."
+},
+"Q6": {
+"C1": "Deux expressions de k mises en égalité : 6π·η·R = g(m − ρF·VF)/vlim.",
+"C2": "η isolé correctement, 6π·R au dénominateur."
+},
+"Q7": {
+"C1": "Mouvement uniforme entre graduations et v = L/Δt écrits.",
+"C2": "Valeur 9,82×10^-2 m/s écrite, avec une puissance de 10 erronée."
+},
+"Q8": {
+"C1": "VF = Vbille écrit dans les données recopiées.",
+"C2": "η ≈ 0,147 issu de sa vitesse fausse, calcul correct.",
+"C3": "Unité kg·s^−1 écrite, incohérente avec une viscosité."
+},
+"Q9": {
+"C1": "Moyenne calculée : 8,88 / 6 ≈ 1,48.",
+"C2": "Incertitude u = σ/√N ≈ 0,011 écrite.",
+"C3": "Résultat 1,48 ± 0,01 écrit avec l'unité kg·m^−1·s^−1."
+},
+"Q10": {
+"C1": "Quotient |η̄ − ηref|/u calculé, environ 0,9 avec u = 0,011.",
+"C2": "Argument sans rapport : bille métallique et lisse invoquée.",
+"C3": "Conclut mesures compatibles, viscosimètre fiable."
+}
+},
+"reports_erreur": ["Q8.C2"],
+"ajustement": null
+},
+{
+"eleve_id": "E009",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "1- Système : la bille. Référentiel terrestre galiléen.\nJ'applique la 2e loi de Newton : P − A − F = m·a",
+"Q2": "2- Je projette sur Oz orienté vers le bas.\nP positif, A et F négatifs : m·g − ρF·VF·g − k·v = m·az\naz = dv/dt, d'où l'équation (1) : m·dv/dt = −k·v + m·g − ρF·VF·g",
+"Q3": "3- Je dis que la bille a un mouvement uniformément accéléré car le poids est constant.",
+"Q4": "4- En régime permanent dv/dt = 0.\nJe trouve 0 = −k·vlim + m·g − ρF·VF·g donc k = g(m − ρF·VF)/vlim",
+"Q5": "5- Je dis que k est en kg·s^−1, c'est évident.",
+"Q6": "6- Je trouve η = g(m − ρF·VF)/(6π·R·vlim).",
+"Q7": "7- Mouvement uniforme entre les graduations, donc v = L/Δt.\nJe calcule Δt/L = 50,9 / 0,50 = 101,8 s·m^−1",
+"Q8": "8- J'utilise vlim = 101,8 s·m^−1.\nη = 9,81 × (3,30.10^-5 − 1 260 × 4,19.10^-9) / (6π × 1,00.10^-3 × 101,8)\nJe trouve η = 1,42.10^-4 kg·m^−1·s^−1",
+"Q9": "9- Moyenne : (1,47 + 1,50 + 1,48 + 1,45 + 1,52) / 6 = 7,42 / 6 ≈ 1,24\nu = σ/√N = 2,6.10^-2 / √6 ≈ 0,011\nDonc η = 1,24 ± 0,01",
+"Q10": "10- |1,24 − 1,49| / 0,011 ≈ 22,7 > 2\nConclusion : viscosimètre non fiable car η̄ ≠ ηref"
+},
+"justifications": {
+"Q1": {
+"C1": "Système bille et référentiel terrestre galiléen précisés.",
+"C2": "Écrit P − A − F = m·a, sans vecteurs ni projection."
+},
+"Q2": {
+"C1": "Projection sur Oz orienté vers le bas annoncée explicitement.",
+"C2": "Signes P positif, A et F négatifs dans la somme des forces.",
+"C3": "az = dv/dt puis équation (1) écrite correctement."
+},
+"Q3": {
+"C1": "Annonce un mouvement uniformément accéléré.",
+"C2": "Argument faux : un poids constant donnerait une accélération constante."
+},
+"Q4": {
+"C1": "dv/dt = 0 écrit en régime permanent.",
+"C2": "Expression k = g(m − ρF·VF)/vlim obtenue."
+},
+"Q5": {
+"C1": "Aucune analyse des unités, seulement une affirmation.",
+"C2": "Unité kg·s^−1 écrite."
+},
+"Q6": {
+"C1": "Égalité des deux expressions de k absente, aucune justification.",
+"C2": "η isolé correctement : g(m − ρF·VF)/(6π·R·vlim)."
+},
+"Q7": {
+"C1": "Mouvement uniforme entre graduations et v = L/Δt écrits.",
+"C2": "Calcul de Δt/L = 101,8 s·m^−1 au lieu de L/Δt."
+},
+"Q8": {
+"C1": "Utilise 4,19.10^-9 directement, sans écrire l'égalité des volumes.",
+"C2": "η = 1,42.10^-4 : calcul juste à partir de sa vitesse fausse.",
+"C3": "Unité kg·m^−1·s^−1 écrite correctement."
+},
+"Q9": {
+"C1": "Moyenne calculée sur cinq valeurs seulement : 7,42 / 6.",
+"C2": "Incertitude u = σ/√N ≈ 0,011 correctement écrite.",
+"C3": "Résultat 1,24 ± 0,01 écrit sans unité."
+},
+"Q10": {
+"C1": "Quotient |η̄ − ηref|/u calculé : environ 22,7 avec sa moyenne.",
+"C2": "Comparaison au seuil : 22,7 > 2 écrite.",
+"C3": "Conclut non fiable car η̄ et ηref diffèrent."
+}
+},
+"reports_erreur": ["Q8.C2", "Q10.C1"],
+"ajustement": null
+},
+{
+"eleve_id": "E010",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "1.1 - P − A − F = m·a",
+"Q2": "2.1 - la poussée d'Archimède est égale au poids du fluide déplacé",
+"Q3": "3.1 - uniformément accéléré\n- c'est ce qu'on doit démontrer",
+"Q4": "4.1 - la bille est petite donc vitesse ≈ 0\n- k = vlim/(g(m − ρF·VF))",
+"Q5": "5.1 - F = k·v donc k = F/v\n- unités de F sur unités de v ≈",
+"Q6": "6.1 - k = 6π·η·R = g(m − ρF·VF)/vlim\n- η = 6π·R·g(m − ρF·VF)/vlim",
+"Q7": "7.1 - vlim ≈ 5,0×10^-1 m/s",
+"Q8": "8.1 - η ≈ 0,029",
+"Q9": "",
+"Q10": "10.1 - |1,48 − 1,49|/0,02 ≈ 0,5\n- écart brut 0,01\n- non fiable car η̄ ≠ ηref"
+},
+"justifications": {
+"Q1": {
+"C1": "Aucun système ni référentiel précisé ; passe directement à la relation.",
+"C2": "Écrit P − A − F = m·a sans vecteurs ni projection."
+},
+"Q2": {
+"C1": "Parle de poussée d'Archimède, sans projection sur un axe.",
+"C2": "Aucun signe de forces écrit ; réponse hors sujet.",
+"C3": "Ni az, ni dérivée, ni équation (1) : réponse hors sujet."
+},
+"Q3": {
+"C1": "Annonce un mouvement uniformément accéléré.",
+"C2": "Justification circulaire : invoque le résultat demandé lui-même."
+},
+"Q4": {
+"C1": "Argument sans rapport : bille petite donc vitesse presque nulle.",
+"C2": "Expression de k inversée : vlim/(g(m − ρF·VF))."
+},
+"Q5": {
+"C1": "Relation F = k·v utilisée pour une analyse des unités.",
+"C2": "Pas d'unité finale écrite, résultat laissé incomplet."
+},
+"Q6": {
+"C1": "Égalité des deux expressions de k écrite.",
+"C2": "6π·R placé au numérateur dans l'isolement de η."
+},
+"Q7": {
+"C1": "Aucune justification du mouvement uniforme ni de L/Δt.",
+"C2": "Valeur 5,0×10^-1 m/s recopiée de l'énoncé, à la place de la vitesse."
+},
+"Q8": {
+"C1": "Aucune égalité VF = Vbille écrite.",
+"C2": "η ≈ 0,029 issu de sa vitesse fausse de 0,5 m/s.",
+"C3": "Aucune unité écrite pour la viscosité."
+},
+"Q9": {
+"C1": "Question non traitée, aucun élément écrit.",
+"C2": "Question non traitée, aucun élément écrit.",
+"C3": "Question non traitée, aucun élément écrit."
+},
+"Q10": {
+"C1": "Quotient écrit ≈ 0,5 avec u = 0,02.",
+"C2": "Compare l'écart brut 0,01 sans tenir compte de l'incertitude.",
+"C3": "Conclut non fiable car les valeurs ne sont pas égales."
+}
+},
+"reports_erreur": ["Q8.C2"],
+"ajustement": null
+},
+{
+"eleve_id": "E011",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "1) Nous appliquons la deuxième loi de Newton à la bille. Or P + A + F = m·a (vecteurs).",
+"Q2": "2) Nous projetons sur Oz orienté vers le bas. Le poids P est positif, A et F sont négatifs. Nous avons m·g − ρF·VF·g − k·v = m·az. Or az = dv/dt, d'où l'équation (1) : m·dv/dt = −k·v + m·g − ρF·VF·g.",
+"Q3": "3) Nous avons un mouvement rectiligne uniforme, la vitesse est constante. Or a = 0.",
+"Q4": "4) En régime permanent dv/dt = 0. Nous avons alors k = g(m − ρF·VF)/vlim.",
+"Q5": "5) Unité de k : kg·s^−1.",
+"Q6": "6) Nous avons k = 6π·η·R = g(m − ρF·VF)/vlim. D'où η = g(m − ρF·VF)/(6π·R·vlim).",
+"Q7": "7) Nous savons que le fluide est visqueux donc la bille va vite. Nous calculons vlim = 0,50 / 50,9 ≈ 9,82.10^-3 m/s.",
+"Q8": "8) Nous avons VF = Vbille = 4,19.10^-9 m3. Nous calculons η = 9,81 × (3,30.10^-5 − 1 260 × 4,19.10^-9) / (6π × 1,00.10^-3 × 9,82.10^-3) ≈ 1,47 kg·m^−1·s^−1.",
+"Q9": "9) η̄ = 8,88 / 5 = 1,78. Nous avons u = σ/√N = 2,6.10^-2 / √6 ≈ 0,011. D'où η = 1,78 ± 0,01 kg·m^−1·s^−1.",
+"Q10": ""
+},
+"justifications": {
+"Q1": {
+"C1": "Ni système ni référentiel mentionnés dans la réponse.",
+"C2": "Relation P + A + F = m·a écrite avec vecteurs."
+},
+"Q2": {
+"C1": "Projection sur Oz orienté vers le bas annoncée et appliquée.",
+"C2": "Signes posés : P positif, A et F négatifs.",
+"C3": "az = dv/dt écrit, puis équation (1) obtenue."
+},
+"Q3": {
+"C1": "Mouvement rectiligne uniforme identifié dans la réponse.",
+"C2": "Accélération nulle écrite : a = 0."
+},
+"Q4": {
+"C1": "dv/dt = 0 écrit en régime permanent.",
+"C2": "k = g(m − ρF·VF)/vlim obtenu à partir de l'équation."
+},
+"Q5": {
+"C1": "Aucune analyse ni relation, seulement le résultat écrit.",
+"C2": "Unité kg·s^−1 donnée."
+},
+"Q6": {
+"C1": "Égalité des deux expressions de k posée.",
+"C2": "η isolé correctement, 6πR au dénominateur."
+},
+"Q7": {
+"C1": "Argument sans rapport sur la viscosité ; pas de mouvement uniforme invoqué.",
+"C2": "Calcul 0,50 / 50,9 donnant 9,82.10^-3 m/s."
+},
+"Q8": {
+"C1": "VF = Vbille écrit explicitement.",
+"C2": "η ≈ 1,47 obtenu par le calcul complet.",
+"C3": "Unité kg·m^−1·s^−1 écrite."
+},
+"Q9": {
+"C1": "Division par 5 au lieu de 6 : moyenne 1,78 écrite.",
+"C2": "u = σ/√N ≈ 0,011 correctement écrite.",
+"C3": "Résultat avec un chiffre significatif et unité."
+},
+"Q10": {
+"C1": "Question non traitée, aucun élément écrit.",
+"C2": "Question non traitée, aucun élément écrit.",
+"C3": "Question non traitée, aucun élément écrit."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E012",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "Q1. Le systeme est la bille et le referentiel terrestre galileen (c'est-a-dire fixe par rapport au sol). On ecrit P − A − F = m·a.",
+"Q2": "Q2. La somme des forces donne m·g + ρF·VF·g − k·v = m·az (c'est-a-dire le poids plus la poussee, moins le frottement). Or az = dv/dt, d'ou l'equation (1) : m·dv/dt = −k·v + m·g + ρF·VF·g. On pose donc tau = k/m.",
+"Q3": "Q3. Le mouvement est a vitesse constante (c'est-a-dire la bille ne ralentit plus). On a a = g.",
+"Q4": "Q4. En regime permanent dv/dt = 0 (c'est-a-dire la vitesse ne change plus). Donc k = g(m − ρF·VF)/vlim.",
+"Q5": "Q5. F = k·v (c'est-a-dire la force de frottement), donc k = F/v. Unites : F en kg·m·s^−2 et v en m·s^−1, donc k en kg·s^−1.",
+"Q6": "Q6. Egalite des deux expressions : k = 6π·η·R = g(m − ρF·VF)/vlim. Donc η = g(m − ρF·VF)/(6π·R·vlim).",
+"Q7": "Q7. Mouvement uniforme entre les graduations (c'est-a-dire meme distance a chaque intervalle), donc v = L/Δt = 0,50 / 50,9 ≈ 9,82.10^-3 m/s.",
+"Q8": "Q8. VF = Vbille = 4,19.10^-9 m3 (c'est-a-dire le volume de la bille). η = 9,81 × (3,30.10^-5 − 1260 × 4,19.10^-9) / (6π × 1,00.10^-3 × 9,82.10^-3). Donc η ≈ 1,45 kg·m^−1·s^−1.",
+"Q9": "Q9. Moyenne : η̄ = (1,47 + 1,50 + 1,48 + 1,45 + 1,52 + 1,46) / 6 = 8,88 / 6 ≈ 1,48. Incertitude : u = 2,6.10^-2 / 6 = 0,00433. Donc η = 1,48 ± 0,00433 kg·m^−1·s^−1.",
+"Q10": "Q10. Quotient : |1,48 − 1,49| / 0,00433 ≈ 2,3. Conclusion : l'ecart de 0,01 n'est pas nul, le viscosimetre n'est pas fiable car η̄ ≠ ηref."
+},
+"justifications": {
+"Q1": {
+"C1": "Système bille et référentiel terrestre galiléen précisés en toutes lettres.",
+"C2": "Écrit P − A − F = m·a, sans vecteurs ni projection."
+},
+"Q2": {
+"C1": "Passe de la somme des forces à l'équation, sans projection.",
+"C2": "Poussée écrite positive ; tau = k/m, rapport inversé.",
+"C3": "az = dv/dt puis équation (1) donnée."
+},
+"Q3": {
+"C1": "Mouvement à vitesse constante, sans précision de trajectoire droite.",
+"C2": "Écrit a = g à la place de a = 0."
+},
+"Q4": {
+"C1": "dv/dt = 0 écrit en régime permanent, avec explication.",
+"C2": "k = g(m − ρF·VF)/vlim obtenu."
+},
+"Q5": {
+"C1": "Analyse des unités à partir de F = k·v et k = F/v.",
+"C2": "Unité finale kg·s^−1 écrite."
+},
+"Q6": {
+"C1": "Égalité des deux expressions de k écrite.",
+"C2": "Isolement de η correct, 6πR au dénominateur."
+},
+"Q7": {
+"C1": "Mouvement uniforme entre graduations et v = L/Δt écrits.",
+"C2": "Valeur 9,82.10^-3 m/s obtenue correctement."
+},
+"Q8": {
+"C1": "VF = Vbille écrit avec explication entre parenthèses.",
+"C2": "Écrit η ≈ 1,45, valeur recopiée de l'énoncé.",
+"C3": "Unité kg·m^−1·s^−1 écrite."
+},
+"Q9": {
+"C1": "Moyenne 8,88 / 6 ≈ 1,48 écrite.",
+"C2": "Division par N écrite au lieu de √N.",
+"C3": "Incertitude sur cinq décimales, sans chiffre significatif unique."
+},
+"Q10": {
+"C1": "Quotient calculé ≈ 2,3 avec son incertitude 0,00433.",
+"C2": "Compare l'écart brut 0,01 sans tenir compte de l'incertitude.",
+"C3": "Conclut non fiable car η̄ ≠ ηref."
+}
+},
+"reports_erreur": ["Q10.C1"],
+"ajustement": null
+},
+{
+"eleve_id": "E013",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "1- je pose P + A + F = m·a (vecteurs)",
+"Q2": "2- je projette sur Oz orienté vers le bas\nm·g − ρF·VF·g − k·v = m·az\naz = dv/dt d'ou l'equation (1) : m·dv/dt = −k·v + m·g − ρF·VF·g",
+"Q3": "3- mouvement rectiligne uniforme\nje dis a = g",
+"Q4": "4- 0 = −k·vlim + m·g − ρF·VF·g\nk = g(m − ρF·VF)/vlim",
+"Q5": "5- F = k·v donc k = F/v\nunite : kg·m·s^−2 / (m·s^−1) = kg·m·s^−1",
+"Q6": "6- on utilise le resultat demande : η = 6π·R·g(m − ρF·VF)/vlim",
+"Q7": "7- je calcule v = L × Δt\n0,50 × 50,9 = 25,45 m/s",
+"Q8": "8- VF = Vbille = 4,19.10^-9 m3\nje calcule η = 9,81 (3,30.10^-5 − 1260 × 4,19.10^-9) / (6π × 1,00.10^-3 × 25,45)\nη = 5,66892.10^-3 kg·m·s^−1",
+"Q9": "",
+"Q10": "10- |1,48 − 1,49| / 0,011 = 9,1.10^1\n0,01 ≠ 0 donc viscosimetre non fiable car η̄ ≠ ηref"
+},
+"justifications": {
+"Q1": {
+"C1": "Système et référentiel non précisés, rien d'écrit dessus.",
+"C2": "Relation P + A + F = m·a avec vecteurs écrite."
+},
+"Q2": {
+"C1": "Projection sur Oz orienté vers le bas annoncée.",
+"C2": "Signes P positif, A et F négatifs dans l'équation.",
+"C3": "az = dv/dt puis équation (1) écrite."
+},
+"Q3": {
+"C1": "Mouvement rectiligne uniforme écrit.",
+"C2": "Écrit a = g au lieu de a = 0."
+},
+"Q4": {
+"C1": "Passe à la relation sans écrire dv/dt = 0 en régime permanent.",
+"C2": "k = g(m − ρF·VF)/vlim obtenu."
+},
+"Q5": {
+"C1": "Analyse des unités à partir de F = k·v écrite.",
+"C2": "Unité finale kg·m·s^−1 écrite, calcul faux."
+},
+"Q6": {
+"C1": "Utilise le résultat à démontrer, sans égalité des expressions de k.",
+"C2": "Isolement faux : 6πR placé au numérateur."
+},
+"Q7": {
+"C1": "Affirmation sans argument, aucune justification du régime uniforme.",
+"C2": "Calcul juste sur expression fausse : 25,45 m/s."
+},
+"Q8": {
+"C1": "VF = Vbille écrit en début de réponse.",
+"C2": "Puissance de 10 erronée : 5,66892.10^-3 au lieu de 10^-4.",
+"C3": "Unité kg·m·s^−1 et six chiffres recopiés de la calculatrice."
+},
+"Q9": {
+"C1": "Question non traitée, aucun élément écrit.",
+"C2": "Question non traitée, aucun élément écrit.",
+"C3": "Question non traitée, aucun élément écrit."
+},
+"Q10": {
+"C1": "Quotient écrit 9,1.10^1 : erreur de puissance de 10.",
+"C2": "Compare l'écart brut 0,01 sans tenir compte de l'incertitude.",
+"C3": "Conclut non fiable car η̄ ≠ ηref."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E014",
+"exercice_id": "la-viscosite-du-glycerol",
+"reponses": {
+"Q1": "Q1.\n- Bilan des forces : P + A + F = m·a (vecteurs)",
+"Q2": "Q2.\n- Projection sur Oz orienté vers le bas : m·g − ρF·VF·g − k·v = m·az\n- Signes : P positif, A et F négatifs\n- On obtient m·dv/dt = −k·v + m·g − ρF·VF·g (1)",
+"Q3": "Q3.\n- Mouvement rectiligne uniforme\n- a = 0",
+"Q4": "Q4.\n- k = g(m − ρF·VF)/vlim",
+"Q5": "",
+"Q6": "Q6.\n- k = 6π·η·R = g(m − ρF·VF)/vlim\n- η = g(m − ρF·VF)/(6π·R·vlim)",
+"Q7": "Q7.\n- vlim : on admet le régime permanent\n- AN : Δt/L = 50,9 / 0,50 = 101,8 s·m^−1",
+"Q8": "Q8.\n- Justification : on part du résultat de l'énoncé, il faut retrouver sa valeur\n- AN : η = 9,81 × (3,30×10-5 − 1 260 × 4,19×10-9) / (6π × 1,00×10-3 × 101,8) = 1,42×10-4 kg·m^−1·s^−1",
+"Q9": "Q9.\n- AN : η̄ = 1,47 + 1,50 + 1,48 + 1,45 + 1,52 + 1,46 / 6 ≈ 7,66\n- u = 2,6×10-2 / 6 = 0,00433\n- η̄ = 7,66 ± 0,00433 kg·m^−1·s^−1",
+"Q10": "Q10.\n- AN : |7,66 − 1,49| / 0,00433 ≈ 1,42×103\n- écart brut 6,17 : on ne regarde que l'écart\n- viscosimètre non fiable, η̄ ≠ ηref"
+},
+"justifications": {
+"Q1": {
+"C1": "Ni système ni référentiel mentionnés dans la réponse.",
+"C2": "Relation P + A + F = m·a avec vecteurs écrite."
+},
+"Q2": {
+"C1": "Projection sur Oz orienté vers le bas annoncée et appliquée.",
+"C2": "Signes P positif, A et F négatifs listés.",
+"C3": "Aucune justification de az = dv/dt ; équation (1) seulement."
+},
+"Q3": {
+"C1": "Mouvement rectiligne uniforme écrit.",
+"C2": "a = 0 écrit."
+},
+"Q4": {
+"C1": "Aucune justification : seulement la relation finale écrite.",
+"C2": "k = g(m − ρF·VF)/vlim écrit."
+},
+"Q5": {
+"C1": "Question non traitée, aucun élément écrit.",
+"C2": "Question non traitée, aucun élément écrit."
+},
+"Q6": {
+"C1": "Égalité des deux expressions de k écrite.",
+"C2": "Isolement de η correct, 6πR au dénominateur."
+},
+"Q7": {
+"C1": "Admet le régime permanent sans argument ; pas de L/Δt.",
+"C2": "Calcule Δt/L = 101,8 s·m^−1 au lieu de L/Δt."
+},
+"Q8": {
+"C1": "Pas d'égalité VF = Vbille ; raisonnement circulaire sur le résultat.",
+"C2": "η = 1,42×10-4 issu de sa vitesse fausse 101,8.",
+"C3": "Unité kg·m^−1·s^−1 écrite correctement."
+},
+"Q9": {
+"C1": "Moyenne écrite ≈ 7,66 : parenthèses mal placées, résultat aberrant non vu.",
+"C2": "u = 2,6×10-2 / 6 : division par N, pas par √N.",
+"C3": "Incertitude sur cinq décimales, sans chiffre significatif unique."
+},
+"Q10": {
+"C1": "Quotient ≈ 1,42×10³ calculé à partir de sa moyenne fausse.",
+"C2": "Compare l'écart brut 6,17 sans tenir compte de l'incertitude.",
+"C3": "Conclut non fiable car η̄ ≠ ηref."
+}
+},
+"reports_erreur": ["Q8.C2", "Q10.C1"],
+"ajustement": null
+}
+]
