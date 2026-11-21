@@ -1,0 +1,656 @@
+{
+ "id": "j-ai-froid-aux-pieds-sur-le-carrelage",
+ "titre": "« J'ai froid aux pieds sur le carrelage, je préfère le parquet ! »",
+ "source": "Labolycée — Bac 2026 Amérique du Nord J2, exercice 1",
+ "discipline": "physique",
+ "theme": "Thermodynamique ; transferts thermiques ; incertitudes",
+ "points_total": 11.0,
+ "contexte": "Effusivité d'un matériau E = √(λ·cv), λ conductivité thermique (J·K−1·m−1·s−1), cv = C/V capacité thermique volumique (J·K−1·m−3). λbois = 0,14 ; λcarrelage = 1,3 ; λsilicone = 0,80 J·K−1·m−1·s−1. Ceau = meau·ceau avec ceau = 4,18×10^3 J·K−1·kg−1. ΔU = C·ΔT pour un système incompressible. Calorimètre (aucun travail ni transfert avec l'extérieur) : 720 g d'eau à 25,4 °C, carrelage introduit à 39,7 °C, équilibre à 25,9 °C. Volume du carrelage 5,50×10^−5 m3. Ebois = 0,476×10^3 ; Esilicone = 0,756×10^3 ; Ecarrelage = 1,60×10^3 J·K−1·m−2·s−1/2. T(K) = θ(°C) + 273. Température de contact : Tcalcul.AB = (EA·TA + EB·TB)/(EA + EB). Silicone à 34,1 °C, bois à 19,6 °C, contact mesuré θmesure.SB = 28,3 °C ; silicone-carrelage : Tmesure.SC = 297,2 K, Tcalcul.SC = 297,4 K ; incertitude type 0,2 °C. Poche de silicone dans un thermostat eau/glace à 0 °C ; loi de Newton φ = h·S·(θT − θ) ; τ = Csilicone/(h·S) ; θ(t) = (θ(0) − θT)·e^(−t/τ) + θT. Csilicone = 179 J·K−1, S = 0,0172 m2, hair-silicone = 3,51 J·s−1·K−1·m−2. Courbe expérimentale et modèle fournis en annexe.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que l'effusivité s'exprime en J·K−1·m−2·s−1/2.",
+   "corrige": "E = λ^1/2·cv^1/2 → (J·K−1·m−1·s−1)^1/2·(J·K−1·m−3)^1/2 = J·K−1·m−2·s−1/2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "E écrit comme produit λ^1/2 × cv^1/2 (racine du produit)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "unite",
+     "attendu": "Analyse d'unités menée jusqu'à J·K−1·m−2·s−1/2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit E = λ × cv sans la racine."
+    },
+    {
+     "critere": "C2",
+     "desc": "Additionne les exposants de m de façon fausse et obtient m−3/2."
+    }
+   ],
+   "tolerances": [
+    "Raisonnement par dimensions accepté."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Indiquer le sens dans lequel s'opère le transfert thermique entre le corps chaud et le corps froid.",
+   "corrige": "Du corps chaud (carrelage) vers le corps froid (eau).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Transfert du carrelage (chaud) vers l'eau (froide)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Transfert de l'eau vers le carrelage."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Rappeler le premier principe de la thermodynamique, en définir les termes et leurs unités. L'appliquer au système dans le calorimètre.",
+   "corrige": "ΔU = W + Q, énergies en joules (ΔU variation d'énergie interne, W travail, Q transfert thermique). Dans le calorimètre W = 0 et Q = 0 donc ΔU = 0.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "ΔU = W + Q."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Termes définis, unité joule."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Application : W = 0 et Q = 0 donc ΔU(eau + carrelage) = 0."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit ΔU = W − Q."
+    },
+    {
+     "critere": "C3",
+     "desc": "Conclut ΔU = Q ≠ 0 en oubliant que le calorimètre est isolé."
+    },
+    {
+     "critere": "C2",
+     "desc": "Donne les énergies en watts."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Montrer que la variation d'énergie interne de l'eau dans le calorimètre vaut 1,50×10^3 J.",
+   "corrige": "ΔUeau = meau·ceau·ΔT = 0,720 × 4,18×10^3 × (25,9 − 25,4) = 1,50×10^3 J.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "ΔUeau = meau·ceau·(θf − θi)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Application numérique avec m = 0,720 kg donnant 1,50×10^3 J."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Garde m = 720 (g) et trouve 1,50×10^6 J."
+    },
+    {
+     "critere": "C1",
+     "desc": "Utilise ΔT = 39,7 − 25,9."
+    }
+   ],
+   "tolerances": [
+    "Pas besoin de convertir en kelvin (même écart)."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "En déduire que la capacité thermique du morceau de carrelage vaut Ccarrelage = 109 J·K−1.",
+   "corrige": "ΔUeau + ΔUcarrelage = 0 donc Ccarrelage = −ΔUeau/(θf − θcarrelage) = −1,50×10^3/(25,9 − 39,7) = 109 J·K−1.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "ΔUcarrelage = −ΔUeau."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Ccarrelage = −ΔUeau/ΔTcarrelage."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "ΔT carrelage = 25,9 − 39,7 = −13,8 °C et résultat 109 J·K−1."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie le signe et écrit ΔUcarrelage = ΔUeau."
+    },
+    {
+     "critere": "C3",
+     "desc": "Prend ΔT = 39,7 − 25,4."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer la valeur de la capacité thermique volumique du carrelage cv carrelage (volume 5,50×10^−5 m3).",
+   "corrige": "cv = C/V = 109/5,50×10^−5 = 1,98×10^6 J·K−1·m−3.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "cv ≈ 1,98×10^6."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Unité J·K−1·m−3."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule C × V."
+    },
+    {
+     "critere": "C2",
+     "desc": "Donne l'unité J·K−1."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Montrer que l'effusivité du carrelage vaut Ecarrelage = 1,60×10^3 J·K−1·m−2·s−1/2.",
+   "corrige": "E = √(1,3 × 1,98×10^6) = 1,6×10^3 J·K−1·m−2·s−1/2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "E = √(λcarrelage·cv)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Valeur ≈ 1,6×10^3."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie la racine et obtient 2,6×10^6."
+    },
+    {
+     "critere": "C2",
+     "desc": "Utilise λ du bois."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier la cohérence des valeurs d'effusivité des matériaux par rapport au texte d'introduction.",
+   "corrige": "Ebois est environ 3 fois plus faible que Ecarrelage : le bois se réchauffe vite en surface (faible effusivité) alors que le carrelage absorbe l'énergie sans se réchauffer, comme le dit le texte.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison chiffrée : Ebois < Ecarrelage."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Lien avec le texte : forte effusivité (carrelage) absorbe sans se réchauffer, faible effusivité (bois) chauffe en surface."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Affirme que le bois a la plus grande effusivité."
+    },
+    {
+     "critere": "C2",
+     "desc": "Compare les valeurs sans faire le lien avec le texte."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Exprimer la valeur de Tmesure.SB en kelvin.",
+   "corrige": "Tmesure.SB = 28,3 + 273 = 301,3 K.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "301,3 K (ou 301 K)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Soustrait 273 et obtient −244,7 K."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer la valeur de la température de contact théorique Tcalcul.SB entre la poche de silicone et le bois.",
+   "corrige": "Tcalcul.SB = [0,756×10^3 × (34,1 + 273) + 0,476×10^3 × (19,6 + 273)]/(0,756×10^3 + 0,476×10^3) ≈ 301,5 K soit ≈ 28 °C.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Relation appliquée avec Esilicone et Ebois."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Températures converties en kelvin."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Résultat ≈ 301,5 K (≈ 28 °C)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Inverse les effusivités des deux matériaux."
+    },
+    {
+     "critere": "C2",
+     "desc": "Calcule en degrés Celsius sans conversion puis ajoute 273 au mauvais endroit."
+    }
+   ],
+   "tolerances": [
+    "Le calcul en °C donne le même résultat ici (relation barycentrique) : accepté s'il est cohérent."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Comparer les températures de contact mesurées Tmesure.SB et Tmesure.SC aux températures calculées et conclure.",
+   "corrige": "301,3 K mesuré contre 301,5 K calculé ; 297,2 K contre 297,4 K : écarts de 0,2 K égaux à l'incertitude type (z = 1 < 2) : mesures en accord avec le modèle.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Écarts calculés (0,2 K) pour les deux contacts."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Écart comparé à l'incertitude type (ou z-score ≤ 2)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Conclusion : modèle validé."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Compare les écarts à zéro et conclut à un désaccord."
+    },
+    {
+     "critere": "C3",
+     "desc": "Conclut sans comparer à l'incertitude."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Expliquer les raisons de la sensation décrite dans le titre de l'exercice.",
+   "corrige": "La température de contact avec le carrelage (297,2 K) est plus basse qu'avec le bois (301,3 K) car le carrelage a une plus forte effusivité : le transfert thermique depuis le pied est plus important, d'où la sensation de froid.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Tcontact carrelage < Tcontact bois."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Lien avec l'effusivité et un transfert thermique plus important depuis le pied."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Dit que le carrelage est réellement plus froid que le bois."
+    },
+    {
+     "critere": "C2",
+     "desc": "Évoque seulement la conductivité sans comparer les températures de contact."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q13",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Préciser quel transfert thermique supplémentaire, lié à la présence d'eau liquide, apparaît dans le thermostat.",
+   "corrige": "Un transfert par convection.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Convection."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Rayonnement."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Donner l'expression du transfert thermique Q en fonction du flux thermique φ pendant une durée très petite Δt.",
+   "corrige": "Q = φ·Δt.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Q = φ × Δt."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Q = φ/Δt."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "Montrer, par application du premier principe au silicone, que la température vérifie dθ/dt + θ/τ = θT/τ avec τ = Csilicone/(h·S).",
+   "corrige": "ΔU = Q (W = 0), Csilicone·Δθ = φ·Δt = h·S·(θT − θ)·Δt ; quand Δt → 0 : dθ/dt = (h·S/Csilicone)(θT − θ) = (θT − θ)/τ, d'où dθ/dt + θ/τ = θT/τ.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Premier principe : ΔU = Q car W = 0."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Csilicone·Δθ = φ·Δt."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Introduction de la loi de Newton φ = h·S·(θT − θ)."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Passage à la dérivée dθ/dt quand Δt → 0."
+    },
+    {
+     "id": "C5",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Identification de 1/τ = h·S/Csilicone et forme finale."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Écrit φ = h·S·(θ − θT) et obtient un signe faux."
+    },
+    {
+     "critere": "C2",
+     "desc": "Écrit Csilicone·Δθ = φ/Δt."
+    },
+    {
+     "critere": "C5",
+     "desc": "Pose τ = h·S/Csilicone."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Comparer les deux courbes de l'annexe (mesures et modèle) et commenter.",
+   "corrige": "Les courbes ne se superposent pas parfaitement mais sont assez proches : le modèle exponentiel est compatible avec l'expérience.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Constat d'écarts faibles entre courbe expérimentale et modèle."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Modèle jugé compatible."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Conclut que le modèle est faux à cause du moindre écart."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q17",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la valeur du temps caractéristique τ par construction graphique (annexe).",
+   "corrige": "Tangente à l'origine : elle coupe l'asymptote θ = θT = 0 °C (axe des temps) en t = τ ≈ 1×10^3 s (modèle : 1,04×10^3 s).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Méthode : tangente à l'origine et intersection avec l'asymptote θT."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "lecture",
+     "attendu": "τ ≈ 1×10^3 s."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Trace la tangente à un point quelconque de la courbe au lieu de l'origine."
+    },
+    {
+     "critere": "C2",
+     "desc": "Lit τ ≈ 5×10^3 s (durée du régime transitoire)."
+    }
+   ],
+   "tolerances": [
+    "Méthode des 37 % (θ = 0,37 θ(0)) acceptée."
+   ],
+   "alternatives": [
+    "Lecture directe dans l'équation du modèle : τ = 1,04×10^3 s."
+   ]
+  },
+  {
+   "id": "Q18",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer heau-silicone sachant que Csilicone = 179 J·K−1 et S = 0,0172 m2.",
+   "corrige": "h = Csilicone/(τ·S) = 179/(1×10^3 × 0,0172) ≈ 1×10^1 J·s−1·K−1·m−2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "h = Csilicone/(τ·S)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Valeur ≈ 10 (selon le τ trouvé)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Unité J·s−1·K−1·m−2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "h = τ·S/Csilicone."
+    },
+    {
+     "critere": "C3",
+     "desc": "Oublie l'unité."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q19",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Comparer les deux coefficients conducto-convectifs et indiquer le fluide dans lequel le pied se refroidit le plus vite.",
+   "corrige": "heau-silicone (≈ 10) > hair-silicone (3,51) : le flux est plus grand dans l'eau, le pied se refroidit plus vite dans l'eau.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison heau > hair."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Le pied se refroidit plus vite dans l'eau."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Conclut que l'air refroidit plus vite."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

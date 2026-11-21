@@ -1,0 +1,186 @@
+{
+ "id": "neptune-et-triton",
+ "titre": "Neptune et Triton",
+ "source": "Labolycée — Bac 2026 Antilles-Guyane J1 (sujet SI, partie sciences physiques), exercice A",
+ "discipline": "physique",
+ "theme": "Satellites, lois de Kepler ; 2e loi de Newton ; repère de Frenet",
+ "points_total": 5.0,
+ "contexte": "Triton, satellite de Neptune. Période de révolution TT = 5,88 jours terrestres ; distance entre les centres R = 3,54×10^8 m ; G = 6,67×10^−11 m3·s−2·kg−1. Référentiel neptunocentrique supposé galiléen, origine N centre de Neptune. Repère de Frenet centré sur Triton (vecteurs unitaires normal un et tangent ut). Mouvement de Triton supposé circulaire et uniforme. Relation donnée : TT²/R³ = 4π²/(G·MN).",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": false,
+   "enonce": "Recopier la figure (trajectoire circulaire) en y faisant figurer le repère de Frenet et la force F(N/T) exercée par Neptune sur Triton.",
+   "corrige": "ut tangent à la trajectoire dans le sens du mouvement, un dirigé de T vers N ; F(N/T) appliquée en T, dirigée vers N (colinéaire à un).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "un orienté de T vers le centre N, ut tangent."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Force F(N/T) en T dirigée vers N."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "un dirigé vers l'extérieur de la trajectoire."
+    },
+    {
+     "critere": "C2",
+     "desc": "Force tangente à la trajectoire."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "En appliquant la deuxième loi de Newton au système {Triton}, établir l'expression du vecteur accélération dans le repère de Frenet en fonction de G, R et MN.",
+   "corrige": "Système {Triton}, référentiel neptunocentrique galiléen, seule force F = G·MN·MT/R² un. 2e loi de Newton : F = MT·a donc a = G·MN/R² un.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Système, référentiel galiléen et bilan des forces (attraction gravitationnelle seule)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "F = MT·a avec F = G·MN·MT/R² un."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "a = G·MN/R² un."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Oublie le vecteur un ou met un signe moins avec un orienté vers N."
+    },
+    {
+     "critere": "C3",
+     "desc": "Garde la masse de Triton dans l'expression finale de a."
+    },
+    {
+     "critere": "C3",
+     "desc": "Écrit a = G·MN/R (sans le carré)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Montrer que la vitesse de Triton est v = √(G·MN/R).",
+   "corrige": "Dans le repère de Frenet a = dv/dt ut + v²/R un. Par identification : dv/dt = 0 et v²/R = G·MN/R², d'où v = √(G·MN/R).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Accélération normale v²/R dans le repère de Frenet."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Identification v²/R = G·MN/R² et expression de v."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit an = v/R."
+    },
+    {
+     "critere": "C2",
+     "desc": "Obtient v = √(G·MN·R)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Rappeler le nom de la loi correspondant à la relation TT²/R³ = 4π²/(G·MN).",
+   "corrige": "Troisième loi de Kepler (loi des périodes).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Troisième loi de Kepler."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Deuxième loi de Kepler (loi des aires)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 1.5,
+   "textuel": true,
+   "enonce": "Exprimer la masse MN de Neptune, puis calculer sa valeur.",
+   "corrige": "MN = 4π²R³/(G·TT²) ; TT = 5,88 × 24 × 3600 s = 5,08×10^5 s ; MN = 4π² × (3,54×10^8)³/(6,67×10^−11 × (5,08×10^5)²) ≈ 1,02×10^26 kg.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "MN = 4π²R³/(G·TT²)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "unite",
+     "attendu": "Conversion de TT en secondes (5,08×10^5 s)."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "MN ≈ 1,0×10^26 kg."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Garde TT en jours et trouve une masse fausse d'un facteur ≈ 7×10^9."
+    },
+    {
+     "critere": "C1",
+     "desc": "Écrit MN = G·TT²/(4π²R³)."
+    },
+    {
+     "critere": "C3",
+     "desc": "Oublie le cube sur R."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

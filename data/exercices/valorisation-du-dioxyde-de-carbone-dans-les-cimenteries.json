@@ -1,0 +1,593 @@
+{
+ "id": "valorisation-du-dioxyde-de-carbone-dans-les-cimenteries",
+ "titre": "Valorisation du dioxyde de carbone dans les cimenteries",
+ "source": "Labolycée — Bac 2026 Amérique du Nord J1, exercice 1",
+ "discipline": "chimie",
+ "theme": "Acide-base ; titrage pH-métrique ; mécanisme réactionnel ; énergie",
+ "points_total": 9.0,
+ "contexte": "Éthanolamine HO–CH2–CH2–NH2 (C2H7NO), M = 61,0 g·mol−1, base faible ; couple C2H8NO+/C2H7NO, pKA = 9,5. Densité des solutions d = 1,0 ; ρeau = 1,00 g·mL−1 ; Ke = 1,0×10^−14. Solution à 20 % en masse, V = 1,0 L ; pH mesuré = 11. Réaction avec l'eau : C2H7NO + H2O ⇌ C2H8NO+ + HO−. Mécanisme de captage du CO2 : étape 1, l'azote de l'amine attaque le carbone de CO2 (formation d'un zwitterion HO–CH2–CH2–NH2+–COO−) ; étape 2, ce zwitterion cède un proton. Contrôle qualité : solution S diluée 50 fois (S50, 250,0 mL) ; verrerie disponible : béchers, pipettes jaugées 5,0/10,0/20,0 mL, pipettes graduées, éprouvettes, fioles jaugées 50,0/100,0/250,0 mL. Titrage de VB = 25,0 mL de S50 par HCl CA = 0,10 mol·L−1 : C2H7NO + H3O+ → C2H8NO+ + H2O ; courbe pH = f(V) fournie (saut vers 14,3 mL). Tableau : titre massique 15 % efficacité faible / corrosion très bonne ; 20 % bonne / acceptable ; 25 % bonne à très bonne / risques accrus ; 30 % très bonne / très mauvaise. Méthanol : CO2 + H2 → CH3OH + H2O (transformation totale). Projet : 200 000 t de méthanol par an, 37 500 t de dihydrogène, électrolyseurs de 330 MW au total, 55 kW·h par kg de H2.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Reproduire la formule topologique de l'éthanolamine, entourer les groupes caractéristiques et nommer les familles fonctionnelles associées.",
+   "corrige": "Groupe hydroxyle –OH : famille alcool ; groupe amino –NH2 : famille amine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Famille alcool (groupe hydroxyle)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Famille amine (groupe amino)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Nomme la famille « acide carboxylique » ou « cétone » pour le groupe OH."
+    },
+    {
+     "critere": "C2",
+     "desc": "Nomme « amide » pour le groupe NH2."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Vérifier que la concentration en quantité de matière de la solution à 20 % en masse est C = 3,3 mol·L−1.",
+   "corrige": "msolution = d·ρeau·V = 1,0×10^3 g ; méthanolamine = 0,20 × 1,0×10^3 = 2,0×10^2 g ; C = m/(M·V) = 200/(61,0 × 1,0) = 3,3 mol·L−1.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Masse d'éthanolamine = 20 % de la masse de solution obtenue par la densité (2,0×10^2 g)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "C = m/(M·V) = 3,3 mol·L−1."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend 20 g d'éthanolamine (oublie que la solution fait 1 000 g)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Divise par M sans diviser par V ou multiplie par M."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Représenter le diagramme de prédominance du couple acide-base de l'éthanolamine.",
+   "corrige": "Axe de pH gradué avec la frontière pKA = 9,5 : C2H8NO+ prédomine pour pH < 9,5, C2H7NO pour pH > 9,5.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Frontière placée à pH = pKA = 9,5."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Acide C2H8NO+ à gauche (pH < pKA), base C2H7NO à droite."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Inverse les domaines de l'acide et de la base."
+    },
+    {
+     "critere": "C1",
+     "desc": "Place la frontière à pH = 7."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Préciser, en justifiant, sous quelle forme acide ou basique est présente l'éthanolamine dans la solution (pH = 11).",
+   "corrige": "pH = 11 > pKA = 9,5 : la forme basique C2H7NO prédomine.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison pH > pKA."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Forme basique C2H7NO prédominante."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Conclut à la forme acide C2H8NO+."
+    },
+    {
+     "critere": "C1",
+     "desc": "Répond sans comparer pH et pKA."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Donner l'expression du taux d'avancement τ en fonction de xf et xmax.",
+   "corrige": "τ = xf/xmax.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "τ = xf/xmax."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "τ = xmax/xf."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Exprimer l'avancement maximal xmax en fonction de C et V.",
+   "corrige": "L'eau est en excès, l'éthanolamine est limitante : C·V − xmax = 0 donc xmax = C·V.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Éthanolamine réactif limitant (eau solvant en excès)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "xmax = C·V."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "xmax = C/V."
+    },
+    {
+     "critere": "C1",
+     "desc": "Considère l'eau comme réactif limitant."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que le taux d'avancement s'écrit τ = Ke·c°/(C·10^−pH).",
+   "corrige": "xf = n(HO−)f = [HO−]·V ; [HO−] = Ke·c°²/[H3O+] et [H3O+] = c°·10^−pH donc [HO−] = Ke·c°/10^−pH ; τ = xf/(C·V) = Ke·c°/(C·10^−pH).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "xf = [HO−]f·V (tableau d'avancement)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "[HO−] = Ke·c°/10^−pH à partir du produit ionique."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Rapport xf/xmax menant à l'expression demandée."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Écrit [HO−] = 10^−pH."
+    },
+    {
+     "critere": "C1",
+     "desc": "Prend xf = n(C2H7NO) restant."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer la valeur du taux d'avancement et la commenter par rapport à la force de la base.",
+   "corrige": "τ = 1,0×10^−14/(3,3 × 10^−11) = 3,0×10^−4 soit 0,030 % : très faible, la base réagit très peu avec l'eau : base faible.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "τ ≈ 3,0×10^−4."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Taux très inférieur à 1 : base faible."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Erreur de puissance de 10 : trouve 3,0×10^−2."
+    },
+    {
+     "critere": "C2",
+     "desc": "Conclut que c'est une base forte."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Identifier un intermédiaire réactionnel du mécanisme en justifiant.",
+   "corrige": "Le zwitterion HO–CH2–CH2–NH2+–COO− formé à l'étape 1 et consommé à l'étape 2 est un intermédiaire réactionnel.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Définition : espèce formée lors d'une étape puis consommée lors d'une étape suivante."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Identification du zwitterion (espèce formée en 1 et consommée en 2)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Désigne le CO2 (réactif) comme intermédiaire."
+    },
+    {
+     "critere": "C1",
+     "desc": "Définit l'intermédiaire comme une espèce présente au début et à la fin."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.5,
+   "textuel": false,
+   "enonce": "Recopier l'étape 1, représenter les flèches courbes et justifier leur sens.",
+   "corrige": "Flèche du doublet non liant de N vers le C de CO2 (site donneur riche en électrons vers site accepteur pauvre en électrons) ; flèche d'une liaison C=O vers l'atome O plus électronégatif.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Flèches : doublet non liant de N vers C de CO2, liaison C=O vers O."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Justification : site donneur vers site accepteur, rupture vers l'atome le plus électronégatif."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Flèche partant du carbone vers l'azote."
+    },
+    {
+     "critere": "C2",
+     "desc": "Aucune justification du sens des flèches."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Choisir le matériel pour préparer 250,0 mL de S50 à partir de S en justifiant la verrerie.",
+   "corrige": "F = 50 = Vfille/Vmère donc Vmère = 250,0/50 = 5,0 mL : pipette jaugée de 5,0 mL et fiole jaugée de 250,0 mL (verrerie de précision).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Volume à prélever 5,0 mL (F = 50)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Pipette jaugée 5,0 mL + fiole jaugée 250,0 mL justifiées par la précision."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prélève 50 mL."
+    },
+    {
+     "critere": "C2",
+     "desc": "Choisit une éprouvette graduée pour le prélèvement."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Définir l'équivalence d'un titrage.",
+   "corrige": "À l'équivalence, les réactifs ont été introduits dans les proportions stœchiométriques.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Réactifs dans les proportions stœchiométriques (changement de réactif limitant)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "« Le pH vaut 7 à l'équivalence »."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q13",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Déterminer le volume VE à l'équivalence à partir de la courbe et expliquer la méthode.",
+   "corrige": "Saut de pH : méthode des tangentes parallèles (ou extremum de dpH/dV) ; VE ≈ 14,3 mL.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Méthode explicitée (tangentes ou dérivée)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "VE ≈ 14,3 mL."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Lit le volume pour pH = 7."
+    },
+    {
+     "critere": "C1",
+     "desc": "Donne une valeur sans méthode."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "En déduire le titre massique en éthanolamine (en %) de la solution S. (Résolution de problème)",
+   "corrige": "À l'équivalence CA·VE = C50·VB donc C50 = 0,10 × 14,3/25,0 = 5,72×10^−2 mol·L−1 ; C = 50·C50 = 2,86 mol·L−1 ; w = C·M/(d·ρeau) = 2,86 × 61,0/(1,0 × 1 000) ≈ 0,17 soit 17 %.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Relation à l'équivalence CA·VE = C50·VB."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Prise en compte du facteur de dilution 50."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Titre massique w = C·M/(d·ρeau)."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Résultat ≈ 17 %."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Oublie le facteur 50 et trouve 0,34 %."
+    },
+    {
+     "critere": "C3",
+     "desc": "Oublie de diviser par la masse volumique de la solution."
+    },
+    {
+     "critere": "C1",
+     "desc": "Écrit CA·VB = C50·VE."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Commenter le résultat et discuter la possibilité d'utiliser cette solution pour capter le CO2.",
+   "corrige": "17 % est entre 15 et 20 % : captation faible à bonne avec une très bonne tolérance à la corrosion : solution utilisable (compromis acceptable).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Conclusion argumentée à partir du tableau (compromis captation/corrosion)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Conclusion sans référence au tableau."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Écrire l'équation de la réaction modélisant la formation du méthanol.",
+   "corrige": "CO2 + 3 H2 → CH3OH + H2O.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Réactifs et produits corrects."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Coefficients : 3 H2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "CO2 + H2 → CH3OH + H2O non équilibrée."
+    },
+    {
+     "critere": "C1",
+     "desc": "Oublie l'eau parmi les produits."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q17",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la durée nécessaire à la production des 37 500 tonnes de dihydrogène.",
+   "corrige": "E = 37 500×10^3 kg × 55 kW·h = 2,06×10^9 kW·h = 2,06×10^6 MW·h ; Δt = E/P = 2,06×10^6/330 = 6,25×10^3 h ≈ 260 jours.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Énergie totale ≈ 2,06×10^9 kW·h."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Δt = E/P."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Δt ≈ 6,25×10^3 h (≈ 260 j)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie la conversion des tonnes en kg (facteur 1 000)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Calcule Δt = P/E."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q18",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "En déduire si la puissance des électrolyseurs est suffisante pour la production annuelle attendue.",
+   "corrige": "260 jours < 365 jours : la puissance est suffisante, avec une marge pour la maintenance.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Comparaison à 365 jours et conclusion « suffisante »."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Conclut « insuffisante » malgré 260 j < 365 j."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

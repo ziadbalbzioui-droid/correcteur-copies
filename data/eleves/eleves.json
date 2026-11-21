@@ -10932,5 +10932,2732 @@
   "ton": "assuré",
   "tendance_impasse": -0.42,
   "p_resultat_sans_justification": 0.051
+ },
+ {
+  "id": "E201",
+  "niveau": "assez bon",
+  "theta": 0.41,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.48,
+   "oxydoreduction": 0.59,
+   "cinetique_equilibre": 1.2,
+   "organique_spectro": -0.13,
+   "mecanique": 0.43,
+   "fluides": -0.14,
+   "thermo_energie": -0.35,
+   "ondes": 0.03,
+   "quantique_nucleaire": 0.07,
+   "electricite": 0.05,
+   "python_mesure": 0.0
+  },
+  "aptitudes": {
+   "connaissance": -0.17,
+   "raisonnement": 0.42,
+   "expression": 0.04,
+   "calcul": -0.29,
+   "unite": -0.16,
+   "lecture": 0.24,
+   "equation": 0.08,
+   "conclusion": -0.25
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise « ≈ » pour tous les résultats numériques"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.62,
+  "p_resultat_sans_justification": 0.019
+ },
+ {
+  "id": "E202",
+  "niveau": "moyen",
+  "theta": -0.086,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.38,
+   "oxydoreduction": -0.09,
+   "cinetique_equilibre": 0.19,
+   "organique_spectro": 0.39,
+   "mecanique": -0.68,
+   "fluides": -0.5,
+   "thermo_energie": -0.3,
+   "ondes": -0.9,
+   "quantique_nucleaire": 0.92,
+   "electricite": 0.22,
+   "python_mesure": 0.12
+  },
+  "aptitudes": {
+   "connaissance": 0.02,
+   "raisonnement": -0.34,
+   "expression": -0.5,
+   "calcul": 0.18,
+   "unite": -0.08,
+   "lecture": 0.06,
+   "equation": 0.38,
+   "conclusion": -0.07
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "concis",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.08,
+  "p_resultat_sans_justification": 0.013
+ },
+ {
+  "id": "E203",
+  "niveau": "moyen",
+  "theta": 0.181,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.35,
+   "oxydoreduction": -0.27,
+   "cinetique_equilibre": 0.52,
+   "organique_spectro": 0.04,
+   "mecanique": -0.01,
+   "fluides": -0.25,
+   "thermo_energie": -0.26,
+   "ondes": -0.6,
+   "quantique_nucleaire": 0.67,
+   "electricite": -0.01,
+   "python_mesure": -0.08
+  },
+  "aptitudes": {
+   "connaissance": 0.38,
+   "raisonnement": -0.22,
+   "expression": -0.07,
+   "calcul": 0.1,
+   "unite": -0.75,
+   "lecture": 0.07,
+   "equation": 0.31,
+   "conclusion": 0.69
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe parfois dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "développé",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.14,
+  "p_resultat_sans_justification": 0.033
+ },
+ {
+  "id": "E204",
+  "niveau": "bon",
+  "theta": 0.919,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.78,
+   "oxydoreduction": -0.99,
+   "cinetique_equilibre": 0.31,
+   "organique_spectro": 0.29,
+   "mecanique": -0.63,
+   "fluides": 0.24,
+   "thermo_energie": -0.66,
+   "ondes": -0.5,
+   "quantique_nucleaire": 0.26,
+   "electricite": 0.48,
+   "python_mesure": -0.23
+  },
+  "aptitudes": {
+   "connaissance": -0.18,
+   "raisonnement": 0.18,
+   "expression": -0.01,
+   "calcul": -0.19,
+   "unite": 0.05,
+   "lecture": 0.32,
+   "equation": -0.24,
+   "conclusion": 0.09
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Données : » et recopie les valeurs utiles avant de calculer",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "tendance_impasse": -0.66,
+  "p_resultat_sans_justification": 0.018
+ },
+ {
+  "id": "E205",
+  "niveau": "fragile",
+  "theta": -1.003,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.2,
+   "oxydoreduction": -0.82,
+   "cinetique_equilibre": 0.1,
+   "organique_spectro": -0.5,
+   "mecanique": -0.35,
+   "fluides": 0.97,
+   "thermo_energie": -0.12,
+   "ondes": 0.69,
+   "quantique_nucleaire": -0.8,
+   "electricite": -0.58,
+   "python_mesure": 0.41
+  },
+  "aptitudes": {
+   "connaissance": -0.18,
+   "raisonnement": -0.77,
+   "expression": -0.13,
+   "calcul": 0.22,
+   "unite": -0.31,
+   "lecture": -0.11,
+   "equation": -0.38,
+   "conclusion": 0.17
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "lecture",
+    "desc": "N'exploite pas les documents : répond sans s'appuyer sur les données fournies."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.91,
+  "p_resultat_sans_justification": 0.077
+ },
+ {
+  "id": "E206",
+  "niveau": "assez bon",
+  "theta": 0.772,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.57,
+   "oxydoreduction": 0.19,
+   "cinetique_equilibre": 0.49,
+   "organique_spectro": -0.54,
+   "mecanique": 0.01,
+   "fluides": 0.29,
+   "thermo_energie": 1.03,
+   "ondes": 0.52,
+   "quantique_nucleaire": 0.53,
+   "electricite": -0.02,
+   "python_mesure": -0.6
+  },
+  "aptitudes": {
+   "connaissance": 0.23,
+   "raisonnement": 0.04,
+   "expression": -0.77,
+   "calcul": 0.31,
+   "unite": -0.43,
+   "lecture": -0.46,
+   "equation": -0.21,
+   "conclusion": -0.05
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Données : » et recopie les valeurs utiles avant de calculer",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.32,
+  "p_resultat_sans_justification": 0.035
+ },
+ {
+  "id": "E207",
+  "niveau": "en grande difficulté",
+  "theta": -1.742,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.09,
+   "oxydoreduction": 0.06,
+   "cinetique_equilibre": -0.36,
+   "organique_spectro": -0.49,
+   "mecanique": 0.81,
+   "fluides": 0.37,
+   "thermo_energie": 0.51,
+   "ondes": 0.53,
+   "quantique_nucleaire": -0.3,
+   "electricite": -0.1,
+   "python_mesure": 0.38
+  },
+  "aptitudes": {
+   "connaissance": 0.13,
+   "raisonnement": -0.5,
+   "expression": -0.11,
+   "calcul": -0.37,
+   "unite": -0.33,
+   "lecture": 0.12,
+   "equation": 0.13,
+   "conclusion": 0.29
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Récite le cours au lieu de l'appliquer à la situation de l'exercice."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "concis",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 1.82,
+  "p_resultat_sans_justification": 0.114
+ },
+ {
+  "id": "E208",
+  "niveau": "fragile",
+  "theta": -1.161,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.81,
+   "oxydoreduction": 0.48,
+   "cinetique_equilibre": 0.35,
+   "organique_spectro": -0.08,
+   "mecanique": 0.84,
+   "fluides": 0.13,
+   "thermo_energie": 0.72,
+   "ondes": 0.38,
+   "quantique_nucleaire": 0.23,
+   "electricite": 0.53,
+   "python_mesure": -0.04
+  },
+  "aptitudes": {
+   "connaissance": -0.12,
+   "raisonnement": -0.07,
+   "expression": -0.05,
+   "calcul": -0.13,
+   "unite": -0.25,
+   "lecture": -0.41,
+   "equation": 0.03,
+   "conclusion": 0.15
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "N'exploite pas les documents : répond sans s'appuyer sur les données fournies."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "donne les résultats sous la forme « x = valeur » sans phrase",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.25,
+  "p_resultat_sans_justification": 0.063
+ },
+ {
+  "id": "E209",
+  "niveau": "fragile",
+  "theta": -0.525,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.9,
+   "oxydoreduction": 0.08,
+   "cinetique_equilibre": -1.02,
+   "organique_spectro": 0.48,
+   "mecanique": 0.31,
+   "fluides": 0.02,
+   "thermo_energie": -0.52,
+   "ondes": 0.23,
+   "quantique_nucleaire": -0.97,
+   "electricite": 0.6,
+   "python_mesure": 0.78
+  },
+  "aptitudes": {
+   "connaissance": 0.4,
+   "raisonnement": 0.19,
+   "expression": 0.32,
+   "calcul": 0.3,
+   "unite": -0.18,
+   "lecture": 0.07,
+   "equation": -0.25,
+   "conclusion": -0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "particularites_ecriture": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": 0.58,
+  "p_resultat_sans_justification": 0.055
+ },
+ {
+  "id": "E210",
+  "niveau": "très bon",
+  "theta": 1.506,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.47,
+   "oxydoreduction": 0.44,
+   "cinetique_equilibre": -0.62,
+   "organique_spectro": -0.01,
+   "mecanique": 0.95,
+   "fluides": 0.11,
+   "thermo_energie": 0.31,
+   "ondes": -0.61,
+   "quantique_nucleaire": -0.82,
+   "electricite": -1.04,
+   "python_mesure": -0.4
+  },
+  "aptitudes": {
+   "connaissance": -0.0,
+   "raisonnement": 0.22,
+   "expression": 0.09,
+   "calcul": 0.21,
+   "unite": 0.05,
+   "lecture": -0.35,
+   "equation": -0.29,
+   "conclusion": -0.16
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "écrit « Conclusion : » ou « Donc » devant la phrase finale",
+   "écrit « Données : » et recopie les valeurs utiles avant de calculer",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "tendance_impasse": -1.03,
+  "p_resultat_sans_justification": 0.012
+ },
+ {
+  "id": "E211",
+  "niveau": "fragile",
+  "theta": -0.673,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.32,
+   "oxydoreduction": 0.24,
+   "cinetique_equilibre": 0.43,
+   "organique_spectro": -0.84,
+   "mecanique": 0.12,
+   "fluides": -0.49,
+   "thermo_energie": -0.17,
+   "ondes": -1.5,
+   "quantique_nucleaire": 0.2,
+   "electricite": 0.36,
+   "python_mesure": 0.07
+  },
+  "aptitudes": {
+   "connaissance": 0.09,
+   "raisonnement": -0.42,
+   "expression": -0.11,
+   "calcul": 0.05,
+   "unite": -0.08,
+   "lecture": 0.12,
+   "equation": -0.23,
+   "conclusion": -0.52
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "développé",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « AN : » avant chaque application numérique",
+   "utilise « ≈ » pour tous les résultats numériques"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.73,
+  "p_resultat_sans_justification": 0.045
+ },
+ {
+  "id": "E212",
+  "niveau": "assez bon",
+  "theta": 0.372,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.19,
+   "oxydoreduction": 0.13,
+   "cinetique_equilibre": -0.29,
+   "organique_spectro": -0.38,
+   "mecanique": -0.21,
+   "fluides": -0.1,
+   "thermo_energie": 0.11,
+   "ondes": 0.31,
+   "quantique_nucleaire": 0.49,
+   "electricite": -0.11,
+   "python_mesure": -0.21
+  },
+  "aptitudes": {
+   "connaissance": -0.01,
+   "raisonnement": 0.05,
+   "expression": 0.09,
+   "calcul": -0.35,
+   "unite": -0.14,
+   "lecture": 0.15,
+   "equation": -0.08,
+   "conclusion": 0.68
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "développé",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "donne les résultats sous la forme « x = valeur » sans phrase",
+   "écrit « On sait que » ou « On a » en début de réponse"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.27,
+  "p_resultat_sans_justification": 0.059
+ },
+ {
+  "id": "E213",
+  "niveau": "assez bon",
+  "theta": 0.675,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.32,
+   "oxydoreduction": 0.08,
+   "cinetique_equilibre": -0.41,
+   "organique_spectro": 0.41,
+   "mecanique": -1.01,
+   "fluides": -0.97,
+   "thermo_energie": 0.56,
+   "ondes": 0.45,
+   "quantique_nucleaire": 0.29,
+   "electricite": 0.16,
+   "python_mesure": -0.18
+  },
+  "aptitudes": {
+   "connaissance": -0.27,
+   "raisonnement": 0.34,
+   "expression": -0.32,
+   "calcul": 0.34,
+   "unite": 0.38,
+   "lecture": 0.59,
+   "equation": -0.23,
+   "conclusion": 0.03
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "développé",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise « ≈ » pour tous les résultats numériques",
+   "donne les résultats sous la forme « x = valeur » sans phrase",
+   "enchaîne avec « or », « d'où », « soit »"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.44,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E214",
+  "niveau": "moyen",
+  "theta": 0.125,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.06,
+   "oxydoreduction": 0.0,
+   "cinetique_equilibre": 0.79,
+   "organique_spectro": 0.71,
+   "mecanique": 0.04,
+   "fluides": 0.95,
+   "thermo_energie": 0.52,
+   "ondes": 1.14,
+   "quantique_nucleaire": -0.56,
+   "electricite": -0.64,
+   "python_mesure": 0.19
+  },
+  "aptitudes": {
+   "connaissance": 0.18,
+   "raisonnement": 0.14,
+   "expression": -0.44,
+   "calcul": 0.16,
+   "unite": -0.23,
+   "lecture": 0.51,
+   "equation": 0.22,
+   "conclusion": -0.26
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Affirme sans justifier : conclusions données sans argument."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "enchaîne avec « or », « d'où », « soit »"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.85,
+  "p_resultat_sans_justification": 0.005
+ },
+ {
+  "id": "E215",
+  "niveau": "fragile",
+  "theta": -0.845,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.16,
+   "oxydoreduction": 0.01,
+   "cinetique_equilibre": -0.44,
+   "organique_spectro": -0.02,
+   "mecanique": -0.45,
+   "fluides": 0.12,
+   "thermo_energie": -0.36,
+   "ondes": -0.53,
+   "quantique_nucleaire": -0.72,
+   "electricite": 0.09,
+   "python_mesure": 0.42
+  },
+  "aptitudes": {
+   "connaissance": -0.11,
+   "raisonnement": 0.29,
+   "expression": -0.02,
+   "calcul": 0.08,
+   "unite": 0.21,
+   "lecture": 0.03,
+   "equation": 0.0,
+   "conclusion": 0.16
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "lecture",
+    "desc": "N'exploite pas les documents : répond sans s'appuyer sur les données fournies."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)",
+   "utilise « ≈ » pour tous les résultats numériques",
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 1.14,
+  "p_resultat_sans_justification": 0.077
+ },
+ {
+  "id": "E216",
+  "niveau": "très bon",
+  "theta": 3.399,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.77,
+   "oxydoreduction": -0.04,
+   "cinetique_equilibre": -0.15,
+   "organique_spectro": 0.36,
+   "mecanique": -0.05,
+   "fluides": -0.38,
+   "thermo_energie": -0.11,
+   "ondes": -0.99,
+   "quantique_nucleaire": -0.64,
+   "electricite": -0.76,
+   "python_mesure": 0.05
+  },
+  "aptitudes": {
+   "connaissance": 0.77,
+   "raisonnement": 0.54,
+   "expression": 0.02,
+   "calcul": -0.1,
+   "unite": -0.22,
+   "lecture": -0.46,
+   "equation": 0.44,
+   "conclusion": 0.11
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "développé",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « On sait que » ou « On a » en début de réponse",
+   "utilise « ≈ » pour tous les résultats numériques"
+  ],
+  "particularites": [
+   "travaille au brouillon et ne recopie souvent que les résultats"
+  ],
+  "particularites_ecriture": [
+   "travaille au brouillon et ne recopie souvent que les résultats"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": -2.55,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E217",
+  "niveau": "moyen",
+  "theta": 0.236,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.15,
+   "oxydoreduction": 0.06,
+   "cinetique_equilibre": 0.92,
+   "organique_spectro": 0.18,
+   "mecanique": -0.37,
+   "fluides": 0.23,
+   "thermo_energie": -0.25,
+   "ondes": 0.47,
+   "quantique_nucleaire": -1.25,
+   "electricite": -0.74,
+   "python_mesure": 0.38
+  },
+  "aptitudes": {
+   "connaissance": 0.16,
+   "raisonnement": 0.26,
+   "expression": -0.3,
+   "calcul": -0.01,
+   "unite": 0.25,
+   "lecture": 0.04,
+   "equation": 0.41,
+   "conclusion": 0.08
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Se trompe parfois dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « On sait que » ou « On a » en début de réponse",
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.45,
+  "p_resultat_sans_justification": 0.056
+ },
+ {
+  "id": "E218",
+  "niveau": "bon",
+  "theta": 0.894,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.45,
+   "oxydoreduction": -0.5,
+   "cinetique_equilibre": 0.52,
+   "organique_spectro": 0.28,
+   "mecanique": -0.46,
+   "fluides": -0.1,
+   "thermo_energie": -0.35,
+   "ondes": -0.05,
+   "quantique_nucleaire": 0.13,
+   "electricite": 0.74,
+   "python_mesure": -0.05
+  },
+  "aptitudes": {
+   "connaissance": -0.09,
+   "raisonnement": 0.2,
+   "expression": -0.52,
+   "calcul": 0.02,
+   "unite": 0.2,
+   "lecture": 0.03,
+   "equation": 0.13,
+   "conclusion": -0.05
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « AN : » avant chaque application numérique"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.15,
+  "p_resultat_sans_justification": 0.038
+ },
+ {
+  "id": "E219",
+  "niveau": "moyen",
+  "theta": 0.06,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.36,
+   "oxydoreduction": -0.12,
+   "cinetique_equilibre": 0.5,
+   "organique_spectro": 0.05,
+   "mecanique": 0.0,
+   "fluides": -0.76,
+   "thermo_energie": 0.46,
+   "ondes": 0.09,
+   "quantique_nucleaire": 0.84,
+   "electricite": -0.7,
+   "python_mesure": 0.63
+  },
+  "aptitudes": {
+   "connaissance": -0.33,
+   "raisonnement": -0.19,
+   "expression": -0.05,
+   "calcul": -0.05,
+   "unite": -0.0,
+   "lecture": -0.18,
+   "equation": 0.53,
+   "conclusion": 0.03
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)",
+   "écrit « AN : » avant chaque application numérique",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.66,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E220",
+  "niveau": "très bon",
+  "theta": 2.151,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.48,
+   "oxydoreduction": 0.3,
+   "cinetique_equilibre": -0.14,
+   "organique_spectro": 0.05,
+   "mecanique": -0.53,
+   "fluides": -0.13,
+   "thermo_energie": 0.28,
+   "ondes": -0.1,
+   "quantique_nucleaire": -0.0,
+   "electricite": -0.41,
+   "python_mesure": 0.0
+  },
+  "aptitudes": {
+   "connaissance": -0.37,
+   "raisonnement": 0.53,
+   "expression": 0.15,
+   "calcul": 0.45,
+   "unite": -0.09,
+   "lecture": -0.12,
+   "equation": -0.11,
+   "conclusion": -0.11
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "enchaîne avec « or », « d'où », « soit »",
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -1.25,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E221",
+  "niveau": "très bon",
+  "theta": 1.72,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.52,
+   "oxydoreduction": 0.69,
+   "cinetique_equilibre": 0.87,
+   "organique_spectro": -0.08,
+   "mecanique": 0.41,
+   "fluides": 0.43,
+   "thermo_energie": -0.07,
+   "ondes": -0.15,
+   "quantique_nucleaire": -0.08,
+   "electricite": -0.71,
+   "python_mesure": -0.22
+  },
+  "aptitudes": {
+   "connaissance": -0.34,
+   "raisonnement": 0.29,
+   "expression": -0.31,
+   "calcul": 0.05,
+   "unite": -0.21,
+   "lecture": 0.41,
+   "equation": 0.25,
+   "conclusion": 0.27
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "développé",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.84,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E222",
+  "niveau": "moyen",
+  "theta": 0.174,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.09,
+   "oxydoreduction": -0.01,
+   "cinetique_equilibre": 0.25,
+   "organique_spectro": -0.24,
+   "mecanique": -0.48,
+   "fluides": -0.4,
+   "thermo_energie": -0.17,
+   "ondes": 0.07,
+   "quantique_nucleaire": 0.37,
+   "electricite": -0.81,
+   "python_mesure": -0.72
+  },
+  "aptitudes": {
+   "connaissance": -0.47,
+   "raisonnement": 0.38,
+   "expression": 0.48,
+   "calcul": 0.15,
+   "unite": 0.13,
+   "lecture": -0.01,
+   "equation": -0.18,
+   "conclusion": -0.46
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "développé",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "tendance_impasse": -0.33,
+  "p_resultat_sans_justification": 0.055
+ },
+ {
+  "id": "E223",
+  "niveau": "bon",
+  "theta": 0.925,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.8,
+   "oxydoreduction": -0.32,
+   "cinetique_equilibre": 0.13,
+   "organique_spectro": 0.39,
+   "mecanique": -0.18,
+   "fluides": -0.79,
+   "thermo_energie": 0.53,
+   "ondes": -0.43,
+   "quantique_nucleaire": -0.3,
+   "electricite": -0.8,
+   "python_mesure": 0.34
+  },
+  "aptitudes": {
+   "connaissance": -0.02,
+   "raisonnement": 0.42,
+   "expression": 0.36,
+   "calcul": -0.06,
+   "unite": -0.38,
+   "lecture": -0.14,
+   "equation": -0.12,
+   "conclusion": -0.19
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe parfois dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "développé",
+   "soin": "soigné",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "enchaîne avec « or », « d'où », « soit »",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.91,
+  "p_resultat_sans_justification": 0.01
+ },
+ {
+  "id": "E224",
+  "niveau": "assez bon",
+  "theta": 0.632,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.53,
+   "oxydoreduction": -1.25,
+   "cinetique_equilibre": 0.13,
+   "organique_spectro": -0.05,
+   "mecanique": 0.64,
+   "fluides": -0.38,
+   "thermo_energie": 0.37,
+   "ondes": -0.01,
+   "quantique_nucleaire": 0.49,
+   "electricite": 0.45,
+   "python_mesure": 1.56
+  },
+  "aptitudes": {
+   "connaissance": 0.11,
+   "raisonnement": 0.38,
+   "expression": -0.15,
+   "calcul": 0.34,
+   "unite": 0.07,
+   "lecture": -0.27,
+   "equation": -0.69,
+   "conclusion": -0.11
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.53,
+  "p_resultat_sans_justification": 0.095
+ },
+ {
+  "id": "E225",
+  "niveau": "assez bon",
+  "theta": 0.824,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.23,
+   "oxydoreduction": 0.19,
+   "cinetique_equilibre": -0.14,
+   "organique_spectro": 1.15,
+   "mecanique": -0.27,
+   "fluides": 1.01,
+   "thermo_energie": -0.72,
+   "ondes": -0.29,
+   "quantique_nucleaire": -0.19,
+   "electricite": -0.35,
+   "python_mesure": -0.02
+  },
+  "aptitudes": {
+   "connaissance": -0.58,
+   "raisonnement": -0.09,
+   "expression": -0.04,
+   "calcul": -0.36,
+   "unite": 0.21,
+   "lecture": -0.09,
+   "equation": 0.06,
+   "conclusion": 0.22
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « On sait que » ou « On a » en début de réponse"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.28,
+  "p_resultat_sans_justification": 0.003
+ },
+ {
+  "id": "E226",
+  "niveau": "bon",
+  "theta": 1.326,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.12,
+   "oxydoreduction": -0.03,
+   "cinetique_equilibre": 0.54,
+   "organique_spectro": 0.28,
+   "mecanique": -0.95,
+   "fluides": 0.04,
+   "thermo_energie": -0.66,
+   "ondes": -0.76,
+   "quantique_nucleaire": -0.1,
+   "electricite": 0.54,
+   "python_mesure": 0.09
+  },
+  "aptitudes": {
+   "connaissance": 0.25,
+   "raisonnement": -0.62,
+   "expression": 0.65,
+   "calcul": -0.1,
+   "unite": -0.48,
+   "lecture": 0.1,
+   "equation": -0.44,
+   "conclusion": -0.19
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "particularites_ecriture": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": -0.47,
+  "p_resultat_sans_justification": 0.017
+ },
+ {
+  "id": "E227",
+  "niveau": "fragile",
+  "theta": -1.013,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.79,
+   "oxydoreduction": 0.22,
+   "cinetique_equilibre": 0.33,
+   "organique_spectro": -0.0,
+   "mecanique": -0.33,
+   "fluides": -0.3,
+   "thermo_energie": -1.11,
+   "ondes": -0.35,
+   "quantique_nucleaire": 0.51,
+   "electricite": 0.45,
+   "python_mesure": 1.01
+  },
+  "aptitudes": {
+   "connaissance": 0.16,
+   "raisonnement": -0.03,
+   "expression": 0.36,
+   "calcul": -0.5,
+   "unite": -0.08,
+   "lecture": 0.15,
+   "equation": -0.27,
+   "conclusion": 0.64
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Passe directement aux valeurs numériques sans expression littérale."
+   },
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "ordinaire",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « AN : » avant chaque application numérique"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.73,
+  "p_resultat_sans_justification": 0.092
+ },
+ {
+  "id": "E228",
+  "niveau": "moyen",
+  "theta": 0.002,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.34,
+   "oxydoreduction": 0.42,
+   "cinetique_equilibre": -0.13,
+   "organique_spectro": -0.52,
+   "mecanique": -0.64,
+   "fluides": -0.06,
+   "thermo_energie": -0.02,
+   "ondes": -0.97,
+   "quantique_nucleaire": -0.61,
+   "electricite": -0.19,
+   "python_mesure": -0.09
+  },
+  "aptitudes": {
+   "connaissance": -0.21,
+   "raisonnement": -0.42,
+   "expression": -0.01,
+   "calcul": -0.05,
+   "unite": -0.29,
+   "lecture": -0.04,
+   "equation": -0.17,
+   "conclusion": -0.14
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie très souvent l'unité du résultat final."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "donne les résultats sous la forme « x = valeur » sans phrase",
+   "utilise « ≈ » pour tous les résultats numériques",
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.57,
+  "p_resultat_sans_justification": 0.05
+ },
+ {
+  "id": "E229",
+  "niveau": "assez bon",
+  "theta": 0.325,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.64,
+   "oxydoreduction": 0.15,
+   "cinetique_equilibre": -0.14,
+   "organique_spectro": -0.16,
+   "mecanique": 0.51,
+   "fluides": -0.09,
+   "thermo_energie": -0.72,
+   "ondes": -0.02,
+   "quantique_nucleaire": 0.53,
+   "electricite": 0.08,
+   "python_mesure": -0.64
+  },
+  "aptitudes": {
+   "connaissance": 0.49,
+   "raisonnement": -0.83,
+   "expression": -0.45,
+   "calcul": -0.09,
+   "unite": -0.0,
+   "lecture": 0.2,
+   "equation": 0.75,
+   "conclusion": -0.22
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « Conclusion : » ou « Donc » devant la phrase finale"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.71,
+  "p_resultat_sans_justification": 0.034
+ },
+ {
+  "id": "E230",
+  "niveau": "moyen",
+  "theta": -0.184,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 1.04,
+   "oxydoreduction": -0.08,
+   "cinetique_equilibre": -0.17,
+   "organique_spectro": 0.19,
+   "mecanique": 0.93,
+   "fluides": 0.22,
+   "thermo_energie": -0.06,
+   "ondes": 0.26,
+   "quantique_nucleaire": 1.3,
+   "electricite": 0.15,
+   "python_mesure": 0.3
+  },
+  "aptitudes": {
+   "connaissance": -0.09,
+   "raisonnement": 0.63,
+   "expression": 0.16,
+   "calcul": -0.06,
+   "unite": 0.08,
+   "lecture": 0.06,
+   "equation": -0.03,
+   "conclusion": 0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "développé",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit « On sait que » ou « On a » en début de réponse",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "particularites_ecriture": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": -0.24,
+  "p_resultat_sans_justification": 0.039
+ },
+ {
+  "id": "E231",
+  "niveau": "très bon",
+  "theta": 2.115,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.62,
+   "oxydoreduction": -0.88,
+   "cinetique_equilibre": 0.07,
+   "organique_spectro": 0.33,
+   "mecanique": -0.51,
+   "fluides": -0.49,
+   "thermo_energie": -0.51,
+   "ondes": 0.34,
+   "quantique_nucleaire": 0.05,
+   "electricite": 0.33,
+   "python_mesure": 0.71
+  },
+  "aptitudes": {
+   "connaissance": 0.47,
+   "raisonnement": -0.08,
+   "expression": 0.1,
+   "calcul": 0.26,
+   "unite": 0.07,
+   "lecture": 0.18,
+   "equation": 0.25,
+   "conclusion": -0.35
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "recopie le début de la question avant de répondre",
+   "utilise « ≈ » pour tous les résultats numériques"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -1.54,
+  "p_resultat_sans_justification": 0.006
+ },
+ {
+  "id": "E232",
+  "niveau": "moyen",
+  "theta": -0.102,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.18,
+   "oxydoreduction": 0.38,
+   "cinetique_equilibre": 0.6,
+   "organique_spectro": -0.66,
+   "mecanique": -0.31,
+   "fluides": 0.12,
+   "thermo_energie": 0.08,
+   "ondes": 0.62,
+   "quantique_nucleaire": -0.7,
+   "electricite": 0.49,
+   "python_mesure": 0.81
+  },
+  "aptitudes": {
+   "connaissance": 0.01,
+   "raisonnement": 0.35,
+   "expression": 0.28,
+   "calcul": -0.25,
+   "unite": 0.01,
+   "lecture": -0.23,
+   "equation": 0.44,
+   "conclusion": -0.09
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.13,
+  "p_resultat_sans_justification": 0.048
+ },
+ {
+  "id": "E233",
+  "niveau": "moyen",
+  "theta": -0.487,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.41,
+   "oxydoreduction": 0.47,
+   "cinetique_equilibre": 0.16,
+   "organique_spectro": 0.41,
+   "mecanique": -0.69,
+   "fluides": -0.72,
+   "thermo_energie": 0.35,
+   "ondes": 0.81,
+   "quantique_nucleaire": -0.34,
+   "electricite": -0.84,
+   "python_mesure": 0.75
+  },
+  "aptitudes": {
+   "connaissance": 0.02,
+   "raisonnement": 0.28,
+   "expression": -0.07,
+   "calcul": -0.52,
+   "unite": -0.18,
+   "lecture": 0.25,
+   "equation": 0.24,
+   "conclusion": -0.01
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.72,
+  "p_resultat_sans_justification": 0.055
+ },
+ {
+  "id": "E234",
+  "niveau": "moyen",
+  "theta": -0.148,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.02,
+   "oxydoreduction": 0.65,
+   "cinetique_equilibre": -0.13,
+   "organique_spectro": 0.86,
+   "mecanique": -0.57,
+   "fluides": 0.02,
+   "thermo_energie": 0.99,
+   "ondes": 0.5,
+   "quantique_nucleaire": 0.3,
+   "electricite": -0.77,
+   "python_mesure": 0.39
+  },
+  "aptitudes": {
+   "connaissance": -0.21,
+   "raisonnement": -0.09,
+   "expression": 0.28,
+   "calcul": 0.41,
+   "unite": -0.19,
+   "lecture": 0.37,
+   "equation": -0.4,
+   "conclusion": 0.08
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « On sait que » ou « On a » en début de réponse",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.37,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E235",
+  "niveau": "moyen",
+  "theta": 0.155,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.2,
+   "oxydoreduction": 0.24,
+   "cinetique_equilibre": -0.59,
+   "organique_spectro": -1.09,
+   "mecanique": 0.26,
+   "fluides": -0.99,
+   "thermo_energie": -0.97,
+   "ondes": -0.07,
+   "quantique_nucleaire": 0.21,
+   "electricite": 0.62,
+   "python_mesure": 0.48
+  },
+  "aptitudes": {
+   "connaissance": 0.34,
+   "raisonnement": 0.05,
+   "expression": 0.33,
+   "calcul": 0.15,
+   "unite": -0.12,
+   "lecture": 0.47,
+   "equation": 0.29,
+   "conclusion": -0.09
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   },
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)",
+   "écrit « Rép : » ou « R : » devant les résultats"
+  ],
+  "particularites": [
+   "travaille au brouillon et ne recopie souvent que les résultats"
+  ],
+  "particularites_ecriture": [
+   "travaille au brouillon et ne recopie souvent que les résultats"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": -0.42,
+  "p_resultat_sans_justification": 0.017
+ },
+ {
+  "id": "E236",
+  "niveau": "moyen",
+  "theta": -0.175,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.15,
+   "oxydoreduction": 1.0,
+   "cinetique_equilibre": 0.15,
+   "organique_spectro": -0.56,
+   "mecanique": 0.23,
+   "fluides": -0.74,
+   "thermo_energie": -0.25,
+   "ondes": 0.42,
+   "quantique_nucleaire": 0.33,
+   "electricite": 0.14,
+   "python_mesure": -0.96
+  },
+  "aptitudes": {
+   "connaissance": -0.44,
+   "raisonnement": -0.13,
+   "expression": 0.25,
+   "calcul": 0.53,
+   "unite": 0.33,
+   "lecture": -0.28,
+   "equation": -0.12,
+   "conclusion": -0.17
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [
+   "lent : laisse plus souvent les dernières questions vides"
+  ],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.54,
+  "p_resultat_sans_justification": 0.064
+ },
+ {
+  "id": "E237",
+  "niveau": "moyen",
+  "theta": 0.02,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.03,
+   "oxydoreduction": -0.07,
+   "cinetique_equilibre": 0.2,
+   "organique_spectro": -0.64,
+   "mecanique": 0.4,
+   "fluides": -0.73,
+   "thermo_energie": 0.39,
+   "ondes": -0.05,
+   "quantique_nucleaire": 0.18,
+   "electricite": -0.81,
+   "python_mesure": 0.11
+  },
+  "aptitudes": {
+   "connaissance": 0.52,
+   "raisonnement": -0.16,
+   "expression": -0.08,
+   "calcul": -0.22,
+   "unite": -0.54,
+   "lecture": 0.4,
+   "equation": 0.15,
+   "conclusion": 0.24
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   },
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)",
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "recopie le début de la question avant de répondre"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 1.01,
+  "p_resultat_sans_justification": 0.018
+ },
+ {
+  "id": "E238",
+  "niveau": "moyen",
+  "theta": -0.04,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.72,
+   "oxydoreduction": -0.73,
+   "cinetique_equilibre": 0.8,
+   "organique_spectro": -0.3,
+   "mecanique": 0.63,
+   "fluides": -0.31,
+   "thermo_energie": -0.65,
+   "ondes": -0.73,
+   "quantique_nucleaire": 0.05,
+   "electricite": 0.02,
+   "python_mesure": -0.3
+  },
+  "aptitudes": {
+   "connaissance": 0.11,
+   "raisonnement": 0.42,
+   "expression": -0.3,
+   "calcul": -0.45,
+   "unite": -0.0,
+   "lecture": -0.03,
+   "equation": 0.21,
+   "conclusion": -0.2
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "unite",
+    "desc": "Oublie les conversions (mL → L, min → s, km → m, kWh → J)."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2×10-2 (exposant écrit sur la ligne)",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "écrit « Conclusion : » ou « Donc » devant la phrase finale"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.13,
+  "p_resultat_sans_justification": 0.105
+ },
+ {
+  "id": "E239",
+  "niveau": "moyen",
+  "theta": -0.499,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.13,
+   "oxydoreduction": 0.32,
+   "cinetique_equilibre": 0.46,
+   "organique_spectro": 0.75,
+   "mecanique": 0.79,
+   "fluides": -0.44,
+   "thermo_energie": -0.5,
+   "ondes": 0.19,
+   "quantique_nucleaire": 0.1,
+   "electricite": -0.61,
+   "python_mesure": -0.14
+  },
+  "aptitudes": {
+   "connaissance": 0.18,
+   "raisonnement": 0.36,
+   "expression": 0.13,
+   "calcul": -0.02,
+   "unite": -0.41,
+   "lecture": -0.34,
+   "equation": -0.4,
+   "conclusion": -0.69
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Se trompe parfois dans les puissances de 10 à la calculatrice."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "tirets et listes"
+  },
+  "tics": [
+   "écrit à la première personne (« je calcule », « j'utilise »)",
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.66,
+  "p_resultat_sans_justification": 0.0
+ },
+ {
+  "id": "E240",
+  "niveau": "en grande difficulté",
+  "theta": -1.656,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.82,
+   "oxydoreduction": -0.12,
+   "cinetique_equilibre": -0.24,
+   "organique_spectro": -0.02,
+   "mecanique": 0.77,
+   "fluides": 0.14,
+   "thermo_energie": 0.07,
+   "ondes": -0.28,
+   "quantique_nucleaire": -0.03,
+   "electricite": 0.37,
+   "python_mesure": -0.01
+  },
+  "aptitudes": {
+   "connaissance": 0.01,
+   "raisonnement": -0.13,
+   "expression": 0.01,
+   "calcul": -0.41,
+   "unite": 0.21,
+   "lecture": -0.48,
+   "equation": 0.28,
+   "conclusion": 0.03
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "connaissance",
+    "desc": "Confond des notions voisines (masse / quantité de matière, vitesse / accélération, énergie / puissance)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "orthographe": "très fautive, phonétique par endroits",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "cite les documents (« d'après le doc 2 », « cf. document 1 »)"
+  ],
+  "particularites": [
+   "lent : laisse plus souvent les dernières questions vides"
+  ],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 2.23,
+  "p_resultat_sans_justification": 0.074
+ },
+ {
+  "id": "E241",
+  "niveau": "moyen",
+  "theta": -0.089,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.61,
+   "oxydoreduction": 0.93,
+   "cinetique_equilibre": 0.19,
+   "organique_spectro": -0.68,
+   "mecanique": 0.26,
+   "fluides": 0.18,
+   "thermo_energie": -1.05,
+   "ondes": -0.94,
+   "quantique_nucleaire": 0.57,
+   "electricite": -0.16,
+   "python_mesure": -0.0
+  },
+  "aptitudes": {
+   "connaissance": -0.33,
+   "raisonnement": -0.48,
+   "expression": -0.45,
+   "calcul": -0.39,
+   "unite": -0.01,
+   "lecture": -0.01,
+   "equation": -0.48,
+   "conclusion": -0.41
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "développé",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "met des parenthèses explicatives (c'est-à-dire …)",
+   "écrit « Données : » et recopie les valeurs utiles avant de calculer"
+  ],
+  "particularites": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "particularites_ecriture": [
+   "dyslexique : inversions de lettres, orthographe phonétique, mots coupés (le fond n'en dépend pas)"
+  ],
+  "ton": "assuré",
+  "tendance_impasse": -0.22,
+  "p_resultat_sans_justification": 0.031
+ },
+ {
+  "id": "E242",
+  "niveau": "fragile",
+  "theta": -1.113,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.38,
+   "oxydoreduction": -0.75,
+   "cinetique_equilibre": -0.06,
+   "organique_spectro": 0.01,
+   "mecanique": 0.15,
+   "fluides": 0.25,
+   "thermo_energie": 0.37,
+   "ondes": 0.37,
+   "quantique_nucleaire": -0.04,
+   "electricite": 0.57,
+   "python_mesure": -0.69
+  },
+  "aptitudes": {
+   "connaissance": 0.0,
+   "raisonnement": -0.51,
+   "expression": 0.29,
+   "calcul": -0.24,
+   "unite": 0.33,
+   "lecture": 0.09,
+   "equation": -0.49,
+   "conclusion": 0.01
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "expression",
+    "desc": "Inverse les rapports dans les expressions littérales (a/b au lieu de b/a)."
+   },
+   {
+    "nature": "conclusion",
+    "desc": "Ne compare pas le résultat à la valeur de référence demandée."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "concis",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "met les accents",
+   "numerotation": "1) 2) 3)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "enchaîne avec « or », « d'où », « soit »"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.42,
+  "p_resultat_sans_justification": 0.059
+ },
+ {
+  "id": "E243",
+  "niveau": "assez bon",
+  "theta": 0.551,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.98,
+   "oxydoreduction": 0.42,
+   "cinetique_equilibre": -0.29,
+   "organique_spectro": -0.29,
+   "mecanique": 0.73,
+   "fluides": 0.37,
+   "thermo_energie": 0.3,
+   "ondes": -0.28,
+   "quantique_nucleaire": -0.12,
+   "electricite": -0.12,
+   "python_mesure": -0.21
+  },
+  "aptitudes": {
+   "connaissance": 0.16,
+   "raisonnement": 0.22,
+   "expression": -0.34,
+   "calcul": -0.41,
+   "unite": -0.13,
+   "lecture": 0.2,
+   "equation": -0.21,
+   "conclusion": -0.11
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Récite le cours au lieu de l'appliquer à la situation de l'exercice."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Q1. Q2. Q3.",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "écrit à la première personne (« je calcule », « j'utilise »)"
+  ],
+  "particularites": [
+   "lent : laisse plus souvent les dernières questions vides"
+  ],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.48,
+  "p_resultat_sans_justification": 0.021
+ },
+ {
+  "id": "E244",
+  "niveau": "en grande difficulté",
+  "theta": -1.51,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.27,
+   "oxydoreduction": 0.2,
+   "cinetique_equilibre": -0.01,
+   "organique_spectro": -0.3,
+   "mecanique": -0.22,
+   "fluides": 0.16,
+   "thermo_energie": 0.04,
+   "ondes": -0.29,
+   "quantique_nucleaire": -0.18,
+   "electricite": 0.1,
+   "python_mesure": 0.41
+  },
+  "aptitudes": {
+   "connaissance": -0.22,
+   "raisonnement": -0.38,
+   "expression": 0.23,
+   "calcul": 0.43,
+   "unite": -0.25,
+   "lecture": 0.34,
+   "equation": -0.29,
+   "conclusion": 0.02
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "conclusion",
+    "desc": "Répond à côté de la question exacte posée (bonne démarche, conclusion incomplète)."
+   },
+   {
+    "nature": "lecture",
+    "desc": "Lit les graphiques trop vite (mauvaise graduation)."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "concis",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Données : » et recopie les valeurs utiles avant de calculer",
+   "enchaîne avec « or », « d'où », « soit »"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 1.44,
+  "p_resultat_sans_justification": 0.108
+ },
+ {
+  "id": "E245",
+  "niveau": "très bon",
+  "theta": 1.826,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -1.26,
+   "oxydoreduction": 0.75,
+   "cinetique_equilibre": -0.04,
+   "organique_spectro": -1.06,
+   "mecanique": -0.15,
+   "fluides": 0.26,
+   "thermo_energie": -0.63,
+   "ondes": 0.2,
+   "quantique_nucleaire": -0.74,
+   "electricite": -0.18,
+   "python_mesure": 0.09
+  },
+  "aptitudes": {
+   "connaissance": 0.16,
+   "raisonnement": 0.69,
+   "expression": -0.12,
+   "calcul": -0.01,
+   "unite": -0.07,
+   "lecture": 0.19,
+   "equation": -0.38,
+   "conclusion": -0.34
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Recopie tous les chiffres de la calculatrice (6-7 chiffres significatifs)."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1- 2- 3-",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "flèches et symboles (⇒, =>)"
+  },
+  "tics": [
+   "utilise « ≈ » pour tous les résultats numériques",
+   "écrit « On sait que » ou « On a » en début de réponse",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -1.71,
+  "p_resultat_sans_justification": 0.01
+ },
+ {
+  "id": "E246",
+  "niveau": "bon",
+  "theta": 0.844,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.45,
+   "oxydoreduction": -0.53,
+   "cinetique_equilibre": -0.06,
+   "organique_spectro": -0.07,
+   "mecanique": 0.03,
+   "fluides": -0.15,
+   "thermo_energie": -0.3,
+   "ondes": -0.5,
+   "quantique_nucleaire": 0.86,
+   "electricite": -0.67,
+   "python_mesure": 0.01
+  },
+  "aptitudes": {
+   "connaissance": -0.51,
+   "raisonnement": 0.18,
+   "expression": 0.07,
+   "calcul": 0.57,
+   "unite": -0.44,
+   "lecture": -0.59,
+   "equation": -0.16,
+   "conclusion": 0.15
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "très soigné (phrases complètes, tout est aligné)",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "donne les résultats sous la forme « x = valeur » sans phrase"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -0.9,
+  "p_resultat_sans_justification": 0.039
+ },
+ {
+  "id": "E247",
+  "niveau": "assez bon",
+  "theta": 0.323,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.11,
+   "oxydoreduction": 1.01,
+   "cinetique_equilibre": -0.64,
+   "organique_spectro": 0.76,
+   "mecanique": 0.45,
+   "fluides": 0.38,
+   "thermo_energie": 0.4,
+   "ondes": 0.12,
+   "quantique_nucleaire": -0.64,
+   "electricite": -0.96,
+   "python_mesure": -0.2
+  },
+  "aptitudes": {
+   "connaissance": 0.27,
+   "raisonnement": 0.17,
+   "expression": 0.45,
+   "calcul": 0.07,
+   "unite": -0.23,
+   "lecture": -0.19,
+   "equation": -0.0,
+   "conclusion": 0.19
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "raisonnement",
+    "desc": "Récite le cours au lieu de l'appliquer à la situation de l'exercice."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "très concis (le strict minimum)",
+   "soin": "brouillon (calculs en vrac, flèches, phrases inachevées)",
+   "accents": "oublie la plupart des accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2×10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "rature souvent (passages barrés ~~ainsi~~), y compris sur des réponses justes",
+   "utilise le « nous » (« nous avons »)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": 0.57,
+  "p_resultat_sans_justification": 0.028
+ },
+ {
+  "id": "E248",
+  "niveau": "moyen",
+  "theta": -0.459,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.19,
+   "oxydoreduction": 0.0,
+   "cinetique_equilibre": -0.5,
+   "organique_spectro": -0.01,
+   "mecanique": -0.05,
+   "fluides": 0.14,
+   "thermo_energie": -0.52,
+   "ondes": -0.06,
+   "quantique_nucleaire": 0.68,
+   "electricite": 0.38,
+   "python_mesure": 0.47
+  },
+  "aptitudes": {
+   "connaissance": 0.6,
+   "raisonnement": -0.63,
+   "expression": 0.17,
+   "calcul": 0.09,
+   "unite": 0.47,
+   "lecture": -0.2,
+   "equation": 0.37,
+   "conclusion": 0.38
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "equation",
+    "desc": "N'équilibre pas les charges dans les demi-équations."
+   },
+   {
+    "nature": "lecture",
+    "desc": "N'exploite pas les documents : répond sans s'appuyer sur les données fournies."
+   }
+  ],
+  "style": {
+   "orthographe": "quelques fautes",
+   "longueur": "normal",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "numérotation du sujet (1.1, 1.2…)",
+   "notation_puissances": "3,2 x 10^-2",
+   "structure": "phrases rédigées"
+  },
+  "tics": [
+   "écrit « Rép : » ou « R : » devant les résultats",
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "tendance_impasse": 0.08,
+  "p_resultat_sans_justification": 0.027
+ },
+ {
+  "id": "E249",
+  "niveau": "bon",
+  "theta": 1.159,
+  "maitrise_chapitres": {
+   "acide_base_titrage": -0.24,
+   "oxydoreduction": -0.09,
+   "cinetique_equilibre": -0.19,
+   "organique_spectro": 0.08,
+   "mecanique": -0.2,
+   "fluides": 0.78,
+   "thermo_energie": -1.06,
+   "ondes": -0.13,
+   "quantique_nucleaire": 0.05,
+   "electricite": 0.16,
+   "python_mesure": -0.46
+  },
+  "aptitudes": {
+   "connaissance": -0.04,
+   "raisonnement": -0.46,
+   "expression": 0.04,
+   "calcul": -0.01,
+   "unite": -0.41,
+   "lecture": 0.39,
+   "equation": 0.27,
+   "conclusion": 0.19
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   }
+  ],
+  "style": {
+   "orthographe": "nombreuses fautes d'accord et d'orthographe",
+   "longueur": "développé",
+   "soin": "soigné",
+   "accents": "met les accents",
+   "numerotation": "1. 2. 3.",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "phrases courtes puis calcul"
+  },
+  "tics": [
+   "utilise « ≈ » pour tous les résultats numériques",
+   "met des parenthèses explicatives (c'est-à-dire …)"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "assuré",
+  "tendance_impasse": -1.24,
+  "p_resultat_sans_justification": 0.02
+ },
+ {
+  "id": "E250",
+  "niveau": "bon",
+  "theta": 1.114,
+  "maitrise_chapitres": {
+   "acide_base_titrage": 0.23,
+   "oxydoreduction": 0.03,
+   "cinetique_equilibre": 0.14,
+   "organique_spectro": -0.62,
+   "mecanique": -0.8,
+   "fluides": 0.77,
+   "thermo_energie": 0.01,
+   "ondes": 0.2,
+   "quantique_nucleaire": -1.22,
+   "electricite": -0.28,
+   "python_mesure": 0.64
+  },
+  "aptitudes": {
+   "connaissance": 0.12,
+   "raisonnement": -0.16,
+   "expression": -0.25,
+   "calcul": -0.01,
+   "unite": -0.19,
+   "lecture": 0.1,
+   "equation": 0.07,
+   "conclusion": -0.55
+  },
+  "erreurs_recurrentes": [
+   {
+    "nature": "calcul",
+    "desc": "Arrondit trop tôt dans les calculs intermédiaires."
+   }
+  ],
+  "style": {
+   "orthographe": "impeccable",
+   "longueur": "développé",
+   "soin": "ordinaire",
+   "accents": "met les accents",
+   "numerotation": "Question 1 : / Question 2 :",
+   "notation_puissances": "3,2.10^-2",
+   "structure": "calculs posés ligne par ligne, peu de phrases"
+  },
+  "tics": [
+   "utilise des abréviations (dc, cad, pcq, qqch, tjrs, env)",
+   "écrit « Conclusion : » ou « Donc » devant la phrase finale"
+  ],
+  "particularites": [],
+  "particularites_ecriture": [],
+  "ton": "hésitant (« je pense », « il me semble »), y compris quand il a juste",
+  "tendance_impasse": -0.51,
+  "p_resultat_sans_justification": 0.011
  }
 ]

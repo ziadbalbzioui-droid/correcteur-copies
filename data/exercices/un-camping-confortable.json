@@ -1,0 +1,190 @@
+{
+ "id": "un-camping-confortable",
+ "titre": "Un camping confortable",
+ "source": "Labolycée — Bac 2026 Antilles-Guyane J2 (sujet SI, partie sciences physiques), exercice A",
+ "discipline": "physique",
+ "theme": "Intensité sonore",
+ "points_total": 5.0,
+ "contexte": "I0 = 1,0×10^−12 W·m−2. L'intensité sonore est inversement proportionnelle au carré de la distance : I = k/d², k constant pour une même source. Échelle : 30 dB nuit en milieu rural, 40 dB campagne, 50 dB secteur résidentiel, 60 dB centre-ville, 70 dB rue animée, 80 dB autoroute. Voiture en mouvement : LE = 75 dB mesuré à dE = 1,0 m (intensité IE). Premiers mobil-homes à dM = 40 m de la route.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer l'unité du coefficient k.",
+   "corrige": "k = I·d² : W·m−2 × m² = W. k s'exprime en watts.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "k = I × d²."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "unite",
+     "attendu": "Unité : W (W·m−2·m²)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit k = I/d² et trouve W·m−4."
+    },
+    {
+     "critere": "C2",
+     "desc": "Donne k en W·m−2 (sans tenir compte de d²)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Montrer que l'intensité sonore à la distance dM s'écrit IM = IE × dE²/dM².",
+   "corrige": "IM = k/dM² et IE = k/dE² donc IM/IE = dE²/dM², d'où IM = IE·dE²/dM².",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Écriture de IM = k/dM² et IE = k/dE² avec le même k."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Rapport IM/IE (élimination de k) donnant l'expression demandée."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Fait le rapport à l'envers et obtient IM = IE·dM²/dE²."
+    },
+    {
+     "critere": "C1",
+     "desc": "Utilise des k différents pour les deux distances."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Écrire la relation entre le niveau d'intensité sonore L, l'intensité sonore I et l'intensité de référence I0.",
+   "corrige": "L = 10·log(I/I0), L en dB.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "L = 10 log(I/I0)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "L = log(I/I0) sans le facteur 10."
+    },
+    {
+     "critere": "C1",
+     "desc": "L = 10 log(I0/I)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 1.5,
+   "textuel": true,
+   "enonce": "Établir que le niveau d'intensité sonore à la distance dM s'écrit LM ≈ LE − 32 (en dB).",
+   "corrige": "LM − LE = 10 log(IM/I0) − 10 log(IE/I0) = 10 log(IM/IE) = 10 log(dE²/dM²) = 20 log(dE/dM) ; avec dE = 1,0 m et dM = 40 m : 20 log(1/40) = −20 log 40 ≈ −32 dB.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "LM − LE = 10 log(IM/IE) (propriété log a − log b = log(a/b))."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Utilisation de IM/IE = dE²/dM² : LM − LE = 20 log(dE/dM)."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "Application numérique : −20 log 40 ≈ −32 dB."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit LM − LE = 10 log(IM) − 10 log(IE) sans justification de la propriété, puis soustrait les intensités."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie le carré et trouve −16 dB."
+    },
+    {
+     "critere": "C3",
+     "desc": "Calcule 20 log 40 = 32 mais écrit LM = LE + 32."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "Calculer LM et conclure quant à la nécessité de protéger acoustiquement les premiers mobil-homes.",
+   "corrige": "LM = 75 − 32 = 43 dB : un peu plus que la campagne (40 dB), très inférieur à une rue animée (70 dB) : une protection acoustique ne semble pas nécessaire.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "LM = 43 dB."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Comparaison à l'échelle fournie (proche de « campagne »)."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Conclusion : protection non nécessaire."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule LM = 75 + 32 = 107 dB."
+    },
+    {
+     "critere": "C3",
+     "desc": "Conclut qu'il faut une protection malgré 43 dB."
+    },
+    {
+     "critere": "C2",
+     "desc": "Conclut sans s'appuyer sur l'échelle."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

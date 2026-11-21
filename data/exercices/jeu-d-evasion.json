@@ -1,0 +1,431 @@
+{
+ "id": "jeu-d-evasion",
+ "titre": "Jeu d'évasion",
+ "source": "Labolycée — Bac 2026 Asie J2, exercice 1",
+ "discipline": "physique",
+ "theme": "Mouvement dans un champ de pesanteur uniforme ; circuit RC ; interférences",
+ "points_total": 11.0,
+ "contexte": "Partie 1 : un projectile est lancé depuis un point M0 situé à la hauteur H = HB + HT (HB = 0,300 m hauteur du lanceur sur la table, HT hauteur de la table à régler) avec une vitesse v0 = 5,60 m·s−1 faisant un angle α = 43° avec l'horizontale ; chute libre, g = 9,81 m·s−2, repère (Oxz), axe z vertical vers le haut. Le centre C de la serrure est à la distance horizontale D = 3,00 m et à la hauteur hC = 1,00 m. Partie 2 : condensateur C = 47 µF initialement chargé sous U0 = 5,0 V, déchargé à t = 0 dans un conducteur ohmique R réglable ; l'aiguille d'une horloge tourne entre uC = 4,0 V et uC = 1,0 V et doit tourner exactement 14 s. Annexe : trois courbes de décharge uC(t) notées R1, R2, R3 (pour R1, uC = 1,85 V atteint à t ≈ 10 s). Partie 3 : laser rouge λ = 650 nm, deux fentes d'écartement b réglable, écran à D = 0,30 m ; interfrange i = λD/b ; les cinq cellules photosensibles sont espacées de façon que la distance ℓ = 2,0×10^−2 m entre les cellules extrêmes corresponde à 4 interfranges.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Exprimer les coordonnées du vecteur accélération du centre de masse M du projectile en appliquant la deuxième loi de Newton.",
+   "corrige": "Système {projectile}, référentiel terrestre galiléen, seule force le poids : m·a = m·g donc a = g ; ax = 0 et az = −g.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Système, référentiel galiléen, chute libre (poids seul)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "ax = 0 ; az = −g."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Écrit az = +g alors que l'axe z est vers le haut."
+    },
+    {
+     "critere": "C1",
+     "desc": "Ajoute une force de poussée dans le sens du mouvement."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Montrer que les équations horaires sont x(t) = v0·cos(α)·t et z(t) = −½·g·t² + v0·sin(α)·t + H.",
+   "corrige": "Primitives : vx = v0·cos α, vz = −g·t + v0·sin α (conditions initiales sur la vitesse), puis x = v0·cos α·t, z = −½ g t² + v0·sin α·t + H (x(0) = 0, z(0) = H).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Coordonnées de v0 : v0·cos α et v0·sin α."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Vecteur vitesse vx = v0 cos α ; vz = −g t + v0 sin α."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Deuxième primitive avec les conditions initiales x(0) = 0, z(0) = H."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Inverse cos et sin pour les coordonnées de v0."
+    },
+    {
+     "critere": "C3",
+     "desc": "Oublie la constante H dans z(t)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "En déduire l'équation de la trajectoire z(x) = −g/(2v0²cos²α)·x² + x·tan α + H.",
+   "corrige": "t = x/(v0 cos α) reporté dans z(t) : z(x) = −g x²/(2 v0² cos²α) + x·tan α + H.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Élimination du temps : t = x/(v0 cos α)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Substitution menant à l'expression demandée (sin/cos = tan)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit t = x·v0·cos α."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie le carré du cosinus."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 1.5,
+   "textuel": true,
+   "enonce": "Déterminer et calculer la hauteur HT de la table à régler pour que le projectile passe par le centre C de la serrure. (Résolution de problème)",
+   "corrige": "En x = D, z = hC avec H = HB + HT : HT = hC − HB + g D²/(2 v0² cos²α) − D·tan α = 1,00 − 0,300 + 9,81 × 3,00²/(2 × 5,60² × cos²43°) − 3,00 × tan 43° ≈ 0,53 m.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Condition : z(D) = hC."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "H = HB + HT."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Expression littérale de HT."
+    },
+    {
+     "id": "C4",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "HT ≈ 0,53 m (calculatrice en degrés)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C4",
+     "desc": "Calculatrice en radians : résultat aberrant."
+    },
+    {
+     "critere": "C2",
+     "desc": "Prend H = HT en oubliant HB."
+    },
+    {
+     "critere": "C3",
+     "desc": "Erreur de signe sur le terme en tan α."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Montrer que la tension uC lors de la décharge vérifie duC/dt + uC/τ = 0 et donner τ en fonction de R et C.",
+   "corrige": "Loi des mailles uR + uC = 0 ; loi d'Ohm uR = R·i ; i = dq/dt = C·duC/dt ; donc R·C·duC/dt + uC = 0, soit duC/dt + uC/(RC) = 0 avec τ = R·C.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Loi des mailles et loi d'Ohm citées."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "i = C·duC/dt."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Équation obtenue avec τ = R·C."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "τ = R/C."
+    },
+    {
+     "critere": "C2",
+     "desc": "i = C·uC (sans dérivée)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Vérifier que uC(t) = A·exp(−t/τ) est solution et exprimer A.",
+   "corrige": "duC/dt = −(A/τ)·exp(−t/τ) ; duC/dt + uC/τ = 0 : vérifié. À t = 0, uC = A = U0 donc A = U0 = 5,0 V.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Dérivée et vérification de l'équation."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "A = U0 par la condition initiale."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Dérive exp(−t/τ) en exp(−t/τ)/τ (oubli du signe −)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Prend A = 0 ou A = 1,0 V."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer laquelle des trois courbes de décharge (R1, R2, R3) correspond à une rotation de l'aiguille de 14 s (entre 4,0 V et 1,0 V).",
+   "corrige": "On lit les dates où uC = 4,0 V et uC = 1,0 V sur chaque courbe : R2 donne une durée trop courte, R3 trop longue ; seule R1 donne 14 s.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Méthode : lecture des dates pour uC = 4,0 V et 1,0 V."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Courbe R1 retenue."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Choisit R3 (la plus lente)."
+    },
+    {
+     "critere": "C1",
+     "desc": "Lit seulement la date où uC = 1,0 V depuis t = 0."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déduire de la courbe choisie la valeur de la constante de temps τ.",
+   "corrige": "À t = τ, uC = 0,37·U0 = 1,85 V ; sur la courbe R1 on lit τ ≈ 10 s.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "uC(τ) = 0,37 U0 = 1,85 V (ou tangente à l'origine)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "lecture",
+     "attendu": "τ ≈ 10 s."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise 0,63 U0 pour une décharge."
+    },
+    {
+     "critere": "C2",
+     "desc": "Lit la date à laquelle uC = 1,0 V."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer la valeur de la résistance R que les joueurs doivent choisir.",
+   "corrige": "R = τ/C = 10/47×10^−6 ≈ 2,1×10^5 Ω.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "R = τ/C."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "R ≈ 2,1×10^5 Ω."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "R = τ·C."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie la conversion des µF et trouve 0,21 Ω."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Nommer le phénomène responsable de l'alternance de zones sombres et lumineuses au fond de la boîte.",
+   "corrige": "Les interférences (lumineuses).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Interférences."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Diffraction seule."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Définir l'interfrange i.",
+   "corrige": "Distance entre les milieux de deux franges brillantes (ou sombres) consécutives.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Distance entre deux franges de même nature consécutives."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Distance entre une frange brillante et une frange sombre voisines."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 1.75,
+   "textuel": true,
+   "enonce": "Déterminer l'écartement b des fentes à régler pour que le centre de chaque cellule reçoive de la lumière. (Résolution de problème)",
+   "corrige": "Les cinq cellules doivent être sur des franges brillantes : ℓ = 4i donc i = ℓ/4 ; i = λD/b donc b = 4λD/ℓ = 4 × 650×10^−9 × 0,30/2,0×10^−2 = 3,9×10^−5 m = 39 µm.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Cellules au centre de franges brillantes : ℓ = 4i."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "b = λD/i = 4λD/ℓ."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "b ≈ 3,9×10^−5 m."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Conversion de λ en m (et résultat en m ou µm)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend ℓ = 5i (compte les cellules au lieu des intervalles)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Écrit b = i·D/λ."
+    },
+    {
+     "critere": "C4",
+     "desc": "Garde λ en nm et obtient 3,9×10^4."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

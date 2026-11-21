@@ -1,0 +1,196 @@
+{
+ "id": "centrale-solaire",
+ "titre": "Centrale solaire",
+ "source": "Labolycée — Bac 2026 Antilles-Guyane J1 (sujet SI, partie sciences physiques), exercice B",
+ "discipline": "physique",
+ "theme": "Thermodynamique ; énergie ; photovoltaïque",
+ "points_total": 5.0,
+ "contexte": "Centrale « Cerro Dominador » (désert d'Atacama) : une centrale photovoltaïque et une centrale thermodynamique. Énergie lumineuse journalière moyenne reçue Elum = 8,2 kW·h·m−2. Rendement de la centrale photovoltaïque : 20 %. Centrale thermodynamique : miroirs qui chauffent un fluide caloporteur, sels fondus qui stockent l'énergie la journée et produisent de la vapeur d'eau (électricité la nuit). Masse des sels fondus m = 4,6×10^7 kg ; csels = 1,4×10^3 J·kg−1·K−1 ; les sels passent de 565 °C à 288 °C en une journée. Production électrique pendant 17,5 h par jour, puissance 110 MW.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Expliquer la notion de rendement d'une cellule photovoltaïque.",
+   "corrige": "η = Eutile/Edépensée = Eélectrique/Elumineuse : part de l'énergie lumineuse reçue convertie en énergie électrique (20 % : 100 J reçus donnent 20 J électriques).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "η = Eélectrique/Elumineuse (énergie utile sur énergie reçue)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Interprétation (fraction convertie, le reste est dissipé)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "η = Elumineuse/Eélectrique."
+    },
+    {
+     "critere": "C2",
+     "desc": "Confond rendement et puissance."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer l'énergie produite par m² et par jour par la centrale photovoltaïque (rendement 20 %).",
+   "corrige": "Eélec = η·Elum = 0,20 × 8,2 = 1,6 kW·h·m−2 par jour.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Eélec = η × Elum."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "1,6 kW·h·m−2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Prend η = 20 et trouve 164 kW·h·m−2."
+    },
+    {
+     "critere": "C1",
+     "desc": "Divise Elum par η et trouve 41 kW·h·m−2."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "Montrer que l'énergie Q libérée par les sels fondus pour produire la vapeur d'eau est environ 1,8×10^13 J.",
+   "corrige": "Q = m·csels·(θf − θi) = 4,6×10^7 × 1,4×10^3 × (288 − 565) = −1,8×10^13 J : négatif car cédé ; les sels libèrent 1,8×10^13 J.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Q = m·c·Δθ."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "|Q| ≈ 1,8×10^13 J."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Signe négatif interprété (énergie cédée par les sels)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Additionne les températures au lieu de faire la différence."
+    },
+    {
+     "critere": "C3",
+     "desc": "Ne commente pas le signe négatif."
+    }
+   ],
+   "tolerances": [
+    "Conversion en kelvin inutile pour une différence de températures."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 1.5,
+   "textuel": true,
+   "enonce": "Calculer l'énergie électrique produite en 17,5 h (puissance 110 MW) et commenter l'écart avec Q.",
+   "corrige": "Eélec = P·Δt = 110×10^6 × 17,5 × 3600 = 6,93×10^12 J, inférieure à 1,8×10^13 J : une partie de l'énergie thermique est dissipée (rendement ≈ 39 %).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Eélec = P × Δt."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Conversion en secondes (ou en J)."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "Eélec ≈ 6,9×10^12 J (1,93×10^3 MW·h)."
+    },
+    {
+     "id": "C4",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Écart expliqué par la dissipation d'énergie lors de la conversion."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Garde Δt en heures et donne 1 925 J."
+    },
+    {
+     "critere": "C1",
+     "desc": "Calcule P/Δt."
+    },
+    {
+     "critere": "C4",
+     "desc": "Attribue l'écart à une erreur de mesure."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Commenter l'intérêt d'ajouter une centrale solaire thermodynamique à une centrale photovoltaïque.",
+   "corrige": "La production photovoltaïque est intermittente (arrêt la nuit) ; la centrale thermodynamique, grâce au stockage dans les sels fondus, prend le relais et produit la nuit.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Photovoltaïque intermittent (rien la nuit)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Le stockage thermique permet de produire la nuit."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Dit que la centrale thermodynamique a un meilleur rendement sans parler du stockage."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}
