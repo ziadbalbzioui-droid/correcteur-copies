@@ -1,0 +1,430 @@
+[
+  {
+    "eleve_id": "E010",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "1.2\n- F = 6,67×10^-11 × 5,97×10^24 × 7,34×10^22 / (3,844×10^8 + 1,74×10^6)² ≈ 1,96×10^20 N\n- vecteur F = norme × uT\nConclusion : F dirigée selon uT",
+      "Q3": "1.3\n- on part de T = 2π√(dT-L³/(G·MT)) (donné)\n- v = 2π·dT-L/T = √(G·MT/dT-L)\n- donc T = v/(2πd)\nConclusion : T = v/(2πd)",
+      "Q4": "",
+      "Q5": "1.5\n- λ = c×f = 3,00×10^8 × 3,00×10^8 ≈ 9,00×10^16 m (300 MHz = 3,00×10^8 Hz)\n- pour 3000 MHz : λ = c×f = 3,00×10^8 × 3,00×10^9 ≈ 9,00×10^17 m\nConclusion : ondes infrarouges",
+      "Q6": "",
+      "Q7": "",
+      "Q8": "1.8\n- demi-vie : grandeur propre au noyau radioactif, notée t½, en unité de temps\nConclusion : c'est la définition du cours",
+      "Q10": "1.10\n- il faut une demi-vie très longue pour que le traceur dure\n- donc le radon 222 n'est pas adapté\nConclusion : traceur pas adapté"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Force calculée avec la distance augmentée du rayon lunaire : norme fausse.",
+        "C2": "Vecteur écrit avec uT au lieu de +uN."
+      },
+      "Q3": {
+        "C1": "Part de T donné et remonte à v : raisonnement circulaire, sans loi invoquée.",
+        "C2": "Écrit v = √(G·MT/dT-L) correctement, en partant de T.",
+        "C3": "Écrit T = v/(2πd), expression inversée."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Expression λ = c×f fausse, calcul juste sur cette expression : pas d'intervalle 0,10-1,0 m.",
+        "C2": "Conclut à des infrarouges, sans parler des micro-ondes."
+      },
+      "Q6": {},
+      "Q7": {},
+      "Q8": {
+        "C1": "Définition de cours qui ne répond pas au nombre de noyaux restants."
+      },
+      "Q10": {
+        "C1": "Dit qu'une demi-vie très longue est nécessaire, sans rien comparer à la durée d'étude.",
+        "C2": "Ne compare pas le radon au radium ni à l'uranium."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q5 C1 : la fiche évoque un report d'erreur, mais Q5 ne reprend aucune valeur antérieure ; l'élève écrit une expression fausse (λ = c×f) et calcule juste dessus."
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "2) Nous avons la force d'attraction de la Terre sur la Lune.\nF(T/L) = G·MT·ML/dT-L² · uN\nNorme : G·MT·ML/dT-L²\nSens : +uN (vers la Terre), soit l'expression vectorielle demandée.",
+      "Q3": "3) Le mouvement est circulaire uniforme, d'où v = √(G·MT/dT-L).\nOr T = 2π·dT-L/v, d'où l'expression demandée : T = 2π√(dT-L³/(G·MT)).",
+      "Q4": "4) Nous avons dT-L = 384 400 km.\nT = 2π√((384 400×10^3)³/(6,67×10^-11 × 5,97×10^24)) ≈ 2,37×10^6 s\nSoit T ≈ 2,4×10^6 s ≈ 27,5 jours.\nOr la Lune tourne sur elle-même en 28 jours. Périodes égales : rotation synchrone, même face.",
+      "Q5": "5) λ = c/f\npour 300 MHz : λ = 3,00.10^8 / 300.10^6 = 1,00 m\npour 3 000 MHz : λ = 0,100 m\nd'où λ entre 0,10 m et 1,0 m.\nSoit : Domaine des micro-ondes.",
+      "Q6": "6) Trajet par le relais : somme des deux distances.\nd = 449 600 + 65 000 = 514 600 km\nΔt = 514 600×10^3 / 3,00.10^8 ≈ 1,7 s\nSoit Δt ≈ 1,7 s : ce n'est pas en temps réel, mais le décalage reste court.",
+      "Q7": "7) Ra(226,88) → Rn(222,86) + He(4,2)\nÉquation équilibrée avec He(4,2) : 226 = 222 + 4 et 88 = 86 + 2.\nRadioactivité α.",
+      "Q8": "8) Demi-vie : durée au bout de laquelle la moitié des noyaux initiaux désintégrés.",
+      "Q10": "10) Demi-vie du radon comparable à une semaine : 4 jours.\nOr le radium (1 600 ans) et l'uranium (4,5 milliards d'années) ont des demi-vies bien trop longues.\nDonc le radon est adapté à l'étude sur une semaine."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² écrite clairement.",
+        "C2": "Sens +uN, dirigé vers la Terre, écrit clairement."
+      },
+      "Q3": {
+        "C1": "v donnée sans justification : aucune loi ni repère invoqués.",
+        "C2": "v = √(G·MT/dT-L) écrit correctement.",
+        "C3": "T = 2π·dT-L/v, d'où l'expression demandée, présent."
+      },
+      "Q4": {
+        "C1": "Distance gardée en km, conversion ×10^3 faite dans la formule.",
+        "C2": "T ≈ 2,4×10^6 s ≈ 27,5 jours obtenu par calcul juste.",
+        "C3": "Périodes égales, rotation synchrone, même face : conclusion présente."
+      },
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, à partir de 1,00 m et 0,100 m.",
+        "C2": "Domaine des micro-ondes nommé explicitement."
+      },
+      "Q6": {
+        "C1": "Trajet par le relais expliqué comme somme des deux distances.",
+        "C2": "Δt ≈ 1,7 s avec commentaire sur le décalage court."
+      },
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2), A et Z conservés.",
+        "C2": "Radioactivité α identifiée."
+      },
+      "Q8": {
+        "C1": "Définition contenant : moitié des noyaux initiaux désintégrés."
+      },
+      "Q10": {
+        "C1": "Demi-vie du radon de 4 jours, comparable à une semaine.",
+        "C2": "Radium et uranium comparés : demi-vies trop longues."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q4 C1 : la fiche demande de ne pas écrire la distance en mètres, mais T juste suppose la conversion ; l'élève garde les km et écrit ×10^3 dans la formule."
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "Q2. La force exercee par la Terre sur la Lune (c'est-a-dire la gravitation universelle) a pour expression F(T/L) = G·MT·ML/dT-L² · uN.\nNorme : G·MT·ML/dT-L²\nSens : +uN (vers la Terre)\nDonc la force est dirigee vers la Terre.",
+      "Q3": "Q3. La vitesse est v = √(G·MT/dT-L).\nDonc la periode vaut T = v/(2π·dT-L) (c'est-a-dire la formule inversee).\nConclusion : T = v/(2π·dT-L)",
+      "Q4": "",
+      "Q5": "Q5. λ = c/f = 3,00.10^8 / 300.10^6 = 1,00 m\npour 3000 MHz : λ = 0,100 m\nDonc λ entre 0,10 m et 1,0 m.\nIl s'agit du domaine des micro-ondes (c'est-a-dire des ondes radio courtes).",
+      "Q6": "Q6. Δt ≈ 1,7 s : decalage court, pas en temps reel.",
+      "Q7": "Q7. Ra(226,88) → Rn(222,86) + He(4,2) (conservation de A et Z)\nDonc il s'agit d'une radioactivite β−.",
+      "Q8": "Q8. Demi-vie : moitie des noyaux initiaux desintegres au bout d'une duree donnee.",
+      "Q10": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² bien écrite.",
+        "C2": "Sens +uN précisé, vers la Terre."
+      },
+      "Q3": {
+        "C1": "Donne la vitesse sans aucune justification ni loi invoquée.",
+        "C2": "Écrit v = √(G·MT/dT-L) correctement.",
+        "C3": "Inverse le rapport : v/(2π·dT-L) au lieu de 2π·dT-L/v."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, calcul correct.",
+        "C2": "Nomme le domaine des micro-ondes."
+      },
+      "Q6": {
+        "C1": "Donne seulement le résultat, sans démarche ni expression littérale.",
+        "C2": "Donne Δt ≈ 1,7 s avec commentaire sur le décalage court."
+      },
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2).",
+        "C2": "Répond β−, erreur sur le type de radioactivité."
+      },
+      "Q8": {
+        "C1": "Définition correcte : moitié des noyaux désintégrés."
+      },
+      "Q10": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "2- j'utilise la loi de gravitation\nF(T/L) = G·MT·ML/dT-L² · uN\nje calcule la norme : G·MT·ML/dT-L²\nje dis que le sens est +uN (vers la Terre)",
+      "Q3": "3- j'applique la 2e loi de Newton : ML·a = F\nj'identifie dans Frenet : a = v²/dT-L · uN\ndonc v²/dT-L = G·MT/dT-L²\nv² = -G·MT/dT-L\nv = √(-G·MT/dT-L)\nj'en déduis T = 2π·dT-L/v, d'où l'expression demandée",
+      "Q4": "4- d = 384 400 km\nje calcule T = 2π√((384 400×10^3)³/(6,67×10^-11 × 5,97×10^24)) = 2,4×10^5 s\nT = 2,4×10^5 s ≈ 2,8 jours\nje dis que la Lune ne tourne pas sur elle-même donc on ne voit qu'une face",
+      "Q5": "5- λ = c/f = 3,00×10^8 / 300 = 1,00×10^6 m\npour 3000 : λ = 3,00×10^8 / 3000 = 1,00×10^5 m\nje dis que ce sont des infrarouges",
+      "Q6": "",
+      "Q7": "7- Ra(226,88) → Rn(222,86) + He(4,2)\nje dis que c'est une radioactivite β−",
+      "Q8": "",
+      "Q10": "10- je dis qu'il faut une demi-vie très longue pour que le traceur dure, donc le radon (4 jours) est trop court\nje compare : Ra (1 600 ans) et U (4,5 milliards d'années) ont des demi-vies trop longues"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² écrite clairement.",
+        "C2": "Sens +uN écrit clairement, vers la Terre."
+      },
+      "Q3": {
+        "C1": "Applique la 2e loi de Newton et identifie dans Frenet.",
+        "C2": "Écrit v = √(-G·MT/dT-L) : signe erroné sous la racine.",
+        "C3": "Écrit T = 2π·dT-L/v, d'où l'expression demandée."
+      },
+      "Q4": {
+        "C1": "Garde la distance en km, conversion ×10^3 non annoncée.",
+        "C2": "Donne T ≈ 2,4×10^5 s ≈ 2,8 jours : erreur de puissance de 10.",
+        "C3": "Dit que la Lune ne tourne pas sur elle-même."
+      },
+      "Q5": {
+        "C1": "Oublie la conversion MHz en Hz : λ ≈ 1,00×10^6 m.",
+        "C2": "Annonce l'infrarouge au lieu du domaine des micro-ondes."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2).",
+        "C2": "Répond β−, type de radioactivité erroné."
+      },
+      "Q8": {},
+      "Q10": {
+        "C1": "Dit qu'il faut une demi-vie très longue, radon jugé trop court.",
+        "C2": "Compare Ra et U : demi-vies trop longues."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "Q2.\n- Norme : G·MT·ML/dT-L²\n- Vecteur : F = G·MT·ML/dT-L² · uT, dirigé vers la Terre",
+      "Q3": "Q3.\n- on part de T = 2π√(dT-L³/(G·MT)) (le résultat à démontrer)\n- donc v = √(G·MT·ML/dT-L)\n- donc T = π·dT-L/v",
+      "Q4": "Q4.\n- dT-L en mètres : 3,844×108 m\n- AN : T ≈ 5,97×1024 s\n- Périodes égales : rotation synchrone, même face.",
+      "Q5": "Q5.\n- AN : λ = c/f = 3,00×108 / (300×106) = 1,00 m\n- AN : pour 3000 MHz, λ = 3,00×108 / (3000×106) = 0,100 m\n- donc λ entre 0,10 m et 1,0 m",
+      "Q6": "",
+      "Q7": "Q7.\n- Ra(226,88) → Rn(222,86) + e(0,-1)\n- Radioactivité α",
+      "Q8": "Q8.\n- Moitié des noyaux initiaux désintégrés au bout de t½",
+      "Q10": "Q10.\n- il faut une demi-vie très longue pour que le traceur dure\n- Ra (1 600 ans) et U (4,5 milliards d'années) : demi-vies trop longues"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² bien écrite.",
+        "C2": "Vecteur écrit avec uT, sans le sens +uN."
+      },
+      "Q3": {
+        "C1": "Part du résultat à démontrer : raisonnement circulaire.",
+        "C2": "Met ML dans la vitesse : v = √(G·MT·ML/dT-L) erroné.",
+        "C3": "Écrit T = π·dT-L/v : facteur 2 oublié."
+      },
+      "Q4": {
+        "C1": "Distance écrite en mètres : 3,844×108 m.",
+        "C2": "Recopie une valeur de l'énoncé comme période : T ≈ 5,97×1024 s.",
+        "C3": "Conclut périodes égales, rotation synchrone, même face."
+      },
+      "Q5": {
+        "C1": "λ calculé avec conversion MHz en Hz : 1,00 m et 0,100 m.",
+        "C2": "Donne le résultat sans le comparer au domaine demandé."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Écrit une particule e(0,-1) à la place de He(4,2).",
+        "C2": "Nomme la radioactivité α."
+      },
+      "Q8": {
+        "C1": "Définit la demi-vie par moitié des noyaux désintégrés."
+      },
+      "Q10": {
+        "C1": "Dit qu'une demi-vie très longue est nécessaire, sans comparer.",
+        "C2": "Compare Ra et U : demi-vies trop longues."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "Q2. Donner l'expression vectorielle, dans le repère de Frenet, de la force subie par la Lune.\nD'après la loi de gravitation (cf. document 1), la norme est G·MT·ML/dT-L².\nSens +uN (vers la Terre).\nConclusion : F(T/L) = G·MT·ML/dT-L² · uN",
+      "Q3": "Q3. Déduire de la deuxième loi de Newton que T = 2π√(dT-L³/(G·MT)).\nD'après la 2e loi de Newton : ML·a = F.\nPar identification dans Frenet : a = v²/dT-L uN.\nAlors v = √(G·MT/dT-L) (d'après le doc 2 pour la norme de F).\nConclusion : T = 2π·dT-L/v, d'où l'expression demandée.",
+      "Q4": "Q4. Calculer T. Sachant que la Lune tourne sur elle-même en 28 jours, expliquer pourquoi on ne voit qu'une face.\ndT-L en mètres : 3,844×108 m (384 400 km)\nT = 2π√((3,844×108)³/(6,67×10-11×5,97×1024))\nT ≈ 2,4×106 s ≈ 27,5 jours\nPériodes égales : rotation synchrone, même face.\nConclusion : la Lune montre toujours la même face.",
+      "Q5": "Q5. Déterminer les longueurs d'onde des signaux UHF (300 à 3 000 MHz) et leur domaine spectral.\nλ = c/f = 3,00×108 / 300×106 = 1,00 m\npour 3000 MHz : λ = 0,100 m\nDonc λ entre 0,10 m et 1,0 m.\nAnnonce : ces ondes sont dans l'infrarouge.",
+      "Q6": "Q6. Estimer la durée nécessaire pour que l'information émise sur Terre parvienne à Chang'e 6. Commenter.\nTrajet par le relais : somme des deux distances, d = 449 600 + 65 000 = 514 600 km\nΔt = d/c = 514 600×103 / 3,00×108 ≈ 1,7 s\nDonc ce n'est pas en temps réel, mais le décalage reste court.",
+      "Q7": "Q7. Écrire l'équation de désintégration du radium 226 en radon 222 ; en déduire le type de radioactivité.\nRa(226,88) → Rn(222,86) + He(4,2)\nÉquation équilibrée (conservation de A et Z).\nRadioactivité α, car il y a émission d'un noyau d'hélium.",
+      "Q8": "Q8. Définir la demi-vie d'un noyau radioactif.\nLa demi-vie est la durée au bout de laquelle la moitié des noyaux initiaux désintégrés.",
+      "Q10": "Q10. Justifier pourquoi le radon 222 est un traceur adapté à l'étude du dégazage lunaire sur une semaine.\nDemi-vie du radon comparable à une semaine : 4 jours.\nDonc le radon est adapté."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² donnée, avec la loi de gravitation.",
+        "C2": "Sens +uN précisé, vers la Terre."
+      },
+      "Q3": {
+        "C1": "Cite la 2e loi de Newton et l'identification dans Frenet.",
+        "C2": "Écrit v = √(G·MT/dT-L) correctement.",
+        "C3": "Écrit T = 2π·dT-L/v, d'où l'expression demandée."
+      },
+      "Q4": {
+        "C1": "dT-L en mètres : 3,844×108 m, donnée explicitement.",
+        "C2": "T ≈ 2,4×106 s ≈ 27,5 jours, calcul correct.",
+        "C3": "Périodes égales, rotation synchrone, même face."
+      },
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, à partir de 1,00 m et 0,100 m.",
+        "C2": "Annonce l'infrarouge au lieu du domaine des micro-ondes."
+      },
+      "Q6": {
+        "C1": "Trajet par le relais : somme des deux distances, écrit.",
+        "C2": "Δt ≈ 1,7 s avec commentaire sur le décalage."
+      },
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2), A et Z conservés.",
+        "C2": "Radioactivité α identifiée, avec émission d'hélium."
+      },
+      "Q8": {
+        "C1": "Définition : moitié des noyaux initiaux désintégrés."
+      },
+      "Q10": {
+        "C1": "Demi-vie du radon comparable à une semaine, écrit.",
+        "C2": "Justification incomplète : pas de comparaison avec Ra et U."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "Q2. F = G·MT·ML/dT-L² · uN ⇒ norme G·MT·ML/dT-L², sens +uN (vers la Terre)\nConclusion : F = G·MT·ML/dT-L² · uN",
+      "Q3": "Q3. ⇒ v = √(2·G·MT/dT-L)\n⇒ T = v/(2π·dT-L)\nConclusion : T = v/(2π·dT-L)",
+      "Q4": "Q4. d = 384 400 km ⇒ T = 2π√((384 400×10^3)³ / (6,67×10^-11 × 5,97×10^24))\n⇒ T ≈ 2,3×10^6 s ≈ 27 jours\nDonc la Lune met environ 27 jours pour faire un tour de la Terre.",
+      "Q5": "Q5. λ = c/f = 3,00×10^8 / 300×10^6 = 1,00 m ⇒ λ entre 0,10 m et 1,0 m\npour 3000 MHz ⇒ 0,100 m\n⇒ domaine des micro-ondes",
+      "Q6": "Q6. (449 600 + 65 000)×10^3 / 3,00×10^8 ⇒ Δt ≈ 1,7 s\nConclusion : pas en temps réel, mais décalage court.",
+      "Q7": "Q7. Ra(226,88) ⇒ Rn(222,86) + He(4,2)\n⇒ radioactivité α",
+      "Q8": "Q8. demi-vie = durée ⇒ moitié des noyaux initiaux désintégrés",
+      "Q10": "Q10. Rn : t½ = 4 jours ⇒ adapté\nRa 1 600 ans, U 4,5 Ga ⇒ demi-vies trop longues\nConclusion : radon adapté"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² écrite, en brouillon.",
+        "C2": "Sens +uN écrit, vers la Terre."
+      },
+      "Q3": {
+        "C1": "Justification incomplète : aucun argument de loi, flèches seulement.",
+        "C2": "Facteur 2 oublié : v = √(2·G·MT/dT-L).",
+        "C3": "Écrit T = v/(2π·dT-L), expression inversée."
+      },
+      "Q4": {
+        "C1": "Distance laissée en km, conversion faite dans la formule.",
+        "C2": "Arrondit trop tôt : T ≈ 2,3×10^6 s ≈ 27 jours.",
+        "C3": "Conclusion incomplète : dit 27 jours, sans rien comparer à la rotation."
+      },
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, à partir de 1,00 m.",
+        "C2": "Domaine des micro-ondes nommé."
+      },
+      "Q6": {
+        "C1": "Justification incomplète : somme des distances non expliquée.",
+        "C2": "Δt ≈ 1,7 s avec commentaire de décalage court."
+      },
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2).",
+        "C2": "Radioactivité α identifiée."
+      },
+      "Q8": {
+        "C1": "Définition : moitié des noyaux initiaux désintégrés."
+      },
+      "Q10": {
+        "C1": "Justification incomplète : t½ = 4 jours donné sans argument de comparaison.",
+        "C2": "Compare Ra et U : demi-vies trop longues."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "2) F = G.MT.ML/(dT-L+RL)² · uN\nsens +uN pcq attraction vers la Terre",
+      "Q3": "3) v = √(G.MT/dT-L)\nRép : T = 2π.dT-L/v, d'où l'expression demandée",
+      "Q4": "4) dT-L = 384400 km\nT = 2π√((384400×10^3)³/(6,67×10^-11×5,97×10^24)) ≈ 2,4×10^6 s\nRép : T ≈ 2,4×10^6 s ≈ 27,5 jours",
+      "Q5": "5) λ = c/f = 3.10^8/300.10^6 = 1,00 m\npr 3000 MHz : 0,100 m\nRép : λ entre 0,10 m et 1,0 m\nRép : domaine des micro-ondes",
+      "Q6": "6) Δt = d/c = 384400×10^3/3,00.10^8 ≈ 1,28 s\nRép : Δt ≈ 1,7 s, décalage court pas temps réel",
+      "Q7": "",
+      "Q8": "8) demi-vie : cad moitié des noyaux initiaux désintégrés",
+      "Q10": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Ajoute le rayon de la Lune à la distance dans la force.",
+        "C2": "Précise le sens +uN, attraction vers la Terre."
+      },
+      "Q3": {
+        "C1": "Donne v et T sans justification ni loi invoquée.",
+        "C2": "Écrit v = √(G·MT/dT-L) correctement.",
+        "C3": "Écrit T = 2π·dT-L/v, d'où l'expression demandée."
+      },
+      "Q4": {
+        "C1": "Garde la distance en km, conversion non écrite en mètres.",
+        "C2": "Donne T ≈ 2,4×10^6 s ≈ 27,5 jours, calcul juste.",
+        "C3": "Ne compare pas les périodes ni la rotation de la Lune."
+      },
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, calcul juste.",
+        "C2": "Conclut au domaine des micro-ondes."
+      },
+      "Q6": {
+        "C1": "Utilise la distance Terre-Lune seule : 1,28 s.",
+        "C2": "Donne Δt ≈ 1,7 s avec commentaire, bien que 1,28 s écrit."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Définit la demi-vie par moitié des noyaux désintégrés."
+      },
+      "Q10": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6 : C2 (Δt ≈ 1,7 s) est validé alors que le calcul écrit juste au-dessus donne 1,28 s ; les deux valeurs figurent dans la copie."
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "la-face-cachee-de-la-lune",
+    "reponses": {
+      "Q2": "2. On sait que la forse F = G·MT·ML/dT-L² ⇒ norme : G·MT·ML/dT-L²\nje pense que le sens est +uN (vers la Terre)",
+      "Q3": "3. On a la 2e loi de Newton : ML·a = F\nil me semble que, par identification dans Frenet, a = v²/dT-L uN\ndonc v²/dT-L = G·MT/dT-L²\nje pense que v² = -G·MT/dT-L\nje pense que T = 2π·dT-L/v, d'où l'expression demandée",
+      "Q4": "4. On a d = 384 400 km\nT = 2π√((384 400×10^3)³/(6,67 x 10^-11 x 5,97 x 10^24)) ≈ 2,4 x 10^7 s\nje pense que ça fait environ 278 jours\nil me semble que la Lune ne tourne pas sur elle-même, donc on ne voit qu'une face",
+      "Q5": "5. On sait que λ = c/f = 3,00 x 10^8 / 300 x 10^6 = 1,00 m\npour 3000 MHz λ = 0,100 m\ndonc λ entre 0,10 m et 1,0 m\nje pense que c'est dans le domaine des micro-ondes",
+      "Q6": "6. Trajet par le relais : somme des deux distances, 449 600 + 65 000 = 514 600 km\nOn a Δt = 514 600 x 10^3 / 3,00 x 10^8 ≈ 1,7 s\nil me semble que c'est pas en temps réel mais le décalage est court",
+      "Q7": "7. On sait que Ra(226,88) ⇒ Rn(222,86) + He(4,2) (on conserve A et Z)\nje pense que c'est une radioactivité α",
+      "Q8": "8. La demi-vie c'est le temps ⇒ Moitié des noyaux initiaux désintégrés (je pense)",
+      "Q10": "10. Il me semble que la demi-vie du radon est comparable à une semaine ⇒ 4 jours, donc on peut l'utiliser.\nOn a Ra (1600 ans) et U (4,5 Ga) qui ont des demi-vies trop longues, pas adaptées.\nDonc le radon est adapté."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Norme G·MT·ML/dT-L² écrite, avec hésitation.",
+        "C2": "Sens +uN écrit, vers la Terre, avec hésitation."
+      },
+      "Q3": {
+        "C1": "Cite la 2e loi de Newton et l'identification dans Frenet.",
+        "C2": "Écrit v² = -G·MT/dT-L : signe erroné, v non écrit correctement.",
+        "C3": "Écrit T = 2π·dT-L/v, d'où l'expression demandée."
+      },
+      "Q4": {
+        "C1": "Garde la distance en km, conversion non écrite en mètres.",
+        "C2": "Erreur de puissance de 10 : T ≈ 2,4×10^7 s, 278 jours.",
+        "C3": "Dit que la Lune ne tourne pas sur elle-même."
+      },
+      "Q5": {
+        "C1": "λ entre 0,10 m et 1,0 m, calcul juste.",
+        "C2": "Nomme le domaine des micro-ondes, avec hésitation."
+      },
+      "Q6": {
+        "C1": "Trajet par le relais : somme des deux distances, écrit.",
+        "C2": "Δt ≈ 1,7 s avec commentaire sur le décalage court."
+      },
+      "Q7": {
+        "C1": "Équation équilibrée avec He(4,2).",
+        "C2": "Radioactivité α identifiée, avec hésitation."
+      },
+      "Q8": {
+        "C1": "Définition : moitié des noyaux initiaux désintégrés."
+      },
+      "Q10": {
+        "C1": "Demi-vie du radon comparable à une semaine, écrit.",
+        "C2": "Compare Ra et U : demi-vies trop longues."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]

@@ -1,0 +1,415 @@
+[
+{
+"eleve_id": "E006",
+"exercice_id": "le-kefir-de-fruit",
+"reponses": {
+"Q2": "",
+"Q3": "",
+"Q4": "Q4. Données : C = 1,00.10^-2 mol/L. nproduit = [C*Vmax, C*Vmax, C*Vmax]. Donc AgCl formé = Ag+ versé.",
+"Q6": "Q6. Avant l'équivalence la conductivité diminu. Après l'équivalence : accumulation d'Ag+ et NO3-, donc augmentation.",
+"Q7": "Q7. Lecture VE = 15 mL. 1,00.10^-2*15/250,0 = 6,00000.10^-4 mol/L",
+"Q8": "Q8. On peut faire une CCM pour suivre les produits.",
+"Q9": "",
+"Q10": "",
+"Q11": "",
+"Q12": "Q12. ln Cglu = ln Cglu(0) − k·t. Figure 3 : c'est une droite.",
+"Q13": "",
+"Q14": "",
+"Q15": "Q15. Bande O–H large sur B. Donc A = acide citrique, B = citral.",
+"Q16": "Q16. Le cyclohexane est un bon solvant organique.",
+"Q17": ""
+},
+"justifications": {
+"Q2": {},
+"Q3": {},
+"Q4": {
+"C1": "Écrit nproduit avec C*Vmax partout, sans valeur initiale.",
+"C2": "Aucune conversion d'unité, les volumes restent en mL."
+},
+"Q6": {
+"C1": "Affirme la diminution avant l'équivalence sans aucun argument.",
+"C2": "Donne la conclusion sans comparer les conductivités molaires.",
+"C3": "Écrit l'accumulation d'Ag+ et NO3- après l'équivalence, donc augmentation."
+},
+"Q7": {
+"C1": "Lit VE = 15 mL, valeur fausse.",
+"C2": "Calcul sans multiplier par la masse molaire.",
+"C3": "Donne 6,00000.10^-4 mol/L, chiffres de calculatrice.",
+"C4": "Aucune conclusion sur l'utilisation de l'eau."
+},
+"Q8": {
+"C1": "Propose une CCM, méthode qui ne suit pas la cinétique."
+},
+"Q9": {},
+"Q10": {},
+"Q11": {},
+"Q12": {
+"C1": "Écrit la relation ln Cglu = ln Cglu(0) − k·t, correcte.",
+"C2": "Indique que la figure 3 montre une droite."
+},
+"Q13": {},
+"Q14": {},
+"Q15": {
+"C1": "Indique la bande O–H large sur le spectre B.",
+"C2": "Attribue A à l'acide citrique et B au citral."
+},
+"Q16": {
+"C1": "Parle d'un bon solvant sans tenir compte de la miscibilité.",
+"C2": "Choisit le cyclohexane comme solvant."
+},
+"Q17": {}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E007",
+"exercice_id": "le-kefir-de-fruit",
+"reponses": {
+"Q2": "2- Ligne 4, je mets V1 = 0.25\nLigne 5, je mets C = 1E-2 mol/L",
+"Q3": "3- Je pars de l'equivalence : C×VE = C1×V1\nVE = C1*V1/C",
+"Q4": "4- Ligne 15, je mets nproduit = [C*V, C*V, C*V]",
+"Q6": "6- Conductivite au debut : je dis que sigma diminue.\nEnsuite je dis que sigma augmente car sigma augmente.",
+"Q7": "7- Je lis VE = 10,8 mL\nCm = C×VE×M(Cl)/V1 = 1E-2×10,8×35,5/0.25 = 15,3 g/L",
+"Q8": "8- Je suis la pression de CO2 dans un recipient ferme.",
+"Q9": "9- nglu(t) = nglu(t0) + 2×Céth",
+"Q10": "10- Vitesse : je pose v = −dCglu/dt\nOrdre 1 : v = k·Cglu, je pose −dCglu/dt = k·Cglu",
+"Q11": "11- je derive : dCglu/dt = −k·Cglu(0)·e^(−kt)\nC'est la solution.",
+"Q12": "12- ln Cglu = ln Cglu(0) − k·t\nDonc Cglu est proportionnel au temps.",
+"Q13": "13- je lis l'ordonnee a l'origine −2,22 donc Cglu(0) = e^−2,22 = 0,1086 mol/L\nm = 0,1086×1,00×180,0 ≈ 19,5 g\nCoherent avec les 20 g de la recette.",
+"Q14": "14- k = 1,0×10-5 s-1\nt1/2 = ln2/k = 0,693/1,0×10-5 = 69300 s\nLe kefir est une boisson tres agreable.",
+"Q15": "15- Spectre B : bande O–H large\nB = acide citrique, A = citral",
+"Q16": "16- Acetate d'ethyle",
+"Q17": "17- Tache a la meme hauteur que A donc acide citrique."
+},
+"justifications": {
+"Q2": {
+"C1": "Écrit V1 = 0.25, donc en litres au lieu de mL.",
+"C2": "Donne C = 1E-2 mol/L, valeur correcte."
+},
+"Q3": {
+"C1": "Pose la relation d'équivalence avec C×VE et C1×V1.",
+"C2": "Donne VE = C1*V1/C, expression correcte."
+},
+"Q4": {
+"C1": "Écrit nproduit avec C*V, sans justification.",
+"C2": "Ne précise pas l'unité du résultat final."
+},
+"Q6": {
+"C1": "Affirme la diminution sans aucun argument.",
+"C2": "Affirme la diminution sans comparer des grandeurs.",
+"C3": "Justifie la hausse par la hausse elle-même, raisonnement circulaire."
+},
+"Q7": {
+"C1": "Donne VE = 10,8 mL, valeur correcte.",
+"C2": "Écrit la formule complète de Cm avec M(Cl) et V1.",
+"C3": "Calcul juste avec son V1 = 0.25 : 15,3 g/L.",
+"C4": "Ajoute un commentaire hors sujet, sans conclusion sur l'eau."
+},
+"Q8": {
+"C1": "Propose le suivi de la pression de CO2 en récipient fermé."
+},
+"Q9": {
+"C1": "Pas de restant ni de consommé, formule donnée directement.",
+"C2": "Aucune relation stœchiométrique écrite.",
+"C3": "Écrit nglu(t0) + 2×Céth : signe faux, facteur faux."
+},
+"Q10": {
+"C1": "Pose v = −dCglu/dt, définition correcte.",
+"C2": "Ordre 1 avec v = k·Cglu, équation obtenue."
+},
+"Q11": {
+"C1": "Dérivée correcte avec le facteur −k.",
+"C2": "Affirme que c'est la solution sans vérification."
+},
+"Q12": {
+"C1": "Écrit ln Cglu = ln Cglu(0) − k·t, correct.",
+"C2": "Parle de proportionnalité au temps, pas de droite."
+},
+"Q13": {
+"C1": "Lit l'ordonnée −2,22 et calcule Cglu(0) correctement.",
+"C2": "Calcule m ≈ 19,5 g à partir de Cglu(0).",
+"C3": "Compare m aux 20 g de la recette."
+},
+"Q14": {
+"C1": "Donne k = 1,0×10-5 s-1, valeur fausse prise sans document.",
+"C2": "t1/2 seulement en secondes, pas de conversion en heures.",
+"C3": "Commentaire sur la boisson, sans lien avec les 24 h."
+},
+"Q15": {
+"C1": "Mentionne la bande O–H large du spectre B.",
+"C2": "Attribue B à l'acide citrique et A au citral."
+},
+"Q16": {
+"C1": "Donne le solvant sans critère ni justification.",
+"C2": "Choisit l'acétate d'éthyle comme solvant."
+},
+"Q17": {
+"C1": "Tache à la même hauteur que A, identifiée à l'acide citrique."
+}
+},
+"reports_erreur": ["Q7.C3"],
+"ajustement": null
+},
+{
+"eleve_id": "E008",
+"exercice_id": "le-kefir-de-fruit",
+"reponses": {
+"Q2": "2.1 Données : V1 = 250.0 mL ; C = 1E-2 mol/L",
+"Q3": "3.1 soit VE = C1*V1/C. or la conductivitée est la meme a l'equivalance dou les volumes sont egaux",
+"Q4": "4.1 AN : V = 0 → 0 ; V = VE → C*VE*0.001 ; V = Vmax → C*VE*0.001 (reste constant apres VE). conversion mL → L (×0.001)",
+"Q6": "6.1 AN : λ(NO3−) = 7,1 < λ(Cl−) = 7,6 d'ou sigma diminu legerement",
+"Q7": "7.1 Données : C = 1,00×10^-2 mol/L ; V1 = 250,0 mL ; VE = 10,8 mL ; M(Cl) = 35,5 g/mol\nCm = C×VE×M(Cl)/V1\nAN : Cm ≈ 1,00×10^-2 g/L soit tres inferieur a 2 g/L donc utilisable",
+"Q8": "8.1 methode pertinente : suivi de la pression de CO2 en recipient clos",
+"Q9": "9.1 Restant = initial − consommé\n9.2 soit nglu(t) = nglu(t0) + Céth·VBoisson/2",
+"Q10": "10.1 v = −dCglu/dt\n10.2 ordre 1 donc v = k·Cglu d'ou dCglu/dt + k·Cglu = 0",
+"Q11": "11.1 dCglu/dt = Cglu(0)·e^(−kt)\n11.2 AN : dCglu/dt + k·Cglu = 0 donc somme nulle verifiee",
+"Q12": "12.1 ln Cglu = −5,34×10^-6·t − 2,22\n12.2 figure 3 c'est une droite",
+"Q13": "13.1 Données : ord. a l'origine −2,22 donc Cglu(0) = e^−2,22 = 0,1086 mol/L\n13.2 AN : m = 0,1086×1,00×180,0 ≈ 19,5 g\n13.3 soit coherent avec les 20 g de la recette",
+"Q14": "14.1 k = opposé de la pente = 5,34×10^-6 s^-1\n14.2 AN : t1/2 = ln2/k ≈ 1,3×10^5 s ≈ 36 h\n14.3 or 36 h > 24 h donc a 24 h il reste plus de la moitie du sucre, boisson encore sucree",
+"Q15": "15.1 spectre B : bande O–H forte et large vers 3200-3400 cm-1\n15.2 spectre A : pas de bande O–H",
+"Q16": "16.1 criteres : 3 especes solubles dans le solvant et solvant non miscible avec l'eau\n16.2 acetate d'ethyle",
+"Q17": "17.1 tache a la meme hauteur que A donc acide citrique"
+},
+"justifications": {
+"Q2": {
+"C1": "Lit V1 = 250.0 à la ligne 4 du programme.",
+"C2": "Donne C = 1E-2 à la ligne 5."
+},
+"Q3": {
+"C1": "Invoque une égalité de conductivités, sans rapport avec la relation demandée.",
+"C2": "Écrit VE = C1*V1/C, expression correcte."
+},
+"Q4": {
+"C1": "Écrit 0 au départ puis C*VE ensuite, constant après VE.",
+"C2": "Ajoute le ×0.001 pour convertir les mL en L."
+},
+"Q6": {
+"C1": "Affirme la diminution de σ sans parler d'échange d'ions.",
+"C2": "Compare λ(NO3−) et λ(Cl−), conclut à une diminution.",
+"C3": "Ne traite que la phase avant l'équivalence."
+},
+"Q7": {
+"C1": "Donne VE = 10,8 mL, valeur correcte.",
+"C2": "Écrit la formule de Cm avec M(Cl) et V1.",
+"C3": "Recopie 1,00×10^-2 de l'énoncé, valeur fausse.",
+"C4": "Conclut que l'eau est utilisable, bien en dessous de 2 g/L."
+},
+"Q8": {
+"C1": "Propose le suivi de la pression de CO2 en récipient clos."
+},
+"Q9": {
+"C1": "Écrit restant = initial moins consommé, correct.",
+"C2": "Aucune relation entre consommé et néth.",
+"C3": "Met + au lieu de −, erreur algébrique."
+},
+"Q10": {
+"C1": "Écrit v = −dCglu/dt, définition correcte.",
+"C2": "Ordre 1, v = k·Cglu, puis équation différentielle."
+},
+"Q11": {
+"C1": "Dérivée écrite sans le facteur −k.",
+"C2": "Affirme somme nulle, écrit dCglu/dt + k·Cglu = 0."
+},
+"Q12": {
+"C1": "Mélange valeurs numériques et lettres, pas d'expression littérale.",
+"C2": "Signale que la figure 3 est une droite."
+},
+"Q13": {
+"C1": "Lit −2,22 et calcule Cglu(0) = e^−2,22.",
+"C2": "Calcule m ≈ 19,5 g, bon résultat.",
+"C3": "Compare la masse trouvée aux 20 g de la recette."
+},
+"Q14": {
+"C1": "Donne k égal à l'opposé de la pente.",
+"C2": "Calcule t1/2 ≈ 36 h, converti en heures.",
+"C3": "Conclut que la boisson reste sucrée après 24 h."
+},
+"Q15": {
+"C1": "Relève la bande O–H large sur le spectre B.",
+"C2": "Ne conclut pas sur quel spectre correspond à quelle molécule."
+},
+"Q16": {
+"C1": "Critères : espèces solubles et solvant non miscible.",
+"C2": "Propose l'acétate d'éthyle."
+},
+"Q17": {
+"C1": "Tache à la même hauteur que A, donc acide citrique."
+}
+},
+"reports_erreur": [],
+"ajustement": "Q3.C1 : la relation C·VE = C1·V1 est omise, mais VE = C1*V1/C (C2 VALIDÉ) en est la forme réarrangée, statut conservé."
+},
+{
+"eleve_id": "E009",
+"exercice_id": "le-kefir-de-fruit",
+"reponses": {
+"Q2": "2- Je prends V1 = 250.0 mL (ligne 4)\nJ'utilise C = 1E-2 mol/L (ligne 5)",
+"Q3": "",
+"Q4": "4- Je calcule pour V = 0 : nproduit = 0\nPour V = VE et V = Vmax : nproduit = C*VE*0.001 (constant après l'équivalence)\nJ'ai converti les mL en L, donc ×0.001.\nDonc nproduit = [0, C*VE*0.001, C*VE*0.001]",
+"Q6": "6- Je dis que Cl− est remplacé par NO3−. λ(NO3−) = 7,1 < λ(Cl−) = 7,6 donc σ diminue.\nDonc pour V > VE, σ augmente.",
+"Q7": "7- Je lis VE = 10,8 mL (intersection des droites)\nCm = C·VE·M(Cl)/V1 = 1E-2×10,8×35,5/250,0 = 1,5.10^-2 g/L\nDonc eau non utilisable.",
+"Q8": "8- Je suivrais la pression de CO2 en récipient fermé.",
+"Q9": "9- néth = Céth·VBoisson\nDonc consommé = 2·néth = 2·Céth·VBoisson",
+"Q10": "10- v = −dCglu/dt\nJe prends v = k·(Cglu)², donc −dCglu/dt = k·(Cglu)²",
+"Q11": "11- dCglu/dt = −k·Cglu(0)·e^(−kt)\ndCglu/dt + k·Cglu = −k·Cglu(0)·e^(−kt) + k·Cglu(0)·e^(−kt) = 0\nDonc somme nulle vérifiée.",
+"Q12": "12- ln Cglu = ln Cglu(0) − k·t\nSur la figure 3 je vois une droite.",
+"Q13": "13- Je lis l'ordonnée à l'origine −2,22 donc Cglu(0) = e^−2,22 ≈ 0,1086 mol/L\nm = 0,1086×1,00×180,0 ≈ 19,5 g",
+"Q14": "14- k = opposé de la pente = 5,34.10^-6 s^-1\nJe calcule t1/2 = ln2/k ≈ 1,3.10^5 s ≈ 36 h\nDonc après 24 h il reste plus de la moitié du glucose, la boisson reste sucrée.",
+"Q15": "15- Bande O–H large sur le spectre B.\nDonc A = acide citrique et B = citral.",
+"Q16": "16- Critères : les 3 espèces solubles et solvant non miscible avec l'eau.\nJe prends le cyclohexane.",
+"Q17": "17- Une seule tache dans K, c'est le citral."
+},
+"justifications": {
+"Q2": {
+"C1": "Relève V1 = 250.0 mL à la ligne 4.",
+"C2": "Relève C = 1E-2 mol/L à la ligne 5."
+},
+"Q3": {},
+"Q4": {
+"C1": "Écrit nproduit nul pour V = 0, puis C*VE ensuite.",
+"C2": "Précise la conversion des mL en L (×0.001)."
+},
+"Q6": {
+"C1": "Écrit que Cl− est remplacé par NO3−.",
+"C2": "Compare λ(NO3−) et λ(Cl−), conclut à une diminution.",
+"C3": "Donne σ augmente après VE sans argument."
+},
+"Q7": {
+"C1": "Donne VE = 10,8 mL, valeur correcte.",
+"C2": "Écrit la formule de Cm avec M(Cl) et V1.",
+"C3": "Calcule 1,5.10^-2 g/L, valeur correcte.",
+"C4": "Conclut que l'eau n'est pas utilisable."
+},
+"Q8": {
+"C1": "Propose le suivi de la pression de CO2."
+},
+"Q9": {
+"C1": "N'écrit pas restant = initial − consommé.",
+"C2": "Écrit consommé = 2·néth, facteur inversé.",
+"C3": "Écrit néth = Céth·VBoisson, correct."
+},
+"Q10": {
+"C1": "Écrit v = −dCglu/dt, définition correcte.",
+"C2": "Écrit (Cglu)² : ordre 2 à la place de l'ordre 1."
+},
+"Q11": {
+"C1": "Dérivée correcte avec le facteur −k.",
+"C2": "Vérifie que la somme est nulle."
+},
+"Q12": {
+"C1": "Écrit ln Cglu = ln Cglu(0) − k·t, correct.",
+"C2": "Indique que la figure 3 montre une droite."
+},
+"Q13": {
+"C1": "Lit l'ordonnée −2,22 et calcule Cglu(0) correctement.",
+"C2": "Trouve m ≈ 19,5 g, valeur correcte.",
+"C3": "Ne commente pas la comparaison avec la recette."
+},
+"Q14": {
+"C1": "Donne k égal à l'opposé de la pente, correct.",
+"C2": "Calcule t1/2 ≈ 36 h après conversion en heures.",
+"C3": "Conclut sur la boisson, cohérent avec 24 h."
+},
+"Q15": {
+"C1": "Relève la bande O–H large du spectre B.",
+"C2": "Attribue A à l'acide citrique et B au citral."
+},
+"Q16": {
+"C1": "Donne les critères : solubilité et non-miscibilité.",
+"C2": "Choisit le cyclohexane, non miscible à l'eau."
+},
+"Q17": {
+"C1": "Donne le citral pour la tache unique."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E010",
+"exercice_id": "le-kefir-de-fruit",
+"reponses": {
+"Q2": "2.1 - V1 ≈ 10,8 mL\n- C = 1E-2",
+"Q3": "3.1 - à l'équivalence C×VE = C1×V1\n- donc VE = C1*V1/C",
+"Q4": "4.1 - nproduit = [C*V*0.001, C*V*0.001, C*Vmax]\n- conversion mL en L : ×0.001",
+"Q6": "6.1 - λ(NO3−) < λ(Cl−) donc σ diminue\n- σ diminue car σ baisse",
+"Q7": "7.1 - VE ≈ 10,8 mL (intersection)\n- 0.01×10.8/10.8 ≈ 1.10^-2 g/L",
+"Q8": "8.1 - méthode : pression de CO2 ou volume de gaz",
+"Q9": "9.1 - Restant = initial − consommé\n- consommé = néth/2\n- néth = Céth·VBoisson\n- nglu(t) = nglu(t0) − Céth·VBoisson/2",
+"Q10": "10.1 - v = −dCglu/dt\n- v=k.Cglu² donc −dCglu/dt = k.Cglu²",
+"Q11": "11.1 - dCglu/dt = -2k.Cglu(0).e^(-kt)\n- dCglu/dt + k.Cglu ≈ 0 : somme nulle, vérifié",
+"Q12": "12.1 - ln Cglu = ln Cglu(0) − k·t\n- figure 3 : droite",
+"Q13": "13.1 - ord origine −2,22 donc Cglu(0) = e^−2,22 ≈ 0,11 mol/L\n- m ≈ 20 g\n- cohérent avec les 20 g",
+"Q14": "14.1 - k = opposé pente = 5,34.10^-6 s^-1\n- t1/2 = ln2/k ≈ 1,3.10^5 s ≈ 36 h",
+"Q15": "15.1 - justifie par la bande C=O, commune aux deux\n- donc B = acide citrique, A = citral",
+"Q16": "",
+"Q17": "17.1 - même hauteur que A donc acide citrique"
+},
+"justifications": {
+"Q2": {
+"C1": "Donne V1 ≈ 10,8 mL, valeur lue au mauvais endroit.",
+"C2": "Écrit C = 1E-2, valeur correcte."
+},
+"Q3": {
+"C1": "Écrit la relation à l'équivalence avec C×VE.",
+"C2": "Isole VE = C1*V1/C, expression correcte."
+},
+"Q4": {
+"C1": "Écrit C*Vmax pour V = Vmax, sans valeur initiale.",
+"C2": "Ajoute la conversion mL en L (×0.001)."
+},
+"Q6": {
+"C1": "Justifie la diminution par la conclusion elle-même.",
+"C2": "Compare λ(NO3−) et λ(Cl−), conclut à une diminution.",
+"C3": "Oublie toute la phase après l'équivalence."
+},
+"Q7": {
+"C1": "Donne VE ≈ 10,8 mL par intersection, valeur correcte.",
+"C2": "Calcule sans multiplier par la masse molaire.",
+"C3": "Résultat 1.10^-2 g/L, erreur de calculatrice.",
+"C4": "Aucune conclusion sur l'utilisation de l'eau."
+},
+"Q8": {
+"C1": "Propose pression de CO2 ou volume de gaz, méthode pertinente."
+},
+"Q9": {
+"C1": "Écrit restant = initial − consommé, correct.",
+"C2": "Écrit consommé = néth/2, correct.",
+"C3": "Écrit néth = Céth·VBoisson, correct."
+},
+"Q10": {
+"C1": "Écrit v = −dCglu/dt, définition correcte.",
+"C2": "Écrit v = k·Cglu² : ordre 2, pas ordre 1."
+},
+"Q11": {
+"C1": "Dérivée avec le facteur −2k, erreur de coefficient.",
+"C2": "Écrit somme nulle vérifiée et affirme ≈ 0."
+},
+"Q12": {
+"C1": "Écrit ln Cglu = ln Cglu(0) − k·t, correct.",
+"C2": "Signale la droite de la figure 3, correct."
+},
+"Q13": {
+"C1": "Lit −2,22 et calcule Cglu(0) = e^−2,22.",
+"C2": "Écrit m ≈ 20 g, valeur recopiée de l'énoncé.",
+"C3": "Compare à 20 g, cohérent."
+},
+"Q14": {
+"C1": "Donne k égal à l'opposé de la pente.",
+"C2": "Calcule t1/2 ≈ 36 h, bon résultat.",
+"C3": "Ne conclut rien sur la recette."
+},
+"Q15": {
+"C1": "Justifie par la bande C=O, présente sur les deux spectres.",
+"C2": "Attribue B à l'acide citrique, A au citral."
+},
+"Q16": {},
+"Q17": {
+"C1": "Tache à même hauteur que A, donc acide citrique."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+}
+]
