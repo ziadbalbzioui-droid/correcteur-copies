@@ -1,0 +1,452 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1- On sait que la chaîne contient 9 carbones donc le préfixe est non.\n2- Nous avons le groupe carboxyle COOH donc c'est un acide nonanoïque.",
+      "Q2": "1- On sait que d'après le cours, lors d'une dilution la quantité de matière se conserve.\n2- Nous prenons la pipette jaugée et la fiole jaugée, on prélève la solution mère, on la verse dans la fiole, on complète avec de l'eau distillée jusqu'au trait de jauge puis il faut homogénéiser.",
+      "Q3": "On a les réactifs introduits dans les proportions stœchiométriques, c'est ça qui définit l'équivalence.",
+      "Q4": "On sait que la méthode des tangentes permet de trouver VE.\nNous traçons les tangentes puis la parallèle au milieu.\nOn lit VE ≈ 14,4 mL.",
+      "Q5": "1- On a à l'équivalence 1 mole d'acide pour 1 mole de soude (1:1) soit CapS × VS = C × VE.\n2- CapS = 1,00×10-2 × 14,4 / 5,0 = 2,88×10-2 ≈ 2,9×10-2 mol/L\n3- Facteur de dilution 10 donc Cap = 10 × CapS = 2,88×10-1 ≈ 2,9×10-1 mol/L",
+      "Q6": "On a Cm = Cap × M = 0,288 × 158 = 45,5 g/L.",
+      "Q7": "On sait que l'indicateur TA convient car sa zone de virage contient le pH de l'équivalence.",
+      "Q8": "La solution passe de incolore → rose à l'équivalence."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Indique 9 carbones et le préfixe non.",
+        "C2": "Relie le groupe COOH à la terminaison acide oïque."
+      },
+      "Q2": {
+        "C1": "Recite la conservation de la matière sans l'appliquer aux volumes.",
+        "C2": "Cite la pipette jaugée et la fiole jaugée utilisées.",
+        "C3": "Indique compléter au trait de jauge puis homogénéiser."
+      },
+      "Q3": {
+        "C1": "Définit l'équivalence par les proportions stœchiométriques des réactifs."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes pour déterminer VE.",
+        "C2": "Donne VE ≈ 14,4 mL lu sur la courbe."
+      },
+      "Q5": {
+        "C1": "Écrit la relation 1:1 entre CapS, VS, C et VE.",
+        "C2": "Calcule CapS ≈ 2,9×10-2 mol/L.",
+        "C3": "Applique le facteur 10 : Cap ≈ 2,9×10-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Calcule Cm ≈ 45,5 g/L en multipliant Cap par M.",
+        "C2": "Ne compare à aucune référence et ne conclut pas."
+      },
+      "Q7": {
+        "C1": "Ne donne aucune valeur du pH à l'équivalence.",
+        "C2": "Choisit TA dont la zone de virage contient le pH d'équivalence."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose à l'équivalence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "Données : chaîne de 9 carbones, groupe COOH.\n1. préfixe non\n2. acide nonanoïque",
+      "Q2": "Données : fiole 200 mL.\n1. 10 mL prélevés à l'éprouvette → fiole 200 mL (facteur 20)\n2. compléter au trait de jauge et homogénéiser",
+      "Q3": "On a équivalence = réactifs dans proportions stœchiométriques.",
+      "Q4": "Données : d'après le doc 2 : pH = 7 → VE = 7,2 mL.\nVE = volume où le pH change beaucoup.",
+      "Q5": "Données : C = 1,00×10-2 ; VS = 5,0 mL ; VE = 7,2 mL\n0,01 × 7,2 / 5,0 → CapS = 1,44×10-2 mol/L\nCap = CapS = 1,44×10-2 mol/L",
+      "Q6": "Cm = Cap / M = 1,44×10-2 / 158 = 9,1×10-5 g/L\nÇa colle avec 43,06 g/L.",
+      "Q7": "",
+      "Q8": "Incolore → rose."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 9 carbones et le préfixe non.",
+        "C2": "Indique le groupe COOH et acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Prend 10 mL et une fiole de 200 mL, soit un facteur 20.",
+        "C2": "Prélève à l'éprouvette au lieu d'utiliser la verrerie jaugée.",
+        "C3": "Indique compléter au trait de jauge puis homogénéiser."
+      },
+      "Q3": {
+        "C1": "Définit l'équivalence par les proportions stœchiométriques des réactifs."
+      },
+      "Q4": {
+        "C1": "Donne une définition approximative, sans méthode de détermination de VE.",
+        "C2": "Lit VE à pH = 7 et obtient 7,2 mL."
+      },
+      "Q5": {
+        "C1": "Pose le calcul sans écrire la relation à l'équivalence.",
+        "C2": "Calcule CapS = 1,44×10-2 mol/L à partir de son VE.",
+        "C3": "Écrit Cap égal à CapS, sans facteur 10."
+      },
+      "Q6": {
+        "C1": "Divise Cap par M et obtient 9,1×10-5 g/L.",
+        "C2": "Conclut en comparant à 43,06 g/L, sans calculer z."
+      },
+      "Q7": {
+        "C1": "Question non traitée, élément absent.",
+        "C2": "Question non traitée, élément absent."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose à l'équivalence."
+      }
+    },
+    "reports_erreur": ["Q5.C2"],
+    "ajustement": "Q5 C1 : inverser VS et VE rendrait C2 impossible à valider ; relation omise, statut RATÉ conservé, C2 satisfait par report de VE."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1- la chaîne a 8 carbonnes donc préfixe oct\n2- or y a COOH donc acide octanoïque",
+      "Q2": "1- la dilution c'est garder la quantité de matière, c'est le cours\n2- matériel : pipette jaugée + fiole jaugée",
+      "Q3": "1- équivalence c'est quand le réactif limitant est en excès, la fin de la réaction",
+      "Q4": "",
+      "Q5": "1- CapS = C × VS / VE\n2- 0,01 × 5,0 / 14,4 = 3,5×10-1 d'où CapS = 3,5×10-1 mol/L\n3- soit Cap = CapS = 3,5×10-1 mol/L",
+      "Q6": "- Cm = Cap / M = 3,5×10-1 / 158 = 2,2×10-3 g/L\n- d'où ça colle avec 43,06",
+      "Q7": "- pH à l'équivalence environ 7 donc neutre\n- on prend le BBT car c'est neutre",
+      "Q8": "- c'est un phénomène physique, la couleur change"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Compte 8 carbones et donne le préfixe oct.",
+        "C2": "Relie COOH à acide octanoïque."
+      },
+      "Q2": {
+        "C1": "Recite la quantité de matière sans l'appliquer à l'exercice.",
+        "C2": "Cite pipette jaugée et fiole jaugée comme matériel.",
+        "C3": "Ne donne aucune étape, seulement du cours récité."
+      },
+      "Q3": {
+        "C1": "Confond équivalence et excès du réactif limitant."
+      },
+      "Q4": {
+        "C1": "Question non traitée, élément absent.",
+        "C2": "Question non traitée, élément absent."
+      },
+      "Q5": {
+        "C1": "Écrit CapS = C × VS / VE, relation inversée.",
+        "C2": "Donne CapS = 3,5×10-1 mol/L, valeur aberrante non relevée.",
+        "C3": "Donne Cap égal à CapS, sans facteur 10."
+      },
+      "Q6": {
+        "C1": "Divise Cap par M et obtient Cm = 2,2×10-3 g/L.",
+        "C2": "Conclut que ça colle avec 43,06, sans calcul de z."
+      },
+      "Q7": {
+        "C1": "Estime le pH d'équivalence à 7, sans valeur du document.",
+        "C2": "Choisit le BBT parce que la solution est neutre."
+      },
+      "Q8": {
+        "C1": "Réponse vague sur un phénomène physique, sans couleurs."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "Question 1 : Données : chaîne 9 carbones => préfixe non. Groupe COOH => acide nonanoïque.",
+      "Q2": "Question 2 : Données : Vfiole = 10 × Vpipette => pipette jaugée + fiole jaugée adaptées => prélever Vpipette, verser dans la fiole, compléter au trait de jauge et homogénéiser.",
+      "Q3": "Question 3 : Équivalence : réactifs introduits dans les proportions stœchiométriques ⇒ fin du titrage.",
+      "Q4": "Question 4 : Données : méthode des tangentes => VE = 14,4 mL",
+      "Q5": "Question 5 : Données : CapS × VS = C × VE (1:1) => CapS = 1,00.10^-2 × 14,4 / 5,0 = 2,88.10^-2 ≈ 2,9.10^-2 mol/L\nFacteur de dilution 10 => Cap = 10 × CapS = 2,88.10^-1 ≈ 2,9.10^-1 mol/L",
+      "Q6": "Question 6 : Cm = Cap × M = 0,288 × 158 = 45,5 g/L\nz = |45,5 − 43,06| / 1,2 ≈ 2,0 ≤ 2 => cohérent (limite)",
+      "Q7": "Question 7 : pHE ≈ 8,6 => indicateur TA (zone 8,2–9,8 contient pHE).",
+      "Q8": "Question 8 : incolore → rose"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 9 carbones et le préfixe non.",
+        "C2": "Relie le groupe COOH à acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Écrit Vfiole = 10 × Vpipette.",
+        "C2": "Cite pipette jaugée et fiole jaugée adaptées.",
+        "C3": "Indique compléter au trait de jauge et homogénéiser."
+      },
+      "Q3": {
+        "C1": "Définit l'équivalence par les proportions stœchiométriques."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes pour déterminer VE.",
+        "C2": "Donne VE = 14,4 mL."
+      },
+      "Q5": {
+        "C1": "Écrit la relation à l'équivalence, en 1:1.",
+        "C2": "Calcule CapS ≈ 2,9.10^-2 mol/L.",
+        "C3": "Applique le facteur 10 : Cap ≈ 2,9.10^-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Calcule Cm ≈ 45,5 g/L à partir de Cap et M.",
+        "C2": "Donne z ≈ 2,0 ≤ 2 et conclut cohérent, valeur limite."
+      },
+      "Q7": {
+        "C1": "Donne pHE ≈ 8,6 pour l'équivalence.",
+        "C2": "Choisit TA dont la zone contient pHE."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose à l'équivalence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1) ~~La chaine~~ La chaîne contient 9 carbones ⇒ préfixe non\n2) ~~acide~~ groupe COOH ⇒ acide nonanoïque",
+      "Q2": "1) Vfiole = 10 × Vpipette ⇒ ~~pipette~~ pipette jaugée et fiole jaugée adaptées\n2) ~~prélever~~ compléter au trait de jauge et homogénéiser",
+      "Q3": "1) Équivalence ⇒ ~~réaction terminée~~ réactifs introduits dans les proportions stœchiométriques",
+      "Q4": "1) méthode des tangentes ⇒ VE ≈ 14,4 mL",
+      "Q5": "1) relation : ~~CapS × VE~~ CapS × VS = C × VE (1:1)\n2) CapS = 1,00×10^-2 × 14,4 / 5,0 ≈ 2,9×10^-2 mol/L\n3) facteur de dilution 10 ⇒ Cap ≈ 2,9×10^-1 mol/L",
+      "Q6": "1) Cm = Cap × M ≈ 0,288 × 158 ≈ 45,5 g/L\n2) écart = 45,5 − 43,06 ≈ 2,44 g/L ⇒ ~~à comparer~~ à diviser par u(cm) = 1,2 g/L",
+      "Q7": "1) pHE ≈ 8,6 ⇒ 2) ~~BBT~~ indicateur TA (zone 8,2–9,8 contient pHE)",
+      "Q8": "1) incolore → rose"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 9 carbones et le préfixe non, après rature.",
+        "C2": "Relie le groupe COOH à acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Écrit Vfiole = 10 × Vpipette.",
+        "C2": "Cite pipette jaugée et fiole jaugée adaptées.",
+        "C3": "Indique compléter au trait de jauge et homogénéiser."
+      },
+      "Q3": {
+        "C1": "Définit l'équivalence par les proportions stœchiométriques."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE ≈ 14,4 mL."
+      },
+      "Q5": {
+        "C1": "Écrit la relation 1:1 avec CapS, VS, C et VE.",
+        "C2": "Donne CapS ≈ 2,9×10^-2 mol/L.",
+        "C3": "Applique le facteur 10 : Cap ≈ 2,9×10^-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Donne Cm ≈ 45,5 g/L.",
+        "C2": "Calcule l'écart mais la conclusion reste incomplète, sans comparaison finale."
+      },
+      "Q7": {
+        "C1": "Donne pHE ≈ 8,6.",
+        "C2": "Choisit TA dont la zone contient pHE."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "Q1. Données : chaîne à 9 carbones, préfixe non. Groupe COOH, acide nonanoïque.",
+      "Q2": "",
+      "Q3": "Q3. Les réactif sont introduit dans les proportions stœchiométriques.",
+      "Q4": "Q4. Données : pH = 7 => VE = 7,2 mL.",
+      "Q5": "Q5. Données : C = 1,00.10^-2 ; VS = 5,0 mL ; VE = 7,2 mL. Le dosage se fait par pesée donc la masse ne change pas. CapS = 0,01 × 7,2 / 5,0 = 1,44.10^-2 mol/L. Facteur de dilution 10 : Cap = 1,44.10^-1 mol/L.",
+      "Q6": "",
+      "Q7": "Q7. pHE ≈ 8,6 donc on prend TA car sa zone de virage contient pHE.",
+      "Q8": "Q8. La solution change de couleur à l'équivalence."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 9 carbones et le préfixe non.",
+        "C2": "Donne le groupe COOH et acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Question non traitée, élément absent.",
+        "C2": "Question non traitée, élément absent.",
+        "C3": "Question non traitée, élément absent."
+      },
+      "Q3": {
+        "C1": "Donne les proportions stœchiométriques, avec fautes d'accord."
+      },
+      "Q4": {
+        "C1": "Ne donne aucune méthode pour déterminer le volume.",
+        "C2": "Lit VE à pH = 7 et donne 7,2 mL."
+      },
+      "Q5": {
+        "C1": "Argument sans rapport, aucune relation à l'équivalence.",
+        "C2": "Donne CapS = 1,44×10-2 mol/L, valeur non attendue.",
+        "C3": "Applique le facteur 10 à son CapS : Cap = 1,44×10-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Question non traitée, élément absent.",
+        "C2": "Question non traitée, élément absent."
+      },
+      "Q7": {
+        "C1": "Donne pHE ≈ 8,6.",
+        "C2": "Choisit TA dont la zone contient pHE."
+      },
+      "Q8": {
+        "C1": "Définition approximative, sans couleurs précisées."
+      }
+    },
+    "reports_erreur": ["Q5.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1- je calcule : n = 8 donc prefixe oct\n2- COOH donc acide octanoique",
+      "Q2": "1- je calcule le facteur : Vfiole = 10 × Vpipette\n2- j'utilise une pipette jaugee et une fiole jaugee adaptees\n3- on complete au trait de jauge et homogeneiser",
+      "Q3": "1- Equivalence : reactifs dans les proportions stoechiometriques",
+      "Q4": "1- je trace par la methode des tangentes\n2- je lis le volume a pH = 7 : VE = 7,2 mL",
+      "Q5": "1- relation : CapS × VS = C × VE (1:1)\n2- CapS = 0,01 × 7,2 / 5 = 1,44×10-2 mol/L\n3- facteur dilution 10 : Cap = 10 × CapS = 1,44×10-1 mol/L",
+      "Q6": "1- Cm = Cap × M = 0,144 × 158 = 22,8 g/L\n2- donc ca colle avec 43,06 g/L",
+      "Q7": "1- pHE ≈ 8,6\n2- j'utilise TA car sa zone contient pHE",
+      "Q8": "1- incolore → rose"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Compte 8 carbones et donne le préfixe oct.",
+        "C2": "Relie COOH à acide octanoique, terminaison oïque."
+      },
+      "Q2": {
+        "C1": "Écrit Vfiole = 10 × Vpipette.",
+        "C2": "Cite pipette jaugee et fiole jaugee adaptees.",
+        "C3": "Indique compléter au trait de jauge et homogénéiser."
+      },
+      "Q3": {
+        "C1": "Donne les proportions stoechiometriques pour l'équivalence."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Lit VE à pH = 7 et donne 7,2 mL."
+      },
+      "Q5": {
+        "C1": "Écrit la relation 1:1 entre CapS, VS, C et VE.",
+        "C2": "Calcule CapS = 1,44×10-2 mol/L à partir de son VE.",
+        "C3": "Applique le facteur 10 : Cap = 1,44×10-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Calcule Cm = 22,8 g/L à partir de son Cap.",
+        "C2": "Conclut que ça colle sans calculer z."
+      },
+      "Q7": {
+        "C1": "Donne pHE ≈ 8,6.",
+        "C2": "Choisit TA dont la zone contient pHE."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose."
+      }
+    },
+    "reports_erreur": ["Q5.C2", "Q5.C3", "Q6.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1.1 Données : 9 carbones, préfixe non\n1.2 AN : groupe COOH, acide nonanoïque",
+      "Q2": "2.1 Données : Vfiole = 10×Vpipette\n2.2 pipette jaugé et fiole jaugé adapté\n2.3 complèter au trait de jauge et homogénéiser",
+      "Q3": "3.1 AN : pH = 7 car c'est neutre",
+      "Q4": "4.1 méthode des tangentes\n4.2 AN : VE = 14,4 mL",
+      "Q5": "5.1 soit CapS × VS = C × VE (1:1)\n5.2 AN : CapS = 0,01 × 14,4 / 5 = 2,9×10^-2 mol/L\n5.3 facteur 10 d'où Cap = 10 × CapS = 2,9×10^-1 mol/L",
+      "Q6": "6.1 AN : Cm = Cap / M = 0,288 / 158 = 1,8×10^-3 g/L",
+      "Q7": "7.1 indicateur TA car sa zone de virage contient le pH de l'équivalence",
+      "Q8": "8.1 la solution passe de incolore → rose"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 9 carbones et le préfixe non.",
+        "C2": "Relie COOH à acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Écrit Vfiole = 10×Vpipette.",
+        "C2": "Cite pipette jaugé et fiole jaugé adapté.",
+        "C3": "Indique complèter au trait de jauge et homogénéiser."
+      },
+      "Q3": {
+        "C1": "Écrit pH = 7 à la place des proportions stœchiométriques."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE = 14,4 mL."
+      },
+      "Q5": {
+        "C1": "Écrit la relation 1:1 CapS × VS = C × VE.",
+        "C2": "Donne CapS ≈ 2,9×10^-2 mol/L.",
+        "C3": "Applique le facteur 10 : Cap ≈ 2,9×10^-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Divise Cap par M et obtient Cm = 1,8×10^-3 g/L.",
+        "C2": "Aucune valeur de z ni conclusion de comparaison donnée."
+      },
+      "Q7": {
+        "C1": "Ne donne aucune valeur du pH à l'équivalence.",
+        "C2": "Choisit TA dont la zone de virage contient le pH d'équivalence."
+      },
+      "Q8": {
+        "C1": "Donne incolore → rose."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6 C2 : z calculé depuis Cm faux (1,8×10^-3) donnerait ≈ 36, incompatible avec « cohérent » ; critère omis."
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "etude-d-un-herbicide",
+    "reponses": {
+      "Q1": "1- Je compte 9 carbones donc préfixe non.\n2- J'utilise le groupe COOH : acide nonanoïque.\nDonc le nom est acide nonanoïque.",
+      "Q2": "1- Je calcule le facteur : Vfiole = 10 × Vpipette.\n2- J'utilise une pipette jaugée et une fiole jaugée adaptées.\n3- Je complète au trait de jauge et homogénéiser.",
+      "Q3": "1- Je rappelle que la soude est une base forte.\nDonc elle réagit totalement avec l'acide.",
+      "Q4": "1- Avec la méthode des tangentes, je lis le volume à pH = 7.\n2- Donc VE = 7,2 mL.",
+      "Q5": "1- Relation : CapS × VS = C × VE (1:1)\n2- CapS = 0,01 × 7,2 / 5,0 = 1,44.10^-2 mol/L\n3- Facteur de dilution 10 : Cap = 10 × CapS = 1,44.10^-1 mol/L.",
+      "Q6": "1- Cm = Cap × M = 0,144 × 158 = 22,8 g/L.\nConclusion : on a bien Cm ≈ 22,8 g/L.",
+      "Q7": "1- Je choisis l'indicateur TA car sa zone de virage contient le pH de l'équivalence, environ 8,5.",
+      "Q8": "1- Je rappelle que le pH = −log[H3O+]."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Compte 9 carbones et donne le préfixe non.",
+        "C2": "Utilise COOH pour écrire acide nonanoïque."
+      },
+      "Q2": {
+        "C1": "Écrit Vfiole = 10 × Vpipette.",
+        "C2": "Cite pipette jaugée et fiole jaugée adaptées.",
+        "C3": "Indique compléter au trait de jauge et homogénéiser."
+      },
+      "Q3": {
+        "C1": "Parle de la soude comme base forte, hors sujet."
+      },
+      "Q4": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE = 7,2 mL lu à pH = 7."
+      },
+      "Q5": {
+        "C1": "Écrit la relation 1:1 avec CapS, VS, C et VE.",
+        "C2": "Calcule CapS = 1,44.10^-2 mol/L à partir de son VE.",
+        "C3": "Applique le facteur 10 : Cap = 1,44.10^-1 mol/L."
+      },
+      "Q6": {
+        "C1": "Calcule Cm = 22,8 g/L à partir de son Cap.",
+        "C2": "Aucun z calculé ni conclusion de cohérence."
+      },
+      "Q7": {
+        "C1": "Donne un pH d'équivalence d'environ 8,5.",
+        "C2": "Choisit TA car sa zone contient le pH d'équivalence."
+      },
+      "Q8": {
+        "C1": "Rappelle la formule du pH, hors sujet."
+      }
+    },
+    "reports_erreur": ["Q5.C2", "Q5.C3", "Q6.C1"],
+    "ajustement": "Q6 C2 : z calculé depuis Cm reporté (22,8 g/L) donnerait ≈ 17, incompatible avec « cohérent » ; critère omis."
+  }
+]

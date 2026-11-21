@@ -1,0 +1,419 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2- On sait que les OH sont des phénols et les COOH des acides carboxyliques.",
+      "Q3": "",
+      "Q4": "4- Le cours dit qu'un acide réagit avec les ions HO-. Nous avons : il serait titré par la soude : résultat faussé.",
+      "Q5": "5- On sait que le pH du vin est entre 2,70 et 3,70 donc on prend le jaune d'alizarine (zone 1,9 à 3,3).",
+      "Q6": "6- On a le cours : les quantités de matière suivent les coefficients.\nCA = 0,100 × 3,5 / 10,0 = 3,5×10-2 mol/L\nAT = 3,5×10-2 × 150,0 = 5,25 g/L",
+      "Q7": "7- On a moyenne = 34,31 / 10 = 3,431 g/L\nu = s/n = 3,84×10-2 / 10 = 3,84×10-3 ≈ 0,004 g/L\nAT = 3,431 ± 0,004 g/L",
+      "Q8": "",
+      "Q9": "9- Nous avons vu que l'acidité totale s'exprime en équivalent acide tartrique pour les vins d'Alsace."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Parle de phénols pour les OH : famille attendue absente.",
+        "C2": "Cite acides carboxyliques pour les COOH : élément présent."
+      },
+      "Q3": {},
+      "Q4": {
+        "C1": "Cours sur les ions HO- seulement : forme présente au pH du vin absente.",
+        "C2": "Écrit qu'il serait titré par la soude, résultat faussé : présent."
+      },
+      "Q5": {
+        "C1": "Choisit selon le pH du vin : critère pHéq absent.",
+        "C2": "Bleu de bromothymol absent : jaune d'alizarine retenu."
+      },
+      "Q6": {
+        "C1": "Cite les coefficients du cours : relation avec facteur 2 absente.",
+        "C2": "CA = 3,5×10-2 mol/L écrit : élément présent.",
+        "C3": "AT = 5,25 g/L avec 150,0 : valeur 3,4 absente."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 écrite mais u divisé par n : élément absent.",
+        "C2": "AT écrit 3,431 ± 0,004 : écriture 3,43 ± 0,02 absente."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Cite le cours sur l'équivalent acide tartrique, sans rapport ni choix."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q5.C2 : bleu de bromothymol absent car l'erreur imposée (jaune d'alizarine) l'exclut ; Q7 : u écrit par s/n ne permet pas le ± 0,0121 imposé, et la moyenne 3,431 commence inévitablement par 3,43."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2. On sait que OH = phénols ; COOH = acide carboxylique.",
+      "Q3": "3. On sait que l'acide tartrique est un solide. Cf. document 1 : il est soluble dans l'eau.",
+      "Q4": "4. On sait que au pH du vin H2CO3 est la forme présente. Cf. document 1 : les bulles gênent le titrage.",
+      "Q5": "5. Données : pHéq = 7,0 ; zone 6,0 à 7,6. pHéq dans la zone de virage. Bleu de bromothymol.",
+      "Q6": "6. Données : CB = 0,100 ; VA = 5,0 ; VB = 3,5. On sait que CA x VA = CB x VB.\nCA = 0,100 x 3,5 / 5,0 = 0,070 mol/L\nAT = 0,070 x 98,1 = 6,9 g/L",
+      "Q7": "7. Données : s = 3,84×10-2 ; n = 10.\nMoyenne = 3,431 g/L\nu = 0,0384 / √10 = 0,012143 g/L\nAT = 3,431000 ± 0,012143 g/L",
+      "Q8": "8. On a 3,431 - 3,45 = -0,019 g/L. Il faut refaire les mesures à la burette.",
+      "Q9": "9. Données : rapport 150,0/98,1 = 1,53. Diacide donc réponse b."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "OH nommés phénols : famille alcool absente.",
+        "C2": "COOH nommé acide carboxylique : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières 6,4 et 10,3 absentes : réponse hors sujet.",
+        "C2": "Ordre des trois espèces absent, document seulement cité."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Titrage faussé absent, seulement les bulles invoquées."
+      },
+      "Q5": {
+        "C1": "pHéq dans la zone de virage écrit : élément présent.",
+        "C2": "Bleu de bromothymol cité : élément présent."
+      },
+      "Q6": {
+        "C1": "Relation avec facteur 2 absente, seulement CA x VA = CB x VB.",
+        "C2": "CA = 0,070 mol/L : valeur 3,5×10-2 absente.",
+        "C3": "AT = 6,9 g/L : valeur 3,4 absente."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u 0,012 écrits : éléments présents.",
+        "C2": "AT à sept chiffres : écriture 3,43 ± 0,02 absente."
+      },
+      "Q8": {
+        "C1": "Conclusion en accord absente, seulement écart et burette."
+      },
+      "Q9": {
+        "C1": "Rapport 150,0/98,1 et réponse b écrits : éléments présents."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6.C2 et Q6.C3 : erreurs de recopie et de masse molaire non commises, car l'oubli du facteur 2 donne déjà CA = 0,070 et AT = 6,9 g/L."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2- - OH : alcool\n- COOH : acide carboxylique",
+      "Q3": "3- - frontieres a 6,4 et 10,3\n- quand le pH augmante : H2CO3 / HCO3- / CO3^2- d'ou les zones",
+      "Q4": "4- au pH du vin H2CO3 est la forme présente or il serait titre par la soude, resultat faussé",
+      "Q5": "5- - critere : pHeq dans la zone de virage\n- soit bleu de bromothymol",
+      "Q6": "6- - a l'equivalence CA VA = CB VB / 2 (facteur 2 car diacide)\n- CB = 0,010 mol/L soit CA = 0,010 x 3,5 / (2 x 5,0) = 3,5×10-3 mol/L\n- AT = 3,5×10-3 x 98,1 = 0,34 g/L",
+      "Q7": "7- - moyenne = 3,431\n- u = s/√n = 0,0384/3,16 = 0,012 → arrondi 0,02 g/L\n- d'où AT = 3,43 ± 0,02 g/L",
+      "Q8": "8- or 3,43 ≠ 3,45 donc désaccord avec la valeur souhaitée",
+      "Q9": "9- d'où rapport 98,1/150,0 = 0,65 soit c"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "OH écrits alcool, orthographe fautive mais terme présent.",
+        "C2": "COOH écrit acide carboxylique : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières pH 6,4 et 10,3 écrites : éléments présents.",
+        "C2": "Ordre H2CO3, HCO3-, CO3^2- avec pH croissant : présent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Titrage par la soude faussé écrit : élément présent."
+      },
+      "Q5": {
+        "C1": "Critère pHéq dans la zone de virage énoncé : présent.",
+        "C2": "Bleu de bromothymol choisi : élément présent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 écrite : présente.",
+        "C2": "CB recopié faux, CA = 3,5×10-3 : valeur 3,5×10-2 absente.",
+        "C3": "AT = 0,34 g/L issu de CB faux : valeur 3,4 absente."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u arrondi à 0,02 écrits : présents.",
+        "C2": "AT = 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "Désaccord 3,43 ≠ 3,45 écrit : z et accord absents."
+      },
+      "Q9": {
+        "C1": "Rapport inversé 98,1/150,0 et choix c : élément attendu absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "Question 2 : OH => alcool ; COOH => acide carboxylique.",
+      "Q3": "Question 3 : Données : frontières à pKA 6,4 et 10,3. Quand le pH augmente : H2CO3 ⇒ HCO3- ⇒ CO3^2-.",
+      "Q4": "Question 4 : Données : au pH du vin, H2CO3 est la forme présente, or il serait titré par la soude : résultat faussé.",
+      "Q5": "Question 5 : Données : pHéq = 7,0 => critère : pHéq dans la zone de virage => bleu de bromothymol (6,0 à 7,6).",
+      "Q6": "Question 6 : Données : CB = 0,100 mol/L ; VA = 5,0 mL ; VB = 3,5 mL. À l'équivalence : CA.VA = CB.VB / 2 (facteur 2 car H2SO4 diacide).\nCA = 0,100 x 3,5 / (2 x 5,0) = 3,5.10^-2 mol/L\nAT = 3,5.10^-2 x 98,1 ≈ 3,4 g/L",
+      "Q7": "Question 7 : Données : s = 3,84.10^-2 ; n = 10. Moyenne = 3,431 g/L => u = s/√n = 0,0121 => 0,02 g/L (arrondi) soit AT = 3,43 ± 0,02 g/L.",
+      "Q8": "Question 8 : 3,43 ≠ 3,45 => désaccord avec la valeur souhaitée.",
+      "Q9": "Question 9 : => b."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "OH nommés alcool : élément présent.",
+        "C2": "COOH nommés acide carboxylique : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières à pKA 6,4 et 10,3 écrites : présentes.",
+        "C2": "Ordre des espèces quand le pH augmente : présent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Titrage par la soude faussé écrit : élément présent."
+      },
+      "Q5": {
+        "C1": "Critère pHéq dans la zone de virage justifié : présent.",
+        "C2": "Bleu de bromothymol donné avec sa zone : présent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 écrite : présente.",
+        "C2": "CA = 3,5.10-2 mol/L calculé : élément présent.",
+        "C3": "AT ≈ 3,4 g/L obtenu : élément présent."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u de 0,02 écrits : présents.",
+        "C2": "AT = 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "Désaccord 3,43 ≠ 3,45 écrit : z et accord absents."
+      },
+      "Q9": {
+        "C1": "Réponse b donnée sans rapport des masses molaires : argument absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2) Les OH : ~~phénol~~ alcool. Les COOH : acide carboxylique.",
+      "Q3": "3) Les frontières sont ≈ 6,4 et ≈ 10,3 (ce sont les pKA des couples).",
+      "Q4": "4) Au pH du vin (≈ 2,7 à 3,7) H2CO3 est la forme présente ⇒ il serait titré par la soude : résultat faussé.",
+      "Q5": "5) pHéq ≈ 7,0 : il faut que pHéq soit dans la zone de virage ⇒ ~~jaune d'alizarine~~ bleu de bromothymol.",
+      "Q6": "6) CA ≈ 0,100 × 3,5 / 10,0 ≈ 3,5×10^-2 mol/L ⇒ AT ≈ 3,5×10^-2 × 89,1 ≈ 3,1 g/L",
+      "Q7": "7) Moyenne ≈ 3,431 g/L ⇒ AT ≈ 3,43 g/L ; u = s/√n ≈ 0,0121 ≈ 0,02 g/L ⇒ AT ≈ 3,43 ± 0,02 g/L",
+      "Q8": "8) z ≈ |3,43 − 3,45| / 0,02 ≈ 1 (< 2), donc en accord avec la valeur souhaitée.",
+      "Q9": "9) Acide diprotique : on multiplie par 150,0/98,1 ≈ 1,53 ⇒ réponse b."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Alcool pour les OH écrit après rature : élément présent.",
+        "C2": "Acide carboxylique pour les COOH : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières ≈ 6,4 et ≈ 10,3 indiquées : éléments présents.",
+        "C2": "Ordre des trois espèces avec pH croissant : absent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Titrage par la soude faussé écrit : élément présent."
+      },
+      "Q5": {
+        "C1": "Condition pHéq dans la zone de virage écrite : présente.",
+        "C2": "Bleu de bromothymol retenu après rature : élément présent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 non énoncée : absente.",
+        "C2": "CA ≈ 3,5×10^-2 mol/L obtenu : élément présent.",
+        "C3": "AT ≈ 3,1 g/L avec M à 89,1 : valeur 3,4 absente."
+      },
+      "Q7": {
+        "C1": "Moyenne ≈ 3,431 et u ≈ 0,02 écrits : présents.",
+        "C2": "AT ≈ 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "z ≈ 1 (< 2) et accord écrits : éléments présents."
+      },
+      "Q9": {
+        "C1": "Rapport 150,0/98,1 et réponse b écrits : présents."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "",
+      "Q3": "Q3. Données : pKA = 6,4 et 10,3. Les frontieres sont a 6,4 et 10,3. Quand le pH augmente on a CO3^2- puis HCO3- puis H2CO3.",
+      "Q4": "",
+      "Q5": "Q5. Il faut que le pHéq soit dans la zone de virage donc on prend le bleu de bromothymol.",
+      "Q6": "",
+      "Q7": "",
+      "Q8": "",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q2": {},
+      "Q3": {
+        "C1": "Frontières à 6,4 et 10,3 écrites : éléments présents.",
+        "C2": "Ordre inversé quand le pH augmente : élément absent."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Condition pHéq dans la zone de virage énoncée : présente.",
+        "C2": "Bleu de bromothymol choisi : élément présent."
+      },
+      "Q6": {},
+      "Q7": {},
+      "Q8": {},
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2- Nommer les familles fonctionnelles : alcool pour les OH, acide carboxylique pour les COOH.",
+      "Q3": "3- Decrire le diagramme : je calcule les frontieres pH = 6,4 et pH = 10,3. Quand le pH augmente : H2CO3 puis HCO3- puis CO3^2-",
+      "Q4": "4- Au pH du vin, H2CO3 est la forme presente. Donc il faut l'eliminer.",
+      "Q5": "5- Justifier l'indicateur : je calcule pHéq = 7,0. Critère : pHéq dans la zone de virage. J'utilise le bleu de bromothymol.",
+      "Q6": "6- Determiner l'acidite totale AT du vin\nCA = 0,100 x 3,5 / 10,0 = 3,5×10-2 mol/L\nAT = 3,5×10-2 x 98,1 = 3,4 g/L",
+      "Q7": "7- Calculer la moyenne de AT\nj'utilise moyenne = 3,431 g/L\nu = s/√n = 0,0121 g/L arrondi à 0,02 g/L\nAT = 3,43 ± 0,02 g/L",
+      "Q8": "8- Comparer l'acidite moyenne a la valeur souhaitee\nz = |3,43 - 3,45| / 0,02 = 1 (< 2) donc en accord",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Alcool pour les OH énoncé : élément présent.",
+        "C2": "Acide carboxylique pour les COOH : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières pH 6,4 et 10,3 écrites : présentes.",
+        "C2": "Ordre H2CO3, HCO3-, CO3^2- avec pH croissant : présent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Élimination affirmée sans titrage ni résultat faussé : absent."
+      },
+      "Q5": {
+        "C1": "Critère pHéq dans la zone de virage énoncé : présent.",
+        "C2": "Bleu de bromothymol choisi : élément présent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 non écrite : absente.",
+        "C2": "CA = 3,5×10-2 mol/L écrit : élément présent.",
+        "C3": "AT = 3,4 g/L écrit : élément présent."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u arrondi à 0,02 écrits : présents.",
+        "C2": "AT = 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "z = 1 (< 2) et accord écrits : éléments présents."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "1.1 OH = alcool. COOH = acide carboxylique.",
+      "Q3": "1.2 Données : frontiere a 6,4 et 10,3.\nQuand le pH aumente : H2CO3 / HCO3- / CO3^2-",
+      "Q4": "1.3 Au pH du vin H2CO3 est la forme présente. Soit il serait titré par la soude : résultat faussé.",
+      "Q5": "1.4 Données : pHéq = 7,0. Critère : pHéq dans la zone de virage soit bleu de bromothymol (6,0 à 7,6).",
+      "Q6": "1.5 Données : CB = 0,100 mol/L ; VA = 5,0 mL ; VB = 3,5 mL\nÀ l'équivalence : CA.VA = CB.VB / 2, le 2 vient du diacide\nAN : CA = 0,100 x 3,5 / (2 x 5,0) = 3,5×10^-2 mol/L\nAN : AT = 3,5×10^-2 x 98,1 ≈ 3,4 g/L",
+      "Q7": "1.6 Données : s = 3,84×10^-2 ; n = 10\nAN : moyenne = 3,431 g/L\nAN : u = s/√n = 0,0121 g/L soit 0,02 g/L\nAT = 3,43 ± 0,02 g/L",
+      "Q8": "1.7 AN : z ≈ 1 (< 2), donc en accord.",
+      "Q9": "1.8 AN : 98,1/150,0 = 0,654 ; AT_Alsace = 3,0 x 0,654 = 1,96 g/L soit c"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Alcool pour les OH écrit : élément présent.",
+        "C2": "Acide carboxylique pour les COOH écrit : élément présent."
+      },
+      "Q3": {
+        "C1": "Frontières 6,4 et 10,3 données : éléments présents.",
+        "C2": "Ordre H2CO3, HCO3-, CO3^2- quand le pH augmente : présent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Titrage par la soude faussé écrit : élément présent."
+      },
+      "Q5": {
+        "C1": "Critère pHéq dans la zone de virage écrit : présent.",
+        "C2": "Bleu de bromothymol choisi : élément présent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 écrite : présente.",
+        "C2": "CA = 3,5×10^-2 mol/L calculé : élément présent.",
+        "C3": "AT ≈ 3,4 g/L obtenu : élément présent."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u de 0,02 écrits : présents.",
+        "C2": "AT = 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "z ≈ 1 (< 2) et accord écrits : éléments présents."
+      },
+      "Q9": {
+        "C1": "Rapport inversé 98,1/150,0 conduit au choix c : élément attendu absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "acidite-totale-d-un-vin",
+    "reponses": {
+      "Q2": "2- Je rappelle que l'acide tartrique est un solide blanc soluble dans l'eau. Je calcule M = 150,0 g/mol.",
+      "Q3": "3- Je calcule les frontières : pH = 6,4 et pH = 10,3\nQuand le pH augmente on a H2CO3, puis HCO3-, puis CO3^2-\nConclusion : H2CO3 domine à bas pH.",
+      "Q4": "4- Au pH du vin, H2CO3 est la forme présente.\nConclusion : il faut l'éliminer.",
+      "Q5": "5- Je calcule pHéq = 7,0\nCritère : pHéq dans la zone de virage\nJe choisis la phénolphtaléine (zone 8,2 à 10,0).",
+      "Q6": "6- Je calcule CA : à l'équivalence CA x VA = CB x VB / 2 (facteur 2 car H2SO4 est diacide)\nCA = 0,100 x 3,5 / (2 x 5,0) = 3,5.10^-2 mol/L\nJ'utilise M(H2SO4) = 98,1 : AT = 3,5.10^-2 x 98,1 = 3,4 g/L",
+      "Q7": "7- Je calcule la moyenne : 3,431 g/L\nJe calcule u = s/√n avec s = 3,84.10^-2 : u = 0,0121 g/L\nJ'arrondis u à 0,02 g/L\nAT = 3,43 ± 0,02 g/L",
+      "Q8": "8- Je calcule z = |3,43 - 3,45| / 0,02 ≈ 1 (< 2), donc en accord.\nConclusion : 3,43 est en accord avec la valeur souhaitée.",
+      "Q9": "9- Je calcule le rapport 150,0/98,1 ≈ 1,53\nDonc réponse b."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Alcool absent : la copie parle d'acide tartrique, hors sujet.",
+        "C2": "Acide carboxylique absent : réponse hors sujet."
+      },
+      "Q3": {
+        "C1": "Frontières 6,4 et 10,3 calculées : éléments présents.",
+        "C2": "Ordre des trois espèces quand le pH augmente : présent."
+      },
+      "Q4": {
+        "C1": "H2CO3 forme présente au pH du vin : élément présent.",
+        "C2": "Élimination affirmée sans titrage ni résultat faussé : absent."
+      },
+      "Q5": {
+        "C1": "Critère pHéq dans la zone de virage écrit : présent.",
+        "C2": "Phénolphtaléine choisie, bleu de bromothymol absent."
+      },
+      "Q6": {
+        "C1": "Relation à l'équivalence avec facteur 2 écrite : présente.",
+        "C2": "CA = 3,5.10-2 mol/L calculé : élément présent.",
+        "C3": "AT ≈ 3,4 g/L obtenu : élément présent."
+      },
+      "Q7": {
+        "C1": "Moyenne 3,431 et u arrondi à 0,02 écrits : présents.",
+        "C2": "AT = 3,43 ± 0,02 g/L écrit : élément présent."
+      },
+      "Q8": {
+        "C1": "z ≈ 1 (< 2) et accord écrits : éléments présents."
+      },
+      "Q9": {
+        "C1": "Rapport 150,0/98,1 et réponse b écrits : éléments présents."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]

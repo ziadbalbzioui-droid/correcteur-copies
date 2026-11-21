@@ -1,0 +1,191 @@
+[
+{"eleve_id": "E001", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "1- Absorption d'un photon d'énergie suffisante (≥ Egap). Passage de l'électron de la bande de valence à la bande de conduction, d'où le courant.",
+"Q2": "2- Capteur photo d'appareil photo.",
+"Q3": "3- On sait que λ = Egap/(h×c)\nλ = 1,12/(6,63×10-34×3,00×108) = 5,63×1024 m",
+"Q4": "",
+"Q5": "5- η = Pél / Preçue (puissance utile sur puissance reçue).",
+"Q6": "6- On sait que S = 795×220 = 174900 mm²\nNous avons η = 23,76×0,89/(1000×174900) = 1,21×10-4",
+"Q7": "7- Principe : diffraction de l'onde sur le véhicule. La fréquence reçue est décalée car le véhicule bouge.",
+"Q8": "8- On sait que nous avons la fréquence reçue supérieure à la fréquence émise.",
+"Q9": "9- Nous avons v = c×|Δf|/(2×fE) = 3,00×108×2010/(2×24,125×109) ≈ 12,5 m/s ≈ 45 km/h.",
+"Q10": "10- On sait que Δt = 4000/0,79 = 5063 h."
+},
+"justifications": {
+"Q1": {"C1": "Mentionne l'absorption d'un photon d'énergie suffisante (≥ Egap).", "C2": "Décrit le passage de l'électron vers la bande de conduction, donc le courant."},
+"Q2": {"C1": "Cite le capteur photo, application pertinente du phénomène."},
+"Q3": {"C1": "Écrit λ = Egap/(h×c), formule inversée au lieu de h×c/Egap.", "C2": "Aucune conversion des eV en joules, Egap reste en électronvolts.", "C3": "Valeur 1,11×10-6 m omise : formule et conversion fausses la rendent incohérente."},
+"Q5": {"C1": "Écrit η = Pél / Preçue, avec la définition puissance utile sur reçue."},
+"Q6": {"C1": "Pas d'expression Pél et Preçue, calcul direct aux valeurs numériques.", "C2": "Surface donnée en mm² (174900 mm²), sans conversion en m².", "C3": "Résultat 1,21×10-4 : puissance de 10 erronée dans l'application numérique."},
+"Q7": {"C1": "Parle de diffraction, sans nommer l'effet Doppler.", "C2": "Décalage de fréquence lié au mouvement relatif bien décrit."},
+"Q8": {"C1": "Écrit que la fréquence reçue est supérieure à la fréquence émise.", "C2": "Aucune justification donnée pour la conclusion."},
+"Q9": {"C1": "Donne v ≈ 12,5 m/s ≈ 45 km/h, calcul correct.", "C2": "Pas de comparaison avec la valeur de référence 25 km/h."},
+"Q10": {"C1": "Donne Δt = 5063 h : mAh non convertis, puissance de 10 erronée.", "C2": "Aucun commentaire sur la durée nécessaire, pas de comparaison."}
+},
+"reports_erreur": [],
+"ajustement": "Q3.C3 (VALIDÉ) impossible à respecter avec les erreurs C1 et C2 (formule inversée, eV non convertis) : critère raté par omission."
+},
+{"eleve_id": "E002", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "1. Absorption d'un photon d'énergie suffisante (≥ Egap). Passage de l'électron de la bande de valence à la bande de conduction, d'où le courant.",
+"Q2": "2. Fibre optique.",
+"Q3": "3. Données : Egap = 1,12 eV = 1,12×1,60×10-19 J\nλseuil = h·c/Egap = 6,63×10-34×3,00×108/(1,792×10-19) ≈ 1,11×10-6 m",
+"Q4": "4. Il faut λ > λseuil. Silicium non adapté.",
+"Q5": "5. Données : Umax = 23,76 V ; Imax = 0,89 A\nη = 21,1/175",
+"Q6": "6. η = 0,21 = 21 %",
+"Q7": "7. Effet Doppler : l'onde est réfractée par le véhicule qui bouge.",
+"Q8": "8. Véhicule qui se rapproche : λ apparente plus courte.",
+"Q9": "9. Données : c = 3,00×108 ; |Δf| = 2010 Hz ; fE = 24,125×109 Hz\nv = c·|Δf|/(2·fE) = 3,00×108×2010/(2×24,125×109) ≈ 12,5 m/s ≈ 45 km/h",
+"Q10": "10. Données : Q = 4000 ; I = 0,79\nΔt = Q/I = 4000/0,79 ≈ 5063 h\nLargement suffisant, le panneau ne clignote qu'en cas d'excès de vitesse."
+},
+"justifications": {
+"Q1": {"C1": "Cite l'absorption d'un photon d'énergie suffisante (≥ Egap).", "C2": "Décrit le passage de la bande de valence à la bande de conduction."},
+"Q2": {"C1": "Cite la fibre optique, qui n'est pas une application de ce phénomène."},
+"Q3": {"C1": "Pose λseuil = h·c/Egap, formule correcte.", "C2": "Convertit 1,12 eV en joules avec le facteur 1,60×10-19.", "C3": "Obtient λseuil ≈ 1,11×10-6 m, valeur correcte."},
+"Q4": {"C1": "Écrit qu'il faut λ > λseuil, raisonnement inversé.", "C2": "Conclut silicium non adapté, sans appui sur la figure."},
+"Q5": {"C1": "Passe aux valeurs numériques sans écrire l'expression littérale de η."},
+"Q6": {"C1": "Donne seulement η = 0,21, sans expression littérale ni démarche.", "C2": "Aucune surface en m² écrite, seulement le résultat final.", "C3": "Résultat 21 % sans démarche : η ≈ 12 % absent."},
+"Q7": {"C1": "Cite l'effet Doppler, terme correct.", "C2": "Parle de réfraction, décalage de fréquence non mentionné."},
+"Q8": {"C1": "Pas de conclusion sur la fréquence reçue.", "C2": "Justifie par le rapprochement et λ apparente plus courte."},
+"Q9": {"C1": "Obtient v ≈ 12,5 m/s ≈ 45 km/h, calcul correct.", "C2": "Aucune comparaison avec 25 km/h n'est donnée."},
+"Q10": {"C1": "Obtient Δt = 5063 h, mAh non convertis en Ah.", "C2": "Commentaire pertinent sur le clignotement en cas d'excès de vitesse."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E003", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "1- Absorsion d'un photon d'énergie suffisante (≥ Egap)\n- or l'électron passe de la bande de valence à la bande de conduction, d'où le courant",
+"Q2": "2- Capteur photo\n- or détecteur de lumière",
+"Q3": "3- Egap = 1,12 eV = 1,12×1,60×10-19 J\n- λ = Egap/(h×c)\n- soit λ = 1,792×10-19/(6,63×10-34×3,00×108) = 9,01×105 m",
+"Q4": "",
+"Q5": "",
+"Q6": "6- Données : Umax = 23,76 V ; Imax = 0,98 A\n- S = 795×220×2 (épaisseur 2 mm) = 349800 mm²\n- η = 23,76×0,98/(1000×349800) = 6,66×10-8",
+"Q7": "",
+"Q8": "8- Fréquence reçue supérieure à la fréquence émise\n- or d'après le cours, la fréquence change quand émetteur et récepteur bougent",
+"Q9": "9- v = c×|Δf|/fE = 3,00×108×2010/24,125×109 = 25 m/s soit 90 km/h\n- d'où 25 m/s > 25 km/h",
+"Q10": "10- Q = 4000 mAh = 4 Ah\n- Δt = Q/I = 4/0,79 ≈ 5,1 h\n- soit suffisant car le panneau clignote seulement en cas d'excès de vitesse"
+},
+"justifications": {
+"Q1": {"C1": "Écrit l'absorption d'un photon d'énergie suffisante, orthographe approximative.", "C2": "Décrit le passage de l'électron vers la bande de conduction, d'où le courant."},
+"Q2": {"C1": "Cite le capteur photo, application pertinente."},
+"Q3": {"C1": "Écrit λ = Egap/(h×c), formule inversée.", "C2": "Convertit 1,12 eV en joules, soit 1,12×1,60×10-19 J.", "C3": "Résultat 9,01×105 m : calcul juste mais sur expression fausse."},
+"Q6": {"C1": "Inclut une épaisseur de 2 mm, non donnée, dans la surface.", "C2": "Surface en mm² (349800 mm²), sans conversion en m².", "C3": "Recopie Imax = 0,98 A au lieu de 0,89 ; η = 6,66×10-8."},
+"Q8": {"C1": "Écrit fréquence reçue supérieure à la fréquence émise.", "C2": "Récite le cours sur le décalage, sans l'appliquer au véhicule."},
+"Q9": {"C1": "Obtient 25 m/s ; facteur 2 oublié, donc v faux.", "C2": "Compare 25 m/s à 25 km/h, unités incompatibles."},
+"Q10": {"C1": "Convertit 4000 mAh en 4 Ah et obtient Δt ≈ 5,1 h.", "C2": "Commentaire pertinent : panneau clignote seulement en cas d'excès de vitesse."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E004", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "Question 1 : Absorption d'un photon d'énergie suffisante (≥ Egap) ⇒ passage de l'électron de la bande de valence à la bande de conduction, d'où le courant.",
+"Q2": "Question 2 : Capteur photo (appareil photo).",
+"Q3": "Question 3 : Données : Egap = 1,12 eV = 1,12×1,60.10^-19 J\nλseuil = h×c/Egap = 6,63.10^-34×3,00.10^8/(1,792.10^-19) ≈ 1,11×10^-6 m",
+"Q4": "Question 4 : L'essentiel du spectre solaire est à λ < 1 110 nm ⇒ ces longueurs d'onde sont utiles.",
+"Q5": "Question 5 : η = Preçue / Pél",
+"Q6": "Question 6 : Données : Umax = 23,76 V ; Imax = 0,89 A ; Ps = 1000 W/m² ; S = 0,795×0,220 = 0,175 m²\nPél = Umax×Imax = 21,15 W ; Preçue = Ps×S = 175 W\nη = 21,15/175 ≈ 0,121 ⇒ η ≈ 12 %, conforme.",
+"Q7": "Question 7 : Effet Doppler ⇒ décalage de fréquence dû au mouvement relatif source/récepteur.",
+"Q8": "Question 8 : Le véhicule s'approche ⇒ λ apparente plus courte ⇒ fréquence reçue supérieure.",
+"Q9": "Question 9 : Données : c = 3,00.10^8 m/s ; |Δf| = 2010 Hz ; fE = 24,125.10^9 Hz\nv = c×|Δf|/(2×fE) = 3,00.10^8×2010/(2×24,125.10^9) ≈ 12,5 m/s ≈ 45 km/h ⇒ 45 km/h > 25 km/h ⇒ le panneau s'allume.",
+"Q10": "Question 10 : Q = 4 000 mAh = 4,000 Ah ⇒ Δt = Q/I = 4,000/0,79 ≈ 5,1 h"
+},
+"justifications": {
+"Q1": {"C1": "Mentionne l'absorption d'un photon d'énergie suffisante (≥ Egap).", "C2": "Décrit le passage vers la bande de conduction, d'où le courant."},
+"Q2": {"C1": "Cite le capteur photo comme application pertinente."},
+"Q3": {"C1": "Écrit λseuil = h×c/Egap, formule correcte.", "C2": "Convertit 1,12 eV en joules avec le facteur 1,60×10-19.", "C3": "Obtient λseuil ≈ 1,11×10-6 m, valeur correcte."},
+"Q4": {"C1": "Écrit que l'essentiel du spectre est à λ < 1 110 nm.", "C2": "Écrit seulement que ces longueurs d'onde sont utiles, sans conclure sur le silicium."},
+"Q5": {"C1": "Écrit η = Preçue / Pél, fraction inversée."},
+"Q6": {"C1": "Écrit Pél = Umax×Imax et Preçue = Ps×S, sans erreur.", "C2": "Calcule la surface en m² à partir de 0,795×0,220.", "C3": "Obtient η ≈ 12 %, conforme au fabricant."},
+"Q7": {"C1": "Nomme l'effet Doppler.", "C2": "Décrit le décalage de fréquence dû au mouvement relatif source/récepteur."},
+"Q8": {"C1": "Écrit fréquence reçue supérieure en conclusion.", "C2": "Justifie par le rapprochement et une λ apparente plus courte."},
+"Q9": {"C1": "Obtient v ≈ 12,5 m/s ≈ 45 km/h, calcul correct.", "C2": "Compare 45 km/h à 25 km/h, conclut que le panneau s'allume."},
+"Q10": {"C1": "Convertit 4 000 mAh en 4,000 Ah, obtient Δt ≈ 5,1 h.", "C2": "Aucun commentaire sur la durée obtenue."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E005", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "1) ~~Un photon arrive~~ Absorption d'un photon d'énergie suffisante (≥ Egap) => passage de l'électron de la bande de valence à la bande de conduction, d'où le courant.",
+"Q2": "2) ~~Radar~~ Capteur photo (appareil photo).",
+"Q3": "3) Egap = 1,12 eV = 1,12×1,60×10^-19 J\n~~λ = Egap/h×c~~ λseuil = h×c/Egap ≈ 1,11×10^-6 m",
+"Q4": "4) L'essentiel du spectre solaire est à λ < 1 110 nm => Photons suffisamment énergétiques : silicium adapté.",
+"Q5": "5) η = Pél / Preçue (puissance utile sur puissance reçue).",
+"Q6": "6) Pél = Umax×Imax ≈ 21,15 W\nPreçue = Ps×S ≈ 175 W avec S = 0,795×0,220 ≈ 0,175 m²\n~~η ≈ 0,12~~ η ≈ 12 %, conforme.",
+"Q7": "7) Effet Doppler => décalage de fréquence dû au mouvement relatif source/récepteur.",
+"Q8": "8) Le véhicule se rapproche => λ apparente plus courte => fréquence reçue supérieure.",
+"Q9": "9) v = c×|Δf|/fE ≈ 25 m/s ≈ 90 km/h\n90 km/h > 25 km/h => le panneau s'allume.",
+"Q10": "10) ~~Q = 4000 mAh~~ Q = 4000 mAh = 4 Ah => Δt = Q/I ≈ 5,1 h\nDurée largement suffisante puisque le panneau ne clignote qu'en cas d'excès de vitesse."
+},
+"justifications": {
+"Q1": {"C1": "Décrit l'absorption d'un photon d'énergie suffisante (≥ Egap).", "C2": "Décrit le passage vers la bande de conduction, donc le courant."},
+"Q2": {"C1": "Cite le capteur photo comme application pertinente."},
+"Q3": {"C1": "Écrit λseuil = h×c/Egap après une écriture barrée.", "C2": "Convertit 1,12 eV en joules : 1,12×1,60×10^-19 J.", "C3": "Obtient λseuil ≈ 1,11×10^-6 m, valeur correcte."},
+"Q4": {"C1": "Écrit que l'essentiel du spectre est à λ < 1 110 nm.", "C2": "Conclut photons suffisamment énergétiques et silicium adapté."},
+"Q5": {"C1": "Écrit η = Pél / Preçue, puissance utile sur reçue."},
+"Q6": {"C1": "Écrit Pél = Umax×Imax et Preçue = Ps×S.", "C2": "Calcule la surface en m² à partir de 0,795×0,220.", "C3": "Obtient η ≈ 12 %, conforme au fabricant."},
+"Q7": {"C1": "Nomme l'effet Doppler.", "C2": "Décrit le décalage de fréquence dû au mouvement relatif."},
+"Q8": {"C1": "Écrit fréquence reçue supérieure.", "C2": "Justifie par le rapprochement et une λ apparente plus courte."},
+"Q9": {"C1": "Obtient v ≈ 25 m/s ≈ 90 km/h, facteur 2 oublié.", "C2": "Compare 90 km/h à 25 km/h, conclut que le panneau s'allume."},
+"Q10": {"C1": "Convertit 4000 mAh en 4 Ah, obtient Δt ≈ 5,1 h.", "C2": "Commentaire pertinent sur la durée suffisante pour le clignotement."}
+},
+"reports_erreur": ["Q9.C2"],
+"ajustement": null
+},
+{"eleve_id": "E006", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "Q1. Il y a absorption d'un photon d'énergie suffisente (≥ Egap). L'électron passe de la bande de valence à la bande de conduction, d'où le courant.",
+"Q2": "Q2. Un capteur photo.",
+"Q3": "Q3. Données : Egap = 1,12 eV ; h = 6,63.10^-34 ; c = 3,00.10^8\nλ = Egap/(h.c) = 1,12/6,63.10^-34×3,00.10^8 ≈ 5,07.10^41 m",
+"Q4": "Q4. Doc 2 : l'essentiel est à λ > 1 110 nm, donc Photons suffisamment énergétiques : silicium adapté.",
+"Q5": "Q5. η = Pél / Preçue (puissance utile sur puissance reçue).",
+"Q6": "Q6. Données : Umax = 23,76 V ; Imax = 0,89 A.\nS = 0,795×0,220 = 0,1749 m². Puissance reçue = 1000×0,1749×0,001 (épaisseur 1 mm) = 0,175 W\nη = 23,76×0,89/0,175 = 120,83657",
+"Q7": "Q7. C'est la diffraction. Il y a un décalage de fréquence dû au mouvement relatif source/récepteur.",
+"Q8": "Q8. La voiture se rapproche, longueur d'onde apparente plus courte.",
+"Q9": "",
+"Q10": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit absorption d'un photon d'énergie suffisante, avec fautes d'orthographe.", "C2": "Décrit le passage de l'électron vers la bande de conduction."},
+"Q2": {"C1": "Cite le capteur photo, application pertinente."},
+"Q3": {"C1": "Écrit λ = Egap/(h.c), formule inversée.", "C2": "Aucune conversion des eV en joules.", "C3": "Résultat 5,07.10^41 m par erreur de parenthèses, non vérifié."},
+"Q4": {"C1": "Interprète mal le document : place l'essentiel au-dessus de 1 110 nm.", "C2": "Conclut photons suffisamment énergétiques et silicium adapté."},
+"Q5": {"C1": "Écrit η = Pél / Preçue, définition correcte."},
+"Q6": {"C1": "Surface reçue calculée avec une épaisseur de 1 mm ajoutée.", "C2": "Surface en m² : 0,1749 m² calculée à partir de 0,795×0,220.", "C3": "Recopie 120,83657 à sept chiffres, valeur fausse à cause de l'épaisseur."},
+"Q7": {"C1": "Parle de diffraction, sans nommer l'effet Doppler.", "C2": "Décrit le décalage de fréquence dû au mouvement relatif."},
+"Q8": {"C1": "Pas de conclusion sur la fréquence reçue.", "C2": "Justifie par le rapprochement et une longueur d'onde apparente plus courte."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E007", "exercice_id": "installation-d-un-panneau-routier",
+"reponses": {
+"Q1": "",
+"Q2": "2- Autre application : capteur photo (appareil photo)",
+"Q3": "3- Calculer lambda seuil : je calcule lambda seuil = h×c/Egap\nEgap = 1,12 eV = 1,12×1,60×10-19 J\nlambda seuil = 6,63×10-34×3,00×108/(1,12×1,60×10-19)\nlambda seuil ≈ 1,11×10-6 m",
+"Q4": "4- Indiquer si le silicium est adapte : L'essentiel du spectre solaire est a λ < 1 110 nm.\nPhotons suffisamment energetiques : silicium adapte.",
+"Q5": "5- eta = Pel / Precue (puissance utile / puissance recue)",
+"Q6": "6- Calculer eta : S = 0,1749\neta = 21,15/174,9 = 0,121\neta ≈ 12 %, conforme",
+"Q7": "7- Effet Doppler : decalage de frequence du au mouvement relatif source/recepteur.",
+"Q8": "8- Je conclus : frequence recue superieure. Justification : le vehicule se rapproche, lambda apparente plus courte.",
+"Q9": "9- Je calcule v = c×|Δf|/fE = 3,00×108×2010/24,125×109 = 25 m/s = 90 km/h\nje compare 25 m/s > 25 km/h",
+"Q10": "10- Q = 4000 mAh = 4 Ah\nje calcule Δt = Q/I = 4/0,79 = 5,1 h\nDuree suffisante, le panneau ne clignote qu'en cas d'exces de vitesse."
+},
+"justifications": {
+"Q2": {"C1": "Cite le capteur photo, application pertinente."},
+"Q3": {"C1": "Écrit λseuil = h×c/Egap, formule correcte.", "C2": "Convertit 1,12 eV en joules, 1,12×1,60×10-19 J.", "C3": "Donne lambda seuil ≈ 1,11×10-6 m, valeur correcte."},
+"Q4": {"C1": "Écrit que l'essentiel du spectre est à λ < 1 110 nm.", "C2": "Conclut photons suffisamment énergétiques et silicium adapté."},
+"Q5": {"C1": "Écrit η = Pel / Precue, puissance utile sur reçue."},
+"Q6": {"C1": "Pas d'expression Pél et Preçue, valeurs numériques mélangées à S.", "C2": "Donne S = 0,1749 sans unité m².", "C3": "Écrit η ≈ 12 %, conforme : résultat correct."},
+"Q7": {"C1": "Nomme l'effet Doppler.", "C2": "Décrit le décalage de fréquence dû au mouvement relatif."},
+"Q8": {"C1": "Écrit fréquence reçue supérieure.", "C2": "Justifie par le rapprochement et une λ apparente plus courte."},
+"Q9": {"C1": "Donne v = 25 m/s = 90 km/h, facteur 2 oublié.", "C2": "Compare 25 m/s à 25 km/h, unités mélangées."},
+"Q10": {"C1": "Convertit 4000 mAh en 4 Ah, Δt ≈ 5,1 h.", "C2": "Commentaire pertinent sur le clignotement en cas d'excès de vitesse."}
+},
+"reports_erreur": [],
+"ajustement": null
+}
+]
