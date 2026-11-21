@@ -1,0 +1,52 @@
+[
+{"eleve_id": "E009", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+ "reponses": {
+  "Q1": "1- Je pense que l'ouverture doit être très grande devant λ pour observer la diffraction.",
+  "Q2": "2- J'utilise θ = λ/ℓ avec θ en radians.",
+  "Q3": "3- Dans le triangle rectangle : tan θ = (d/2)/D\nDonc θ ≈ d/(2D)",
+  "Q4": "4- λ = 650 nm = 650.10^-9 m ; d = 6,0 mm = 6,0.10^-3 m\nℓ = λD/d = 650.10^-9 × 3,00 / 6,0.10^-3 = 3,3.10^-4 m\nConclusion : ℓ = 0,33 mm",
+  "Q5": "5- u(ℓ) = 0,33 × √((0,5/6,0)² + (0,01/3,00)²) = 0,33 × 0,083 ≈ 0,027 m\n|0,33 − 0,55| / 0,027 ≈ 8,1\n8,1 > 2",
+  "Q6": "6- Sans Mostiglass T1 ≈ T2 donc écart nul.\nAvec : 32 − 27 = 5 °C d'écart.\nConclusion : l'air sort plus frais avec la Mostiglass, c'est utile.",
+  "Q7": "7- Je calcule v1·S1 = v2·S2 donc v1 = v2.",
+  "Q8": "8- J'utilise v1·S0 = vA·SA = vB·SB\nvA = 2,0×4,0.10^-2 / 1,8.10^-3 ≈ 44 m/s\nvB = 2,0×4,0.10^-2 / 0,95.10^-4 = 842 m/s",
+  "Q9": "9- J'utilise Δp = ½ρ × (vA²/vB²) = 0,6 × (44²/842²) ≈ 1,6.10^-3 Pa\nT = 32 + 273 = 305 K\nΔT = T × Δp / pA = 305 × 1,6.10^-3 / 1,01.10^5 ≈ 4,8.10^-6 K"
+ },
+ "justifications": {
+  "Q1": {"C1": "Affirme que l'ouverture doit être très grande devant λ, sans comparaison."},
+  "Q2": {"C1": "Écrit θ = λ/ℓ comme relation de départ.", "C2": "Précise que θ est en radians."},
+  "Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Déduit θ ≈ d/(2D) de l'approximation.", "C3": "Aucune combinaison avec λ/ℓ, relation finale absente."},
+  "Q4": {"C1": "Donne ℓ ≈ 0,33 mm en oubliant le facteur 2.", "C2": "Convertit nm et mm en m, unité m donnée."},
+  "Q5": {"C1": "Écrit u(ℓ) ≈ 0,027 m, unités mm et m mélangées.", "C2": "Calcule le quotient ≈ 8,1 à partir de son ℓ.", "C3": "Écrit 8,1 > 2 sans conclure sur la compatibilité."},
+  "Q6": {"C1": "Donne écart ≈ 0 sans Mostiglass, ≈ 5 °C avec.", "C2": "Conclut que l'air est rafraîchi, utilité confirmée."},
+  "Q7": {"C1": "Écrit v1·S1 = v2·S2 puis conclut v1 = v2.", "C2": "Conclut v1 = v2 sans mentionner une section constante."},
+  "Q8": {"C1": "Écrit v1·S0 = vA·SA = vB·SB.", "C2": "Donne vA ≈ 44 m/s.", "C3": "Donne vB = 842 m/s, puissance de 10 fausse sur SB."},
+  "Q9": {"C1": "Écrit Δp = ½ρ(vA²/vB²), rapport inversé.", "C2": "Donne Δp positif ≈ 1,6.10^-3 Pa, sans signe négatif.", "C3": "Convertit T en K : 32 + 273 = 305 K.", "C4": "Calcule ΔT ≈ 4,8.10^-6 K à partir de ses valeurs.", "C5": "Aucune comparaison aux 5 °C, aucune critique."}
+ },
+ "reports_erreur": ["Q5.C2", "Q9.C4"],
+ "ajustement": "Q3.C3 omis : la relation finale ℓ = 2λD/d ne peut pas être recopiée sans être déduite. Q5.C3 : le quotient 8,1 ne permet pas de conclure compatible. Q9.C2 : Δp reste positif avec les valeurs reportées."},
+{"eleve_id": "E010", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+ "reponses": {
+  "Q1": "1.1 - ouverture comparable à λ, ou < 100λ environ",
+  "Q2": "1.2 - θ = λ/ℓ\n- θ en radians",
+  "Q3": "1.3 - la diffraction est un phénomène d'ondes\n- les fentes donnent des interférences\n- la lumière se propage en ligne droite",
+  "Q4": "1.4 - ℓ ≈ 6,5×10^-4 m\n- 650 nm = 650×10^-9 m\n- 6,0 mm = 6,0×10^-3 m",
+  "Q5": "1.5 - u(ℓ) ≈ 0,06 mm\n- z = 0,10/0,06 ≈ 0,17\n- Donc compatible",
+  "Q6": "1.6 - sans Mostiglass écart ≈ 0\n- avec Mostiglass 32 − 27 ≈ 5 °C",
+  "Q7": "1.7 - v1·S1 = v2·S2\n- section constante S0, donc v1 = v2",
+  "Q8": "",
+  "Q9": ""
+ },
+ "justifications": {
+  "Q1": {"C1": "Donne l'ordre de grandeur : ouverture ≈ λ, ou < 100λ."},
+  "Q2": {"C1": "Écrit θ = λ/ℓ en tiret.", "C2": "Précise θ en radians."},
+  "Q3": {"C1": "Parle de diffraction en général, pas de tan θ.", "C2": "Aucune relation entre θ, d et D donnée.", "C3": "Aucune combinaison avec λ/ℓ, réponse hors sujet."},
+  "Q4": {"C1": "Donne ℓ ≈ 6,5×10^-4 m sans démarche.", "C2": "Convertit nm et mm en m, unité m indiquée."},
+  "Q5": {"C1": "Écrit u(ℓ) ≈ 0,06 mm.", "C2": "Calcule un quotient ≈ 0,17 : erreur de calculatrice.", "C3": "Conclut compatible car 0,17 < 2."},
+  "Q6": {"C1": "Donne écart ≈ 0 sans, ≈ 5 °C avec.", "C2": "Ne conclut pas sur l'intérêt de la Mostiglass."},
+  "Q7": {"C1": "Écrit v1·S1 = v2·S2.", "C2": "Donne section constante S0 et v1 = v2."},
+  "Q8": {"C1": "Question non traitée, réponse vide.", "C2": "Question non traitée, réponse vide.", "C3": "Question non traitée, réponse vide."},
+  "Q9": {"C1": "Question non traitée, réponse vide.", "C2": "Question non traitée, réponse vide.", "C3": "Question non traitée, réponse vide.", "C4": "Question non traitée, réponse vide.", "C5": "Question non traitée, réponse vide."}
+ },
+ "reports_erreur": [],
+ "ajustement": null}
+]
