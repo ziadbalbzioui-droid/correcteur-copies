@@ -1,0 +1,455 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "mesure-de-l-epaisseur-d-un-film-alimentaire",
+    "reponses": {
+      "Q1": "1- On sait que le condenseature se charge peu à peu quand l'interupteur est fermé, c'est un phénomène bien connu.\nD'après la loi d'Ohm : uR = R·i\nNous avons i = C·duC/dt\nOn a donc duC/dt + uC/τ = E/τ avec τ = R/C",
+      "Q2": "2- On sait que dans le cours la tension finale du condensateur est égale à la force électromotrice du générateur.\nDonc on a A = E",
+      "Q3": "3- On a uC(τ) = E(1 − e^−1)\nDonc uC(τ) ≈ 0,6·E",
+      "Q4": "4- On sait que τ se lit sur la courbe.\nMéthode : abscisse du point d'ordonnée 3,1 V\nNous utilisons 0,37×E pour le point lu sur la figure\nDonc τ ≈ 70 µs",
+      "Q5": "5- On a C = τ/R\nConversions : 70 µs = 70×10-6 s et 1,00 kΩ = 1,00×103 Ω\nC = 70×10-6/1,00×103 = 7,0×10-8 F\nDonc C ≈ 70 nF",
+      "Q6": "",
+      "Q7": "7- On a z = |17 − 7,6|/1,0 ≈ 9\nConclusion : Désaccord.",
+      "Q8": "8- On sait que la capacité dépend de la permittivité du diélectrique et de la surface.\nCas efilm = 0 : C' = ε0·εr,air·S/eair\nPour l'autre cas on a C' = ε0·S/(εr,film·efilm)",
+      "Q9": "",
+      "Q10": "",
+      "Q11": "11- On a δ = k·λ avec k entier",
+      "Q12": "",
+      "Q13": "",
+      "Q14": "14- On sait que p est une fonction affine de 1/λ.\nL'ordonnée à l'origine 0,51 ≈ ½ donc Cohérent.",
+      "Q15": "15- On a 22 443 nm soit 22,4 µm, donc efilm = 7,6 µm, valeur de référence, c'est logique.\nUnité cohérente (nm → µm) : 22 443 nm = 22,4 µm\nComparaison avec 7,6 µm et avec les autres méthodes : ça colle bien."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Récite le cours du condensateur sans lien avec la question posée.",
+        "C2": "Cite la loi d'Ohm et écrit i = C·duC/dt.",
+        "C3": "Écrit la forme duC/dt + uC/τ = E/τ demandée.",
+        "C4": "Donne τ = R/C, rapport inversé."
+      },
+      "Q2": {
+        "C1": "Récite le cours sur la tension finale, sans appliquer l'équation.",
+        "C2": "Conclut A = E."
+      },
+      "Q3": {
+        "C1": "Écrit uC(τ) = E(1 − e^−1), expression littérale correcte.",
+        "C2": "Donne ≈ 0,6·E, valeur numérique recopiée inexacte."
+      },
+      "Q4": {
+        "C1": "Utilise 0,37×E pour lire le point, sans valeur de uC(τ).",
+        "C2": "Donne la méthode de l'abscisse au point d'ordonnée 3,1 V.",
+        "C3": "Donne τ ≈ 70 µs lu sur la figure."
+      },
+      "Q5": {
+        "C1": "Écrit C = τ/R, relation correcte.",
+        "C2": "Donne ≈ 70 nF avec conversions des µs et des kΩ."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Calcule z ≈ 9 à partir de |17 − 7,6| / 1,0.",
+        "C2": "Passe directement à la conclusion, sans étape intermédiaire.",
+        "C3": "Conclut Désaccord."
+      },
+      "Q8": {
+        "C1": "Récite la dépendance de C au diélectrique, sans cas limite.",
+        "C2": "Écrit C' = ε0·S/(εr,film·efilm), expression fausse pour le film.",
+        "C3": "Traite le cas efilm = 0.",
+        "C4": "Écrit l'expression correcte de C' pour l'air seul."
+      },
+      "Q9": {},
+      "Q10": {},
+      "Q11": {
+        "C1": "Donne δ = k·λ avec k entier."
+      },
+      "Q12": {},
+      "Q13": {},
+      "Q14": {
+        "C1": "Affirme que p est une fonction affine de 1/λ.",
+        "C2": "Relève l'ordonnée à l'origine 0,51, proche de ½.",
+        "C3": "Conclut Cohérent."
+      },
+      "Q15": {
+        "C1": "Justifie efilm par la valeur attendue, raisonnement circulaire.",
+        "C2": "Écrit efilm = 7,6 µm, valeur recopiée de l'énoncé.",
+        "C3": "Convertit 22 443 nm en µm, unité cohérente.",
+        "C4": "Compare avec 7,6 µm et les autres méthodes."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "mesure-de-l-epaisseur-d-un-film-alimentaire",
+    "reponses": {
+      "Q1": "1. Données : E = 4,9 V ; R = 1,00 kΩ\nOn sait que Loi des mailles : E = uR + uC\nuR = R·i → i = C·uC\n→ 4,9 = 1,00×103·i + uC\n→ τ = R/C",
+      "Q2": "2. uC(0) = 0 → A = 0",
+      "Q3": "3. uC(τ) = E(1 + e^−1)\n→ ≈ 0,63·E",
+      "Q4": "4. Données : uC(τ) ≈ 3,1 V d'après le doc 2\nMéthode : abscisse du point d'ordonnée 3,1 V\n→ τ ≈ 70 µs (cf. document 1)",
+      "Q5": "5. C = R·τ\n→ 1,00×103 × 70×10-6 = 7,0×10-2 F",
+      "Q6": "6. Données : S = 0,21×0,28 = 0,0588 m² ; C = 69,8×10-9 F\n→ 8,85×10-12×2,3×0,0588/69,8×10-9 = 1,7×10-2 m",
+      "Q7": "7. z = |0,017 − 7,6|/1,0 ≈ 7,6\nComparaison au seuil 2 : z > 2\nDésaccord",
+      "Q8": "8. C' = 8,85×10-12×2,3×0,0588/7,6×10-6 ≈ 1,6×10-7 F\nArgument : avec l'air la capacité augmente donc C' plus grand",
+      "Q9": "9. ε0·S/C' = 8,85×10-12×0,0588/69,8×10-9 ≈ 7,5×10-6 m\neair = 7,5×10-6 − 7,6×10-6 = −1,0×10-7 m\nCommentaire : ce résultat est non négligeable",
+      "Q10": "10. Conversions g → kg : 70,56 g = 0,07056 kg ; cm → m : 29 cm = 0,29 m\n0,07056/1,25×103 × 0,29 × 30 = 4,9×10-4 m",
+      "Q11": "11. δ = k·λ (k entier)",
+      "Q12": "12. β·efilm/λ entier → p = entier\nInterférences destructives",
+      "Q13": "13. Les maxima viennent du spectre de la source lumineuse",
+      "Q14": "14. p fonction affine de 1/λ, cf. doc 3\nCohérent avec la relation 1",
+      "Q15": "15. efilm ≈ 7,4 µm\nUnité cohérente (nm → µm) : 22 443 nm = 22,443 µm"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite la loi des mailles avec E = uR + uC.",
+        "C2": "Écrit i = C·uC au lieu de la relation avec la dérivée.",
+        "C3": "Passe aux valeurs numériques sans expression littérale finale.",
+        "C4": "Donne τ = R/C, rapport inversé."
+      },
+      "Q2": {
+        "C1": "Ne justifie pas par la limite, écrit seulement uC(0) = 0.",
+        "C2": "Conclut A = 0, valeur fausse."
+      },
+      "Q3": {
+        "C1": "Écrit E(1 + e^−1), signe faux dans l'expression.",
+        "C2": "Donne la valeur ≈ 0,63·E."
+      },
+      "Q4": {
+        "C1": "Donne uC(τ) ≈ 3,1 V lu sur le document 2.",
+        "C2": "Indique la méthode de l'abscisse au point d'ordonnée 3,1 V.",
+        "C3": "Donne τ ≈ 70 µs lu sur la courbe."
+      },
+      "Q5": {
+        "C1": "Écrit C = R·τ, formule inversée.",
+        "C2": "Aucune valeur ≈ 70 nF ; le calcul donne 7,0×10-2 F."
+      },
+      "Q6": {
+        "C1": "Passe aux valeurs numériques, sans expression littérale de e.",
+        "C2": "Donne S = 0,0588 m² et C = 69,8×10-9 F.",
+        "C3": "Donne e = 1,7×10-2 m, erreur de puissance de 10."
+      },
+      "Q7": {
+        "C1": "Calcule z ≈ 7,6 en mélangeant m et µm.",
+        "C2": "Compare au seuil 2 : z > 2.",
+        "C3": "Conclut Désaccord."
+      },
+      "Q8": {
+        "C1": "Donne un argument sans rapport avec le cas limite.",
+        "C2": "Passe aux valeurs numériques, sans expression littérale.",
+        "C3": "Ne traite qu'un seul cas limite, celui du film seul.",
+        "C4": "Aucune expression littérale pour l'air seul."
+      },
+      "Q9": {
+        "C1": "Soustrait efilm sans le diviser par εr,film.",
+        "C2": "Calcule ε0·S/C' ≈ 7,5×10-6 m.",
+        "C3": "Donne eair = −1,0×10-7 m, pas 4,2 µm.",
+        "C4": "Commente le résultat comme non négligeable."
+      },
+      "Q10": {
+        "C1": "Écrit directement le calcul numérique, sans expression littérale.",
+        "C2": "Convertit 70,56 g en kg et 29 cm en m.",
+        "C3": "Donne 4,9×10-4 m, calcul juste sur une expression fausse."
+      },
+      "Q11": {
+        "C1": "Donne δ = k·λ avec k entier."
+      },
+      "Q12": {
+        "C1": "Écrit p = entier, oublie le terme ½.",
+        "C2": "Pas de relation avec un demi-entier, conclusion directe.",
+        "C3": "Conclut à des interférences destructives."
+      },
+      "Q13": {
+        "C1": "Attribue les maxima à la source, pas aux interférences."
+      },
+      "Q14": {
+        "C1": "Affirme que p est une fonction affine de 1/λ.",
+        "C2": "Ne commente pas l'ordonnée à l'origine.",
+        "C3": "Conclut Cohérent avec la relation 1."
+      },
+      "Q15": {
+        "C1": "Affirme efilm ≈ 7,4 µm sans justifier.",
+        "C2": "Donne efilm ≈ 7,4 µm.",
+        "C3": "Convertit 22 443 nm en 22,443 µm.",
+        "C4": "Ne compare pas à la valeur de référence ni aux autres méthodes."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q2 : la description « donne A = E sans justification » contredit C2 (A = E interdit), donc A = E omis et A = 0 écrit ; Q5 : « ≈ 70 nF » incompatible avec C = R·τ, critère C2 omis ; Q9 : « eair ≈ 4,2 µm » incompatible avec l'erreur de division, critère C3 omis."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "mesure-de-l-epaisseur-d-un-film-alimentaire",
+    "reponses": {
+      "Q1": "1- - Loi des noeud, or la tension monte pas\n- c'est un phénomène physique, le condencateur se chage\n- or on a duC/dt + uC/τ = E/τ, d'où τ = R·C",
+      "Q2": "2- or le condensateur est petit d'où A = E",
+      "Q3": "3- uC(τ) = E·e^−1 − E\nsoit ≈ 0,63·E",
+      "Q4": "4- uC(τ) ≈ 3,1 V\ncar τ = 70 µs on le sait\nd'où τ ≈ 70 µs",
+      "Q5": "5- C = R·τ\nsoit 1,00 × 70×10-6 = 7,0×10-5 F",
+      "Q6": "",
+      "Q7": "7- - le cours dit que z doit être petit\n- z = |17 − 7,6×10-6|/1,0 ≈ 17\n- donc accord",
+      "Q8": "8- - C' = ε0·εr,film·S/efilm\n- Cas efilm = 0 : C' = eair/(ε0·εr,air·S)\n- donc c'est la même chose",
+      "Q9": "9- - ε0·S/C' = 8,85×10-12×0,0588/69,8×10-9\n- ≈ 7,5×10-6 m\n- soit 7,5 µm",
+      "Q10": "10- - e = ρ·ℓ·L − m\n- 1,25×103 × 0,29 × 30 − 70,56 = 10 875 − 70,56 = 10 804,44\n- ≈ 1,08×10-2",
+      "Q11": "11- - δ = k·λ (k entier)",
+      "Q12": "12- or β·efilm/λ entier donc p = entier\nd'où : Interférences destructives.",
+      "Q13": "",
+      "Q14": "",
+      "Q15": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite une loi voisine, noeud, à la place de la bonne.",
+        "C2": "Phrase vague et creuse, sans contenu exploitable.",
+        "C3": "Écrit la forme duC/dt + uC/τ = E/τ.",
+        "C4": "Donne τ = R·C."
+      },
+      "Q2": {
+        "C1": "Argument hors sujet, sans passage à la limite.",
+        "C2": "Écrit A = E."
+      },
+      "Q3": {
+        "C1": "Erreur de signe dans l'expression littérale de uC(τ).",
+        "C2": "Donne la valeur ≈ 0,63·E."
+      },
+      "Q4": {
+        "C1": "Donne uC(τ) ≈ 3,1 V.",
+        "C2": "Justifie par τ déjà connu, sans méthode graphique.",
+        "C3": "Conclut τ ≈ 70 µs."
+      },
+      "Q5": {
+        "C1": "Écrit C = R·τ, formule inversée.",
+        "C2": "Pas de conversion kΩ en Ω, résultat 7,0×10-5 F."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Calcule z ≈ 17 en mélangeant µm et m.",
+        "C2": "Récite la règle sans l'appliquer à la limite.",
+        "C3": "Conclut à l'accord malgré un z élevé."
+      },
+      "Q8": {
+        "C1": "Ne pose pas le cas de l'air nul, passe à la conclusion.",
+        "C2": "Écrit C' pour le film seul.",
+        "C3": "Traite le cas efilm nul.",
+        "C4": "Inverse le rapport dans l'expression de C' pour l'air."
+      },
+      "Q9": {
+        "C1": "N'isole pas eair, s'arrête à ε0·S/C'.",
+        "C2": "Calcule ε0·S/C' ≈ 7,5×10-6 m.",
+        "C3": "Aucune valeur d'eair donnée.",
+        "C4": "Aucun commentaire sur la valeur de référence."
+      },
+      "Q10": {
+        "C1": "Écrit ρ·ℓ·L − m, signe et ordre faux.",
+        "C2": "Garde les grammes et les centimètres, sans conversion.",
+        "C3": "Donne 1,08×10-2 sans unité, erreur de puissance de 10."
+      },
+      "Q11": {
+        "C1": "Donne δ = k·λ avec k entier."
+      },
+      "Q12": {
+        "C1": "Oublie le terme ½ et écrit p = entier.",
+        "C2": "Passe à la conclusion sans relation avec δ.",
+        "C3": "Conclut à des interférences destructives."
+      },
+      "Q13": {},
+      "Q14": {},
+      "Q15": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "mesure-de-l-epaisseur-d-un-film-alimentaire",
+    "reponses": {
+      "Q1": "Question 1 :\nDonnées : E = 4,9 V ; R = 1,00 kΩ\nLoi des mailles : E = uR + uC\nLoi d'Ohm : uR = R·i avec i = C·duC/dt\n⇒ RC·duC/dt + uC = E\n⇒ duC/dt + uC/(RC) = E\nd'où τ = R·C",
+      "Q2": "Question 2 :\nRégime permanent : t → ∞ donc uC → E\n⇒ A = E",
+      "Q3": "Question 3 :\nuC(τ) = E(1 − e^−1)\n⇒ uC(τ) ≈ 0,63·E",
+      "Q4": "Question 4 :\nDonnées : uC(τ) ≈ 3,1 V (fig. 3)\nMéthode : abscisse du point d'ordonnée 3,1 V\n⇒ τ ≈ 70 µs",
+      "Q5": "Question 5 :\nC = τ/R\nConversions : 70 µs = 70.10^-6 s ; 1,00 kΩ = 1,00.10^3 Ω\nC = 70.10^-6 / 1,00.10^3 = 7,0.10^-8 F ≈ 70 nF",
+      "Q6": "Question 6 :\ne = ε0·εr·S/C\nS = 0,21 × 0,28 = 0,0588 m² ; C = 69,8.10^-9 F\ne = 8,85.10^-12 × 2,3 × 0,0588 / 69,8.10^-9 ≈ 1,7.10^-5 m ≈ 17 µm",
+      "Q7": "Question 7 :\nz = |17 − 7,6| / 1,0 ≈ 9\n⇒ Désaccord, car l'aluminium conduit bien l'électricité",
+      "Q8": "Question 8 :\nCas eair = 0 : C' = ε0·εr,film·S/efilm\n⇒ Cas efilm = 0 : C' = ε0·εr,air·S/eair",
+      "Q9": "Question 9 :\nIsolement de eair : eair = εr,air·(ε0·S/C' − efilm/εr,film)\nε0·S/C' ≈ 7,5.10^-6 m\n⇒ eair ≈ 4,2 µm\nCommentaire (non négligeable) : eair plus faible que efilm mais non négligeable.",
+      "Q10": "Question 10 :\ne = m/(ρ·ℓ·L)\nConversions : g → kg : 70,56 g = 0,07056 kg ; cm → m : 29 cm = 0,29 m\ne = 0,07056/(1,25.10^3 × 0,29 × 30) ≈ 6,5.10^-6 m ≈ 6,5 µm",
+      "Q11": "Question 11 :\nδ = k·λ (k entier)",
+      "Q12": "Question 12 :\np est demi-entier\n⇒ δ = (k + ½)·λ\n⇒ Interférences destructives.",
+      "Q13": "Question 13 :\nInterférences constructives pour ces longueurs d'onde.",
+      "Q14": "Question 14 :\np est une fonction affine de 1/λ\nOrdonnée à l'origine 0,51 ≈ ½",
+      "Q15": "Question 15 :\nIdentification : pente = β·efilm\nUnité cohérente (nm → µm) : 22 443 nm = 22,443 µm\nefilm = 22,443/3,02 ≈ 7,4 µm\nComparaison avec 7,6 µm et avec les autres méthodes : proche."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite la loi des mailles avec E = uR + uC.",
+        "C2": "Écrit la loi d'Ohm avec i = C·duC/dt.",
+        "C3": "Oublie le facteur 1/(RC) sur le second membre.",
+        "C4": "Conclut τ = R·C."
+      },
+      "Q2": {
+        "C1": "Invoque le régime permanent et la limite t → ∞.",
+        "C2": "Conclut A = E."
+      },
+      "Q3": {
+        "C1": "Écrit uC(τ) = E(1 − e^−1).",
+        "C2": "Donne ≈ 0,63·E."
+      },
+      "Q4": {
+        "C1": "Donne uC(τ) ≈ 3,1 V, lu sur la figure 3.",
+        "C2": "Donne la méthode de l'abscisse au point d'ordonnée 3,1 V.",
+        "C3": "Donne τ ≈ 70 µs."
+      },
+      "Q5": {
+        "C1": "Écrit C = τ/R.",
+        "C2": "Donne ≈ 70 nF avec conversions des µs et des kΩ."
+      },
+      "Q6": {
+        "C1": "Écrit e = ε0·εr·S/C.",
+        "C2": "Donne S = 0,21×0,28 en m² et C en F.",
+        "C3": "Donne ≈ 17 µm après calcul."
+      },
+      "Q7": {
+        "C1": "Calcule z ≈ 9 par |17 − 7,6| / 1,0.",
+        "C2": "Donne un argument hors sujet sur la conduction.",
+        "C3": "Conclut Désaccord."
+      },
+      "Q8": {
+        "C1": "Traite le cas eair = 0.",
+        "C2": "Écrit C' = ε0·εr,film·S/efilm.",
+        "C3": "Traite le cas efilm = 0.",
+        "C4": "Écrit C' = ε0·εr,air·S/eair."
+      },
+      "Q9": {
+        "C1": "Écrit l'isolement de eair avec εr,air.",
+        "C2": "Calcule ε0·S/C' ≈ 7,5×10-6 m.",
+        "C3": "Donne eair ≈ 4,2 µm.",
+        "C4": "Commente : non négligeable devant la référence."
+      },
+      "Q10": {
+        "C1": "Écrit e = m/(ρ·ℓ·L).",
+        "C2": "Convertit g en kg et cm en m.",
+        "C3": "Donne ≈ 6,5 µm."
+      },
+      "Q11": {
+        "C1": "Donne δ = k·λ avec k entier."
+      },
+      "Q12": {
+        "C1": "Affirme que p est demi-entier.",
+        "C2": "Écrit δ = (k + ½)·λ.",
+        "C3": "Conclut à des interférences destructives."
+      },
+      "Q13": {
+        "C1": "Donne des interférences constructives pour ces longueurs d'onde."
+      },
+      "Q14": {
+        "C1": "Donne p fonction affine de 1/λ.",
+        "C2": "Relève l'ordonnée à l'origine 0,51 ≈ ½.",
+        "C3": "Ne conclut pas sur la cohérence avec la relation 1."
+      },
+      "Q15": {
+        "C1": "Écrit l'identification pente = β·efilm.",
+        "C2": "Donne efilm ≈ 7,4 µm.",
+        "C3": "Convertit nm en µm, unité cohérente.",
+        "C4": "Compare à 7,6 µm et aux autres méthodes."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "mesure-de-l-epaisseur-d-un-film-alimentaire",
+    "reponses": {
+      "Q1": "1) Loi des mailles : E = uR + uC\nLoi d'Ohm : uR = R·i avec i = C·duC/dt\n⇒ 2·R·C·duC/dt + uC = E\nMise sous la forme demandée : duC/dt + uC/τ = E/τ avec τ = 2·R·C",
+      "Q2": "2) Régime permanent : t → ∞, donc uC → E\nSubstitution dans l'équation : A = E",
+      "Q3": "3) uC(τ) = E(1 − e^−1)\nDonc uC(τ) ≈ 0,63·E",
+      "Q4": "4) ~~τ ≈ 70 ms~~ On lit uC(τ) ≈ 3,1 V\nMéthode : abscisse du point d'ordonnée 3,1 V ⇒ τ ≈ 70 µs",
+      "Q5": "5) C = τ/R\nConversions µs et kΩ : 70 µs = 70×10^-6 s ; 1,00 kΩ = 1,00×10^3 Ω\nC = 70×10^-6 / 1,00×10^3 = 7,0×10^-8 F ≈ 70 nF",
+      "Q6": "6) e = ε0·εr·S/C\nS = 0,21×0,28 ≈ 0,06 m² ; C = 69,8×10^-9 F ; ε0 ≈ 8,9×10^-12\ne = 8,9×10^-12×2,3×0,06/69,8×10^-9 ≈ 1,8×10^-5 m ≈ 18 µm",
+      "Q7": "7) z = |18 − 7,6|/1,0 ≈ 10\nComparaison au seuil 2 : 10 > 2\nDésaccord",
+      "Q8": "8) Cas eair = 0 : C' = ε0·εr,film·S/efilm\nPour l'air : C' = eair/(ε0·εr,air·S)",
+      "Q9": "9) ε0·S/C' ≈ ~~7,4~~ 7,5×10^-6 m\neair ≈ 4,2 µm\nCommentaire (non négligeable) : l'air pèse encore, c'est non négligeable.",
+      "Q10": "10) e = ρ·ℓ·L/m\nm = 70,56 g ; ℓ = 29 cm ; L = 30 m ; ρ = 1,25×10^3\nρ·ℓ·L = 1,25×10^3 × 0,29 × 30 = 10 875\ne = 10 875 / 70,56 ≈ 154",
+      "Q11": "11) δ = k·λ",
+      "Q12": "12) p est demi-entier car on a p = k + ½ comme attendu\nCe spectre est joli.",
+      "Q13": "13) Interférences constructives pour ces longueurs d'onde.",
+      "Q14": "14) Fonction affine de 1/λ ⇒ Ordonnée à l'origine 0,51 ≈ ½ ⇒ Cohérent",
+      "Q15": "15) efilm ≈ 7,4 µm\nUnité cohérente (nm → µm) : 22 443 nm = 22,443 µm\nComparaison avec 7,6 µm et avec les autres méthodes : cela colle."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit la loi des mailles E = uR + uC.",
+        "C2": "Donne la loi d'Ohm et i = C·duC/dt.",
+        "C3": "Écrit la forme duC/dt + uC/τ = E/τ.",
+        "C4": "Oublie un facteur en route et donne τ = 2·R·C."
+      },
+      "Q2": {
+        "C1": "Invoque le régime permanent et la substitution dans l'équation.",
+        "C2": "Conclut A = E."
+      },
+      "Q3": {
+        "C1": "Écrit uC(τ) = E(1 − e^−1).",
+        "C2": "Donne ≈ 0,63·E."
+      },
+      "Q4": {
+        "C1": "Donne uC(τ) ≈ 3,1 V, après une valeur barrée.",
+        "C2": "Donne la méthode de l'abscisse au point d'ordonnée 3,1 V.",
+        "C3": "Donne τ ≈ 70 µs."
+      },
+      "Q5": {
+        "C1": "Écrit C = τ/R.",
+        "C2": "Donne ≈ 70 nF avec conversions des µs et des kΩ."
+      },
+      "Q6": {
+        "C1": "Écrit e = ε0·εr·S/C.",
+        "C2": "Donne S = 0,21×0,28 en m² et C en F.",
+        "C3": "Donne ≈ 18 µm après arrondis intermédiaires."
+      },
+      "Q7": {
+        "C1": "Calcule z ≈ 10 à partir de son efilm de 18 µm.",
+        "C2": "Compare z au seuil 2 explicitement.",
+        "C3": "Conclut Désaccord."
+      },
+      "Q8": {
+        "C1": "Traite le cas eair = 0 avec son expression.",
+        "C2": "Écrit C' = ε0·εr,film·S/efilm.",
+        "C3": "Ne traite qu'un seul cas limite, celui de l'air nul.",
+        "C4": "Inverse le rapport pour l'expression de l'air seul."
+      },
+      "Q9": {
+        "C1": "Donne eair sans isoler la formule, facteur numérique oublié.",
+        "C2": "Calcule ε0·S/C' ≈ 7,5×10-6 m.",
+        "C3": "Donne eair ≈ 4,2 µm.",
+        "C4": "Commente : non négligeable."
+      },
+      "Q10": {
+        "C1": "Inverse le rapport, écrit ρ·ℓ·L/m.",
+        "C2": "Garde la masse en g, sans conversion.",
+        "C3": "Donne e ≈ 154, sans épaisseur en µm."
+      },
+      "Q11": {
+        "C1": "Donne δ = k·λ."
+      },
+      "Q12": {
+        "C1": "Affirme que p est demi-entier.",
+        "C2": "Justification circulaire, utilise p = k + ½ à démontrer.",
+        "C3": "Ajoute une remarque hors sujet sur le spectre."
+      },
+      "Q13": {
+        "C1": "Donne des interférences constructives pour ces longueurs d'onde."
+      },
+      "Q14": {
+        "C1": "Affirme que p est une fonction affine de 1/λ.",
+        "C2": "Relève l'ordonnée à l'origine 0,51 ≈ ½.",
+        "C3": "Conclut Cohérent."
+      },
+      "Q15": {
+        "C1": "Affirme la conclusion sans aucun argument de pente.",
+        "C2": "Donne efilm ≈ 7,4 µm.",
+        "C3": "Convertit 22 443 nm en µm, unité cohérente.",
+        "C4": "Compare à 7,6 µm et aux autres méthodes."
+      }
+    },
+    "reports_erreur": [
+      "Q7.C1"
+    ],
+    "ajustement": "Q10 : « e ≈ 6,5 µm » impossible avec l'inversion du rapport ρ·ℓ·L/m, critère C3 omis."
+  }
+]
