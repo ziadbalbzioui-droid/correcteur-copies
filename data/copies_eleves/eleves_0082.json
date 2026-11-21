@@ -1,0 +1,383 @@
+[
+  {
+    "eleve_id": "E008",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "1.1 Groupe ester (–COO–), d'où la famille des esters.",
+      "Q2": "1.2 Étape C : on arrête la réacsion à la date t.\nFacteurs cinétiques : tempéraure qui baisse et dilusion, donc la réacsion ralentit.",
+      "Q3": "1.3 n_ac consommé = n0,ac − n_ac(t)\nd'où n_ac(t) = n0,ac − n_EB(t)",
+      "Q4": "1.4 Données : ρ = 1,05 g/mL ; M = 60,1 g/mol ; V = 2,0 mL\nAN : V_ac = 2,0 mL\nn = ρ·V/M\nAN : n = 1,05×2,0/60,1 ≈ 0,035 mol",
+      "Q5": "1.5 soit n_EB[i] = n_0ac − n_ac[i]",
+      "Q6": "1.6 Définition : x(t1/2) = xf/2, soit la moitié de l'avancement final\nAN : xf/2 = 5,8/2 = 2,9 mmol\nLa courbe donne n_EB = 2,9 mmol à t ≈ 2 min, donc t1/2 ≈ 2 min",
+      "Q7": "1.7 v_EB = (1/V)·dn_EB/dt",
+      "Q8": "1.8 Données : la tangente passe par M (3 min ; 0,0045 mol)\nAN : coefficient directeur = (0,0045 − 0)/(3 − 0) ≈ 1,5×10^-3 mol/min\nV = 2,0 mL = 2,0×10^-3 L\nAN : v = 1,5×10^-3 / 2,0×10^-3 ≈ 0,75 mol·L^-1·min^-1",
+      "Q9": "1.9 Cours : une réaction dépend de plusieurs paramètres (température, catalyseur…)\nLes réactifs se consomment, soit la vitesse diminue.",
+      "Q10": "1.10 Ajouter plus de catalyseur (acide sulfurique), d'où un meilleur rendement."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne le groupe ester et la famille des esters, correctement."
+      },
+      "Q2": {
+        "C1": "Indique l'arrêt de la réaction à la date t via l'étape C.",
+        "C2": "Cite la baisse de température et la dilution comme facteurs cinétiques."
+      },
+      "Q3": {
+        "C1": "Relation écrite sans aucune justification par la stœchiométrie.",
+        "C2": "Pose n_ac consommé = n0,ac − n_ac(t), puis en déduit la relation."
+      },
+      "Q4": {
+        "C1": "Prend V = 2,0 mL comme volume d'acide, sans facteur 25 %.",
+        "C2": "Calcul n = ρ·V/M juste, mais mené avec sa valeur V = 2,0 mL."
+      },
+      "Q5": {
+        "C1": "Écrit n_EB[i] = n_0ac − n_ac[i] correctement."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 par x(t1/2) = xf/2.",
+        "C2": "Calcule xf/2 = 2,9 mmol et lit t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = (1/V)·dn_EB/dt."
+      },
+      "Q8": {
+        "C1": "Pente de la tangente ≈ 1,5×10^-3 mol/min, correctement calculée.",
+        "C2": "Divise par V = 2,0×10^-3 L, obtient ≈ 0,75."
+      },
+      "Q9": {
+        "C1": "Réponse de cours générale, qui ne répond pas à la question.",
+        "C2": "Dit que les réactifs se consomment, donc la vitesse diminue."
+      },
+      "Q10": {
+        "C1": "Propose d'ajouter du catalyseur, sans éliminer de produit."
+      }
+    },
+    "reports_erreur": ["Q4.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "1- Je repère le groupe ester (–COO–). Donc c'est la famille des esters.",
+      "Q2": "2- Je verse le contenu du tube dans l'eau distillée pour arrêter la réaction à la date t.\nDonc on lit la quantité d'acide restant.",
+      "Q3": "3- n_ac(t) = n_EB(t) − n0,ac\nDonc la relation est vérifiée.",
+      "Q4": "4- Je calcule V_ac = 25 % de 2,0 mL = 0,50 mL\nJe calcule n = 1,05×0,50/60,1 ≈ 8,7.10^-3 mol\nJe vérifie avec le tableau : n0,ac = n_ac(60 min) + n_EB(60 min) = 2,9 + 5,8 = 8,7 mmol\nDonc les deux méthodes donnent 8,7 mmol, soit 8,7.10^-3 mol.",
+      "Q5": "5- Je pose n_EB[i] = n_0ac − n_ac[i].",
+      "Q6": "6- Définition : x(t1/2) = xf/2, soit la moitié de l'avancement final.\nJe calcule xf/2 = 5,8/2 = 2,9 mmol. Sur la courbe, t1/2 ≈ 2 min.",
+      "Q7": "7- v_EB = − (dn_EB/dt) / V",
+      "Q8": "8- J'utilise la tangente : (0,0045 − 0)/(3 − 0) = 1,5.10^-3 mol/min\nDonc v = 1,5.10^-3 mol/min.",
+      "Q9": "9- Facteur : la température (elle baisse pendant la réaction).\nJe constate que les réactifs disparaissent, donc la vitesse diminue.",
+      "Q10": "10- Je propose un montage Dean-Stark pour retirer l'eau au fur et à mesure."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le groupe ester et conclut à la famille des esters."
+      },
+      "Q2": {
+        "C1": "Dit arrêter la réaction à la date t en versant dans l'eau.",
+        "C2": "Pas de justification cinétique, seulement le mode opératoire."
+      },
+      "Q3": {
+        "C1": "Affirme la relation sans aucun argument ni calcul.",
+        "C2": "Relation écrite avec les opérandes inversés, expression fausse."
+      },
+      "Q4": {
+        "C1": "Calcule V_ac = 0,50 mL à partir de 25 % de 2,0 mL.",
+        "C2": "Calcule n ≈ 8,7.10^-3 mol avec ρ, V et M."
+      },
+      "Q5": {
+        "C1": "Écrit n_EB[i] = n_0ac − n_ac[i] correctement."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 par x(t1/2) = xf/2.",
+        "C2": "Calcule xf/2 = 2,9 mmol et lit t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Ajoute un signe moins devant la dérivée, comme pour un réactif."
+      },
+      "Q8": {
+        "C1": "Pente de la tangente ≈ 1,5.10^-3 mol/min, correctement lue.",
+        "C2": "Donne v = 1,5.10^-3 mol/min sans diviser par le volume."
+      },
+      "Q9": {
+        "C1": "Cite la température comme facteur cinétique responsable de l'évolution.",
+        "C2": "Constate que les réactifs disparaissent, donc la vitesse diminue."
+      },
+      "Q10": {
+        "C1": "Propose le Dean-Stark pour retirer l'eau au fil de la réaction."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "1.1 - molécule organique → famille des composés oxygénés",
+      "Q2": "1.2 - étape C : on stope la réacion à t\n- justif : facteurs cinétiques, tempéraure et dilusion",
+      "Q3": "1.3 - 1:1 donc n_ac consommé = n_EB formé\n- n_ac consommé = n0,ac − n_ac(t)\nDonc n_ac(t) = n0,ac − n_EB(t)",
+      "Q4": "1.4 - 25 % de 2,0 mL → V_ac = 0,50 mL\n- n = ρ·V/M = 1,05 × 0,50 / 60,1 ≈ 8,7×10^-3 mol",
+      "Q5": "1.5 - n_EB[i] = n_0ac − n_ac[i]",
+      "Q6": "1.6 - t1/2 : x(t1/2) = xf/2\n- xf/2 = 5,8/2 ≈ 2,9 mmol → t1/2 ≈ 2 min\nDonc t1/2 ≈ 2 min",
+      "Q7": "1.7 - v_EB = 1/V × dn_EB/dt",
+      "Q8": "1.8 - pente ≈ 2×10^-3 mol/min\n- V = 2,0 mL\n- v = 2×10^-3 / 2,0 ≈ 1×10^-3 mol·L^-1·min^-1",
+      "Q9": "",
+      "Q10": "1.10 - Donc retirer l'eau au fur et à mesure (Dean-Stark)"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne une famille trop vague, sans groupe fonctionnel précis."
+      },
+      "Q2": {
+        "C1": "Dit stopper la réaction à t avec l'étape C.",
+        "C2": "Cite les facteurs cinétiques : température et dilution."
+      },
+      "Q3": {
+        "C1": "Pose la stœchiométrie 1:1 puis l'égalité des quantités.",
+        "C2": "Écrit n_ac consommé = n0,ac − n_ac(t) et la relation déduite."
+      },
+      "Q4": {
+        "C1": "Écrit 25 % de 2,0 mL donnant V_ac = 0,50 mL.",
+        "C2": "Calcule n ≈ 8,7×10^-3 mol avec ρ, V et M."
+      },
+      "Q5": {
+        "C1": "Écrit la formule n_EB[i] = n_0ac − n_ac[i]."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 par x(t1/2) = xf/2.",
+        "C2": "Calcule xf/2 ≈ 2,9 mmol et t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = 1/V × dn_EB/dt."
+      },
+      "Q8": {
+        "C1": "Pente ≈ 2×10^-3 mol/min, valeur non tirée de la courbe.",
+        "C2": "Divise par 2,0 en gardant V en mL, obtient ≈ 1×10^-3."
+      },
+      "Q9": {},
+      "Q10": {
+        "C1": "Propose de retirer l'eau au fur et à mesure avec Dean-Stark."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "1) Nous avons le groupe ester (–COO–), d'où la famille des esters.",
+      "Q2": "2) Nous stoppons la réaction à la date t grâce à l'étape C.\nJustification : les facteurs cinétiques sont la température, qui baisse, et la dilution, or ces deux facteurs ralentissent la réaction.",
+      "Q3": "3) Nous avons la stœchiométrie 1:1, soit l'acide consommé égal à l'ester formé : n_ac consommé = n_EB formé.\nOr n_ac consommé = n0,ac − n_ac(t), d'où n_ac(t) = n0,ac − n_EB(t).",
+      "Q4": "4) Nous avons 25 % de 2,0 mL d'acide, soit V_ac = 0,50 mL.\nNous calculons n = ρ·V/M = 1,05×0,50/60,1 ≈ 8,7×10^-3 mol.",
+      "Q5": "5) Nous écrivons n_EB[i] = n_0ac − n_ac[i], d'où la quantité d'ester à chaque date.",
+      "Q6": "6) Par définition, t1/2 est la durée pour laquelle x(t1/2) = xf/2.\nNous avons xf/2 = 2,9 mmol, soit t1/2 ≈ 2 min sur la courbe.",
+      "Q7": "7) Nous avons v_EB = (1/V)·dn_EB/dt, V étant le volume du mélange.",
+      "Q8": "8) Nous lisons la tangente : Δt = 3 min et Δn = 0,0045 mol, soit pente = 3 / 0,0045 ≈ 6,67×10^2.\nDivision par V = 2,0×10^-3 L : v = 6,67×10^2 / 2,0×10^-3 ≈ 3,3×10^5 mol·L^-1·min^-1.",
+      "Q9": "9) Le facteur en cause est la concentration des réactifs, qui diminue.\nNous voyons qu'ils sont consommés, d'où une vitesse qui baisse.",
+      "Q10": "10) On élimine un produit, l'eau, par distillation ou par montage Dean-Stark."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le groupe ester et la famille des esters."
+      },
+      "Q2": {
+        "C1": "Indique qu'il faut stopper la réaction à la date t.",
+        "C2": "Cite température et dilution comme facteurs cinétiques ralentissant la réaction."
+      },
+      "Q3": {
+        "C1": "Écrit la stœchiométrie 1:1 et n_ac consommé = n_EB formé.",
+        "C2": "Écrit n_ac consommé = n0,ac − n_ac(t), puis en tire la relation."
+      },
+      "Q4": {
+        "C1": "Écrit 25 % de 2,0 mL, soit V_ac = 0,50 mL.",
+        "C2": "Calcule n = ρ·V/M ≈ 8,7×10^-3 mol, correctement."
+      },
+      "Q5": {
+        "C1": "Écrit n_EB[i] = n_0ac − n_ac[i], d'où la quantité d'ester par date."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 par x(t1/2) = xf/2.",
+        "C2": "Calcule xf/2 = 2,9 mmol, lit t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = (1/V)·dn_EB/dt, V étant le volume."
+      },
+      "Q8": {
+        "C1": "Lit l'abscisse au lieu de l'ordonnée, pente 3/0,0045 ≈ 6,67×10^2.",
+        "C2": "Divise sa pente fausse par V = 2,0×10^-3 L, valeur héritée."
+      },
+      "Q9": {
+        "C1": "Identifie la concentration des réactifs comme facteur cinétique.",
+        "C2": "Constate que les réactifs sont consommés, donc vitesse diminue."
+      },
+      "Q10": {
+        "C1": "Propose d'éliminer l'eau par distillation ou Dean-Stark."
+      }
+    },
+    "reports_erreur": ["Q8.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "Q1. Le groupe caracteristique est le groupe ester (–COO–) (c'est-à-dire la partie –COO– de la molecule). Conclusion : il s'agit de la famille des esters.",
+      "Q2": "Q2. L'etape C permet d'arreter la reaction a la date t. Cette etape repose sur les facteurs cinetiques (temperature et dilution) : l'eau glacee abaisse la temperature et dilue le melange, donc la reaction ralentit fortement.",
+      "Q3": "Q3. Par definition, n_ac(t) = n0,ac + n_EB(t) (c'est-à-dire la relation à démontrer). Conclusion : la relation est etablie.",
+      "Q4": "Q4. Le volume d'acide est V = 2,0 mL (c'est-à-dire le volume du tube). Donc n = 1,05 × 2,0 / 60,1 ≈ 3,5.10^-1 mol.",
+      "Q5": "Q5. On a n_EB[i] = n_0ac − n_ac[i] (c'est-à-dire la quantité d'ester formé à chaque date).",
+      "Q6": "Q6. Le temps de demi-reaction est un phenomene physique qui depend de la reaction (c'est-à-dire de ce qui se passe dans le tube). Pour l'estimer, on prend xmax/2 = 4,35 mmol et on lit t1/2 ≈ 5 min sur la courbe.",
+      "Q7": "Q7. On a v_EB = (1/V)·dn_EB/dt, V etant le volume reactionnel.",
+      "Q8": "Q8. La tangente a l'origine passe par le point M (3 min ; 0,0045 mol), donc son coefficient directeur vaut (0,0045 − 0)/(3 − 0) ≈ 1,5×10^-3 mol/min. On divise par V = 2,0×10^-3 L, ce qui donne une vitesse d'environ 0,75 mol·L^-1·min^-1.",
+      "Q9": "Q9. C'est un phenomene physique lie a la reaction elle-meme, qui depend du temps.\nConclusion : les reactifs s'epuisent (ils sont consommes), donc la vitesse diminue.",
+      "Q10": "Q10. Il faudrait mettre encore plus d'alcool benzylique.\nConclusion : ce sera suffisant."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le groupe ester et conclut à la famille des esters."
+      },
+      "Q2": {
+        "C1": "Indique qu'il faut arrêter la réaction à la date t.",
+        "C2": "Explique par température et dilution, facteurs cinétiques."
+      },
+      "Q3": {
+        "C1": "Utilise la relation à démontrer pour la démontrer, raisonnement circulaire.",
+        "C2": "Écrit n_ac(t) = n0,ac + n_EB(t), signe erroné."
+      },
+      "Q4": {
+        "C1": "Prend V = 2,0 mL comme volume d'acide, sans 25 %.",
+        "C2": "Applique la formule avec une erreur de puissance de 10."
+      },
+      "Q5": {
+        "C1": "Écrit correctement n_EB[i] = n_0ac − n_ac[i]."
+      },
+      "Q6": {
+        "C1": "Répond vaguement, sans définir t1/2.",
+        "C2": "Prend xmax/2 au lieu de xf/2 pour la méthode."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = (1/V)·dn_EB/dt correctement."
+      },
+      "Q8": {
+        "C1": "Coefficient directeur ≈ 1,5×10^-3 mol/min, bien calculé.",
+        "C2": "Divise par V = 2,0×10^-3 L, obtient ≈ 0,75."
+      },
+      "Q9": {
+        "C1": "Réponse vague, sans facteur cinétique précis identifié.",
+        "C2": "Dit que les réactifs s'épuisent, donc la vitesse diminue."
+      },
+      "Q10": {
+        "C1": "Propose plus d'alcool, déjà en excès, sans justification."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "1- Je reconnais le groupe ester (-COO-). Famille des esters.",
+      "Q2": "2- Je verse le melange dans l'eau distillee pour arreter la reaction a la date t (etape C).",
+      "Q3": "3- Coefficients 1:1 : n_ac consomme = n_EB forme\nJe calcule : n_ac(t) = 4,9 - n_EB(t)",
+      "Q4": "4- V_ac = 25 % de 2,0 mL = 0,50 mL\nM = 108 g/mol\nJe calcule n = 1,05 x 0,50 / 108 ≈ 4,9.10^-3 mol",
+      "Q5": "5- n_EB[i] = n_0ac - n_ac[i]",
+      "Q6": "6- t1/2 = moitie de la duree totale de la reaction\nJ'utilise xf/2 = 5,8/2 = 2,9 mmol, je lis t1/2 ≈ 2 min.",
+      "Q7": "7- v_EB = (1/V) x dn_EB/dt",
+      "Q8": "8- J'utilise la tangente : (0,0045 - 0)/(3 - 0) = 1,5.10^-3 mol/min\nv = 1,5.10^-3 / 2,0.10^-2 = 0,075 mol.L-1.min-1",
+      "Q9": "",
+      "Q10": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Identifie le groupe ester et la famille des esters."
+      },
+      "Q2": {
+        "C1": "Indique arrêter la réaction à la date t avec l'étape C.",
+        "C2": "Donne seulement la manipulation, aucune justification cinétique."
+      },
+      "Q3": {
+        "C1": "Écrit la stœchiométrie 1:1 et l'égalité des quantités.",
+        "C2": "Mélange valeurs numériques et lettres, pas d'expression littérale finale."
+      },
+      "Q4": {
+        "C1": "Calcule V_ac = 0,50 mL à partir de 25 % de 2,0 mL.",
+        "C2": "Calcule n avec la masse molaire de l'alcool, 108 g/mol."
+      },
+      "Q5": {
+        "C1": "Écrit n_EB[i] = n_0ac - n_ac[i] correctement."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 comme moitié de la durée totale de réaction.",
+        "C2": "Calcule xf/2 = 2,9 mmol et lit t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = (1/V) x dn_EB/dt correctement."
+      },
+      "Q8": {
+        "C1": "Pente de la tangente ≈ 1,5.10^-3 mol/min, correctement lue.",
+        "C2": "Divise par une mauvaise puissance de 10, obtient 0,075."
+      },
+      "Q9": {},
+      "Q10": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "l-odeur-de-jasmin",
+    "reponses": {
+      "Q1": "Q1. - Les esters sont des composés organiques issus d'une estérification.",
+      "Q2": "Q2. - On arrête la réaction à la date t (étape C).\n- On verse le mélange dans l'eau pour figer l'avancement.",
+      "Q3": "Q3. - Les masses molaires sont différentes, donc les quantités consommées ne peuvent pas être égales.\n- Donc n_ac(t) = n0,ac + n_EB(t).",
+      "Q4": "Q4. - V_ac = 2,0 mL d'acide\n- n = ρ·V/M\n- AN : n = 1,05 × 2,0 / 60,1 ≈ 0,035 mol, soit 3,5×10-2 mol",
+      "Q5": "Q5. - n_EB[i] = n_0ac - n_ac[i]",
+      "Q6": "Q6. - t1/2 : moitié de la durée totale de la réaction\n- AN : xf/2 = 5,8/2 = 2,9 mmol\n- Sur la courbe, t1/2 ≈ 2 min",
+      "Q7": "Q7. - v_EB = (1/V) × dn_EB/dt",
+      "Q8": "",
+      "Q9": "Q9. - Facteur cinétique : la baisse de concentration des réactifs\n- Les réactifs disparaissent au fil du temps, donc la vitesse baisse.",
+      "Q10": "Q10. - Retirer l'eau formée au fur et à mesure (montage Dean-Stark)."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Définit les esters comme composés issus d'une estérification, sans groupe fonctionnel."
+      },
+      "Q2": {
+        "C1": "Indique arrêter la réaction à la date t avec l'étape C.",
+        "C2": "Pas de justification cinétique, seulement le mode opératoire."
+      },
+      "Q3": {
+        "C1": "Argument sur les masses molaires, sans rapport avec la question.",
+        "C2": "Écrit n_ac(t) = n0,ac + n_EB(t), signe erroné."
+      },
+      "Q4": {
+        "C1": "Prend V = 2,0 mL d'acide, sans facteur 25 %.",
+        "C2": "Écrit n = ρ·V/M et calcule ≈ 0,035 mol avec V = 2,0 mL."
+      },
+      "Q5": {
+        "C1": "Écrit n_EB[i] = n_0ac - n_ac[i] correctement."
+      },
+      "Q6": {
+        "C1": "Définit t1/2 comme moitié de la durée totale de réaction.",
+        "C2": "Calcule xf/2 = 2,9 mmol et lit t1/2 ≈ 2 min."
+      },
+      "Q7": {
+        "C1": "Écrit v_EB = (1/V) × dn_EB/dt correctement."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Cite la concentration des réactifs comme facteur cinétique.",
+        "C2": "Constate que les réactifs disparaissent, donc vitesse qui baisse."
+      },
+      "Q10": {
+        "C1": "Propose de retirer l'eau au fur et à mesure, par Dean-Stark."
+      }
+    },
+    "reports_erreur": ["Q4.C2"],
+    "ajustement": null
+  }
+]
