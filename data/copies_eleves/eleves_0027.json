@@ -1,0 +1,365 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "1- On sait que la 2e loi de Newton s'aplique au ballon dans le référentiel terrestre. Nous avons seulement le poids : m.a = m.g donc a = g",
+      "Q2": "2- On sait que v(0) = v0 donc on primitive a :\nvx = v0.cos α\nvz = −g.t + v0.sin α\nNous avons x(0) = 0 et z(0) = h donc x = v0.cos α.t et z = −½.g.t² + v0.sin α.t + h",
+      "Q3": "3- On a x(3,97) = 20,5 × cos 70 × 3,97 ≈ 51,6 m",
+      "Q4": "4- On a z(3,82) = −½ × 9,81 × 3,82² + 20,5 × sin 70 × 3,82 + h\n= −71,58 + 73,59 + h\n= 2,01 + h ≈ 2,9",
+      "Q5": "5- On compare la vitesse horizontale du ballon : vx = 20,5 × cos 70 ≈ 7,0 m/s ≈ 25 km/h à la vitesse de Julien 25,7 km/h. Ça c'est une belle chandelle, le rugby est un sport d'équipe.",
+      "Q6": "6- On a m = 0,45 kg",
+      "Q7": "7- Ligne 26 : norme de la vitesse\nLigne 27 : énergie cinétique",
+      "Q8": "8- Ligne 27 : Ec = 0.5*m*v**2\nLigne 28 : Ep = m*g*h\nLigne 29 : Em = Ec + Ep",
+      "Q9": "9- On sait que courbe 1 = Em (constante). Courbe 2 = Ep car elle est faible au départ puis max au sommet. Courbe 3 = Ec car elle est élevée au départ.",
+      "Q10": "10- On sait que Em est constante donc les frottements ne sont pas pris en compte.",
+      "Q11": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "2e loi de Newton citée et appliquée au seul poids.",
+        "C2": "Écrit a = g, sans projection sur les axes Ox et Oz."
+      },
+      "Q2": {
+        "C1": "Primitive a en tenant compte de v(0) = v0.",
+        "C2": "Obtient x et z par primitivation de vx et vz.",
+        "C3": "Pose x(0) = 0 et z(0) = h."
+      },
+      "Q3": {
+        "C1": "Calcule x(3,97) au lieu de z(3,97).",
+        "C2": "Utilise cos 70 comme en radians, résultat 51,6 m."
+      },
+      "Q4": {
+        "C1": "Obtient z ≈ 2,9 à partir de l'expression de z(t).",
+        "C2": "Résultat écrit sans unité, h non converti en mètres."
+      },
+      "Q5": {
+        "C1": "Compare vx à la vitesse de Julien.",
+        "C2": "Donne vx ≈ 7,0 m/s ≈ 25 km/h.",
+        "C3": "Commentaire hors sujet à la place d'une conclusion."
+      },
+      "Q6": {
+        "C1": "Donne m = 0,45 kg, valeur différente de celle du code."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Identifie la ligne 27 comme énergie cinétique."
+      },
+      "Q8": {
+        "C1": "Écrit Ec = 0.5*m*v**2 correctement.",
+        "C2": "Écrit Ep avec h constant au lieu de z.",
+        "C3": "Écrit Em = Ec + Ep correctement."
+      },
+      "Q9": {
+        "C1": "Courbe 1 attribuée à Em, constante, sans frottement.",
+        "C2": "Courbes 2 et 3 attribuées à Ep et Ec, avec justifications."
+      },
+      "Q10": {
+        "C1": "Em constante, frottements non pris en compte : correct."
+      },
+      "Q11": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q4 : fiche contradictoire (z ≈ 2,9 m exigé mais unité absente) ; valeur 2,9 validée en C1, unité omise pour C2."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "1. On sait que P = m a\nDonnées : g = 9,81\na = 9,81 m/s²",
+      "Q2": "2. Données : v0 = 20,5 m/s ; α = 70°\n→ vx = v0 cos α ; vz = −gt + v0 sin α\n→ x = v0 cos α · t\n→ z = −½gt² + v0 sin α · t + h\nz(0) = 0",
+      "Q3": "3. Vérifier que z(3,97 s) ≈ 0\nz(3,97) = −½×9,81×3,97² + 20,5×sin 70×3,97 + 0,90 = 0,07 m ≈ 0",
+      "Q4": "4. Données : g = 9,81 ; v0 = 20,5 ; α = 70° ; t = 3,82 s\nz = −½×9,81×3,82² + 20,5×sin 70×3,82 + h\n= 2,01 + h ≈ 2,9",
+      "Q5": "5. Données : v0 = 20,5 m/s ; Julien 25,7 km/h (d'après le doc 2)\nvx = 20,5 × cos 70 = 7,01 m/s (cf. document 1)",
+      "Q6": "6. D'après le doc 2 : m = 0,440 kg",
+      "Q7": "7. Ligne 26 : norme de la vitesse\nLigne 27 : énergie cinétique",
+      "Q8": "8. Ligne 27 : Ec = -0.5*m*v**2\nLigne 28 : Ep = 0,440 × 9,81 × 2,90 = 12,5 J\nLigne 29 : Em = 12,5 J",
+      "Q9": "9. Courbe 1 → Em.\nCourbe 2 → Ep (masse constante).\nCourbe 3 → Ec (masse constante).",
+      "Q10": "10. Oui car le modèle est sans frottement, Em se conserve.",
+      "Q11": "11. Données : h0 = 0,90 m ; h = 2,90 m\nv = √(20,5² + 2×9,81×(0,90 − 2,90)) = 19,5 m/s"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite P = m a, la 2e loi de Newton, pour le poids seul.",
+        "C2": "Passe directement à a en valeurs numériques, sans composantes."
+      },
+      "Q2": {
+        "C1": "Primitive a avec la vitesse initiale v0 donnée.",
+        "C2": "Primitive v pour obtenir x(t) et z(t).",
+        "C3": "Pose z(0) = 0 au lieu de la hauteur initiale h."
+      },
+      "Q3": {
+        "C1": "Pose la vérification z(3,97 s) ≈ 0.",
+        "C2": "Calcul en degrés donnant 0,07 m, proche de 0."
+      },
+      "Q4": {
+        "C1": "Obtient z ≈ 2,9 à partir de l'expression de z.",
+        "C2": "Ne convertit pas h et écrit le résultat sans unité."
+      },
+      "Q5": {
+        "C1": "Reprend v0 sans comparer la vitesse horizontale du ballon.",
+        "C2": "Donne vx en m/s, sans conversion en km/h.",
+        "C3": "Aucune comparaison ni conclusion sur la réussite."
+      },
+      "Q6": {
+        "C1": "Relève m = 0,440 kg dans le document 1."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Identifie la ligne 27 comme énergie cinétique."
+      },
+      "Q8": {
+        "C1": "Signe moins devant Ec, erreur de manipulation algébrique.",
+        "C2": "Calcule Ep en numérique, sans expression littérale.",
+        "C3": "Donne Em en valeur numérique seule, sans somme Ec + Ep."
+      },
+      "Q9": {
+        "C1": "Attribue la courbe 1 à Em sans justification.",
+        "C2": "Attribue Ep et Ec avec un argument sans rapport."
+      },
+      "Q10": {
+        "C1": "Justifie par le modèle sans frottement, déjà supposé."
+      },
+      "Q11": {
+        "C1": "Aucune conservation énoncée, seulement un calcul direct.",
+        "C2": "Passe directement aux valeurs numériques, sans expression littérale.",
+        "C3": "Donne 19,5 m/s sans conversion en km/h."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q4 : fiche contradictoire (z ≈ 2,9 m exigé mais unité absente) ; valeur 2,9 validée en C1, unité omise pour C2."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "1- 2e loi de Newton : somme des forces = m.a\n- seul le poids P agit\n- P = m.a or P = m.g donc a = g\n- ax = 0 ; az = −g",
+      "Q2": "2- - on primitive, v(0) = v0 donc vx = 7 ; vz = −9,81 t + 20,5 sin 70\n- x = 7 t ; z = −4,9 t² + 19,3 t + 0,9\n- les CI servent à trouver les constantes du cours",
+      "Q3": "3- Le ballon touche le sol quand sa hauteur s'annule, or la formule du cours donne\n- z(3,97) = −½×9,81×3,97² + 20,5×sin 70×3,97 + 0,9 = −13,7 m",
+      "Q4": "4- Données : t = 3,82 s ; h = 90 cm ; v0 = 20,5 m/s ; sin 70 = 0,94\nd'où z = −71,6 + 73,6 = 2,0 m",
+      "Q5": "5- - le poids est une force verticale vers le bas\n- la vitesse est tangente à la trajectoire\n- un projectile suit une parabole",
+      "Q6": "6- m = 9,81",
+      "Q7": "7- - ligne 26 : norme de la vitesse\n- ligne 27 : énergie cinétique",
+      "Q8": "8- - ligne 27 : Ec = 0.5*m*v**2\n- ligne 28 : Ep = m*g*h\n- ligne 29 : Em = Ec − Ep",
+      "Q9": "9- - l'énergie mécanique se conserve sans frottement\n- courbe 2 : Ec, car faible au départ\n- courbe 3 : Ep, car élevée au départ",
+      "Q10": "",
+      "Q11": "11- - 19,8 m/s soit 71 km/h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "2e loi de Newton citée et appliquée au seul poids.",
+        "C2": "Déduit ax = 0 et az = −g par projection."
+      },
+      "Q2": {
+        "C1": "Primitive a avec v(0) = v0 présent.",
+        "C2": "Mélange valeurs numériques et lettres, sans expression finale.",
+        "C3": "Parle des CI en général, sans les appliquer à la situation."
+      },
+      "Q3": {
+        "C1": "Récite le cours sans poser la vérification demandée.",
+        "C2": "Calcule avec sin 70 = 0,77, valeur en radians."
+      },
+      "Q4": {
+        "C1": "Résultat 2,0 m, terme h oublié dans l'expression.",
+        "C2": "Écrit h = 90 cm, non converti en mètres."
+      },
+      "Q5": {
+        "C1": "Rappelle du cours hors sujet, sans rapport avec la question.",
+        "C2": "Aucun élément de la réponse attendue, hors sujet.",
+        "C3": "Aucune conclusion sur la réussite, hors sujet."
+      },
+      "Q6": {
+        "C1": "Donne m = 9,81, confond la masse avec g."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Identifie la ligne 27 comme énergie cinétique."
+      },
+      "Q8": {
+        "C1": "Écrit Ec = 0.5*m*v**2 correctement.",
+        "C2": "Écrit Ep avec h constant au lieu de z.",
+        "C3": "Écrit Em = Ec − Ep, signe moins erroné."
+      },
+      "Q9": {
+        "C1": "Récite le cours sans attribuer la courbe 1 à Em.",
+        "C2": "Inverse Ep et Ec sur les courbes 2 et 3."
+      },
+      "Q10": {},
+      "Q11": {
+        "C1": "Aucune conservation énoncée, seulement un résultat chiffré.",
+        "C2": "Aucune expression littérale de v, seulement un nombre.",
+        "C3": "Donne 19,8 m/s soit 71 km/h, valeur fausse."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "Question 1 :\n2e loi de Newton (poids seul) : m·a = m·g ⇒ ax = 0 ; az = −g",
+      "Q2": "Question 2 :\nDonnées : x(0) = 0, z(0) = h, v(0) = v0\na = (0 ; −g) ⇒ v = (v0·cos α ; −g·t + v0·sin α)\nd'où x = v0·cos α·t ; z = −½·g·t² + v0·sin α·t + h",
+      "Q3": "Question 3 :\nVérifier que z(3,97 s) ≈ 0 ⇒ z(3,97) = −½·9,81·3,97² + 20,5·sin 70°·3,97 + 0,90 =",
+      "Q4": "Question 4 :\nDonnées : h = 0,90 m\nv0·sin 70° ≈ 19 m/s\nz(3,82) = −½·9,81·3,82² + 19·3,82 + 0,90 ⇒ z ≈ 1,9 m",
+      "Q5": "Question 5 :\nDonnées : v0 = 20,5 m/s ; Julien = 25,7 km/h\nJe compare à v0 = 20,5 m/s\nvx = 20,5·cos 70° ≈ 7,0 m/s ≈ 25 km/h\nor 25 km/h ≤ 25,7 km/h ⇒ d'où il peut réussir",
+      "Q6": "Question 6 :\nDonnées : m = 0,440 kg",
+      "Q7": "Question 7 :\nLigne 26 : norme de la vitesse\nLigne 27 : énergie cinétique",
+      "Q8": "Question 8 :\nEc = 0.5*m*v**2\nEp = m*g*z\nEm = Ec + Ep",
+      "Q9": "Question 9 :\nCourbe 1 ⇒ Em (constante, pas de frottement)\nCourbe 2 ⇒ Ep : faible au départ (altitude faible), maximale au sommet\nCourbe 3 ⇒ Ec : élevée au départ (vitesse grande)",
+      "Q10": "Question 10 :\nEm constante ⇒ frottements non pris en compte ⇒ oui",
+      "Q11": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "2e loi de Newton citée et appliquée au poids seul.",
+        "C2": "Donne ax = 0 et az = −g avec des flèches."
+      },
+      "Q2": {
+        "C1": "Primitive a avec v(0) = v0 présents.",
+        "C2": "Primitive v en x(t) et z(t) sans erreur.",
+        "C3": "Pose x(0) = 0 et z(0) = h."
+      },
+      "Q3": {
+        "C1": "Pose la vérification z(3,97 s) ≈ 0.",
+        "C2": "Expression posée en degrés, sans résultat final."
+      },
+      "Q4": {
+        "C1": "Résultat z ≈ 1,9 m, à cause d'un arrondi intermédiaire.",
+        "C2": "Donne h = 0,90 m converti en mètres, avec unité."
+      },
+      "Q5": {
+        "C1": "Compare à v0, et non à la vitesse horizontale du ballon.",
+        "C2": "Donne vx ≈ 7,0 m/s ≈ 25 km/h, correct.",
+        "C3": "Conclusion « il peut réussir » cohérente avec la comparaison."
+      },
+      "Q6": {
+        "C1": "Donne m = 0,440 kg, valeur correcte."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Identifie la ligne 27 comme énergie cinétique."
+      },
+      "Q8": {
+        "C1": "Écrit Ec = 0.5*m*v**2 correctement.",
+        "C2": "Écrit Ep = m*g*z correctement.",
+        "C3": "Écrit Em = Ec + Ep correctement."
+      },
+      "Q9": {
+        "C1": "Courbe 1 = Em constante, justifiée.",
+        "C2": "Courbes 2 et 3 attribuées à Ep et Ec, justifiées."
+      },
+      "Q10": {
+        "C1": "Frottements non pris en compte car Em constante : correct."
+      },
+      "Q11": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q3 : report d'erreur impossible (Q2 entièrement juste, aucune valeur fausse en amont) ; C2 raté par omission du résultat."
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "1) 2e loi de Newton : somme des F = m·a\nseul le poids agit => m·a = m·g ⇒ ax = 0 ; az = −g",
+      "Q2": "2) CI : v(0) = v0 ⇒ vx = v0·cos α ; vz = −g·t + v0·sin α\n~~x = vx t~~ x(0) = 0, z(0) = h ⇒ x = v0·cos α·t ; z = −½g·t² + v0·sin α·t + h",
+      "Q3": "3) Vérifier que z(3,97 s) ≈ 0 :\nz(3,97) = −½·9,81·3,97² + 20,5·sin 70°·3,97 + 0,90 ≈ 0,07 m ≈ 0",
+      "Q4": "",
+      "Q5": "",
+      "Q6": "6) m = 0,440 kg",
+      "Q7": "7) Ligne 26 : norme de la vitesse\nLigne 27 : énergie cinétique",
+      "Q8": "8) Ec = 0.5*m*v**2\nEp = m*g*z\nEm = Ec + Ep",
+      "Q9": "9) Courbe 1 = Em (constante)\nCourbe 2 = Ec ; courbe 3 = Ep, car la courbe 2 est faible au départ",
+      "Q10": "10) Em constante ⇒ frottements non pris en compte ⇒ oui",
+      "Q11": "11) ~~v ≈ 19,8 m/s~~ v ≈ 19,5 m/s ≈ 70 km/h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "2e loi de Newton citée et appliquée au poids seul.",
+        "C2": "Donne ax = 0 et az = −g avec des flèches."
+      },
+      "Q2": {
+        "C1": "Primitive a avec v(0) = v0 présents.",
+        "C2": "Primitive v en x(t) et z(t).",
+        "C3": "Pose x(0) = 0 et z(0) = h, correctement."
+      },
+      "Q3": {
+        "C1": "Pose la vérification z(3,97 s) ≈ 0.",
+        "C2": "Calcul en degrés, z ≈ 0,07 m ≈ 0."
+      },
+      "Q6": {
+        "C1": "Donne m = 0,440 kg, valeur correcte."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Identifie la ligne 27 comme énergie cinétique."
+      },
+      "Q8": {
+        "C1": "Écrit Ec = 0.5*m*v**2 correctement.",
+        "C2": "Écrit Ep = m*g*z correctement.",
+        "C3": "Écrit Em = Ec + Ep correctement."
+      },
+      "Q9": {
+        "C1": "Courbe 1 = Em constante, correct.",
+        "C2": "Inverse Ep et Ec sur les courbes 2 et 3."
+      },
+      "Q10": {
+        "C1": "Em constante donc frottements non pris en compte, correct."
+      },
+      "Q11": {
+        "C1": "Donne seulement le résultat, sans conservation énoncée.",
+        "C2": "Aucune expression littérale de v, seulement un résultat.",
+        "C3": "Donne v ≈ 19,5 m/s ≈ 70 km/h, valeur correcte."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "la-physique-s-invite-sur-un-terrain-de-rugby",
+    "reponses": {
+      "Q1": "Q1. Le ballon est soumi uniquement à son poids. D'aprés la 2e loi de Newton on a ax = 0 et az = −g.",
+      "Q2": "Q2. Données : v(0) = v0\nvx = v0 cos α ; vz = −g t + v0 sin α\nz = ½ g t² + v0 sin α t\nz(0) = 0",
+      "Q3": "",
+      "Q4": "",
+      "Q5": "Q5. Résultat : 6,9 m/s.",
+      "Q6": "Q6. Données : m = 0,5 kg.",
+      "Q7": "Q7. Ligne 26 : norme de la vitesse. Ligne 27 : énergie potentielle.",
+      "Q8": "Q8. Ec = -0,5 x m x v²\nEp = 0,44 x 9,81 x z\nEm = Ec + 2 Ep",
+      "Q9": "",
+      "Q10": "",
+      "Q11": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "2e loi de Newton citée et appliquée au poids seul.",
+        "C2": "Donne ax = 0 et az = −g."
+      },
+      "Q2": {
+        "C1": "Primitive a avec v(0) = v0, présent.",
+        "C2": "Primitive z avec erreur de signe, x non écrit.",
+        "C3": "Donne z(0) = 0, hauteur initiale fausse, pas de x(0)."
+      },
+      "Q5": {
+        "C1": "Donne seulement un résultat, sans comparaison écrite.",
+        "C2": "Résultat 6,9 m/s sans démarche.",
+        "C3": "Aucune conclusion écrite, seulement un nombre."
+      },
+      "Q6": {
+        "C1": "Donne m = 0,5 kg, valeur fausse, sans référence au document."
+      },
+      "Q7": {
+        "C1": "Identifie la ligne 26 comme norme de la vitesse.",
+        "C2": "Donne la ligne 27 comme énergie potentielle."
+      },
+      "Q8": {
+        "C1": "Écrit Ec avec un signe moins, erreur algébrique.",
+        "C2": "Ep = 0,44 x 9,81 x z, mélange sans expression finale.",
+        "C3": "Em = Ec + 2 Ep, facteur 2 parasite."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
