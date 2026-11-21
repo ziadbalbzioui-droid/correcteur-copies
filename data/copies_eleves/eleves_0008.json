@@ -1,0 +1,221 @@
+[
+{"eleve_id": "E001", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1- On sait que le groupe caractéristique est le groupe carboxyle (–COOH).\nNous avons donc une famille des acides carboxyliques.",
+"Q3": "1- On sait que la bande large vers 2 500–3 200 cm-1 correspond au O–H acide.\n2- Nous avons la bande forte vers 1 700 cm-1 : C=O.\nDonc le spectre peut correspondre.",
+"Q5": "1- On a R–COOH(aq) + HO−(aq) → R–CO2−(aq) + H3O(ℓ)",
+"Q6": "1- On sait que le rouge de crésol change de couleur selon le pH.\n2- Il accélère la réaction.",
+"Q7": "",
+"Q8": "1- On a à l'équivalence : n(RCOOH) = Cb·Vb,eq\n2- n(RCOOH) dans 20 mL ≈ 3,9×10-4 mol\n3- Facteur 5 (20 mL prélevés sur 100 mL) : n = 1,94×10-3 mol\n4- m = 1,94×10-3 × 206,28 = 0,40 g soit m ≈ 400 mg",
+"Q9": "1- On sait que l'ibuprofène existe en plusieurs dosages.\n2- Nous avons m ≈ 400 mg."
+},
+"justifications": {
+"Q2": {"C1": "Écrit le groupe carboxyle (–COOH) comme groupe caractéristique.", "C2": "Nomme la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large vers 2 500–3 200 cm-1 au O–H acide.", "C2": "Attribue la bande forte vers 1 700 cm-1 au C=O."},
+"Q5": {"C1": "Écrit R–COOH et HO− comme réactifs.", "C2": "Écrit R–CO2− et H3O comme produits, espèces fausses."},
+"Q6": {"C1": "Dit que le rouge de crésol change de couleur selon le pH.", "C2": "Affirme que l'indicateur accélère la réaction."},
+"Q7": {"C1": "Aucune réponse : critère non traité.", "C2": "Aucune réponse : critère non traité."},
+"Q8": {"C1": "Écrit n(RCOOH) = Cb·Vb,eq à l'équivalence.", "C2": "Donne n dans 20 mL, environ 3,9×10-4 mol.", "C3": "Applique le facteur 5 avec 20 mL prélevés sur 100 mL.", "C4": "Calcule m ≈ 0,40 g, soit environ 400 mg."},
+"Q9": {"C1": "Récite que l'ibuprofène existe en plusieurs dosages, sans lien.", "C2": "Donne m ≈ 400 mg sans comparer à la valeur demandée."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E002", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1. On a le groupe hydroxyle –OH, d'après le doc 1.\nFamille des acides carboxyliques.",
+"Q3": "1. On a bande large 2 500–3 200 cm-1 : O–H acide\n2. Bande forte vers 35, cf. doc 2.",
+"Q5": "On a R–COOH(aq) + HO−(aq) → R–COOH2+(aq)",
+"Q6": "1. On a le rouge de crésol, couleur différente selon le pH.\n2. Il « neutralise » l'acide.",
+"Q7": "Données : pHéq = 8,1.\n1. Zone de virage 7,2–8,8 ; pKA 4,91 pas dans la zone.\n2. Conclusion : rouge de crésol pas bon.",
+"Q8": "Données : M = 206,28 g/mol ; pKA = 4,91.\nUn acide faible est partiellement dissocié dans l'eau (cf. document 1).",
+"Q9": "On sait que la boîte indique une masse (cf. document 1)."
+},
+"justifications": {
+"Q2": {"C1": "Nomme le groupe hydroxyle au lieu du groupe attendu.", "C2": "Donne la famille des acides carboxyliques."},
+"Q3": {"C1": "Donne la bande large 2 500–3 200 cm-1 attribuée à O–H acide.", "C2": "Lit une bande forte vers 35 sur le doc 2, valeur erronée."},
+"Q5": {"C1": "Écrit R–COOH et HO− comme réactifs.", "C2": "Écrit R–COOH2+ comme produit, espèce fausse."},
+"Q6": {"C1": "Écrit que le rouge de crésol a une couleur différente selon le pH.", "C2": "Dit que l'indicateur « neutralise » l'acide."},
+"Q7": {"C1": "Compare la zone de virage au pKA 4,91, non au pHéq.", "C2": "Conclut que le rouge de crésol ne convient pas, malgré pHéq 8,1."},
+"Q8": {"C1": "Réponse hors sujet, pas de relation à l'équivalence.", "C2": "Réponse hors sujet, aucune quantité de matière calculée.", "C3": "Aucun facteur de dilution écrit, réponse hors sujet.", "C4": "Aucune masse calculée, réponse hors sujet."},
+"Q9": {"C1": "Ne relie aucun résultat aux formes vendues du produit.", "C2": "Aucune conclusion ni commentaire, réponse incomplète."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "- se groupe carboxyle (-COOH)\n- donc famille des acides carboxyliques",
+"Q3": "- bande large vert 3 000 cm-1 : C–H (alcane)\n- or bande fine vers 1 700 cm-1 : C=O\n- d'où le spectre peut correspondre",
+"Q5": "- réactifs : R–COOH + HO-\n- produits : R–CHO + H2",
+"Q6": "- la couleur est différente selon le pH\n- le virage montre l'équivalence",
+"Q7": "- pHéq = 8,1 dans la zone de virage (7,2 à 8,8)\n- or 8,1 ≠ 7 donc indicateur inadapté",
+"Q8": "m = 0,33 g",
+"Q9": "- le cours dit que le médicament doit contenir sa dose\n- donc 330 mg ⇒ défaut de fabrication"
+},
+"justifications": {
+"Q2": {"C1": "Écrit le groupe carboxyle (-COOH), avec fautes d'orthographe.", "C2": "Écrit la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large vers 3 000 cm-1 à une liaison C–H.", "C2": "Donne la bande fine vers 1 700 cm-1 attribuée à C=O."},
+"Q5": {"C1": "Écrit R–COOH et HO- comme réactifs.", "C2": "Écrit R–CHO et H2 comme produits, espèces fausses."},
+"Q6": {"C1": "Écrit que la couleur est différente selon le pH.", "C2": "Écrit que le virage montre l'équivalence."},
+"Q7": {"C1": "Écrit pHéq 8,1 dans la zone de virage 7,2 à 8,8.", "C2": "Conclut indicateur inadapté car 8,1 diffère de 7."},
+"Q8": {"C1": "Aucune démarche écrite, seul un résultat figure.", "C2": "Aucune quantité de matière dans 20 mL, seulement un résultat.", "C3": "Aucun facteur de dilution écrit, seulement un résultat.", "C4": "Donne m = 0,33 g sans démarche."},
+"Q9": {"C1": "Récite le cours sur les médicaments sans appliquer au résultat.", "C2": "Conclut à un défaut de fabrication."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "Question 2 : Groupe carboxyle (–COOH) ⇒ famille des acides carboxyliques.",
+"Q3": "Question 3 : Bande O–H acide (2 500–3 200 cm-1, large) ⇒ on a la bande large. D'où bande C=O vers 1 700 cm-1 ⇒ compatible.",
+"Q5": "Question 5 : R–COOH + HO− ⇒ R–COO− + H2O",
+"Q6": "Question 6 : Le virage repère l'équivalence, c'est un phénomène physique.",
+"Q7": "Question 7 : Données : pHéq = 8,1.\nIndicateur adapté.",
+"Q8": "Question 8 : Données : Cb = 2,5.10^-2 mol/L ; Vb,eq = 15,5 mL.\nÀ l'équivalence : n(RCOOH) = Cb·Vb,eq\nn(RCOOH) dans 20 mL ≈ 3,9.10^-4 mol\nFacteur 5 (20 mL prélevés sur 100 mL), soit n = 1,94.10^-3 mol\nm = n × M = 1,94.10^-3 × 206,28 ≈ 0,40 g soit m ≈ 400 mg",
+"Q9": "Question 9 : ≈ 400 mg correspond à une forme commercialisée."
+},
+"justifications": {
+"Q2": {"C1": "Nomme le groupe carboxyle (–COOH).", "C2": "Donne la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large à O–H acide, entre 2 500 et 3 200.", "C2": "Attribue la bande forte et fine à C=O vers 1 700 cm-1."},
+"Q5": {"C1": "Écrit les réactifs R–COOH et HO−.", "C2": "Écrit les produits R–COO− et H2O."},
+"Q6": {"C1": "Réponse vague, ne dit pas que la couleur change avec le pH.", "C2": "Dit que le virage repère l'équivalence."},
+"Q7": {"C1": "Passe à la conclusion sans comparer pHéq à la zone de virage.", "C2": "Écrit indicateur adapté, sans nuance."},
+"Q8": {"C1": "Écrit la relation n(RCOOH) = Cb·Vb,eq à l'équivalence.", "C2": "Donne n dans 20 mL, environ 3,9.10^-4 mol.", "C3": "Applique le facteur 5, 20 mL prélevés sur 100 mL.", "C4": "Donne m ≈ 400 mg après calcul de n × M."},
+"Q9": {"C1": "Écrit que 400 mg correspond à une forme commercialisée.", "C2": "Ne compare pas le résultat à la valeur de l'étiquette."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1) ~~Groupe hydroxyle~~ Groupe carboxyle (–COOH) ⇒ famille des acides carboxyliques",
+"Q3": "1) Bande O–H acide (2 500–3 200 cm-1, large) ⇒ bande large vers 3 000 cm-1\n2) ~~Bande C-O~~ Bande C=O vers 1 700 cm-1 ⇒ bande forte et fine",
+"Q5": "1) R–COOH + HO− => ~~R–COOH2+~~ R–COO− + H2O",
+"Q6": "1) Le rouge de crésol change de propriété selon le pH\n2) Le virage repère l'équivalence",
+"Q7": "1) Le rouge de crésol est très utilisé en labo\n2) Indicateur adapté (avec éventuelle nuance)",
+"Q8": "1) À l'équivalence : n(RCOOH) = Cb·Vb,eq\n2) n dans 20 mL ≈ 3,9×10^-4 mol\n3) V total = 50 + 20 = 70 mL ⇒ facteur 70/20 = 3,5\n4) n totale = 3,9×10^-4 × 3,5 ≈ 1,37×10^-3 mol ⇒ m = 1,37×10^-3 × 206,28 ≈ 0,28 g",
+"Q9": "1) ≈ 280 mg, différent des 200 mg annoncés : erreur d'étiquetage"
+},
+"justifications": {
+"Q2": {"C1": "Écrit groupe carboxyle (–COOH) après une rature.", "C2": "Donne la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large à O–H acide, entre 2 500 et 3 200.", "C2": "Attribue la bande forte et fine à C=O vers 1 700 cm-1."},
+"Q5": {"C1": "Écrit les réactifs R–COOH et HO−.", "C2": "Écrit les produits R–COO− et H2O, après rature d'un autre produit."},
+"Q6": {"C1": "Dit que l'indicateur change de propriété selon le pH, terme imprécis.", "C2": "Écrit que le virage repère l'équivalence."},
+"Q7": {"C1": "Donne un argument sans rapport : usage courant en labo.", "C2": "Écrit indicateur adapté, sans nuance."},
+"Q8": {"C1": "Écrit la relation n(RCOOH) = Cb·Vb,eq à l'équivalence.", "C2": "Donne n dans 20 mL, environ 3,9×10^-4 mol.", "C3": "Utilise le facteur 70/20 en comptant l'eau ajoutée.", "C4": "Donne m ≈ 0,28 g ; le résultat 400 mg est absent."},
+"Q9": {"C1": "Donne seulement ≈ 280 mg, sans démarche ni justification.", "C2": "Écrit différent des 200 mg annoncés, erreur d'étiquetage."}
+},
+"reports_erreur": ["Q9.C2"],
+"ajustement": "Q8.C4 (m ≈ 400 mg) omis : le facteur 70/20 de l'erreur C3 donne 0,28 g, incompatible avec 400 mg."},
+
+{"eleve_id": "E006", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "Q2. Il y a le groupe carboxyle donc il appartient à la famille des acides carboxyliques.",
+"Q3": "Q3. On lit 3 000 en ordonnée donc liaison C–H, pas un acide. Il y a aussi une bande fine vers 1 700 cm-1 : C=O.",
+"Q5": "Q5. R–COOH + HO− donne R–COO− + H2O.",
+"Q6": "Q6. La couleur est différente selon le pH. Le virage repère l'équivalence.",
+"Q7": "",
+"Q8": "",
+"Q9": "Q9. Données : masse trouvée. Il y a un défaut de fabrication."
+},
+"justifications": {
+"Q2": {"C1": "Écrit le groupe carboxyle comme groupe présent.", "C2": "Nomme la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande vers 3 000 à une liaison C–H.", "C2": "Donne la bande fine vers 1 700 cm-1 attribuée à C=O."},
+"Q5": {"C1": "Écrit R–COOH et HO− comme réactifs.", "C2": "Écrit R–COO− et H2O comme produits."},
+"Q6": {"C1": "Écrit que la couleur est différente selon le pH.", "C2": "Écrit que le virage repère l'équivalence."},
+"Q7": {"C1": "Aucune réponse : critère non traité.", "C2": "Aucune réponse : critère non traité."},
+"Q8": {"C1": "Aucune réponse : critère non traité.", "C2": "Aucune réponse : critère non traité.", "C3": "Aucune réponse : critère non traité.", "C4": "Aucune réponse : critère non traité."},
+"Q9": {"C1": "Ne relie pas le résultat aux formes vendues du produit.", "C2": "Conclut à un défaut de fabrication."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "Identifier le groupe caracteristique de l'ibuprofene\n1- je repere le groupe carboxyle (–COOH)\n2- famille des acides carboxyliques",
+"Q3": "Justifier que le spectre IR peut correspondre\n1- bande large vers 3 000 cm-1 : O–H alcool lie\n2- bande fine vers 1 700 cm-1 : C=O\n=> compatible",
+"Q5": "Ecrire la reaction support du titrage\nR–COOH + HO- → R–COO- + H2O",
+"Q6": "Expliquer le role du rouge de cresol lors du titrage\ncouleur differente selon le pH\nle virage repere l'equivalence",
+"Q7": "Discuter le choix de cet indicateur\npHeq = 8,1\nje compare la zone de virage (7,2 a 8,8) au pKA = 4,91\npKA hors zone donc le rouge de cresol ne convient pas",
+"Q8": "Determiner la masse d'ibuprofene contenue dans le comprime\nje calcule a l'equivalence : n(RCOOH) = Cb·Vb,eq\nn = 2,5×10-2 × 15,5×10-3 = 3,9×10-4 mol dans 20 mL\nfacteur 5 (20 mL preleves sur 100 mL)\nm = 1,94×10-3 × 206,28 = 0,40 g\nm ≈ 400 mg",
+"Q9": ""
+},
+"justifications": {
+"Q2": {"C1": "Repère le groupe carboxyle (–COOH) dans sa réponse.", "C2": "Donne la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large vers 3 000 cm-1 à un O–H d'alcool lié.", "C2": "Donne la bande fine vers 1 700 cm-1 attribuée à C=O."},
+"Q5": {"C1": "Écrit R–COOH et HO- comme réactifs.", "C2": "Écrit R–COO- et H2O comme produits."},
+"Q6": {"C1": "Écrit que la couleur change selon le pH.", "C2": "Écrit que le virage repère l'équivalence."},
+"Q7": {"C1": "Compare la zone de virage au pKA 4,91, non au pHéq.", "C2": "Conclut que le rouge de crésol ne convient pas, malgré pHéq 8,1."},
+"Q8": {"C1": "Écrit la relation n(RCOOH) = Cb·Vb,eq à l'équivalence.", "C2": "Donne n = 3,9×10-4 mol dans 20 mL.", "C3": "Applique le facteur 5, 20 mL prélevés sur 100 mL.", "C4": "Donne m ≈ 400 mg."},
+"Q9": {"C1": "Aucune réponse : critère non traité.", "C2": "Aucune réponse : critère non traité."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E008", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1.1 Donnees : groupe carboxyle (–COOH), soit famille des acides carboxyliques",
+"Q3": "1.2 Donnees : bande large 2 500–3 200 cm-1 O–H acide, or bande C=O vers 1 700 cm-1 (forte, fine), d'où compatible",
+"Q5": "2.1 R–COOH + HO− → R–COO− + H2O",
+"Q6": "2.2 Le rouge de cresol a une reactivite differente selon le pH. Le virage repère l'équivalence",
+"Q7": "2.3 Donnees : pHéq = 8,1\nAN : pHéq dans la zone de virage 7,2 à 8,8, donc indicateur adapté",
+"Q8": "3.1 n(RCOOH) = Cb·Vb,eq à l'équivalence\nAN : n = 2,5×10^-2 × 15,5×10^-3 = 3,9×10^-3 mol dans 20 mL\nAN : m = 3,9×10^-3 × 206,28 = 0,80 g soit 800 mg",
+"Q9": "3.2 AN : 800 mg, différent des 200 mg annoncés : erreur d'étiquetage"
+},
+"justifications": {
+"Q2": {"C1": "Écrit groupe carboxyle (–COOH) après « Données ».", "C2": "Nomme la famille des acides carboxyliques."},
+"Q3": {"C1": "Écrit bande large 2 500–3 200 cm-1 attribuée à O–H acide.", "C2": "Écrit bande C=O vers 1 700 cm-1, forte et fine."},
+"Q5": {"C1": "Écrit les réactifs R–COOH et HO−.", "C2": "Écrit les produits R–COO− et H2O."},
+"Q6": {"C1": "Écrit une réactivité différente selon le pH, mauvais terme.", "C2": "Écrit que le virage repère l'équivalence."},
+"Q7": {"C1": "Écrit pHéq = 8,1 dans la zone de virage 7,2 à 8,8.", "C2": "Écrit que l'indicateur est adapté, la zone servant d'appui."},
+"Q8": {"C1": "Écrit n(RCOOH) = Cb·Vb,eq à l'équivalence.", "C2": "Donne n = 3,9×10^-3 mol dans 20 mL, puissance de 10 fausse.", "C3": "N'applique aucun facteur, la masse suit directement de 20 mL.", "C4": "Donne m ≈ 800 mg, le résultat 400 mg est absent."},
+"Q9": {"C1": "Ne donne pas 400 mg, le lien avec une forme commercialisée est absent.", "C2": "Écrit 800 mg différent des 200 mg, erreur d'étiquetage."}
+},
+"reports_erreur": ["Q9.C2"],
+"ajustement": "Q8.C4 et Q9.C1 omis : avec la puissance de 10 fausse et le facteur oublié, la masse ne peut pas valoir 400 mg."},
+
+{"eleve_id": "E009", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1- Je repère le groupe carboxyle (–COOH).\nConclusion : famille des acides carboxyliques.",
+"Q3": "1- Je lis une bande large : Bande O–H acide (2 500–3 200 cm-1, large).\n2- Bande C=O vers 1 700 cm-1 (bande forte).\nConclusion : compatible avec l'ibuprofène.",
+"Q5": "1- J'écris R–COOH + H3O+ → R–COO− + H2O.",
+"Q6": "1- Je dis que le rouge de crésol change de couleur selon le pH.\n2- Il indique le point de neutralité.",
+"Q7": "1- pHéq = 8,1\nConclusion : le titrage est réussi.",
+"Q8": "1- Je prends m ≈ 400 mg donc n = m/M = 0,400/206,28 ≈ 1,94.10-3 mol\n2- Dans 20 mL : n = 3,9.10-4 mol\nConclusion : m ≈ 400 mg.",
+"Q9": "1- ≈ 400 mg correspond à une forme commercialisée.\nConclusion : différent des 200 mg annoncés : erreur d'étiquetage."
+},
+"justifications": {
+"Q2": {"C1": "Repère le groupe carboxyle (–COOH) dans sa réponse.", "C2": "Conclut à la famille des acides carboxyliques."},
+"Q3": {"C1": "Attribue la bande large à O–H acide, entre 2 500 et 3 200.", "C2": "Attribue la bande forte vers 1 700 cm-1 à C=O."},
+"Q5": {"C1": "Écrit R–COOH et H3O+ comme réactifs, espèce fausse.", "C2": "Écrit R–COO− et H2O comme produits."},
+"Q6": {"C1": "Écrit que la couleur change selon le pH.", "C2": "Dit que l'indicateur indique le point de neutralité."},
+"Q7": {"C1": "Donne pHéq = 8,1 sans comparer à la zone, sans justifier.", "C2": "Conclut sur le titrage, sans comparer l'indicateur à la référence."},
+"Q8": {"C1": "Part de m ≈ 400 mg pour trouver n, sans relation de dosage.", "C2": "Donne n = 3,9.10-4 mol dans 20 mL.", "C3": "Passe à 1,94.10-3 mol sans expliquer de facteur.", "C4": "Donne m ≈ 400 mg en conclusion."},
+"Q9": {"C1": "Écrit que 400 mg correspond à une forme commercialisée.", "C2": "Conclut que 400 mg diffère des 200 mg, erreur d'étiquetage."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E010", "exercice_id": "controle-d-un-medicament",
+"reponses": {
+"Q2": "1.1\n- groupe carboxyle (-COOH)\n- famille des acides carboxyliques\nConclusion : molécule d'acide.",
+"Q3": "1.2\n- bande large O–H acide (2 500–3 200 cm-1)\n- bande C=O vers 1 700 cm-1\nDonc compatible.",
+"Q5": "2.1\n- R–COOH + HO- → R–COO + OH",
+"Q6": "2.2\n- couleur change selon pH\n- le virage repère l'équivalence",
+"Q7": "2.3\n- pHéq = 8,1 dans zone de virage 7,2-8,8\n- Conclusion : indicateur inadapté car 8,1 ≠ 7",
+"Q8": "3.1\n- dosage à la soude, c'est simple\n- 2,5×10^-2 × 15,5 × 5 = 1,94 mmol\n- facteur 5 (20 mL prélevés sur 100 mL)\n- m = 1,94 × 206,28 ≈ 400 mg",
+"Q9": "3.2\n- ≈ 400 mg\nConclusion : défaut de fabrication."
+},
+"justifications": {
+"Q2": {"C1": "Liste le groupe carboxyle (-COOH) en tiret.", "C2": "Donne la famille des acides carboxyliques."},
+"Q3": {"C1": "Liste la bande large O–H acide, 2 500–3 200 cm-1.", "C2": "Liste la bande C=O vers 1 700 cm-1."},
+"Q5": {"C1": "Écrit R–COOH et HO- comme réactifs.", "C2": "Écrit R–COO et OH comme produits, charge oubliée."},
+"Q6": {"C1": "Écrit une couleur qui change selon le pH.", "C2": "Écrit que le virage repère l'équivalence."},
+"Q7": {"C1": "Écrit pHéq = 8,1 dans la zone de virage 7,2 à 8,8.", "C2": "Conclut indicateur inadapté, car 8,1 diffère de 7."},
+"Q8": {"C1": "Donne un argument hors sujet, sans relation de dosage.", "C2": "Utilise 15,5 sans convertir, Vb,eq gardé en mL.", "C3": "Écrit facteur 5 car 20 mL prélevés sur 100 mL.", "C4": "Donne m ≈ 400 mg."},
+"Q9": {"C1": "Donne ≈ 400 mg sans lien avec les formes du produit.", "C2": "Conclut à un défaut de fabrication."}
+},
+"reports_erreur": [],
+"ajustement": null}
+]
