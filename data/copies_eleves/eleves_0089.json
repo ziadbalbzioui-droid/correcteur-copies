@@ -1,0 +1,217 @@
+[
+{"eleve_id": "E010", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "1.1 - fig 2 : à t = 1 s, x ≈ 3,5 m ; à t = 2 s, x ≈ 7,5 m\n- Donc x augmente d'environ 4 m par seconde",
+"Q2": "1.2 - à t = 1 s sur fig 2 : x ≈ 4,0 m\n- Donc vx ≈ 4,0 m",
+"Q3": "1.3 - fig 3, à t = 0 : vy0 ≈ 5,0 m/s",
+"Q4": "1.4 - tan α = vy0/vx = 5,0/4,0 = 1,25\n- v0 ≈ √(4,0² + 5,0²) ≈ 6,4 m/s\n- Donc α ≈ 51° (calc en degrés)",
+"Q5": "1.5 - rotation du ballon sur lui-même\n- Donc conservation du moment cinétique",
+"Q6": "1.6 - vx = 4,0 car c'est la donnée\n- vy = g·t + 5,0\n- x = 4,0·t\n- y = 5,0·t + 9,81·t²/2",
+"Q7": "1.7 - on remplace x par t\n- y ≈ −1,2·x² + 1,25·x + 3,05",
+"Q8": "1.8 - on cherche la hauteur max\n- xmax = 1,25/(2×1,2) ≈ 0,52 m\n- ymax ≈ 3,38 m\n- Conclusion : le ballon est assez haut donc le tir est bon"
+},
+"justifications": {
+"Q1": {"C1": "Lit des valeurs approximatives sur la figure 2 (3,5 m et 7,5 m).", "C2": "Donne une variation d'abscisse sans la comparer à une référence."},
+"Q2": {"C1": "Lit x ≈ 4,0 m sur la figure 2, sans parler de pente.", "C2": "Écrit vx ≈ 4,0 m, unité fausse et incomplète."},
+"Q3": {"C1": "Lit vy0 ≈ 5,0 m/s sur la figure 3, à t = 0."},
+"Q4": {"C1": "Calcule v0 ≈ 6,4 m/s par Pythagore, avec ses propres mots.", "C2": "Utilise tan α = vy0/vx, relation trigonométrique correcte.", "C3": "Trouve α ≈ 51° en calculatrice réglée en degrés."},
+"Q5": {"C1": "Évoque une rotation du ballon, sans rapport avec la question.", "C2": "Ne donne aucune loi de Newton ni accélération.", "C3": "Ne projette aucune accélération sur les axes."},
+"Q6": {"C1": "Écrit vy = g·t + 5,0 avec un signe faux.", "C2": "Pose vx = 4,0 comme donnée, sans conditions initiales.", "C3": "Donne x et y en mélangeant nombres et lettres, sans expression littérale finale.", "C4": "Prend y0 = 0 : le terme constant 3,05 disparaît."},
+"Q7": {"C1": "Remplace x par t directement, sans expliquer la division par 4,0.", "C2": "Écrit −1,2x² et 1,25x : coefficients différents du corrigé."},
+"Q8": {"C1": "Cherche la hauteur maximale au lieu de y pour x = 4,2 m.", "C2": "Ne calcule pas y pour x = 4,2 m, donc aucune erreur écrite.", "C3": "Conclut que le tir est bon, sans lien avec les diamètres."}
+},
+"reports_erreur": [],
+"ajustement": "Q8.C2 : l'erreur de carré de 4,2 suppose le calcul de y(4,2), absent ; critère raté par omission."},
+
+{"eleve_id": "E011", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "1) Sur la figure 2, x(t) est une droite passant par l'origine, donc vx est constante.\nNous en déduisons : mouvement rectiligne uniforme selon Ox.",
+"Q2": "2) Nous lisons sur la figure 2 : pour t = 1,0 s, x = 4,0 m. Soit vx = 4,0 m/s.",
+"Q3": "3) Sur la figure 3, à t = 0 on lit vy0 = 5,0 m/s.",
+"Q4": "4) v0 = √(vx² + vy0²) = √(4,0² + 5,0²) = √41 ≈ 6,4 m/s.\nOr sin α = vy0/v0 = 5,0/6,4 ≈ 0,78, d'où α ≈ 51° (calculatrice en mode degré).",
+"Q5": "5) Nous étudions le système ballon dans le référentiel terrestre supposé galiléen. Bilan des forces : seul le poids agit.\nD'après la 2e loi de Newton, m·a = m·g, d'où a = g.\nProjection : ax = 0 et ay = −g.",
+"Q6": "6) Primitives de a : vx = 4,0 et vy = −g·t + vy0.\nOr à t = 0, vx = v0x = 4,0 et vy = vy0 = 5,0, donc les constantes sont fixées.\nNous avons x = 4,0·t et y = −½·g·t² + 5,0·t + 3,05, car x0 = 0 et y0 = h = 3,05 m.\nSoit y = −4,9·t² + 5,0·t + 3,05 avec ½g = 4,9.",
+"Q7": "7) Nous avons x = 4,0·t, donc t = x/4,0.\nOr on remplace t dans y : y = −4,9·(x/4,0)² + 5,0·(x/4,0) + 3,05.\nSoit y = −0,31·x² + 1,3·x + 3,05.",
+"Q8": "8) Nous cherchons la hauteur maximale de la trajectoire.\nLe sommet a pour abscisse x = −b/(2a) = −1,3/(2×(−0,31)) ≈ 2,1 m.\nOr y(2,1) = −0,31×2,1² + 1,3×2,1 + 3,05 ≈ 4,4 m.\nD'où la hauteur maximale est d'environ 4,4 m. Le ballon est donc assez haut : le tir est bon."
+},
+"justifications": {
+"Q1": {"C1": "Cite x(t) droite passant par l'origine, donc vx constante.", "C2": "Conclut à un mouvement rectiligne uniforme selon Ox."},
+"Q2": {"C1": "Lit x = 4,0 m à t = 1,0 s, sans parler de pente.", "C2": "Donne vx = 4,0 m/s avec son unité."},
+"Q3": {"C1": "Lit vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Calcule v0 = √(4,0² + 5,0²) ≈ 6,4 m/s, avec √41.", "C2": "Écrit sin α = vy0/v0 comme relation pour l'angle.", "C3": "Trouve α ≈ 51° en mode degré."},
+"Q5": {"C1": "Définit le ballon, référentiel galiléen et poids seul.", "C2": "Applique la 2e loi de Newton et obtient a = g.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Primitive a pour obtenir vx et vy(t) = −g·t + vy0.", "C2": "Fixe les constantes avec les conditions initiales sur la vitesse.", "C3": "Primitive v pour donner x(t) et y(t) en expressions littérales.", "C4": "Pose x0 = 0, y0 = 3,05 et ½g = 4,9."},
+"Q7": {"C1": "Élimine le temps avec t = x/4,0.", "C2": "Substitue et obtient −0,31x² et 1,3x, valeurs du corrigé."},
+"Q8": {"C1": "Cherche la hauteur maximale au lieu de y pour x = 4,2 m.", "C2": "Ne calcule jamais y pour x = 4,2 m, donc aucune erreur de carré.", "C3": "Conclut que le tir est bon, sans tenir compte des diamètres."}
+},
+"reports_erreur": [],
+"ajustement": "Q8.C2 : l'erreur de carré sur x = 4,2 exige le calcul de y(4,2), non écrit ; raté par omission."},
+
+{"eleve_id": "E012", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "Q1. La courbe x(t) sur la figure 2 est une droite passant par l'origine (c'est-à-dire x proportionnel à t), donc vx est constante. Le mouvement selon Ox est donc uniformément accéléré.",
+"Q2": "Q2. vx = dx/dt, soit le coefficient directeur de la droite x = 4,0·t (c'est-à-dire la pente de la courbe) : vx = 4,0 m/s.",
+"Q3": "Q3. Sur la figure 3, à t = 0 on lit vy0 = 5,0 m/s (c'est-à-dire l'ordonnée à l'origine).",
+"Q4": "Q4. v0 = √(vx² + vy0²) = √(4,0² + 5,0²) ≈ 6,4 m/s.\nRelation : sin α = vy0/v0, donc α = arcsin(5,0/6,4).\nCalculatrice en radians : α ≈ 0,90 rad.",
+"Q5": "Q5. Système : le ballon (c'est-à-dire l'objet étudié). Référentiel terrestre galiléen. Bilan des forces : seul le poids agit.\n2e loi de Newton : m·a = m·g, donc a = m/g.\nProjection : ax = 0 et ay = −g.",
+"Q6": "Q6. Primitives de a : vx = 4,0 et vy = −t/g + 5,0 (c'est-à-dire l'inverse de g·t).\nConditions initiales sur la vitesse : vx(0) = v0x = 4,0 et vy(0) = vy0 = 5,0, donc les constantes sont fixées.\nPrimitives de v : y = −t²/4,9 + 5,0·t + 3,05, avec les conditions initiales x0 = 0 et y0 = 3,05 et ½g = 4,9.",
+"Q7": "Q7. Comme x = 4,0·t (c'est-à-dire x proportionnel à t), on a t = x/4,0 (c'est-à-dire t = x/4).\nOn remplace t dans y : y = −(x/4,0)²/4,9 + 5,0·(x/4,0) + 3,05, soit y = −0,013·x² + 1,25·x + 3,05.",
+"Q8": "Q8. Le ballon doit passer au niveau du panier (c'est-à-dire on vérifie le centre). Calcul : y = −0,013 × 4,2² + 1,25 × 4,2 + 3,05 ≈ 8,07 m.\nConclusion : le ballon passe au centre du panier, donc le tir est raté."
+},
+"justifications": {
+"Q1": {"C1": "Cite x(t) droite passant par l'origine, donc vx constante.", "C2": "Conclut à un mouvement uniformément accéléré selon Ox."},
+"Q2": {"C1": "Identifie vx comme dérivée et coefficient directeur de la droite.", "C2": "Donne vx = 4,0 m/s avec son unité."},
+"Q3": {"C1": "Lit vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Calcule v0 = √(4,0² + 5,0²) ≈ 6,4 m/s.", "C2": "Écrit sin α = vy0/v0, relation trigonométrique correcte.", "C3": "Donne α ≈ 0,90 en radians, pas en degrés."},
+"Q5": {"C1": "Définit le ballon, référentiel terrestre galiléen et poids seul.", "C2": "Écrit a = m/g : rapport inversé dans l'expression littérale.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Écrit vy = −t/g + 5,0 : rapport inversé dans l'expression.", "C2": "Fixe vx = 4,0 et vy0 = 5,0 par les conditions initiales.", "C3": "Écrit y = −t²/4,9 + 5,0·t + 3,05 : rapport inversé.", "C4": "Pose x0 = 0, y0 = 3,05 et ½g = 4,9 explicitement."},
+"Q7": {"C1": "Élimine le temps : t = x/4,0, relation correcte.", "C2": "Obtient −0,013x² et 1,25x, cohérent avec son y(t)."},
+"Q8": {"C1": "Part de ce qu'il faut démontrer : le ballon passe au centre.", "C2": "Calcule y ≈ 8,07 m à partir de sa propre fonction.", "C3": "Conclut que le tir est raté, contredisant son propre calcul."}
+},
+"reports_erreur": ["Q7.C2", "Q8.C2"],
+"ajustement": "Q8.C1 : le calcul de y(4,2) exigé par C2 rend la démarche visible ; critère raté par omission de l'énoncé."},
+
+{"eleve_id": "E013", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "1- je lis sur la fig 2 : x = 3,5 m à t = 1 s\nje conclus mouvement rectiligne uniforme selon Ox",
+"Q2": "2- vx = 4,0.10^-1 m/s\nje vérifie : vx = 4,0.10^-1 m/s donc c'est bien la vitesse vx",
+"Q3": "3- je lis la pente de la fig 3 : −9,8 donc vy0 = −9,8 m/s",
+"Q4": "4- v0 = 9,8 m/s\nje calcule α = arctan(9,8/0,4) = 88° (calculatrice en degrés)",
+"Q5": "5- système ballon ; référentiel terrestre galiléen ; seul le poids agit\nj'applique la 2e loi : m.a = m.9,81 donc a = 9,81 × m\nprojection : ax = 0 et ay = −g",
+"Q6": "",
+"Q7": "7- je remplace x par t\ny = −0,31·t² + 1,3·t + 3,05",
+"Q8": ""
+},
+"justifications": {
+"Q1": {"C1": "Lit x = 3,5 m à t = 1 s, graduation mal lue.", "C2": "Conclut mouvement rectiligne uniforme selon Ox, sans détailler."},
+"Q2": {"C1": "Se vérifie avec sa propre valeur : raisonnement circulaire.", "C2": "Écrit vx = 4,0.10^-1 m/s, erreur de puissance de 10."},
+"Q3": {"C1": "Prend la pente −9,8 comme vy0, ordonnée à l'origine ignorée."},
+"Q4": {"C1": "Donne v0 = 9,8 m/s, sans expression de la racine.", "C2": "Écrit α = arctan(9,8/0,4) en nombres, sans expression littérale.", "C3": "Calcule α = 88° à partir de sa vy0 et de vx, en degrés."},
+"Q5": {"C1": "Définit système, référentiel galiléen et poids seul.", "C2": "Écrit a = 9,81 × m : nombres et lettres mêlés, sans littéral.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée.", "C4": "Question non traitée."},
+"Q7": {"C1": "Remplace x par t sans justification ni relation.", "C2": "Donne y = −0,31t² + 1,3t + 3,05 avec les coefficients corrects."},
+"Q8": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée."}
+},
+"reports_erreur": ["Q4.C3"],
+"ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "Q1. - Figure 2 : x(t) est une droite passant par l'origine, donc vx est constante.\n- Mouvement rectiligne uniforme selon Ox.",
+"Q2": "Q2. - Un vecteur vitesse est toujours tangent à la trajectoire.",
+"Q3": "Q3. - Figure 3 : vy0 = 5,0 m/s (lecture à t = 0).",
+"Q4": "Q4. - AN : v0 = 4,0 + 5,0 = 9,0 m/s\n- AN : tan α = vx/vy0 = 4,0/5,0 = 0,80 ⇒ angle de 39°\n- AN : α = 90 − 39 = 51° (calculatrice en degrés)",
+"Q5": "",
+"Q6": "Q6. - Primitivation de a ⇒ vy = −g·t + 5,0 ; vx = 4,0\n- vx = 4,0 car c'est le résultat demandé, donc démontré\n- x(t) = 4,0·t ; y(t) = −g·t² + 5,0·t",
+"Q7": "",
+"Q8": ""
+},
+"justifications": {
+"Q1": {"C1": "Décrit x(t) comme une droite, donc vx constante.", "C2": "Conclut mouvement rectiligne uniforme selon Ox."},
+"Q2": {"C1": "Recopie une règle sur la tangente, sans lien avec la pente demandée.", "C2": "Ne donne aucune valeur de vx : réponse hors sujet."},
+"Q3": {"C1": "Lit vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Additionne vx et vy0 au lieu de prendre la racine des carrés.", "C2": "Écrit tan α = vx/vy0, rapport inversé dans la relation.", "C3": "Obtient α = 51° par l'angle complémentaire, en degrés."},
+"Q5": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée."},
+"Q6": {"C1": "Primitive a pour obtenir vy(t) = −g·t + 5,0.", "C2": "Affirme vx = 4,0 car c'est le résultat demandé, circulaire.", "C3": "Primitive v pour donner x(t) = 4,0t et y(t).", "C4": "Écrit y = −g·t² + 5,0t, sans ½ ni position initiale."},
+"Q7": {"C1": "Question non traitée.", "C2": "Question non traitée."},
+"Q8": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "Q1. Nature du mouvement selon Ox : d'après le doc 2, x(t) est une droite passant par l'origine, donc vx est constante. Conclusion : le mouvement selon Ox est rectiligne uniforme.",
+"Q2": "Q2. Valeur de vx à l'aide de la figure 2 : d'après le doc 2, vx = dx/dt, soit le coefficient directeur de la droite x = 4,0·t. Donc vx = 4,0 m/s.",
+"Q3": "Q3. Valeur de vy0 à l'aide de la figure 3 : cf. document 3, à t = 0 on lit vy0 = 5,0 m/s. Conclusion : vy0 = 5,0 m/s.",
+"Q4": "Q4. En déduire la valeur de la vitesse initiale v0 et de l'angle α : v0 = √(4,0² + 5,0²) ≈ 6,4 m/s (d'après le doc 3). Pour α, tan α = vy0/vx = 5,0/4,0 = 1,25 donc α ≈ 51° (calculatrice en degrés). Conclusion : v0 ≈ 6,4 m/s et α ≈ 51°.",
+"Q5": "Q5. Exprimer ax(t) et ay(t) en utilisant la loi de Newton : le ballon est soumis à son poids et à une force de poussée « du lancer ». D'après la 2e loi de Newton, m·a = m·g, donc a = g. Projection : ax = 0 et ay = −g.",
+"Q6": "Q6. Montrer que x(t) = 4,0·t et y(t) = −4,9·t² + 5,0·t + 3,05. Primitivation de a : vx = 4,0 et vy = g·t − 5,0 (erreur de signe). Conditions initiales sur la vitesse : constantes v0x = 4,0 et vy0 = 5,0. Primitivation de v : x = 4,0·t ; y = −t²/4,9 + 5,0·t + 3,05. Conditions initiales : x0 = 0, y0 = 3,05 et ½g = 4,9.",
+"Q7": "Q7. Éliminer le temps : d'après x(t) = 4,0·t, t = x/4,0. On remplace dans y : y = −(x/4,0)²/4,9 + 5,0·(x/4,0) + 3,05, soit y = −0,0128·x² + 12,5·x + 3,05.",
+"Q8": "Q8. Calculer y pour x = 4,2 m. Pour x = 4,2 m : y = −0,0128 × 4,2² + 12,5 × 4,2 + 3,05 ≈ 55,4 m (arrondi : −0,0128 × 4,2² ≈ −0,2). Conclusion : le calcul donne 55,4 m pour x = 4,2 m."
+},
+"justifications": {
+"Q1": {"C1": "Cite le doc 2 : x(t) droite passant par l'origine, vx constante.", "C2": "Conclut à un mouvement rectiligne uniforme selon Ox."},
+"Q2": {"C1": "Identifie vx = dx/dt, coefficient directeur de la droite.", "C2": "Donne vx = 4,0 m/s avec unité."},
+"Q3": {"C1": "Lit vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Calcule v0 = √(4,0² + 5,0²) ≈ 6,4 m/s.", "C2": "Écrit tan α = vy0/vx, relation trigonométrique correcte.", "C3": "Donne α ≈ 51° avec calculatrice réglée en degrés."},
+"Q5": {"C1": "Ajoute une poussée du lancer en plus du poids.", "C2": "Écrit m·a = m·g, donc a = g.", "C3": "Projette : ax = 0 sur Ox, ay = −g sur Oy."},
+"Q6": {"C1": "Écrit vy = g·t − 5,0 : erreur de signe dans l'expression.", "C2": "Fixe les constantes avec vx(0) = 4,0 et vy(0) = 5,0.", "C3": "Écrit y = −t²/4,9 + 5,0·t + 3,05, rapport inversé.", "C4": "Pose x0 = 0, y0 = 3,05 et ½g = 4,9 explicitement."},
+"Q7": {"C1": "Élimine le temps avec t = x/4,0.", "C2": "Écrit 12,5·x au lieu de 1,25·x, sans vérifier le résultat."},
+"Q8": {"C1": "Calcule y pour x = 4,2 m, démarche présente.", "C2": "Arrondit −0,0128 × 4,2² à −0,2 : y ≈ 55,4 m.", "C3": "Conclusion seulement numérique, sans comparer au panier."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E016", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "Q1. x(t) est une droite (fig 2) ⇒ vx constante. Donc mouvement rectiligne uniforme selon Ox.",
+"Q2": "Q2. vx = dx/dt = coefficient directeur de la droite ⇒ vx = 4,0 m/s. Donc vx = 4,0 m/s.",
+"Q3": "Q3. Fig 3, lecture à t = 0 ⇒ vy0 = 5,0 m/s.",
+"Q4": "Q4. v0 = √(vx² + vy0²) = √(4,0² + 5,0²) ≈ 6,4 m/s ⇒ sin α = vy0/v0 ⇒ α ≈ 51° (calculatrice en degrés). Donc α ≈ 51°.",
+"Q5": "Q5. Système ballon, référentiel galiléen, bilan : poids seul ⇒ 2e loi de Newton : a = g ⇒ projection ax = 0 ; ay = −g.",
+"Q6": "Q6. a = −g ⇒ vy = −2·g·t + 5,0 ; vx = 4,0\nConditions initiales : vx(0) = 4,0 = vx0 ; vy(0) = 5,0 = vy0 ⇒ constantes fixées.\nPrimitive de v ⇒ x = 4,0·t ; y = −g·t² + 5,0·t + 3,05\nConditions : x0 = 0, y0 = 3,05 ; ½g = 4,9.\nDonc y = −g·t² + 5,0·t + 3,05.",
+"Q7": "Q7. t = x/4,0 ⇒ y = −g·(x/4,0)² + 5,0·(x/4,0) + 3,05 ⇒ y = −0,61·x² + 1,25·x + 3,05. Donc y = −0,61x² + 1,25x + 3,05.",
+"Q8": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit x(t) droite de la figure 2, donc vx constante.", "C2": "Conclut mouvement rectiligne uniforme selon Ox."},
+"Q2": {"C1": "Écrit vx = dx/dt = coefficient directeur, résultat 4,0 m/s.", "C2": "Donne vx = 4,0 m/s avec unité."},
+"Q3": {"C1": "Lit vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Calcule v0 ≈ 6,4 m/s avec la racine des carrés.", "C2": "Écrit sin α = vy0/v0, relation trigonométrique correcte.", "C3": "Donne α ≈ 51° en calculatrice réglée en degrés."},
+"Q5": {"C1": "Pose système, référentiel galiléen et poids seul.", "C2": "Écrit a = g par la 2e loi de Newton.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Écrit vy = −2·g·t + 5,0 : facteur 2 en trop.", "C2": "Fixe les constantes avec vx0 = 4,0 et vy0 = 5,0.", "C3": "Primitive son v(t) : y = −g·t² + 5,0·t + 3,05, cohérent.", "C4": "Pose x0 = 0, y0 = 3,05 et ½g = 4,9."},
+"Q7": {"C1": "Élimine le temps avec t = x/4,0.", "C2": "Obtient −0,61x² et 1,25x à partir de son y(t)."},
+"Q8": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée."}
+},
+"reports_erreur": ["Q6.C3", "Q7.C2"],
+"ajustement": null},
+
+{"eleve_id": "E017", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "1) x(t) est une droite sur fig 2 dc vx constante. Mouvement rectiligne uniforme selon Ox.",
+"Q2": "2) à t = 1 s x = 4,0 m\nR : vx = 4,0 m/s",
+"Q3": "3) fig 3 à t = 0 vy0 = 5,0 m/s\nR : vy0 = 5,0 m/s",
+"Q4": "4) R : v0 = 6,3 m/s ; α = 39°",
+"Q5": "5) système ballon, référentiel galiléen, poids seul. 2e loi de Newton a = g. proj ax = 0 et ay = −g",
+"Q6": "",
+"Q7": "7) t = x dc y = −0,31x² + 1,3x + 3,05",
+"Q8": "8) pcq le ballon est tjrs au dessus du sol\ncalcul : y = −0,31×4,2 + 1,3×4,2 + 3,05 = 7,21 m"
+},
+"justifications": {
+"Q1": {"C1": "Cite x(t) droite sur fig 2, donc vx constante.", "C2": "Conclut mouvement rectiligne uniforme selon Ox."},
+"Q2": {"C1": "Lit x = 4,0 m à t = 1 s, sans parler de pente.", "C2": "Donne vx = 4,0 m/s avec unité."},
+"Q3": {"C1": "Donne vy0 = 5,0 m/s à t = 0 sur la figure 3."},
+"Q4": {"C1": "Donne seulement v0 = 6,3 m/s, sans démarche ni expression.", "C2": "Donne α sans relation trigonométrique écrite.", "C3": "Donne α = 39° sans démarche ni calcul affiché."},
+"Q5": {"C1": "Identifie ballon, référentiel galiléen et poids seul.", "C2": "Écrit a = g par la 2e loi de Newton.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Question non traitée.", "C2": "Question non traitée.", "C3": "Question non traitée.", "C4": "Question non traitée."},
+"Q7": {"C1": "Remplace x par t sans justification.", "C2": "Écrit y = −0,31x² + 1,3x + 3,05 avec coefficients corrects."},
+"Q8": {"C1": "Argument sans rapport avec le panier.", "C2": "Calcule −0,31×4,2 sans le carré : y = 7,21 m.", "C3": "Aucune conclusion ni commentaire sur le panier."}
+},
+"reports_erreur": [],
+"ajustement": "Q8.C1 : le calcul y(4,2) de C2 rend la démarche visible ; critère raté par omission de l'énoncé."},
+
+{"eleve_id": "E018", "exercice_id": "la-wemba-mania",
+"reponses": {
+"Q1": "1. On a sur le grafique 2 que c'est y qui est une droite, il me semble ⇒ mouvemen uniformement acceleré.",
+"Q2": "2. Il me semble que vx = 4,0 m/s, je pense que c'est la hauteur de départ (3,05 m) qui compte pour vx.",
+"Q3": "3. Je pense que vy0 = 4,5 m/s sur le grafique 3 (je lis mal la graduation).",
+"Q4": "4. On a v0 = 4,0 + 4,5 = 8,5 m/s, je pense.\nOn a tan α = vy0/vx = 4,5/4,0 = 1,13 ⇒ α = 48°, il me semble (calculatrice en degrés).",
+"Q5": "5. On sait que le ballon a son poids et une poussée du lancer, je pense.\nD'après la 2e loi de Newton, a = g, il me semble.\nProjection : ax = 0 et ay = −g.",
+"Q6": "6. On a vx = 4,0 et vy = −g·t + 5,0, je pense.\nDonc x = 4,0 × t et y = 5,0 × t − g × t², il me semble.",
+"Q7": "7. On a t = x/4,0 il me semble donc y = −0,61 x² + 1,25 x.",
+"Q8": "8. On a y = −0,61 × 4,2² + 1,25 × 4,2 ≈ −5,5 m, je pense.\nDonc le ballon est au-dessus du cercle, il me semble."
+},
+"justifications": {
+"Q1": {"C1": "Lit la mauvaise courbe, ordonnée au lieu d'abscisse.", "C2": "Conclut à un mouvement uniformément accéléré selon Ox."},
+"Q2": {"C1": "Donne un argument sans rapport : la hauteur de départ.", "C2": "Donne vx = 4,0 m/s avec unité, en restant hésitant."},
+"Q3": {"C1": "Lit vy0 ≈ 4,5 m/s, graduation mal lue."},
+"Q4": {"C1": "Additionne les composantes : v0 = 8,5 m/s.", "C2": "Écrit tan α = vy0/vx, relation correcte.", "C3": "Calcule α = 48° à partir de sa vy0, en degrés."},
+"Q5": {"C1": "Ajoute une poussée du lancer au poids.", "C2": "Écrit a = g via la 2e loi de Newton.", "C3": "Projette : ax = 0 et ay = −g."},
+"Q6": {"C1": "Primitive a pour obtenir v(t) = −g·t + 5,0.", "C2": "Donne vx et vy sans justification, affirmation seule.", "C3": "Mélange lettres et nombres, sans expression littérale finale.", "C4": "Écrit −g·t² au lieu de −½·g·t², sans conditions initiales."},
+"Q7": {"C1": "Élimine le temps : t = x/4,0.", "C2": "Obtient −0,61x² et 1,25x à partir de son y."},
+"Q8": {"C1": "Présente un calcul de y pour x = 4,2 m, donc démarche visible.", "C2": "Calcule y ≈ −5,5 m à partir de sa fonction.", "C3": "Conclut au-dessus du cercle, contredisant son résultat négatif."}
+},
+"reports_erreur": ["Q4.C3", "Q7.C2", "Q8.C2"],
+"ajustement": "Q8.C1 : le calcul de y(4,2) exigé par C2 rend la démarche visible ; critère raté par omission de l'énoncé."}
+]
