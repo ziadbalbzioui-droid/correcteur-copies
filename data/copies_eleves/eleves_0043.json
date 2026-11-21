@@ -1,0 +1,351 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "ne-jamais-melanger-eau-de-javel-et-acide",
+    "reponses": {
+      "Q1": "On sait que HClO est à gauche et ClO− à droite sur le diagramme. C'est un phénomène physique.",
+      "Q2": "",
+      "Q3": "On sait que d'après le cours la forme acide prédomine dans un milieu acide. Donc HClO est largement majoritaire.",
+      "Q4": "On a :\n1- Cl2 + 2e− = 2Cl−\n2- 2HClO + 2H+ + 2e− = Cl2 + 2H2O\nNous avons bien Cl, O, H conservés : 2 Cl, 2 O, 4 H de chaque côté.\nCharge : 2H+ + 2e− = 0 donc la charge est conservée.",
+      "Q5": "On a :\n2Cl− = Cl2 + 2e−\n+ 2HClO + 2H+ + 2e− = Cl2 + 2H2O\nOn additionne :\n2Cl− + 2HClO + 2H+ + 2e− = 2Cl2 + 2H2O + 2e−\nDonc Cl− + 2HClO + H3O+ ⇄ Cl2 + 2H2O",
+      "Q6": "On a n(HClO) = 0,40 mol donc n(Cl2) = 0,40 mol au départ.\nMais Cl2 a 2 atomes de Cl donc on divise par 2 :\n0,40 / 2 = 0,20 mol\nDonc n(Cl2) = 0,20 mol.",
+      "Q7": "On a V = n·Vm\nV = 0,20 × 24 = 4,8 L",
+      "Q8": "On sait que la masse de HCl dans 1 L = w·ρ = 0,23 × 1 120,0 = 257,6 g.\nDonc C = 257,6 / 36,5 ≈ 7,1 mol/L.",
+      "Q9": "On a H3O+ + HO− → 2H2O",
+      "Q10": "On a VA = 2,0 mL.",
+      "Q11": "",
+      "Q12": "On sait que Véq = 14,0 mL.\nDonc CS = 1,4×10-2 mol/L.",
+      "Q13": "",
+      "Q14": "On sait que t1/2 (35 °C) est plus petit que t1/2 (30 °C) ≈ 100 jours, et t1/2 (20 °C) est plus grand.",
+      "Q15": "",
+      "Q16": "On a sur la courbe à 35 °C, après 540 jours, C ≈ 0,02 mol/L.\nDonc la bouteille est presque vide."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Parle d'un phénomène physique, sans frontière ni valeur de pH.",
+        "C2": "HClO à gauche et ClO− à droite sur le diagramme."
+      },
+      "Q2": {},
+      "Q3": {
+        "C1": "Rappelle le cours sans comparer le pH à la situation.",
+        "C2": "Conclut que HClO est largement majoritaire."
+      },
+      "Q4": {
+        "C1": "Écrit Cl2 + 2e− = 2Cl− correctement.",
+        "C2": "Vérifie la conservation de Cl, O et H.",
+        "C3": "Compte les charges : 2H+ et 2e− neutres."
+      },
+      "Q5": {
+        "C1": "Additionne les demi-équations en gardant les électrons des deux côtés.",
+        "C2": "Donne une équation finale aux coefficients faux."
+      },
+      "Q6": {
+        "C1": "Divise le 0,40 mol par 2 pour obtenir n(Cl2).",
+        "C2": "Pose n(Cl2) = 0,40 mol au départ, avant la division."
+      },
+      "Q7": {
+        "C1": "Écrit V = n·Vm avant le calcul.",
+        "C2": "Calcul juste avec sa valeur 0,20 mol : 4,8 L."
+      },
+      "Q8": {
+        "C1": "Calcule la masse w·ρ = 257,6 g dans 1 L.",
+        "C2": "Passe à la concentration en divisant par M, sans écrire ρ.",
+        "C3": "Concentration obtenue : 257,6 / 36,5 ≈ 7,1 mol/L."
+      },
+      "Q9": {
+        "C1": "Écrit H3O+ + HO− → 2H2O, équation juste."
+      },
+      "Q10": {
+        "C1": "Donne VA sans relation de conservation de la matière.",
+        "C2": "Trouve 2,0 mL."
+      },
+      "Q11": {},
+      "Q12": {
+        "C1": "Donne Véq = 14,0 mL, lue sur la courbe.",
+        "C2": "Aucune relation à l'équivalence, conclusion sans argument.",
+        "C3": "Aucun facteur de dilution pris en compte.",
+        "C4": "Ne calcule pas CA et ne le compare pas à Q8."
+      },
+      "Q13": {},
+      "Q14": {
+        "C1": "Compare les t1/2 des trois courbes.",
+        "C2": "Pas de conclusion sur l'effet de la température."
+      },
+      "Q15": {},
+      "Q16": {
+        "C1": "Lit C sur la courbe à 35 °C au lieu de 20 °C.",
+        "C2": "Aucun lien avec la quantité de Cl2 formé."
+      }
+    },
+    "reports_erreur": ["Q7.C2"],
+    "ajustement": "Q6 : n(Cl2) = 0,40 mol (C2) écrit au départ puis contredit par la division (C1) ; Q8 : w·ρ présent (C1) malgré l'erreur « oublie ρ » (C2) ; Q14 : comparaison présente (C1) malgré l'erreur « comparaison absente » (C2). Statuts conservés."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "ne-jamais-melanger-eau-de-javel-et-acide",
+    "reponses": {
+      "Q1": "1. Frontière : pH = 7,5 = pKA (cf. doc 1)\n2. HClO à gauche, ClO− à droite",
+      "Q2": "Données : pH 11,5–12,5 ; pKA = 7,5 (cf. doc 1)\n11,5–12,5 > 7,5 → HClO prédomine",
+      "Q3": "Données : pH ≈ 0 (doc 2)\nConclusion directe : HClO",
+      "Q4": "1. Cl2 + 2e− = 2Cl−\n2. 2HClO + 2H+ + 2e− = Cl2 + 2H2O\nCl, O, H conservés. Charge : 2H+ + 2e− = 0 donc neutre",
+      "Q5": "2Cl− → Cl2 + 2e− (×1)\n+ 2HClO + 2H+ + 2e− → Cl2 + 2H2O\n2e− éliminés → 2Cl− + 2HClO + 2H+ → 2Cl2 + 2H2O\n÷2 → Cl− + HClO + H+ → Cl2 + H2O\n+ H2O = H3O+ → Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O",
+      "Q6": "Données : n(HClO) = 0,40 mol\nHClO limitant, stœchiométrie 1:1 → n(Cl2) = 0,40 mol",
+      "Q7": "Données : n = 0,40 mol ; Vm = 24 L/mol\nV = 0,40 × 24 = 9,6 L",
+      "Q8": "Données : w = 0,23 ; ρ = 1120 g/L ; M = 36,5 g/mol\nmasse HCl /L = w×ρ = 0,23×1120 = 257,6 g\n257,6 / 36,5 = 7,06 ≈ 7,1 mol/L",
+      "Q9": "Cl− + H3O+ → HCl + H2O",
+      "Q10": "Conservation matière : VA = V/500 = 1,0 L/500 = 2,0 mL",
+      "Q11": "Burette 2,0 mL d'acide\nversé dans fiole jaugée de 1 L + un peu d'eau\ncompléter au trait de jauge, homogénéiser",
+      "Q12": "Données : Véq ≈ 13,5 mL (lu à pH 7)\nÀ l'équivalence la solution est neutre donc on lit ici\nDonc CA = 7,1 mol/L comme en Q8",
+      "Q13": "Données : C0 = 0,40 mol/L\nt1/2 = moitié de la durée totale\nRéaction totale donc C = C0/2 = 0,20 mol/L\nSur la courbe 30 °C t1/2 ≈ 100 jours",
+      "Q14": "Données : t1/2 35 °C < 30 °C ≈ 100 j < 20 °C\nPlus la température est élevée, plus la réaction est lente",
+      "Q15": "Au frais car c'est la consigne de l'étiquette, donc c'est justifié.",
+      "Q16": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Indique la frontière à pH 7,5, égal au pKA.",
+        "C2": "HClO à gauche, ClO− à droite, bien placés."
+      },
+      "Q2": {
+        "C1": "Compare pH 11,5–12,5 et pKA 7,5 correctement.",
+        "C2": "Conclut que HClO prédomine."
+      },
+      "Q3": {
+        "C1": "Ne compare pas pH ≈ 0 au pKA, passe à la conclusion.",
+        "C2": "Donne HClO comme conclusion, sans comparaison."
+      },
+      "Q4": {
+        "C1": "Écrit Cl2 + 2e− = 2Cl− correctement.",
+        "C2": "Conserve Cl, O et H dans la demi-équation de HClO.",
+        "C3": "Vérifie les charges avec 2H+ et 2e−."
+      },
+      "Q5": {
+        "C1": "Élimine les électrons après combinaison des demi-équations.",
+        "C2": "Simplifie jusqu'à l'équation donnée."
+      },
+      "Q6": {
+        "C1": "Retient HClO limitant, stœchiométrie 1:1.",
+        "C2": "Trouve n(Cl2) = 0,40 mol."
+      },
+      "Q7": {
+        "C1": "Calcul numérique direct, sans expression V = n·Vm.",
+        "C2": "Trouve 9,6 L."
+      },
+      "Q8": {
+        "C1": "Écrit la masse w×ρ = 257,6 g dans 1 L.",
+        "C2": "Calcul numérique direct, sans expression littérale CA = w·ρ/M.",
+        "C3": "Trouve 7,1 mol/L."
+      },
+      "Q9": {
+        "C1": "Écrit Cl− + H3O+ → HCl + H2O, Cl− impliqué."
+      },
+      "Q10": {
+        "C1": "Conservation de la matière : VA = V/500.",
+        "C2": "Trouve 2,0 mL."
+      },
+      "Q11": {
+        "C1": "Burette de 2,0 mL, mauvais terme employé.",
+        "C2": "Fiole jaugée de 1 L.",
+        "C3": "Cite trait de jauge et homogénéisation."
+      },
+      "Q12": {
+        "C1": "Lit Véq ≈ 13,5 mL à pH 7, de façon imprécise.",
+        "C2": "Argument sur la neutralité, pas la relation 1:1.",
+        "C3": "Aucun facteur 500 pris en compte.",
+        "C4": "Reprend CA = 7,1 de Q8 sans calcul de dilution."
+      },
+      "Q13": {
+        "C1": "Définit t1/2 comme moitié de la durée totale.",
+        "C2": "Réaction totale, C = C0/2 = 0,20 mol/L.",
+        "C3": "t1/2 ≈ 100 jours sur la courbe à 30 °C."
+      },
+      "Q14": {
+        "C1": "Compare les t1/2 des trois courbes.",
+        "C2": "Conclut que la réaction est plus lente à haute température."
+      },
+      "Q15": {
+        "C1": "Justifie par la consigne de l'étiquette, sans dégradation ralentie."
+      },
+      "Q16": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q7 : C1 (V = n·Vm, RATÉ, erreur « facteur oublié ») traduit par un calcul numérique direct sans expression littérale, pour garder 9,6 L (C2)."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "ne-jamais-melanger-eau-de-javel-et-acide",
+    "reponses": {
+      "Q1": "- frontiaire à pH = pKa = 7,5\n- HClO à gauche, ClO− à droite",
+      "Q2": "- d'après le cours HClO prédomine en milieu acide\n- d'où HClO",
+      "Q3": "- pH ≈ 0 ≪ pKa = 7,5\n- soit HClO",
+      "Q4": "1- Cl2 + 2e− = Cl−\n2- HClO + 2H+ + 2e− = Cl2 + H2O2",
+      "Q5": "",
+      "Q6": "- n(Cl2) = 0,20 mol",
+      "Q7": "- V = n/Vm\n- V = 0,20/24 = 8,3×10-3 L",
+      "Q8": "- d'après le cours C = m/M\n- or 0,23 / 36,5 = 6,3×10-3 mol/L",
+      "Q9": "- H3O+ + HO− → H2O",
+      "Q10": "- la dilution sert à diminuer la concentration\n- or c'est le cours",
+      "Q11": "- on prélève à l'éprouvette graduée\n- on verse dans le bon récipient\n- compléter au trait de jauge puis homogénéiser",
+      "Q12": "",
+      "Q13": "- c'est le temps de la demi réaction, c'est un phénomène physique\n- on lit sur l'autre courbe l'abscisse pour 0,20 mol/L soit t1/2 ≈ 100 jours",
+      "Q14": "- soit t1/2 (35 °C) < t1/2 (30 °C) ≈ 100 j < t1/2 (20 °C)",
+      "Q15": "- il faut éviter la lumière du soleil d'où au frais",
+      "Q16": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit la frontière à pH = pKa = 7,5, mal orthographiée.",
+        "C2": "HClO à gauche, ClO− à droite."
+      },
+      "Q2": {
+        "C1": "Rappelle le cours, sans appliquer au pH de l'eau de Javel.",
+        "C2": "Conclut que HClO prédomine."
+      },
+      "Q3": {
+        "C1": "Compare pH ≈ 0 et pKa = 7,5 avec le signe ≪.",
+        "C2": "Conclut HClO, sans dire qu'il est majoritaire."
+      },
+      "Q4": {
+        "C1": "Écrit Cl2 + 2e− = Cl− avec des coefficients faux.",
+        "C2": "Demi-équation de HClO sans coefficient 2.",
+        "C3": "Écrit H2O2 comme produit, mauvaise espèce."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Donne seulement n(Cl2) = 0,20 mol, sans démarche.",
+        "C2": "Pas de n(Cl2) = 0,40 mol, sans justification."
+      },
+      "Q7": {
+        "C1": "Écrit V = n/Vm.",
+        "C2": "Calcule 8,3×10-3 L à partir de 0,20 mol (report)."
+      },
+      "Q8": {
+        "C1": "Rappelle C = m/M sans masse calculée.",
+        "C2": "Calcule 0,23 / 36,5 sans faire intervenir ρ.",
+        "C3": "Valeur obtenue : 6,3×10-3 mol/L."
+      },
+      "Q9": {
+        "C1": "Écrit H3O+ + HO− → H2O, équation non équilibrée."
+      },
+      "Q10": {
+        "C1": "Parle de dilution en général, sans calcul de VA.",
+        "C2": "Aucune valeur de volume donnée, réponse hors sujet."
+      },
+      "Q11": {
+        "C1": "Prélève l'acide à l'éprouvette graduée.",
+        "C2": "Verse dans un récipient non précisé.",
+        "C3": "Cite trait de jauge et homogénéisation."
+      },
+      "Q12": {},
+      "Q13": {
+        "C1": "Définition vague, sans x ni xf.",
+        "C2": "Lit 0,20 mol/L sur l'autre courbe, sans réaction totale.",
+        "C3": "Donne t1/2 ≈ 100 jours."
+      },
+      "Q14": {
+        "C1": "Compare les t1/2 des trois courbes.",
+        "C2": "Ne conclut pas sur l'effet de la température."
+      },
+      "Q15": {
+        "C1": "Parle de lumière, sans lien avec la dégradation à froid."
+      },
+      "Q16": {}
+    },
+    "reports_erreur": ["Q7.C2"],
+    "ajustement": "Q7 : V = n/Vm (C1 RATÉ) suivi d'un calcul cohérent avec cette formule, d'où le report Q7.C2 ; Q13 : t1/2 ≈ 100 jours (C3 VALIDÉ) maintenu malgré la lecture sur l'autre courbe (C2 RATÉ)."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "ne-jamais-melanger-eau-de-javel-et-acide",
+    "reponses": {
+      "Q1": "Question 1 :\nDonnées : pKA = 7,5\nFrontière pour pH = 7,5 = pKA => HClO à gauche, ClO− à droite",
+      "Q2": "Question 2 :\nDonnées : pH (11,5–12,5) ; pKA = 7,5\npH (11,5–12,5) > pKA = 7,5 => ClO− prédomine",
+      "Q3": "Question 3 :\nDonnées : pH ≈ 0\npH ≈ 0 ≪ pKA = 7,5 => HClO largement majoritaire",
+      "Q4": "Question 4 :\nCl2 + 2e− = 2Cl−  (1)\n2HClO + 2H+ + 2e− = Cl2 + 2H2O  (2)\nCl, O, H conservés dans (2)\nCharge : 2H+ + 2e− => 0 à gauche, 0 à droite, charge conservée",
+      "Q5": "Question 5 :\n(1) inversée + (2) : combinaison, on élimine les 2e−\n2Cl− + 2HClO + 2H+ => 2Cl2 + 2H2O\n÷ 2 : Cl− + HClO + H+ => Cl2 + H2O\nH+ + H2O = H3O+ donc Cl− + HClO + H3O+ ⇄ Cl2 + 2H2O",
+      "Q6": "Question 6 :\nDonnées : n(HClO) = 0,40 mol\nHClO limitant, stœchiométrie 1:1 => n(Cl2) = 0,40 mol",
+      "Q7": "Question 7 :\nV = n/Vm\nV = 0,40 × 24 = 9,6 L",
+      "Q8": "Question 8 :\nDonnées : w = 0,23 ; ρ = 1 120,0 g/L ; M = 36,5 g/mol\nMasse de HCl dans 1 L = w·ρ = 0,23 × 1 120,0 = 257,6 g\nLa concentation CA = w·ρ/M = 257,6/36,5 ≈ 7,1 mol/L",
+      "Q9": "Question 9 :\nH3O+ + HO− => 2H2O",
+      "Q10": "Question 10 :\nConservation de la matière : VA = V/500 = 1,0 L/500\nVA = 2,0 mL",
+      "Q11": "Question 11 :\nPipette jaugée de 2,0 mL (sous hotte, gants)\nFiole jaugée de 1 L avec un peu d'eau\nÉtapes : compléter au trait de jauge, homogénéiser",
+      "Q12": "Question 12 :\nDonnées : Véq lu ≈ 13,8 mL\nÀ l'équivalence 1 mol H3O+ pour 1 mol HO− (relation 1:1) => Cb·Véq = CS·VS\nCS = 2,0.10^-2 × 13,8 / 20,0 = 1,38.10^-2 mol/L\nFacteur de dilution 500 => CA = 500 × CS = 6,9 mol/L",
+      "Q13": "Question 13 :\nt1/2 : durée pour laquelle x = xf/2\nSur la courbe à 30 °C on repère la moitié de la valeur finale : t1/2 ≈ 100 jours",
+      "Q14": "Question 14 :\nt1/2 (35 °C) < t1/2 (30 °C) ≈ 100 j < t1/2 (20 °C)\n=> plus la température est élevée, plus la réaction est rapide",
+      "Q15": "Question 15 :\nBasse température => dégradation ralentie => l'eau de Javel se conserve plus longtemps",
+      "Q16": "Question 16 :\nDonnées : 18 mois = 540 jours, 20 °C\nC ≈ 0,05 mol/L après environ 540 jours à 20 °C\nMoins de ClO−, donc moins de Cl2 formé"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Frontière à pH 7,5, égal au pKA.",
+        "C2": "HClO à gauche, ClO− à droite."
+      },
+      "Q2": {
+        "C1": "Compare pH 11,5–12,5 et pKA = 7,5.",
+        "C2": "Conclut que ClO− prédomine."
+      },
+      "Q3": {
+        "C1": "Compare pH ≈ 0 et pKA avec le signe ≪.",
+        "C2": "Conclut que HClO est largement majoritaire."
+      },
+      "Q4": {
+        "C1": "Écrit Cl2 + 2e− = 2Cl− correctement.",
+        "C2": "Conserve Cl, O et H dans la demi-équation de HClO.",
+        "C3": "Vérifie la charge avec 2H+ et 2e−."
+      },
+      "Q5": {
+        "C1": "Combine les demi-équations et élimine les 2e−.",
+        "C2": "Simplifie jusqu'à l'équation donnée."
+      },
+      "Q6": {
+        "C1": "Retient HClO limitant, stœchiométrie 1:1.",
+        "C2": "Trouve n(Cl2) = 0,40 mol."
+      },
+      "Q7": {
+        "C1": "Écrit V = n/Vm, formule fausse.",
+        "C2": "Trouve 9,6 L."
+      },
+      "Q8": {
+        "C1": "Écrit la masse w·ρ = 257,6 g dans 1 L.",
+        "C2": "Écrit CA = w·ρ/M.",
+        "C3": "Trouve 7,1 mol/L."
+      },
+      "Q9": {
+        "C1": "Écrit H3O+ + HO− => 2H2O."
+      },
+      "Q10": {
+        "C1": "Écrit la conservation de la matière, VA = V/500.",
+        "C2": "Trouve VA = 2,0 mL."
+      },
+      "Q11": {
+        "C1": "Pipette jaugée de 2,0 mL.",
+        "C2": "Fiole jaugée de 1 L.",
+        "C3": "Trait de jauge puis homogénéisation."
+      },
+      "Q12": {
+        "C1": "Lit Véq ≈ 13,8 mL, valeur approchée.",
+        "C2": "Écrit la relation 1:1 à l'équivalence.",
+        "C3": "Applique le facteur de dilution 500.",
+        "C4": "Donne CA = 6,9 mol/L sans conclure sur Q8."
+      },
+      "Q13": {
+        "C1": "Définit t1/2 par x = xf/2.",
+        "C2": "Moitié de la valeur finale, sans réaction totale.",
+        "C3": "t1/2 ≈ 100 jours."
+      },
+      "Q14": {
+        "C1": "Compare les trois t1/2.",
+        "C2": "Plus la température est élevée, plus la réaction est rapide."
+      },
+      "Q15": {
+        "C1": "Basse température, dégradation ralentie."
+      },
+      "Q16": {
+        "C1": "C ≈ 0,05 mol/L après 540 jours à 20 °C.",
+        "C2": "Moins de ClO−, donc moins de Cl2 formé."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q7 : V = n/Vm (C1 RATÉ) juxtaposé à V = 0,40 × 24 = 9,6 L (C2 VALIDÉ) pour satisfaire les deux statuts ; incohérence interne à la copie."
+  }
+]
