@@ -154,5 +154,83 @@
 },
 "reports_erreur": [],
 "ajustement": null
+},
+{
+"eleve_id": "E016",
+"exercice_id": "viscosimetre-a-chute-de-bille",
+"reponses": {
+"Q1": "Q1. ηC = f·α·v ⇒ Analyse : N/(m·m·s^-1) = N·m^-2·s ⇒ OK\nConclusion : ηC homogène.",
+"Q2": "Q2. Augmente, car proportionnelle à v ⇒ f = α·ηC·v\nDonc augmente.",
+"Q4": "Q4. Principe d'inertie : somme des forces nulle ⇒ P + PA + f = 0\nProjection : P = PA + f ⇒ mg = ρh·Vb·g + α·ηC·vlim\nm = ρb·Vb ⇒ α·ηC·vlim = (4/3)π·r³·g·(ρb − ρh)\nConclusion : OK",
+"Q5": "Q5. r = 0,993×10^-3 m ; vlim = 5,37×10^-3 m/s ⇒ ηC ≈ 0,089 N·m^-2·s\nConclusion : ηC ≈ 0,089 N·m^-2·s.",
+"Q6": "Q6. z = |0,089 − 0,093|/0,003 ≈ 1,3\nz ≈ 1,3 ⇒ z > 1 ⇒ désaccord",
+"Q7": "Q7. Projection : m·g − ρh·Vb·g − α·ηC·v = m·a ⇒ a = (1 − ρh·Vb/m)·g − (α·ηC/m)·v, c'est le résultat à démontrer.",
+"Q8": "Q8. Vb = 4/3·π·r³ ⇒ dv/dt + (3α·ηC/(4ρb·π·r³))·v = g·(1 − ρh/ρb)\nConclusion : forme finale.",
+"Q9": "Q9. τ ≈ 2,4×10^-3 s\nLa vitesse atteint vlim vite, comme démontré ⇒ v ≈ vlim pendant tout le mouvement\nConclusion : OK"
+},
+"justifications": {
+"Q1": {"C1": "Écrit ηC = f·α·v, produit au lieu du quotient.", "C2": "Donne Analyse : N/(m·m·s^-1) = N·m^-2·s."},
+"Q2": {"C1": "Écrit augmente, car proportionnelle à v, avec flèche."},
+"Q4": {"C1": "Écrit le principe d'inertie, somme des forces nulle.", "C2": "Écrit la projection P = PA + f.", "C3": "Écrit m = ρb·Vb et l'expression littérale finale."},
+"Q5": {"C1": "Donne ηC ≈ 0,089 N·m^-2·s.", "C2": "Convertit r et vlim en mètres, avec unité."},
+"Q6": {"C1": "Calcule z ≈ 1,3 à partir de ηC.", "C2": "Compare z à 1 et conclut au désaccord."},
+"Q7": {"C1": "Écrit une projection et répète le résultat : justification circulaire.", "C2": "Projection écrite avec les bons signes.", "C3": "Met a sous la forme demandée."},
+"Q8": {"C1": "Passe à la forme finale sans écrire a = dv/dt.", "C2": "Écrit la forme finale avec Vb remplacé."},
+"Q9": {"C1": "Écrit τ ≈ 2,4×10^-3 s.", "C2": "Affirme que la vitesse est vlim, comme démontré : circulaire.", "C3": "Conclut sans comparer à la durée de chute."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E017",
+"exercice_id": "viscosimetre-a-chute-de-bille",
+"reponses": {
+"Q1": "1) ηC = f·α·v\nAnalyse : N/(m·m·s^-1) = N·m^-2·s, dc unité ok\nR : ηC = f·α·v",
+"Q2": "2) Augmente, car proportionnelle à v pcq f = α·ηC·v",
+"Q4": "",
+"Q5": "5) Rép : ηC = 0,0008931456",
+"Q6": "6) z = |0,0008931456 − 0,093|/0,003\nRép : z ≈ 30,7",
+"Q7": "",
+"Q8": "8) Vb = 4/3·π·r³ donc\nR : dv/dt + (3α·ηC)/(4ρb·π·r³)·v = g·(1 − ρh/ρb) (pcq c'est la forme demandée)",
+"Q9": "9) La bille est en acier pcq lisse, donc frotte peu. τ ≈ 2,4×10^-3 s. Or la chute dure env 28 s, cad bcp plus, hypothèse justifiée."
+},
+"justifications": {
+"Q1": {"C1": "Écrit ηC = f·α·v, produit au lieu du quotient.", "C2": "Donne Analyse : N/(m·m·s^-1) = N·m^-2·s."},
+"Q2": {"C1": "Dit augmente, car proportionnelle à v."},
+"Q4": {},
+"Q5": {"C1": "Donne ηC ≈ 0,0008931456, puissance de 10 erronée.", "C2": "Donne ηC avec 10 chiffres, sans conversion ni unité."},
+"Q6": {"C1": "Calcule z ≈ 30,7 avec la valeur reportée.", "C2": "Aucune conclusion écrite ; z ≈ 30,7 hors accord."},
+"Q7": {},
+"Q8": {"C1": "Donne la forme finale sans écrire a = dv/dt.", "C2": "Écrit Vb = 4/3·π·r³ et la forme finale."},
+"Q9": {"C1": "Donne τ ≈ 2,4×10^-3 s.", "C2": "Justifie avec la bille en acier : argument sans rapport.", "C3": "Compare à la durée de chute d'environ 28 s."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C2 : avec la valeur reportée z ≈ 30,7 (> 2), l'accord est impossible ; conclusion omise."
+},
+{
+"eleve_id": "E018",
+"exercice_id": "viscosimetre-a-chute-de-bille",
+"reponses": {
+"Q1": "1. On sait que ηC = f/(α·v). Il me semble que l'unitée est N.s.m-1 (je pense).",
+"Q2": "2. On a f augmente, car proportionnelle à v (je pense).",
+"Q4": "4. On a m·a ≠ 0 en régime permanent (il me semble).\nProjection : P = PA + f\nOn a m = 1,06×10^3 × 4,10×10^-9 = 4,35×10^-6 kg (je pense).",
+"Q5": "5. Nous avons ηC ≈ 0,089 (il me semble).",
+"Q6": "6. Nous avons z ≈ 1,3 donc z < 2 : accord (je pense).",
+"Q7": "7. On a Système {bille}, référentiel galiléen, 2e loi de Newton (il me semble).\nProjection sur Oz : m·g − ρh·Vb·g − α·ηC·v = m·a\nDonc a = (1 − ρh·Vb/m)·g − (α·ηC/m)·v.",
+"Q8": "8. On a dv/dt + (4α·ηC/(3ρb·π·r³))·v = g(1 − ρh/ρb) (je pense).",
+"Q9": "9. Je pense que τ ≈ 2,4×10^-3 s. Le régime permanent est atteint après environ 5τ, soit 0,012 s ; pendant 5τ la bille descend d'environ 0,064 mm, ≪ 15 cm, donc la vitesse reste ≈ vlim (il me semble)."
+},
+"justifications": {
+"Q1": {"C1": "On sait que ηC = f/(α·v), présenté avec hésitation.", "C2": "Donne unité N.s.m-1, incohérente avec la grandeur."},
+"Q2": {"C1": "Dit que f augmente, car proportionnelle à v."},
+"Q4": {"C1": "Écrit m·a ≠ 0 en régime permanent, sans somme nulle des forces.", "C2": "Écrit P = PA + f pour la projection.", "C3": "Donne m numérique sans expression littérale finale."},
+"Q5": {"C1": "Donne ηC ≈ 0,089 sans unité.", "C2": "Ne convertit pas r ni vlim en mètres."},
+"Q6": {"C1": "Calcule z ≈ 1,3 à partir de ηC.", "C2": "Conclut z < 2 : accord."},
+"Q7": {"C1": "Écrit système, référentiel et 2e loi de Newton.", "C2": "Projection sur Oz avec bons signes.", "C3": "Donne a sous la forme (1 − ρh·Vb/m)g − (α·ηC/m)v."},
+"Q8": {"C1": "Passe directement à la forme finale sans a = dv/dt.", "C2": "Écrit une forme finale avec 4/3 inversé."},
+"Q9": {"C1": "Donne τ ≈ 2,4×10^-3 s.", "C2": "Écrit régime permanent après environ 5τ, soit 0,012 s.", "C3": "Compare la distance 0,064 mm à 15 cm."}
+},
+"reports_erreur": [],
+"ajustement": null
 }
 ]
