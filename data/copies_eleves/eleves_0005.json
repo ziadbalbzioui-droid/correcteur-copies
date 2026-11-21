@@ -1,0 +1,414 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1- On sait que la masse est m = 1,1×10^5×180 000×4,0/(8,314×298)\nConversions : 1,1 bar = 1,1×10^5 Pa et 25 + 273 = 298 K\nm = 3,2×10^7 kg soit 32 t",
+      "Q2": "2- On a Pa = ρair·V·g",
+      "Q3": "3- On a ρair(3 000 m) = 0,87 kg/m³ d'après la figure 1\nOn calcule ρHe = 4,0×10^-3×1,1×10^5/(8,314×298) = 0,178 kg/m³\nPa = 0,178×180 000×9,8 ≈ 3,1×10^5 N",
+      "Q4": "",
+      "Q5": "5- On applique la 1re loi de Newton au dirigeable\nOn a Pa > P pour voler",
+      "Q6": "6- On sait que P ≤ Pa avec la masse totale (mHe + md + mcharge)·g\nOn a mcharge = Pa/g − mHe − md\nmcharge = 3,1×10^5/9,8 − 32×10^3 − 65×10^3",
+      "Q7": "7- On sait que vA·SA = vB·SB donc vA/vB = SB/SA = (dB/dA)²\n(0,15/3,0)² = 2,5×10^-3 donc vA est négligeable devant vB",
+      "Q8": "8- On applique Bernoulli entre A et B avec PA = PB et vA ≈ 0\nOn a ρgzA = ½ρvB² + ρgzB donc vB² = 2g(zA − zB) = 2gH\nvB = √(2gH)",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Calcul mêlant valeurs numériques et lettres, sans expression littérale finale.",
+        "C2": "Conversions bar en Pa et °C en K écrites explicitement.",
+        "C3": "Résultat écrit en kg au lieu de g, puis converti en 32 t."
+      },
+      "Q2": {
+        "C1": "Écrit Pa = ρair·V·g sans signe ni justification du sens."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Utilise la masse volumique de l'hélium à la place de l'air."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le dirigeable.",
+        "C2": "Écrit Pa > P pour que le dirigeable vole."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec la masse totale écrite.",
+        "C2": "Expression mcharge = Pa/g − mHe − md écrite.",
+        "C3": "Résultat ≈ 60 t non obtenu, calcul laissé inachevé."
+      },
+      "Q7": {
+        "C1": "Rapport vA/vB = SB/SA = (dB/dA)² écrit.",
+        "C2": "Rapport ≈ 2,5×10^-3 et conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B, PA = PB et vA ≈ 0.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6.C3 omis : Pa faux (Q3) rend mcharge négatif, le résultat ≈ 60 t ne peut pas être écrit."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "",
+      "Q2": "2. On sait que Pa = −ρair·V·g : vers le haut, opposé à g",
+      "Q3": "3. Données : ρair = 0,87 kg/m3 (cf. document 1)\nPa = 0,87×180 000×9,8 = 1,5×10^5 N",
+      "Q4": "4. Elle augmente car le dirigeable monte",
+      "Q5": "5. D'après la 1re loi de Newton (vol rectiligne uniforme)\nDonnées : 65 000×9,8 = 6,4×10^5 N",
+      "Q6": "6. Données : Pa = 1,5×10^5 N ; g = 9,8\n1,5×10^5/9,8 − 32×10^3 − 65×10^3 =",
+      "Q7": "7. (0,15/3,0)² = 2,5×10^-3 d'où vA négligeable",
+      "Q8": "8. D'après doc 2 Bernoulli A-B : PA = PB et vA ≈ 0\nvB = √(2×9,8×30) ≈ 24 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {},
+      "Q2": {
+        "C1": "Écrit Pa = −ρair·V·g avec sens vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ donné, cité au document 1.",
+        "C2": "Pa écrit 1,5×10^5 N, erreur de puissance de 10."
+      },
+      "Q4": {
+        "C1": "Affirme que la poussée augmente car le dirigeable monte."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour un vol uniforme.",
+        "C2": "Valeurs numériques sans expression littérale de la relation."
+      },
+      "Q6": {
+        "C1": "Pas de condition P ≤ Pa écrite, conclusion directe.",
+        "C2": "Valeurs numériques sans expression littérale de mcharge.",
+        "C3": "≈ 60 t non obtenu, calcul interrompu."
+      },
+      "Q7": {
+        "C1": "Valeurs numériques sans expression littérale du rapport.",
+        "C2": "Rapport ≈ 2,5×10^-3 et conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B, PA = PB, vA ≈ 0 mentionnés.",
+        "C2": "vB calculé numériquement, sans expression littérale."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6.C3 omis : Pa faux (Q3) rend mcharge négatif, le résultat ≈ 60 t est impossible à écrire."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1- n = 1,1×180 000/(8,314×298) = 79,9 mol\nm = 2×n×M = 2×79,9×4,0 ≈ 640 kg",
+      "Q2": "2- or le cours dit que la poussée est égale au poids du fluide déplacé\ndonc Pa = mair·V·g",
+      "Q3": "3- ρair = 0,87 kg/m3 lu sur la figure\nV = 18 000 m3 d'où Pa = 0,87×18 000×9,8 ≈ 1,5×10^5 N",
+      "Q4": "4- ça augmente car il monte",
+      "Q5": "5- 1re loi de Newton, vol rectiligne uniforme donc équilibre\nP/Pa = 1 donc Pa = P",
+      "Q6": "",
+      "Q7": "",
+      "Q8": "8- donc vB = √(gH) = √(9,8×30) ≈ 17 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Facteur 2 ajouté : m = 2×n×M, relation erronée.",
+        "C2": "P laissé en bar, aucune conversion en Pa.",
+        "C3": "Résultat ≈ 640 kg, grammes lus comme kilogrammes."
+      },
+      "Q2": {
+        "C1": "Récite la définition de la poussée sans choisir l'expression."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure.",
+        "C2": "Volume recopié faux (18 000 m³), Pa ≈ 1,5×10^5 N."
+      },
+      "Q4": {
+        "C1": "Affirme que la poussée augmente car le dirigeable monte."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée, vol rectiligne uniforme.",
+        "C2": "Rapport P/Pa écrit à l'envers, relation fausse."
+      },
+      "Q6": {},
+      "Q7": {},
+      "Q8": {
+        "C1": "Passe à la conclusion sans Bernoulli ni simplifications.",
+        "C2": "Facteur 2 oublié : vB = √(gH) au lieu de √(2gH)."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Question 1 : m = P·V·M/(R·T)\nDonnées : P = 1,1 bar ; V = 180 000 m3 ; T = 25 °C\nConversions : bar → Pa, °C → K\n⇒ P = 1,1.10^5 Pa ; T = 298 K\nm = 1,1.10^5 × 180 000 × 4,0/(8,314 × 298) ≈ 3,2.10^7 g = 32 t",
+      "Q2": "Question 2 : Pa = −ρair·V·g ⇒ vers le haut, opposé à g",
+      "Q3": "Question 3 : ρair ≈ 0,87 kg/m³ (fig. 1)\nPa = 0,87 × 180 000 × 9,8 ≈ 1,53.10^6 N ≈ 1,5.10^6 N",
+      "Q4": "Question 4 : Diminue, car ρair diminue.",
+      "Q5": "Question 5 : 1re loi de Newton ⇒ P + Pa = 0 (vecteurs)",
+      "Q6": "Question 6 : P ≤ Pa avec masse totale (mHe + md + mcharge)·g\nmcharge = Pa/g − mHe − md\n⇒ mcharge ≈ 1,53.10^6/9,8 − 32.10^3 − 65.10^3 ≈ 59 100 kg ≈ 60 t",
+      "Q7": "Question 7 : vA·SA = vB·SB (débit)\nSA = π·dA² ; SB = π·dB²\nRapport ≈ 2,5.10^-3, d'où vA négligeable",
+      "Q8": "Question 8 : Bernoulli A → B, PA = PB et vA ≈ 0\n½vB² = g·zB − g·zA ⇒ vB ≈ 24 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Formule littérale m = P·V·M/(R·T) écrite, puis valeurs.",
+        "C2": "Conversions bar → Pa et °C → K écrites.",
+        "C3": "Résultat ≈ 3,2.10^7 g = 32 t donné."
+      },
+      "Q2": {
+        "C1": "Pa = −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5.10^6 N calculé avec les bonnes données."
+      },
+      "Q4": {
+        "C1": "Diminue car la masse volumique de l'air diminue."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée.",
+        "C2": "P + Pa = 0 écrit en vecteurs."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec la masse totale écrite.",
+        "C2": "mcharge = Pa/g − mHe − md écrit.",
+        "C3": "≈ 60 t obtenu après calcul numérique."
+      },
+      "Q7": {
+        "C1": "SA = π·dA² sans facteur 1/4, pas de rapport vA/vB écrit.",
+        "C2": "Rapport ≈ 2,5.10^-3 et conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli A → B avec PA = PB et vA ≈ 0.",
+        "C2": "Signe inversé dans ½vB² = g·zB − g·zA, vB ≈ 24 m/s."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q7.C1 rendu par omission du rapport littéral : le facteur oublié rendrait C2 incohérent."
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1) m = P·V·M/(R·T)\n~~m = 1,1×10^5 × 180 000 × 4,0 /(8,314 × 298)~~\nm = 1,1×10^5 × 180 000 × 4,0 /(8,314 × 298) ≈ 3,2×10^7 g = 32 t",
+      "Q2": "2) Pa = −ρair·V·g ⇒ vers le haut, opposé à g",
+      "Q3": "3) ρair ≈ 0,87 kg/m³ (fig. 1)\nPa ≈ 0,87 × 180 000 × 9,8 ≈ 1,5×10^6 N",
+      "Q4": "4) Diminue, car ρair diminue.",
+      "Q5": "5) 1re loi de Newton ⇒ Pa/P ≈ 1 ⇒ Pa = P",
+      "Q6": "6) P ≤ Pa avec m = mHe + md + mcharge\nmcharge = Pa/g − mHe − md = 1,53×10^6/9,8 − 32×10^3 − 65×10^3 ≈ 60 t",
+      "Q7": "7) vA/vB = SB/SA = (dB/dA)²\n(0,15/3,0)² ≈ 2,5×10^−3\nRapport ≈ 2,5×10^−3, d'où vA négligeable devant vB",
+      "Q8": "",
+      "Q9": "9) Dv ≈ 0,43 m³/s\nΔt ≈ 19 s"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "m = P·V·M/(R·T) écrit en premier, puis valeurs numériques.",
+        "C2": "Aucune conversion écrite, valeurs remplacées directement.",
+        "C3": "≈ 3,2×10^7 g = 32 t obtenu."
+      },
+      "Q2": {
+        "C1": "Pa = −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N obtenu avec ρair."
+      },
+      "Q4": {
+        "C1": "Diminue car ρair diminue, écrit explicitement."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée.",
+        "C2": "Rapport inversé Pa/P ≈ 1, pas de relation vectorielle."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale écrite.",
+        "C2": "mcharge = Pa/g − mHe − md écrit.",
+        "C3": "≈ 60 t obtenu par calcul numérique."
+      },
+      "Q7": {
+        "C1": "vA/vB = SB/SA = (dB/dA)² écrit.",
+        "C2": "Rapport ≈ 2,5×10^−3 et conclusion vA négligeable."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Aucune démarche, seul le résultat Dv est donné.",
+        "C2": "Dv ≈ 0,43 m³/s donné sans section affichée.",
+        "C3": "Δt ≈ 19 s donné en résultat.",
+        "C4": "Aucun commentaire critique sur le modèle idéal."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q9.C2 : parenthèse (section π·dB²/4) omise, la situation interdit toute démarche écrite."
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Q1. Données : P = 1,1×10^5 ; V = 180 000 ; T = 25 ; M = 4,0 ; R = 8,314\nm = R·T·M/(P·V)\nm ≈ 4,198990×10^-8 g",
+      "Q2": "Q2. On choisit Pa = −ρair·V·g.",
+      "Q3": "Q3. ρair = 0,87 kg/m3 (figure 1)\nρHe = 4,0×10^-3×1,1×10^5/(8,314×25) ≈ 2,12 kg/m3\nPa = 2,12×180 000×9,8 ≈ 3,7×10^6 N",
+      "Q4": "Q4. Elle baisse.",
+      "Q5": "Q5. Un corps plongé dans un fluide subit une force verticale.\nPour voler il faut Pa > P.",
+      "Q6": "Q6. Il faut P ≤ Pa avec la masse totale (hélium + dirigeable + charge).\nmcharge = g/Pa − mHe − md\nDonnées : Pa = 3,7×10^6 N ; g = 9,8",
+      "Q7": "Q7. vA ≈ vB donc vA n'est pas négligeable.",
+      "Q8": "Q8. Bernoulli : ½ρvB² + ρgzB = ρgzA\nvB = √(2gH) avec zA − zB = H = 30 m\nvB ≈ 24 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "m = R·T·M/(P·V) écrit : rapport inversé.",
+        "C2": "T = 25 utilisé sans conversion en kelvin.",
+        "C3": "Résultat recopié à 7 chiffres significatifs, en grammes."
+      },
+      "Q2": {
+        "C1": "Pa = −ρair·V·g choisi sans aucune justification."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 3,7×10^6 N avec la masse volumique de l'hélium."
+      },
+      "Q4": {
+        "C1": "Affirmation « elle baisse » sans argument."
+      },
+      "Q5": {
+        "C1": "Cours sur la poussée récité, sans répondre à la question.",
+        "C2": "Écrit Pa > P pour voler."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale écrite.",
+        "C2": "mcharge = g/Pa − mHe − md, rapport inversé.",
+        "C3": "≈ 60 t non obtenu, calcul laissé en suspens."
+      },
+      "Q7": {
+        "C1": "Résultat seul, aucune expression du rapport.",
+        "C2": "Affirme vA ≈ vB, sans valeur de rapport."
+      },
+      "Q8": {
+        "C1": "Bernoulli écrit sans justifier la suppression de vA.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit, vB ≈ 24 m/s."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6.C3 omis : mHe (Q1) et Pa (Q3) faux, le résultat ≈ 60 t est impossible à obtenir."
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1- Je calcule m = P·V·M/(R·T)\nConversions : bar → Pa, °C → K\nP = 1,1×10^5 Pa ; T = 298 K\nm = 1,1×10^5 × 180000 × 4 /(8,314 × 298) = 3,2×10^7 g = 32 t",
+      "Q2": "2- J'utilise Pa = −ρair·V·g (vers le haut, oppose a g)",
+      "Q3": "3- rho air = 0,87 kg/m3 lu sur la figure 1\nPa ≈ 0,87 × 180000 × 9,8 = 1,5×10^6 N",
+      "Q4": "4- Diminue, car rho air diminue",
+      "Q5": "",
+      "Q6": "6- Je calcule P ≤ Pa avec la masse totale (helium + dirigeable + charge)\nmcharge = Pa/g − mHe − md\nmcharge = 1,5×10^6/9,8 − 32×10^3 − 65×10^3 ≈ 60×10^3 kg = 60 t",
+      "Q7": "7- vA/vB = 0,15²/3,0²\ndonc vA est négligeable",
+      "Q8": "8- vB = √(2gH) avec zA − zB = H = 30 m\nvB = 24,2 m/s",
+      "Q9": "9- 8 t soit V = 8000 m3\nDv = 24,2 × π × 0,15 / 2² = 2,85 m3/s\nΔt = 8000 / 2,85 = 2 807 s\nLe modele ideal neglige les frottements donc la duree reelle est sous-estimee"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "m = P·V·M/(R·T) écrit avant le calcul.",
+        "C2": "Conversions bar → Pa et °C → K indiquées.",
+        "C3": "m = 3,2×10^7 g = 32 t affiché."
+      },
+      "Q2": {
+        "C1": "Pa = −ρair·V·g avec vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N calculé avec les bonnes valeurs."
+      },
+      "Q4": {
+        "C1": "Diminue car ρair diminue, écrit en une ligne."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "P ≤ Pa avec la masse totale écrite.",
+        "C2": "mcharge = Pa/g − mHe − md écrit.",
+        "C3": "≈ 60 t obtenu."
+      },
+      "Q7": {
+        "C1": "Mélange de valeurs et de lettres, pas d'expression finale.",
+        "C2": "vA négligeable conclu sans rapport calculé."
+      },
+      "Q8": {
+        "C1": "Affirmation sans justification, pas de Bernoulli.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit."
+      },
+      "Q9": {
+        "C1": "V = 8000 m3 : masse confondue avec volume.",
+        "C2": "Dv = 2,85 m3/s, erreur de parenthèses dans la calculatrice.",
+        "C3": "Δt = 2 807 s, erreur de parenthèses reprise.",
+        "C4": "Commentaire critique sur modèle idéal et durée sous-estimée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1.1 n = PV/(RT)\nDonnées : P = 1,1 bar ; V = 180 000 m3 ; T = 298 ; M = 4,0 g/mol\nAN : n = 1,1×180000/(8,314×298) = 79,9 mol\nm = n − M = 79,9 − 4,0 = 7,59×10^1 g",
+      "Q2": "2.1 Donc Pa = −ρair·V·g",
+      "Q3": "3.1 Données : ρair = 0,87 kg/m3 (figure 1)\nAN : Pa = 0,87×180000×9,8 ≈ 1,5×10^6 N",
+      "Q4": "4.1 Diminue, car ρair diminue.",
+      "Q5": "5.1 1re loi de Newton, vol rectiligne uniforme\n5.2 Pour voler Pa > P",
+      "Q6": "6.1 Condition P ≤ Pa avec masse totale (mHe + md + mcharge)\n6.2 mcharge = md + mHe − Pa/g\n6.3 AN : mcharge ≈ 65 t",
+      "Q7": "7.1 vA/vB = SB/SA = (dB/dA)²\nAN : (0,15/3)² ≈ 2,5×10^−3 d'où vA négligeable",
+      "Q8": "8.1 Bernoulli entre A et B, PA = PB, vA ≈ 0\n8.2 vB = √(2gH) avec zA − zB = H\nAN : vB = √(2×9,8×30) ≈ 24 m/s",
+      "Q9": "9.1 V = 8000 m3 (8 t)\nAN : Dv = 24,2×π×0,15²/4 = 0,043 m3/s\nΔt = 8000/0,043 = 1,86×10^5 s\nModèle idéal, frottements négligés : durée sous-estimée"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "m = n − M : opération algébrique fausse.",
+        "C2": "P donné en bar, aucune conversion écrite.",
+        "C3": "Résultat 7,59×10^1 g, puissance de 10 erronée."
+      },
+      "Q2": {
+        "C1": "Pa = −ρair·V·g donné sans justification du sens."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ noté d'après la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N calculé avec ρair."
+      },
+      "Q4": {
+        "C1": "Diminue car ρair diminue, en une ligne."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol uniforme.",
+        "C2": "Pa > P écrit pour voler, relation fausse."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale écrite.",
+        "C2": "mcharge = md + mHe − Pa/g, signe faux.",
+        "C3": "mcharge ≈ 65 t recopié sans calcul."
+      },
+      "Q7": {
+        "C1": "vA/vB = SB/SA = (dB/dA)² écrit.",
+        "C2": "Rapport ≈ 2,5×10^−3 et conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B, PA = PB, vA ≈ 0 écrits.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit."
+      },
+      "Q9": {
+        "C1": "V = 8000 m3 : masse confondue avec volume.",
+        "C2": "Dv = 0,043 m3/s, puissance de 10 erronée.",
+        "C3": "Δt = 1,86×10^5 s, obtenu à partir de Dv faux.",
+        "C4": "Commentaire critique sur modèle idéal et durée sous-estimée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
