@@ -1,0 +1,435 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1- On sait que le noyau d'uranium 235 contient 92 protons.\nNous avons A = 235 donc 235 neutrons.",
+      "Q2": "2- Noyaux d'uranium du tableau : U(238,92) et U(235,92).",
+      "Q3": "3- U238 a une demi-vie de 4,5×109 ans donc il est encore présent.\nLe plutonium n'est pas radioactif donc il n'en reste pas.",
+      "Q4": "4- On a 1 neutron consommé et 3 neutrons produits : 3 neutrons produits pour 1 consommé.\nCes neutrons provoquent d'autres fissions donc il y a une réaction en chaîne.",
+      "Q5": "5- On sait que :\nCapture : U238 + n → U239\nU239 → Np239 + e(0,−1)\nNp239 → Pu239 + e(0,−1)\nParticule émise : électron.",
+      "Q6": "6- On a radioactivité α car il y a émission d'un noyau d'hélium.",
+      "Q7": "7- On sait que N(t1/2) = N0/2 dans la loi N = N0·e^(−λt)\nDonc e^(−λ·t1/2) = 1/2\nNous avons 0,69 = λ × 24110 ans\nd'où λ ≈ 2,9×10-5 an-1",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit 92 protons, nombre de protons correct.",
+        "C2": "Annonce 235 neutrons, nombre de neutrons faux."
+      },
+      "Q2": {
+        "C1": "Aucune définition ni justification, seulement la liste des noyaux.",
+        "C2": "Liste U(235,92) avec U(238,92), sans comparer à la référence."
+      },
+      "Q3": {
+        "C1": "Donne la demi-vie de U238 sans la comparer à l'âge de la Terre.",
+        "C2": "Affirme que le plutonium n'est pas radioactif, argument faux."
+      },
+      "Q4": {
+        "C1": "Compte 3 neutrons produits pour 1 neutron consommé, correct.",
+        "C2": "Explique que ces neutrons provoquent d'autres fissions, réaction en chaîne."
+      },
+      "Q5": {
+        "C1": "Écrit la capture U238 + n vers U239, correcte.",
+        "C2": "Écrit U239 vers Np239 avec un électron, correcte.",
+        "C3": "Écrit Np239 vers Pu239 avec un électron, correcte.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Identifie la radioactivité α grâce à l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Écrit N(t1/2) = N0/2 et l'injecte dans la loi de décroissance.",
+        "C2": "Mélange chiffres et lettres, sans expression littérale finale de λ.",
+        "C3": "Garde t1/2 en années, obtient λ ≈ 2,9×10-5 an-1."
+      },
+      "Q8": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1. Données : 92 nucléons (U)\nOn a 235 neutrons.",
+      "Q2": "",
+      "Q3": "3. Données : t½ U238 = 4,5×109 ans ; âge Terre = 4,5×109 ans\nOn a U238 comparable à l'âge de la Terre, d'après le doc 2.\nPu239 : il n'en reste plus.",
+      "Q4": "4. On a 1 neutron consommé et 3 produits, soit 3 neutrons produits pour 1 consommé.\nDonc le noyau de baryum est plus léger que l'uranium, cf. document 1.",
+      "Q5": "5. Capture : U238 + p → U239\nU239 → Np239 + e(0,+1)\nNp239 → Pu238 + e(0,−1)\nParticule émise : électron",
+      "Q6": "6. On a radioactivité α (émission d'un noyau d'hélium).",
+      "Q7": "7. Données : t½ = 24110 ans\nλ = 0,69/24110 = 2,9×10-5",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Parle de 92 nucléons, mauvais terme pour le nombre de protons.",
+        "C2": "Annonce 235 neutrons, nombre faux."
+      },
+      "Q2": {},
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, correctement.",
+        "C2": "Conclut que Pu239 n'en reste plus, sans aucun argument."
+      },
+      "Q4": {
+        "C1": "Note 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Parle de la masse du noyau de baryum, sans rapport avec les neutrons."
+      },
+      "Q5": {
+        "C1": "Écrit U238 + p → U239, mauvaise particule capturée.",
+        "C2": "Écrit e(0,+1), un positon, au lieu d'un électron.",
+        "C3": "Écrit Pu238 au lieu de Pu239, nombre de masse modifié.",
+        "C4": "Indique l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Donne radioactivité α, justifiée par l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Ne pose aucune relation de décroissance, part directement des données.",
+        "C2": "Remplace directement par des valeurs numériques, sans expression littérale.",
+        "C3": "Donne λ ≈ 2,9×10-5 sans conversion en secondes ni unité."
+      },
+      "Q8": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1-\n- le noiau d'uranium 235\n- 92 protons\n- 143 neutrons\nd'où 235 nucléons",
+      "Q2": "",
+      "Q3": "",
+      "Q4": "4-\n- 1 neutron consomé\n- 3 neutrons produits pour 1 consomé\n- or ces neutrons provoquent d'autres fisions, d'où réaction en chaine",
+      "Q5": "",
+      "Q6": "6- radioactivité α, soit émission d'un noyau d'hélium",
+      "Q7": "7-\n- or la radioactivité c'est dangereux pour la santé\n- soit λ = ln2/t1/2\n- t1/2 = 24110 ans\n- d'où λ ≈ 2,9×10-5",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Liste 92 protons, nombre de protons correct.",
+        "C2": "Liste 143 neutrons, nombre de neutrons correct."
+      },
+      "Q2": {},
+      "Q3": {},
+      "Q4": {
+        "C1": "Liste 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Dit que les neutrons provoquent d'autres fissions, réaction en chaîne."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Donne radioactivité α, justifiée par l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Remarque générale sur la dangerosité, sans relation de décroissance.",
+        "C2": "Écrit λ = ln2/t1/2, expression littérale correcte.",
+        "C3": "Garde la demi-vie en années, obtient λ ≈ 2,9×10-5."
+      },
+      "Q8": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "Question 1 : Données : Z = 92 ; A = 235\n92 protons ⇒ 235 − 92 = 143 neutrons",
+      "Q2": "Question 2 : Isotopes ⇒ même nombre de protons (Z = 92) et nombre de neutrons différent.\nDonc les noyaux d'uranium du tableau, ceux de même Z.",
+      "Q3": "Question 3 : Données : t1/2(U238) = 4,5.10^9 ans ; âge Terre = 4,5.10^9 ans\nt1/2(U238) comparable à l'âge de la Terre ⇒ il en reste environ la moitié.\nt1/2(Pu239) = 24110 ans, très petite devant l'âge de la Terre ⇒ il n'en reste quasiment plus.",
+      "Q4": "Question 4 : 1 neutron consommé ⇒ 3 neutrons produits, soit 3 neutrons produits pour 1 consommé.\nCes neutrons provoquent d'autres fissions => réaction en chaîne.",
+      "Q5": "Question 5 : Capture : U238 + n → U239\nU239 → Np239 + e(0,−1)\nNp239 → Pu239 + e(0,−1)\nParticule émise : électron.",
+      "Q6": "Question 6 : Pu239 → U235 + He(4,2) ⇒ radioactivité α.",
+      "Q7": "Question 7 : N(t1/2) = N0/2 ⇒ N0·e^(−λ·t1/2) = N0/2 ⇒ e^(−λ·t1/2) = 1/2\nλ = ln2/t1/2\nt1/2 = 24110×365×24×3600 s = 7,6×10^11 s ⇒ λ = 9,1.10^-13 s^-1",
+      "Q8": "Question 8 : t1/2 = 24 110 ans > 31 ans ⇒ vie longue.\nDonnées : m = 1 g ; M = 239 g/mol ; NA = 6,02.10^23 mol^-1\nA = λ·NA·m/M pour 1 g ⇒ A = 9,1.10^-13 × 6,02.10^23 / 239\nA ≈ 2,3.10^9 Bq/g : haute activité (> 10^6 Bq/g).\nConclusion : c'est un déchet dangereux à surveiller."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 92 protons, nombre de protons correct.",
+        "C2": "Calcule 143 neutrons par A − Z, correct."
+      },
+      "Q2": {
+        "C1": "Donne la définition des isotopes, même Z et N différent.",
+        "C2": "Conclut aux noyaux d'uranium en général, réponse incomplète."
+      },
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, correct.",
+        "C2": "Indique que la demi-vie du Pu239 est très petite devant l'âge."
+      },
+      "Q4": {
+        "C1": "Note 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Affirme que ces neutrons provoquent d'autres fissions, correct."
+      },
+      "Q5": {
+        "C1": "Écrit la capture U238 + n → U239, correcte.",
+        "C2": "Écrit U239 → Np239 avec un électron, correct.",
+        "C3": "Écrit Np239 → Pu239 avec un électron, correct.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Identifie la radioactivité α grâce à l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Injecte N(t1/2) = N0/2 dans la loi de décroissance.",
+        "C2": "Écrit λ = ln2/t1/2, expression littérale correcte.",
+        "C3": "Convertit t1/2 en secondes, trouve λ = 9,1.10^-13 s^-1."
+      },
+      "Q8": {
+        "C1": "Écrit vie longue, car 24 110 ans est supérieur à 31 ans.",
+        "C2": "Écrit A = λ·NA·m/M pour 1 g, formule correcte.",
+        "C3": "Donne 2,3.10^9 Bq/g et conclut à haute activité.",
+        "C4": "Conclusion générale sur le danger du déchet, réponse incomplète."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1) ~~235 protons~~ 92 protons ⇒ 235 − 92 = 143 neutrons",
+      "Q2": "2) ~~Isotopes : même A~~ Isotopes ⇒ même nombre de protons, nombre de neutrons différent.\nSeul l'uranium 238 convient.",
+      "Q3": "3) t1/2(U238) = 4,5×10^9 ans, comparable à l'âge de la Terre ~~donc~~ ⇒ il en reste environ la moitié\nt1/2(Pu239) = 24 110 ans, très petite devant l'âge de la Terre ⇒ il n'en reste presque plus",
+      "Q4": "4) 1 neutron consommé ⇒ 3 neutrons produits : 3 neutrons produits pour 1 consommé\nCes neutrons provoquent d'autres fissions ⇒ réaction en chaîne",
+      "Q5": "5) Capture : U238 + n → U239\nU239 → Np239 + e(0,−1)\nNp239 → Pu239 + e(0,−1)\nParticule émise : électron",
+      "Q6": "6) Radioactivité α ⇒ émission d'un noyau d'hélium",
+      "Q7": "7) N(t1/2) = N0/2 ⇒ e^(−λ·t1/2) = 1/2\n~~λ = ln2/t~~ λ = ln2/t1/2\nt1/2 = 24110×365×24×3600 = 7,6×10^11 s ⇒ λ ≈ 9,1×10^-13 s^-1",
+      "Q8": "8) t1/2 = 24 110 ans > 31 ans ⇒ vie longue\nActivité pour 1 g : ~~A = 9,1×10^-13~~ A ≈ 2,3×10^9 Bq/g ⇒ haute activité (> 10^6 Bq/g)\n⇒ Pas de filière opérationnelle : intérêt du recyclage en MOX."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 92 protons après une rature, nombre correct.",
+        "C2": "Calcule 143 neutrons par A − Z, résultat correct."
+      },
+      "Q2": {
+        "C1": "Définit les isotopes : même nombre de protons, neutrons différents.",
+        "C2": "Conclut que seul l'uranium 238 convient."
+      },
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, comparable.",
+        "C2": "Indique que la demi-vie du Pu239 est très petite devant l'âge."
+      },
+      "Q4": {
+        "C1": "Note 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Affirme que ces neutrons provoquent d'autres fissions, correct."
+      },
+      "Q5": {
+        "C1": "Écrit la capture U238 + n → U239, correcte.",
+        "C2": "Écrit U239 → Np239 avec un électron, correct.",
+        "C3": "Écrit Np239 → Pu239 avec un électron, correct.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Identifie la radioactivité α grâce à l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Écrit N(t1/2) = N0/2 injecté dans la loi de décroissance.",
+        "C2": "Donne λ = ln2/t1/2 après une rature.",
+        "C3": "Convertit en secondes, obtient λ ≈ 9,1×10^-13 s^-1."
+      },
+      "Q8": {
+        "C1": "Écrit vie longue, car 24 110 ans est supérieur à 31 ans.",
+        "C2": "N'écrit pas la formule avec NA, par omission.",
+        "C3": "Donne ≈ 2,3×10^9 Bq/g et conclut à haute activité.",
+        "C4": "Conclut à l'absence de filière et à l'intérêt du MOX."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q8 C2 raté par omission : la formule avec NA et l'écriture N = m/M sont absentes, car elles rendraient le résultat 2,3×10^9 Bq/g (C3) incohérent."
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "Q1. Données : 92 protons ; A = 235.\nLe noyau a 92 protons et 235 neutrons.",
+      "Q2": "Q2. Les isotopes ont le même nombre de protons mais un nombre de neutrons différent. Dans le tableau il y a U(238,92), Np(235,93) et Pu(235,94).",
+      "Q3": "Q3. U238 a une demi-vie de 4,5×10^9 ans donc il reste dans la Terre. Pu239 est fabriqué dans les réacteurs donc il n'est pas naturel.",
+      "Q4": "Q4. Une fision libère 3 neutrons pour 1 neutron consomé. Ces neutrons provoquent d'autres fissions.",
+      "Q5": "",
+      "Q6": "Q6. Radioactivité β+.",
+      "Q7": "",
+      "Q8": "Q8. Données : t1/2 du Pu239 lu sur le tableau = 2 411 ans. M = 239 g/mol ; m = 1 g.\nλ = 9,116364.10^-12 s^-1\nN = m/M = 1/239 = 4,184100.10^-3\nA = λ × N = 9,116364.10^-12 × 4,184100.10^-3 = 3,814378.10^-14 Bq\nConclusion : l'activité est très faible, rien de spécial."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 92 protons, nombre de protons correct.",
+        "C2": "Annonce 235 neutrons, nombre de neutrons faux."
+      },
+      "Q2": {
+        "C1": "Définit les isotopes, même nombre de protons et neutrons différent.",
+        "C2": "Cite aussi Np et Pu de nombre de masse 235, en plus de U238."
+      },
+      "Q3": {
+        "C1": "Donne la demi-vie de U238 sans la comparer à l'âge de la Terre.",
+        "C2": "Dit que Pu239 est fabriqué en réacteur, argument hors sujet."
+      },
+      "Q4": {
+        "C1": "Compte 3 neutrons produits pour 1 neutron consommé, correct.",
+        "C2": "Dit que les neutrons provoquent d'autres fissions, correct."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Donne radioactivité β+, type de radioactivité faux."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Lit 2 411 ans pour le Pu239, valeur mal lue sur le tableau.",
+        "C2": "Écrit N = m/M, sans constante d'Avogadro.",
+        "C3": "Recopie 3,814378 avec 7 chiffres significatifs, sans arrondi.",
+        "C4": "Conclut à une activité très faible, sans lien avec les déchets."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1- Composition du noyau d'uranium 235\nje calcule Z = 92 protons\nN = 235 - 92 = 143 neutrons",
+      "Q2": "2- Les isotopes ont meme Z et N different\nj'utilise le tableau : seul l'uranium 238 convient",
+      "Q3": "3- Pourquoi U238 est toujours present depuis l'origine de la Terre\nt1/2 U238 = 4,5×109 ans comparable a l'age de la Terre donc il en reste environ la moitie\nje dis que le Pu239 est fabrique par l'homme donc il n'est pas present",
+      "Q4": "",
+      "Q5": "5- Capture : U238 + n → U239\nU239 → Np239 + e(0,-1)\nNp239 → Pu239 + e(0,-1)\nparticule emise : electron",
+      "Q6": "6- radioactivite α : emission d'un noyau d'helium",
+      "Q7": "",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne 92 protons par le calcul de Z, correct.",
+        "C2": "Calcule 143 neutrons avec A moins Z, correct."
+      },
+      "Q2": {
+        "C1": "Définit les isotopes : même Z, N différent.",
+        "C2": "Conclut que seul l'uranium 238 convient."
+      },
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, correct.",
+        "C2": "Dit que le Pu239 est fabriqué par l'homme, argument sans rapport."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Écrit la capture U238 + n → U239, correcte.",
+        "C2": "Écrit U239 → Np239 avec un électron, correct.",
+        "C3": "Écrit Np239 → Pu239 avec un électron, correct.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Donne radioactivité α, justifiée par l'émission d'hélium."
+      },
+      "Q7": {},
+      "Q8": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "",
+      "Q2": "1.2 izotopes : même nombre de proton, nombre de neutron diferant\nAN : 238 - 92 = 146 neutrons\nsoit uranium 238 seulement",
+      "Q3": "1.3 Données : t1/2 U238 = 4,5×10^9 ans ; âge Terre = 4,5 milliards d'ans\nd'où t1/2 U238 comparable à l'âge de la Terre\nAN : t1/2 Pu239 = 24110 ans, tres petite devant l'age de la Terre soit quasi plus rien",
+      "Q4": "1.4 1 neutron consomé, 3 produit or 3 neutrons produits pour 1 consomé\nsoit ces neutron provoquent d'autre fissions",
+      "Q5": "1.5 Capture : U238 + n → U239\nU239 → Np239 + e(0,-1)\nNp239 → Pu239 + e(0,-1)\nparticule émise : électron",
+      "Q6": "1.6 radioactivité α, émission d'un noyau d'hélium",
+      "Q7": "1.7 N(t1/2) = N0/2 dans la loi N = N0 e^(-λt) soit e^(-λ t1/2) = 1/2\nd'où λ = ln2/t1/2\nAN : t1/2 = 24110 × 365 × 24 × 3600 = 7,6×10^11 s\nλ = 9,1×10^-13 s^-1",
+      "Q8": "1.8 Données : lecture graphe t1/2 Pu239 ≈ 2,4×10^3 ans\nAN : A = λ·NA·m/M pour 1 g = 9,1×10^-13 × 6,02×10^23 / 239 = 2,3×10^8 Bq/g\nle plutonium est une source d'energie pour les centrales"
+    },
+    "justifications": {
+      "Q1": {},
+      "Q2": {
+        "C1": "Donne la définition des isotopes, avec fautes d'orthographe.",
+        "C2": "Conclut à l'uranium 238 seul, calcul AN correct."
+      },
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, comparable.",
+        "C2": "Dit que la demi-vie du Pu239 est très petite devant l'âge."
+      },
+      "Q4": {
+        "C1": "Note 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Affirme que ces neutrons provoquent d'autres fissions, correct."
+      },
+      "Q5": {
+        "C1": "Écrit la capture U238 + n → U239, correcte.",
+        "C2": "Écrit U239 → Np239 avec un électron, correct.",
+        "C3": "Écrit Np239 → Pu239 avec un électron, correct.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Donne radioactivité α, justifiée par l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Écrit N(t1/2) = N0/2 dans la loi de décroissance.",
+        "C2": "Écrit λ = ln2/t1/2, expression littérale correcte.",
+        "C3": "Convertit t1/2 en secondes, obtient λ = 9,1×10^-13 s^-1."
+      },
+      "Q8": {
+        "C1": "Lit 2,4×10^3 ans pour le Pu239, mauvaise graduation.",
+        "C2": "Écrit A = λ·NA·m/M pour 1 g, formule correcte.",
+        "C3": "Calcule 2,3×10^8 Bq/g, erreur de puissance de 10.",
+        "C4": "Conclut que le plutonium sert aux centrales, sans lien déchets."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "combustible-mox-pour-limiter-les-dechets-radioactifs",
+    "reponses": {
+      "Q1": "1- Je calcule le nombre de protons et de neutrons\nprotons : 143\nneutrons : 235",
+      "Q2": "2- Je cherche les isotopes : même nombre de protons, nombre de neutrons différent.\nJ'utilise le tableau : seul l'uranium 238 convient.",
+      "Q3": "3- J'utilise les données : t1/2(U238) = 4,5.10^9 ans, comparable à l'âge de la Terre.\nt1/2(Pu239) = 24110 ans, très petite devant l'âge de la Terre.\nDonc U238 est toujours là.",
+      "Q4": "4- Je compte : 1 neutron consommé, 3 produits, donc 3 neutrons produits pour 1 consommé.\nCes neutrons provoquent d'autres fissions.\nConclusion : réaction en chaîne.",
+      "Q5": "5- Capture : U238 + p → U239\nU239 → Np239 + e(0,+1)\nNp239 → Pu239 + e(0,-1)\nParticule émise : électron",
+      "Q6": "6- Radioactivité α : émission d'un noyau d'hélium 4.",
+      "Q7": "7- Donc λ = ln2/t1/2.\nJe convertis t1/2 en s : 24110 × 365 × 24 × 3600 = 7,6×10^11 s\nλ = 9,1.10^-13 s^-1",
+      "Q8": "8- Je lis sur le doc 2 la courbe du Kr93 : t1/2 = 1,3 s donc vie courte.\nJ'utilise N = m/M = 1/239 = 4,2.10^-3.\nJe calcule A = λ·N = 9,1.10^-13 × 4,2.10^-3 = 3,8.10^-15 Bq/g donc faible activité.\nConclusion : le plutonium sert à produire de l'électricité."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Attribue 143 aux protons, nombre inversé avec les neutrons.",
+        "C2": "Annonce 235 neutrons, nombre faux."
+      },
+      "Q2": {
+        "C1": "Définit les isotopes : même nombre de protons, neutrons différents.",
+        "C2": "Conclut que seul l'uranium 238 convient."
+      },
+      "Q3": {
+        "C1": "Compare la demi-vie de U238 à l'âge de la Terre, comparable.",
+        "C2": "Dit que la demi-vie du Pu239 est très petite devant l'âge."
+      },
+      "Q4": {
+        "C1": "Note 3 neutrons produits pour 1 consommé, correct.",
+        "C2": "Affirme que ces neutrons provoquent d'autres fissions, correct."
+      },
+      "Q5": {
+        "C1": "Écrit U238 + p → U239, mauvaise particule capturée.",
+        "C2": "Écrit e(0,+1), un positon, au lieu de l'électron.",
+        "C3": "Écrit Np239 → Pu239 avec un électron, correct.",
+        "C4": "Nomme l'électron comme particule émise, correct."
+      },
+      "Q6": {
+        "C1": "Donne radioactivité α, justifiée par l'émission d'hélium."
+      },
+      "Q7": {
+        "C1": "Passe à la conclusion λ = ln2/t1/2 sans étape de décroissance.",
+        "C2": "Écrit λ = ln2/t1/2, expression littérale correcte.",
+        "C3": "Convertit en secondes, obtient λ = 9,1.10^-13 s^-1."
+      },
+      "Q8": {
+        "C1": "Lit la mauvaise courbe (Kr93), vie courte annoncée.",
+        "C2": "Écrit N = m/M sans constante d'Avogadro.",
+        "C3": "Classe le plutonium en faible activité, 3,8.10^-15 Bq/g.",
+        "C4": "Conclut à la production d'électricité, sans lien avec les déchets."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
