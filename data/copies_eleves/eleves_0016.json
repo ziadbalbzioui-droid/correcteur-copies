@@ -1,0 +1,397 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1- On sait que :\npH < 6,4 → CO2(aq)\n6,4 < pH < 10,3 → HCO3-\npH > 10,3 → CO3²⁻",
+      "Q2": "2- On a :\ncourbe 1 : CO2(aq) car à pH < 6,4 c'est l'espèce majoritaire\ncourbe 3 : CO3²⁻ car à pH > 10,3 c'est l'espèce majoritaire\nnous avons donc courbe 2 = HCO3-",
+      "Q3": "3- On sait que pH = pKA + log(base/acide)\nici pH = pKA2 + log([CO3²⁻]/[HCO3-])\nnous avons courbes 2 et 3 qui se coupent à pH = 10,3 donc pKA2 = 10,3",
+      "Q4": "4- On a CO3²⁻ + H2O ⇄ HCO3- + HO-\nl'ion carbonate capte un proton donc il se forme des HO-\nla solution est basique",
+      "Q6": "6- On a V0 = V1/10 = 10,0 mL\nnous prenons 10,0 mL à la pipette jaugée de 10,0 mL puis fiole jaugée de 100,0 mL\ncar on dilue 10 fois",
+      "Q7": "7- On a CO3²⁻ + H3O+ → HCO3- + H2O",
+      "Q8": "",
+      "Q9": "9- On a Véq2/Véq1 = 16,9/7,5 ≈ 2,3\nles deux équivalences sont bien visibles sur la courbe"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 avec les trois domaines dans l'ordre."
+      },
+      "Q2": {
+        "C1": "Attribue les courbes 1 et 3 en justifiant par le pH de prédominance.",
+        "C2": "Écrit courbe 2 = HCO3- comme espèce restante."
+      },
+      "Q3": {
+        "C1": "Écrit la relation pH = pKA + log(base/acide) avec les bonnes espèces.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH = 10,3."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3²⁻ + H2O ⇄ HCO3- + HO- sans erreur.",
+        "C2": "Explique que CO3²⁻ capte un proton, ce qui forme HO-."
+      },
+      "Q6": {
+        "C1": "Choisit pipette 10,0 mL et fiole 100,0 mL, justifiées par la dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3²⁻ avec H3O+ menant à HCO3-."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Calcule le rapport 2,3 sans le comparer à la valeur de référence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1. D'après le doc 1, pH < 6,4 : CO2(aq) ; 6,4 < pH < 10,3 : HCO3- ; pH > 10,3 : CO3 2-",
+      "Q2": "2. Données : doc 1\ncourbe 1 : CO2(aq), c'est ce qu'on cherche\ncourbe 2 : CO3 2-\ncourbe 3 : HCO3-",
+      "Q3": "3. On a pH = pKA + log(base/acide)\ncourbes 2 et 3 : intersection à pH = 10,3\ndonc pKA2 = 10,3",
+      "Q4": "4. CO3 2- + H2O ⇄ HCO3- + HO-\nl'ion carbonate cède un proton\ndonc solution basique",
+      "Q6": "6. V0 = V1/10 = 10,0 mL\npipette 10,0 mL + fiole 100,0 mL, justifié par V0 = V1/10",
+      "Q7": "7. CO3 2- + H3O+ → HCO3- + H2O",
+      "Q8": "8. Données : doc 2 Véq1 = 7,8 mL\ncc = 1,56×10-2 mol/L\nc = 0,156 mol/L c'est bien la valeur qu'on doit trouver\nm = 0,156 × (0,1000 + 106,0) ≈ 16,6 g\nw = 16,6 / 4,0 ≈ 415 %",
+      "Q9": "9. Véq2/Véq1 = 16,9/7,8 ≈ 2,2 donc il y a des acides en plus dans la lessive"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 dans le bon ordre."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 sans pH, en reprenant le résultat attendu.",
+        "C2": "Écrit courbe 2 = CO3 2- et ne justifie rien."
+      },
+      "Q3": {
+        "C1": "Écrit la relation pH = pKA + log(base/acide) correctement.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH = 10,3."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3 2- + H2O ⇄ HCO3- + HO- correctement.",
+        "C2": "Dit que l'ion carbonate cède un proton, donc solution basique."
+      },
+      "Q6": {
+        "C1": "Choisit pipette 10,0 mL et fiole 100,0 mL, justifié par V0 = V1/10."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3 2- avec H3O+ menant à HCO3-."
+      },
+      "Q8": {
+        "C1": "Lit Véq1 = 7,8 mL sur le doc 2, valeur fausse.",
+        "C2": "Justifie c = 0,156 mol/L par le résultat recherché, sans relation.",
+        "C3": "Calcule m avec parenthèses mal placées, résultat aberrant de 16,6 g.",
+        "C4": "Donne w ≈ 415 % sans comparer à l'intervalle annoncé."
+      },
+      "Q9": {
+        "C1": "Conclut à la présence d'acides à partir du rapport ≈ 2,2."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1- pH < 6,4 = CO2(aq)\n- 6,4 < pH < 10,3 = HCO3-\n- pH > 10,3 = CO3 2-",
+      "Q2": "2- courbe 1 = CO2(aq) or à pH faible c'est le CO2 majoritère\n- courbe 3 = CO3 2- d'où pH élevé\n- soit courbe 2 = HCO3-",
+      "Q3": "3- pH = pKa + log(CO3/HCO3) or c'est la relation avec les konsentrations\n- les courbes 1 et 2 se croisent à pH = 6,4\n- soit pKa2 = 6,4",
+      "Q4": "4- CO3 2- + H2O ⇄ HCO3- + HO-\n- la solution est basique\n- cours : une base faible réagit avec l'eau",
+      "Q6": "6- pipete jaugée 10,0 mL\n- fiole 100,0 mL\n- car dilution 10 fois",
+      "Q7": "7- CO3 2- + H3O+ → HCO3- + H2O",
+      "Q8": "",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 dans le bon ordre."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 en justifiant par la valeur du pH.",
+        "C2": "Écrit courbe 2 = HCO3- en fin de liste."
+      },
+      "Q3": {
+        "C1": "Écrit pH = pKa + log(base/acide) avec les bonnes espèces.",
+        "C2": "Lit l'intersection des courbes 1 et 2 comme pKa2 = 6,4."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3 2- + H2O ⇄ HCO3- + HO- correctement.",
+        "C2": "Cite une définition générale de base sans l'appliquer à l'exercice."
+      },
+      "Q6": {
+        "C1": "Donne pipette 10,0 mL et fiole 100,0 mL avec la dilution par 10."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3 2- avec H3O+ jusqu'à HCO3-."
+      },
+      "Q8": {},
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "Question 1 : pH < 6,4 ⇒ CO2(aq) ; 6,4 < pH < 10,3 ⇒ HCO3- ; pH > 10,3 ⇒ CO3²⁻",
+      "Q2": "Question 2 : courbe 1 => CO2(aq) car c'est un gaz qui se dégage ; courbe 3 => CO3²⁻ car c'est la base la plus forte\nDonnées : courbe 2 = HCO3-",
+      "Q3": "Question 3 : pH = pKa2 + log([CO3²⁻]/[HCO3-]) ; les courbes 2 et 3 se coupent vers pH ≈ 10,5 donc pKa2 ≈ 10,5",
+      "Q4": "Question 4 : CO3²⁻ + H2O ⇄ HCO3- + HO- => CO3²⁻ capte un proton et forme HO-, soit solution basique",
+      "Q6": "Question 6 : Données : V0 = V1/10 = 10,0 mL => pipette jaugée de 10,0 mL et fiole jaugée de 100,0 mL, dilution au dixième",
+      "Q7": "Question 7 : CO3²⁻ + H3O+ → HCO3- + H2O",
+      "Q8": "Question 8 : Données : Véq1 = 7,5 mL\ncc = 0,10 × 7,5 / 50,0 = 1,5.10^-2 mol/L\nà l'équivalence relation 1:1 et solution diluée 10 fois d'où c = 10 × cc = 0,15 mol/L\nm = 0,15 × 0,1000 × 106,0 ≈ 1,6 g dans 100 mL\nw = 1,6 / 4,0 ≈ 40 % conforme à l'annonce",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 dans le bon ordre, avec les domaines."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 avec un argument sans lien au pH.",
+        "C2": "Écrit courbe 2 = HCO3- sans justification supplémentaire."
+      },
+      "Q3": {
+        "C1": "Écrit pH = pKa2 + log(base/acide) avec les bonnes espèces.",
+        "C2": "Lit l'intersection vers 10,5, graduation mal lue."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3²⁻ + H2O ⇄ HCO3- + HO- correctement.",
+        "C2": "Explique que CO3²⁻ capte un proton et forme HO-."
+      },
+      "Q6": {
+        "C1": "Retient pipette 10,0 mL et fiole 100,0 mL, justifiées par la dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3²⁻ avec H3O+ jusqu'à HCO3-."
+      },
+      "Q8": {
+        "C1": "Donne Véq1 = 7,5 mL dans les données.",
+        "C2": "Énonce relation 1:1 à l'équivalence et dilution 10 fois.",
+        "C3": "Obtient m ≈ 1,6 g dans 100 mL.",
+        "C4": "Trouve w ≈ 40 % et conclut qu'elle est conforme à l'annonce."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1) pH < ~~6,5~~ 6,4 ⇒ CO2(aq)\n6,4 < pH < 10,3 ⇒ HCO3⁻\npH > 10,3 ⇒ CO3²⁻",
+      "Q2": "2) courbe 1 ⇒ CO2(aq) car à pH < 6,4 c'est l'espèce majoritaire\ncourbe 3 ⇒ CO3²⁻ car à pH > 10,3 c'est l'espèce majoritaire\ncourbe 2 = HCO3⁻ ⇒ espèce restante",
+      "Q3": "3) Ka2 = [H3O⁺][CO3²⁻]/[HCO3⁻] ⇒ pH = pKa2 + ½ log([CO3²⁻]/[HCO3⁻])\n~~ici~~ sur la figure les courbes 2 et 3 se croisent à pH ≈ 10,3 ⇒ pKa2 ≈ 10,3",
+      "Q4": "4) CO3²⁻ + H2O ⇄ HCO3⁻ + HO⁻ ⇒ ~~CO3²⁻ cède~~ CO3²⁻ capte un proton, formation de HO⁻ ⇒ solution basique",
+      "Q6": "6) V0 = V1/10 = 10,0 mL ⇒ pipette jaugée de 10,0 mL et fiole jaugée de 100,0 mL (dilution au dixième)",
+      "Q7": "7) CO3²⁻ + H3O⁺ → HCO3⁻ + H2O",
+      "Q8": "8) Véq1 = 7,5 mL\ncc ≈ 0,10 × 7,5 / 50,0 ≈ 1,5×10^-2 mol/L\n~~1:1~~ à l'équivalence relation 1:1 et dilution 10 fois ⇒ c ≈ 10 × cc ≈ 0,15 mol/L\nm ≈ 0,15 × 0,1000 × 106,0 ≈ 1,6 g dans 100 mL\nw ≈ 1,6 / 4,0 ≈ 40 % ⇒ conforme à l'annonce",
+      "Q9": "9) Véq2/Véq1 = 16,9/7,5 ≈ 2,3 > 2 ⇒ présence d'autres bases dans la lessive"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 dans l'ordre, avec une rature."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 en justifiant par le pH.",
+        "C2": "Écrit courbe 2 = HCO3⁻ en fin de raisonnement."
+      },
+      "Q3": {
+        "C1": "Écrit une relation pH avec un facteur ½ devant le logarithme.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH ≈ 10,3."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3²⁻ + H2O ⇄ HCO3⁻ + HO⁻ correctement.",
+        "C2": "Explique que CO3²⁻ capte un proton, formation de HO⁻, solution basique."
+      },
+      "Q6": {
+        "C1": "Retient pipette 10,0 mL et fiole 100,0 mL, justifiées par la dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3²⁻ avec H3O⁺ jusqu'à HCO3⁻."
+      },
+      "Q8": {
+        "C1": "Donne Véq1 = 7,5 mL au début du calcul.",
+        "C2": "Énonce relation 1:1 à l'équivalence et dilution par 10.",
+        "C3": "Obtient m ≈ 1,6 g dans 100 mL.",
+        "C4": "Trouve w ≈ 40 % et le déclare conforme à l'annonce."
+      },
+      "Q9": {
+        "C1": "Calcule le rapport ≈ 2,3 et conclut à d'autres bases."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "Q1. Données : pH < 6,4 => CO2(aq) ; entre 6,4 et 10,3 HCO3- ; pH > 10,3 CO3 2-",
+      "Q2": "Q2. Données : courbe 1 = CO3 2- car elle descend vers la droite\ncourbe 3 = CO2(aq) car elle a la plus grande pente\ncourbe 2 = HCO3-",
+      "Q3": "Q3. pH = pKa + log([HCO3-]/[CO3 2-])\nDonnées : courbes 2 et 3 se coupent à pH = 10,3 donc pKa2 = 10,3",
+      "Q4": "",
+      "Q6": "",
+      "Q7": "Q7. CO3 2- + 2H3O+ → CO2 + 3H2O",
+      "Q8": "",
+      "Q9": "Q9. Données : Véq2 = 16,9 mL ; Véq1 = 7,5 mL\n16,9/7,5 = 2,3 > 2 donc présence d'autres bases"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne les frontières 6,4 et 10,3 dans l'ordre, sans phrase."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 avec un argument sans lien au pH.",
+        "C2": "Écrit que la courbe 2 correspond à HCO3-."
+      },
+      "Q3": {
+        "C1": "Écrit pKa + log du rapport acide sur base, inversé.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH = 10,3."
+      },
+      "Q4": {},
+      "Q6": {},
+      "Q7": {
+        "C1": "Écrit une réaction avec 2H3O+ menant à CO2 et H2O."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Calcule 2,3 et conclut à la présence d'autres bases."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1- Representer le diagramme : je lis les frontieres pH = 6,4 et pH = 10,3\npH < 6,4 : CO2(aq)\n6,4 < pH < 10,3 : HCO3-\npH > 10,3 : CO3 2-",
+      "Q2": "2- Je justifie avec le pH : courbe 1 = CO2(aq) car pH < 6,4 ; courbe 3 = CO3 2- car pH > 10,3\ncourbe 2 = HCO3-",
+      "Q3": "3- Je calcule pH = pKa + log(base/acide)\npH = pKa2 + log([CO3 2-]/[HCO3-])\nJ'utilise l'intersection des courbes 2 et 3 : pH = 10,3 donc pKa2 = 10,3",
+      "Q4": "4- CO3 2- + H2O ⇄ HCO3- + HO-\nJe dis que CO3 2- capte un proton, il se forme HO-, solution basique",
+      "Q6": "6- V0 = V1/10 = 10,0 mL\nJ'utilise pipette jaugee 10,0 mL et fiole 100,0 mL car dilution 10",
+      "Q7": "7- CO3 2- + H3O+ → HCO3- + H2O",
+      "Q8": "",
+      "Q9": "9- Je calcule Veq2/Veq1 = 16,9/7,5 = 2,3 > 2 donc presence d'autres bases"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Lit les frontières 6,4 et 10,3 et ordonne les domaines."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 en se basant sur le pH.",
+        "C2": "Écrit courbe 2 = HCO3-, espèce restante."
+      },
+      "Q3": {
+        "C1": "Écrit pH = pKa + log(base/acide) avec les espèces correctes.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH = 10,3."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3 2- + H2O ⇄ HCO3- + HO- correctement.",
+        "C2": "Dit que CO3 2- capte un proton, formant HO-."
+      },
+      "Q6": {
+        "C1": "Choisit pipette 10,0 mL et fiole 100,0 mL, justifiées par dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction CO3 2- avec H3O+ jusqu'à HCO3-."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Calcule le rapport 2,3, compare à 2, conclut à d'autres bases."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1.1 Zones de virage : pH < 7 : CO2 ; 7 < pH < 11 : HCO3- ; pH > 11 : CO3 2-",
+      "Q2": "",
+      "Q3": "1.3 pH = pKa + log(CO3/HCO3) c'est la relasion\nAN : les courbes 2 et 3 se coupent à pH = 10,3 d'où pKa2 = 10,3",
+      "Q4": "1.4 CO3 2- + H2O ⇄ HCO3- + HO-\nil capte un proton soit formation de HO- donc basique",
+      "Q6": "1.6 Données : V0 = V1/10 = 10,0 mL ; pipete jaugee 10,0 mL et fiole 100,0 mL d'où dilution par 10",
+      "Q7": "1.7 CO3 2- + H3O+ → HCO3- + H2O",
+      "Q8": "",
+      "Q9": "1.9 AN : 16,9 / 7,5 = 2,3 > 2 donc présence d'autres bases"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne des zones de virage aux seuils 7 et 11, mauvais terme."
+      },
+      "Q2": {},
+      "Q3": {
+        "C1": "Écrit pH = pKa + log(CO3/HCO3) avec les espèces correctes.",
+        "C2": "Lit l'intersection des courbes 2 et 3 à pH = 10,3."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3 2- + H2O ⇄ HCO3- + HO- correctement.",
+        "C2": "Dit que CO3 2- capte un proton, formation de HO-, donc basique."
+      },
+      "Q6": {
+        "C1": "Choisit pipette 10,0 mL et fiole 100,0 mL, justifiées par la dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3 2- avec H3O+ jusqu'à HCO3-."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Calcule AN 2,3, le compare à 2, conclut à d'autres bases."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "etude-d-une-lessive-multi-usages",
+    "reponses": {
+      "Q1": "1- Je lis le diagramme : pH < 6,4 => CO2(aq) ; 6,4 < pH < 10,3 => HCO3- ; pH > 10,3 => CO3 2-\nConclusion : les frontières sont 6,4 et 10,3",
+      "Q2": "2- Je lis la figure : courbe 1 = CO2(aq) car pH < 6,4 ; courbe 3 = CO3 2- car pH > 10,3",
+      "Q3": "3- Je calcule pH = pKa + log(base/acide)\nJ'utilise l'intersection des courbes 1 et 2 : pH = 6,4 donc pKa2 = 6,4",
+      "Q4": "4- CO3 2- + H2O ⇄ HCO3- + HO-\nL'ion carbonate cède un proton donc la solution est basique\nConclusion : solution basique",
+      "Q6": "6- Je calcule V0 = V1/10 = 10,0 mL\nJ'utilise pipette jaugée 10,0 mL et fiole jaugée 100,0 mL car dilution 10 fois",
+      "Q7": "7- CO3 2- + H3O+ → HCO3- + H2O",
+      "Q8": "8- Données : Véq = 16,9 mL\nJe calcule cc = 3,38.10^-2 mol/L\nJe calcule c = 0,338 mol/L\nJe calcule m = 0,338 × 0,1000 × 106,0 ≈ 3,6 g dans 100 mL\nw = 3,6 / 4,0 ≈ 90 %",
+      "Q9": "9- Je calcule Véq2/Véq1 = 16,9/7,5 = 2,3\nConclusion : la lessive est du carbonate de sodium pur"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Lit les frontières 6,4 et 10,3 et ordonne les domaines."
+      },
+      "Q2": {
+        "C1": "Attribue courbes 1 et 3 en justifiant par le pH.",
+        "C2": "Ne donne aucune attribution ni conclusion pour la courbe 2."
+      },
+      "Q3": {
+        "C1": "Écrit la relation pH = pKa + log(base/acide) avec les bonnes espèces.",
+        "C2": "Utilise l'intersection des courbes 1 et 2 comme pKa2 = 6,4."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation CO3 2- + H2O ⇄ HCO3- + HO- sans erreur.",
+        "C2": "Affirme que l'ion carbonate cède un proton, donc basique."
+      },
+      "Q6": {
+        "C1": "Choisit pipette 10,0 mL et fiole 100,0 mL, justifiées par la dilution."
+      },
+      "Q7": {
+        "C1": "Écrit la réaction de CO3 2- avec H3O+ jusqu'à HCO3-."
+      },
+      "Q8": {
+        "C1": "Prend Véq = 16,9 mL comme volume à l'équivalence.",
+        "C2": "Donne cc et c sans énoncer la relation ni le facteur de dilution.",
+        "C3": "Calcule m ≈ 3,6 g dans 100 mL à partir de sa propre valeur.",
+        "C4": "Donne w ≈ 90 % sans comparer à l'intervalle annoncé."
+      },
+      "Q9": {
+        "C1": "Calcule 2,3 mais conclut que la lessive est du carbonate pur."
+      }
+    },
+    "reports_erreur": ["Q8.C3"],
+    "ajustement": null
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1- On a COOH : groupe carboxyle, donc acide carboxylique.\nCOO–C : cétone.",
+      "Q2": "2- On sait que la bande large entre 2 500 et 3 200 cm−1 est le O–H de l'acide carboxylique.\nLes bandes fortes et fines vers 1 700 cm−1 viennent des C=O des groupes de l'aspirine (ester et acide).",
+      "Q3": "3- On a C0/Cb = 5,00×10-2 / 1,00×10-2 = 5 donc facteur de dilution 5.\nNous avons pris pipette 10,0 mL et fiole 50,0 mL.",
+      "Q4": "4- On a AH(aq) + HO−(aq) → A−(aq) + H2O(ℓ)",
+      "Q5": "",
+      "Q6": "6- On a la méthode des tangentes sur la courbe pH.\nNous avons VE ≈ 8,8 mL.",
+      "Q7": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Dit que le groupe carboxyle donne un acide carboxylique.",
+        "C2": "Nomme COO–C une cétone, famille fonctionnelle fausse."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes fortes vers 1 700 cm−1 aux C=O des groupes."
+      },
+      "Q3": {
+        "C1": "Calcule le facteur de dilution 5 à partir de C0 et Cb.",
+        "C2": "Choisit pipette 10,0 mL et fiole 50,0 mL, cohérentes avec 5."
+      },
+      "Q4": {
+        "C1": "Met AH et HO− en réactifs de la réaction.",
+        "C2": "Écrit A− et H2O en produits, équation équilibrée."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes pour lire VE.",
+        "C2": "Donne VE ≈ 8,8 mL lu sur la courbe."
+      },
+      "Q7": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1. On sait que COOH → acide carboxylique\nCOO–C → ester",
+      "Q2": "2. On sait que d'après le doc 2 : bande large 2 500–3 200 cm−1 → O–H acide\ncf. document 1 : bandes fortes vers 1 700 cm−1 → C=O des groupes ester et acide",
+      "Q3": "3. Données : C0 = 5,00×10-2 ; Cb = 1,00×10-2\nF = Cb/C0 = 0,2\npipette 10,0 mL, fiole 50,0 mL",
+      "Q4": "4. AH + 2 HO− → A− + H2O",
+      "Q5": "5. Équivalence quand le pH vaut 7",
+      "Q6": "6. méthode des tangentes\nVE ≈ 8,8 mL",
+      "Q7": "7. Facteur 500/20 = 25 car on n'a titré que 20 mL sur 500 mL\nn = 2,2×10-3 mol\nm = 2,2×10-3 / 180,2 = 1,2×10-5 g\nIntervalle : 4,25 à 5,75 mg\nL'aspirine soulage bien la douleur."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe COOH à l'acide carboxylique, en une ligne.",
+        "C2": "Associe COO–C à l'ester."
+      },
+      "Q2": {
+        "C1": "Cite le doc 2 et attribue la bande large au O–H acide.",
+        "C2": "Relie les bandes vers 1 700 cm−1 aux C=O des groupes."
+      },
+      "Q3": {
+        "C1": "Calcule F = Cb/C0 = 0,2, rapport inversé.",
+        "C2": "Choisit pipette de 10,0 mL et fiole de 50,0 mL."
+      },
+      "Q4": {
+        "C1": "Donne AH et HO− comme réactifs.",
+        "C2": "Met 2 HO− avec A− et H2O, coefficients faux."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par pH = 7, sans parler de proportions."
+      },
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE ≈ 8,8 mL."
+      },
+      "Q7": {
+        "C1": "Écrit n = 2,2×10-3 mol sans relation ni étape intermédiaire.",
+        "C2": "Donne le facteur 25, car on a titré 20 mL sur 500 mL.",
+        "C3": "Calcule m = 2,2×10-3 / 180,2 = 1,2×10-5 g, résultat aberrant.",
+        "C4": "Donne l'intervalle 4,25 à 5,75 mg, puissance de 10 fausse.",
+        "C5": "Termine sur l'aspirine, sans conclure sur le comprimé."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1- - groupe carboxyle : acide carboxylique\n- COO–C : cétone, d'où pas d'autre groupe",
+      "Q2": "2- - bande large entre 2500 et 3200 cm-1 = O-H de l'acide\n- bandes fortes vers 1700 cm-1 = C=O (ester et acide) soit aspirine",
+      "Q3": "3- - F = Cb/C0 = 1,00×10-2 / 5,00×10-2 = 0,2 d'où le facteur 0,2",
+      "Q4": "4- - A- + HO- → A2- + H3O+\n- soit une réaction acide base",
+      "Q5": "5- - équivalence quand les volumes sont égaux",
+      "Q6": "6- - méthode de la courbe d'étalonnage\n- VE ≈ 8,8 mL",
+      "Q7": "7- - rappel du cours : la quantité de matière se conserve au cours d'une réaction\n- n = 8,8×10-5 mol dans 20 mL\n- m = 8,8×10-5 × 180,2 = 1,59×10-3 g soit ≈ 16 mg\n- intervalle 500 mg ± 15 mg soit 485 à 515 mg"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe le groupe carboxyle à l'acide carboxylique.",
+        "C2": "Nomme COO–C « cétone », famille fonctionnelle fausse."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes fortes vers 1 700 cm−1 aux C=O de l'aspirine."
+      },
+      "Q3": {
+        "C1": "Calcule F = Cb/C0 = 0,2, rapport inversé.",
+        "C2": "Aucune verrerie choisie : critère raté par omission."
+      },
+      "Q4": {
+        "C1": "Écrit A− en réactif à la place de AH.",
+        "C2": "Met H3O+ en produit à la place de H2O."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par volumes égaux versés."
+      },
+      "Q6": {
+        "C1": "Donne la méthode de la courbe d'étalonnage, mauvais terme.",
+        "C2": "Donne VE ≈ 8,8 mL, valeur correcte."
+      },
+      "Q7": {
+        "C1": "Cite la conservation de la matière, sans relation à l'équivalence.",
+        "C2": "Calcule la masse sur 20 mL, sans facteur 25.",
+        "C3": "Donne m = 1,59×10-3 g, puissance de 10 fausse.",
+        "C4": "Donne l'intervalle 485–515 mg, ±15 mg au lieu de ±15 %.",
+        "C5": "Aucune comparaison ni conclusion sur le comprimé."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q3.C2 : l'erreur indiquée (ne pas comparer le résultat) ne concerne pas la verrerie ; critère raté par omission."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "Question 1 : Carboxyle COOH ⇒ acide carboxylique ; ester COO–C ⇒ ester",
+      "Q2": "Question 2 : Données : bande large 2 500–3 200 cm-1 ⇒ O–H acide ; bandes fortes vers 1 700 cm-1 ⇒ C=O (ester et acide), soit aspirine",
+      "Q3": "Question 3 : Données : C0 = 5,00.10^-2 ; Cb = 1,00.10^-2 ⇒ C0·V0 = Cb·Vb ⇒ facteur 5. Pipette 10,0 mL et fiole 50,0 mL",
+      "Q4": "Question 4 : AH + HO− ⇒ A− + H2O (équation équilibrée)",
+      "Q5": "Question 5 : Équivalence : réactifs introduits dans les proportions stœchiométriques, changement de réactif limitant",
+      "Q6": "Question 6 : Méthode des tangentes ⇒ VE ≈ 8,8 mL",
+      "Q7": "Question 7 : Données : Cb = 1,00.10^-2 ; VE = 8,8 mL\nn(AH) = Cb·VE = 1,00.10^-2 × 8,8.10^-3 = 8,8.10^-5 mol\nFacteur 500,0/20,0 = 25 (on n'a titré que 20 mL sur 500 mL) ⇒ n = 2,2.10^-3 mol\nm = 2,2.10^-3 × 108,2 = 0,238 g = 238 mg\nIntervalle 425–575 mg ⇒ 238 < 425 : non commercialisable"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie le groupe carboxyle à l'acide carboxylique.",
+        "C2": "Relie le groupe COO–C à la famille des esters."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes vers 1 700 cm−1 aux C=O de l'aspirine."
+      },
+      "Q3": {
+        "C1": "Donne C0·V0 = Cb·Vb et le facteur de dilution 5.",
+        "C2": "Choisit pipette 10,0 mL et fiole 50,0 mL."
+      },
+      "Q4": {
+        "C1": "Écrit AH et HO− comme réactifs.",
+        "C2": "Donne A− et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par proportions stœchiométriques et réactif limitant qui change."
+      },
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE ≈ 8,8 mL."
+      },
+      "Q7": {
+        "C1": "Écrit n(AH) = Cb·VE = 8,8.10^-5 mol.",
+        "C2": "Donne le facteur 25, car on a titré 20 mL sur 500 mL.",
+        "C3": "Calcule m = 2,2.10^-3 × 108,2 = 0,238 g, M mal recopiée.",
+        "C4": "Donne l'intervalle 425–575 mg accepté.",
+        "C5": "Conclut non commercialisable, car 238 mg est sous 425 mg."
+      }
+    },
+    "reports_erreur": ["Q7.C5"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1) ~~Groupe COOH~~ Groupe carboxyle ⇒ acide carboxylique ; groupe ester ⇒ ester",
+      "Q2": "2) Bande large 2 500–3 200 cm^-1 ⇒ O–H acide ; bandes fortes vers 1 700 cm^-1 ⇒ C=O ester et acide, cohérent avec l'aspirine",
+      "Q3": "3) ~~F = Cb/C0~~ F = C0/Cb = 5,00×10^-2 / 1,00×10^-2 ≈ 5 ⇒ pipette 10,0 mL et fiole 50,0 mL",
+      "Q4": "4) AH(aq) + HO−(aq) ⇒ A−(aq) + H2O(ℓ)",
+      "Q5": "5) ~~Équivalence = mélange~~ À l'équivalence les réactifs sont dans les proportions stœchiométriques ⇒ changement de réactif limitant",
+      "Q6": "6) Méthode des tangentes ⇒ VE ≈ 8,8 mL",
+      "Q7": "7) n(AH) dans 20,0 mL ≈ 8,8×10^-5 mol\nFacteur 500/20 ≈ 25 : on n'a titré que 20 mL sur 500 mL\nn ≈ 8,8×10^-5 × 25 ≈ 2,2×10^-3 mol\nm ≈ 2,2×10^-3 × 180,2 ≈ 0,40 g\nIntervalle 425–575 mg\n400 mg < 425 mg ⇒ non commercialisable"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe le groupe carboxyle à l'acide carboxylique, après une rature.",
+        "C2": "Associe le groupe ester à la famille ester."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes vers 1 700 cm−1 aux C=O de l'aspirine."
+      },
+      "Q3": {
+        "C1": "Donne le facteur de dilution 5 à partir de C0/Cb, après rature.",
+        "C2": "Choisit pipette 10,0 mL et fiole 50,0 mL."
+      },
+      "Q4": {
+        "C1": "Écrit AH et HO− en réactifs.",
+        "C2": "Écrit A− et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par proportions stœchiométriques, réactif limitant changeant."
+      },
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE ≈ 8,8 mL."
+      },
+      "Q7": {
+        "C1": "Donne n(AH) ≈ 8,8×10^-5 mol sans relation écrite.",
+        "C2": "Donne le facteur 25, car on a titré 20 mL sur 500 mL.",
+        "C3": "Calcule m ≈ 0,40 g à partir de n ≈ 2,2×10^-3 mol.",
+        "C4": "Donne l'intervalle 425–575 mg accepté.",
+        "C5": "Conclut non commercialisable, car 400 mg est sous 425 mg."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "Q1. Les groupe carboxyle donne un acide carboxylique. Le groupe ester donne un ester.",
+      "Q2": "Q2. La bande large vers 3 300 cm-1 est un O-H alcol. Les bandes fortes vers 1 600 cm-1 viennent du cycle benzénique.",
+      "Q3": "Q3. Données : C0 = 5,00×10-2 ; Cb = 1,00×10-2\nF = 5,00×10-2 / 1,00×10-3 = 50\non prend pipette 10,0 mL et fiole 50,0 mL",
+      "Q4": "",
+      "Q5": "Q5. Équivalence : les réactif sont dans les proportions stœchiométriques, le réactif limitant change.",
+      "Q6": "",
+      "Q7": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Dit que le groupe carboxyle donne un acide carboxylique.",
+        "C2": "Dit que le groupe ester donne un ester."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large vers 3 300 cm−1 à un O–H d'alcool.",
+        "C2": "Lit des bandes fortes vers 1 600 cm−1 sur le cycle."
+      },
+      "Q3": {
+        "C1": "Calcule F = 50 avec une puissance de 10 fausse.",
+        "C2": "Choisit pipette 10,0 mL et fiole 50,0 mL."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Dit les réactifs en proportions stœchiométriques, réactif limitant changeant."
+      },
+      "Q6": {},
+      "Q7": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1- Identifier les groupes caracteristiques de l'aspirine\n- groupe carboxyle COOH : acide carboxylique\n- groupe ester COO-C : ester",
+      "Q2": "2- Justifier que le spectre IR peut etre celui de l'aspirine\nje lis une bande large entre 2500 et 3200 cm-1 : O-H acide\nje lis une bande forte et fine vers 1700 cm-1",
+      "Q3": "3- F = C0/Cb = 5\npipette 10,0 mL\nfiole 50,0 mL",
+      "Q4": "4- je calcule la reaction\nAH + HO- -> A- + H2O",
+      "Q5": "5- Definir l'equivalence d'un titrage : les reactifs sont dans les proportions stoechiometriques, changement de reactif limitant",
+      "Q6": "6- je calcule VE par la methode des tangentes\nVE = 8,8 mL",
+      "Q7": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe le groupe carboxyle à la famille des acides carboxyliques.",
+        "C2": "Associe COO-C à la famille ester."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Lit une bande forte et fine vers 1 700 cm−1, sans la relier."
+      },
+      "Q3": {
+        "C1": "Donne F = C0/Cb = 5, facteur de dilution.",
+        "C2": "Donne pipette 10,0 mL et fiole 50,0 mL."
+      },
+      "Q4": {
+        "C1": "Place AH et HO- en réactifs.",
+        "C2": "Écrit A- et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par proportions stœchiométriques, réactif limitant changeant."
+      },
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes pour lire VE.",
+        "C2": "Donne VE = 8,8 mL, valeur correcte."
+      },
+      "Q7": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1.1 gr carboxyle (COOH) → acide carboxylique. gr ester (COO-C) → ester.",
+      "Q2": "2.1 Bande large entre 2500 et 3200 cm-1 : O-H de l'acide carboxilique.\nBandes fortes vers 1700 cm-1 : C=O de l'ester et de l'acide, du gr de l'aspirine.",
+      "Q3": "3.1 Données : C0 = 5,00×10^-2 ; Cb = 1,00×10^-2\nAN : F = 5,00×10^-2 / 1,00×10^-1 = 0,5\nPipette 10,0 mL ; fiole 50,0 mL",
+      "Q4": "4.1 AH(aq) + HO−(aq) → A−(aq) + H2O(ℓ)",
+      "Q5": "5.1 À l'équivalence, réactifs dans les proportions stœchiométriques, changement de réactif limitant.",
+      "Q6": "6.1 Méthode des tangentes : VE ≈ 8,8 mL",
+      "Q7": "7.1 n(AH) = 8,8×10^-5 mol, c'est bien ce qu'on doit trouver\n7.2 Facteur : 500/20 = 25 car on titre 20 mL sur 500 mL\n7.3 AN : n = 8,8×10^-5 / 25 = 3,5×10^-6 mol ; m = 3,5×10^-6 × 180,2 = 6,3×10^-4 g\n7.4 AN : 500 ± 15 mg soit 485–515 mg\n7.5 Non commercialisable"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie le groupe carboxyle à l'acide carboxylique.",
+        "C2": "Relie le groupe COO-C à la famille ester."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes fortes vers 1 700 cm−1 aux C=O de l'aspirine."
+      },
+      "Q3": {
+        "C1": "Calcule F avec 10^-1 au lieu de 10^-2, donne 0,5.",
+        "C2": "Donne pipette 10,0 mL et fiole 50,0 mL."
+      },
+      "Q4": {
+        "C1": "Écrit AH et HO− en réactifs.",
+        "C2": "Écrit A− et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Définit l'équivalence par proportions stœchiométriques, réactif limitant changeant."
+      },
+      "Q6": {
+        "C1": "Nomme la méthode des tangentes.",
+        "C2": "Donne VE ≈ 8,8 mL."
+      },
+      "Q7": {
+        "C1": "Pose n(AH) = 8,8×10^-5 mol en invoquant le résultat à trouver.",
+        "C2": "Donne le facteur 25, car on titre 20 mL sur 500 mL.",
+        "C3": "Calcule m = 6,3×10^-4 g en divisant n par 25.",
+        "C4": "Donne l'intervalle 485–515 mg, en prenant ±15 mg.",
+        "C5": "Conclut non commercialisable, sur la base de 0,63 mg."
+      }
+    },
+    "reports_erreur": ["Q7.C5"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1- COOH = carboxyle donc acide carboxylique\nCOO-C = ester",
+      "Q2": "2- je lis bande large 2500 à 3200 cm-1 = O-H acide\nbandes fortes vers 1700 cm-1 = C=O des groupes ester et acide de l'aspirine\nConclusion : compatible avec l'aspirine",
+      "Q3": "3- je calcule F = C0/Cb = 5,00.10^-2 / 1,00.10^-2 = 5\nfacteur 5",
+      "Q4": "4- AH + HO- -> A- + H2O",
+      "Q5": "5- à l'équivalence les réactifs sont dans les proportions stœchiométriques\nchangement de réactif limitant",
+      "Q6": "",
+      "Q7": "7- je calcule n = 2,2.10^-3 mol (le comprimé est en deux pastilles)\nm = 2,2.10^-3 × 180,2 = 0,40 g\nIntervalle : 425–575 mg\nConclusion : le comprimé est conforme"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe le groupe carboxyle à l'acide carboxylique.",
+        "C2": "Associe COO-C à un ester."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 au O–H acide.",
+        "C2": "Relie les bandes fortes vers 1 700 cm−1 aux C=O de l'aspirine."
+      },
+      "Q3": {
+        "C1": "Calcule F = C0/Cb = 5, donc facteur 5.",
+        "C2": "Aucune verrerie choisie : critère raté par omission."
+      },
+      "Q4": {
+        "C1": "Met AH et HO- en réactifs.",
+        "C2": "Met A- et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Dit proportions stœchiométriques et changement de réactif limitant."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Écrit n = 2,2.10^-3 mol sans relation ni justification.",
+        "C2": "Argumente avec deux pastilles, sans facteur 25.",
+        "C3": "Calcule m = 0,40 g à partir de n = 2,2.10^-3 mol.",
+        "C4": "Donne l'intervalle 425–575 mg accepté.",
+        "C5": "Conclut conforme alors que 400 mg est sous 425 mg."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q3.C2 : l'erreur indiquée (comparaison absente) ne concerne pas la verrerie ; critère raté par omission."
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "analyse-d-un-comprime",
+    "reponses": {
+      "Q1": "1.1 - COOH : acide carboxylique\n- COO-C : cétone",
+      "Q2": "2.1 - bande large 2500-3200 cm-1 : O-H acide\n- bandes fortes ≈ 1700 cm-1 : C=O ester et acide, aspirine",
+      "Q3": "3.1 - F = Cb/C0 ≈ 0,2\n- Donc matériel bien propre et rangé, c'est important",
+      "Q4": "4.1 - AH + HO- → A- + H2O",
+      "Q5": "5.1 - équivalence : réactifs en proportions stœchiométriques\n- changement de réactif limitant",
+      "Q6": "",
+      "Q7": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Associe COOH à l'acide carboxylique, en tirets.",
+        "C2": "Nomme COO-C une cétone, famille fonctionnelle fausse."
+      },
+      "Q2": {
+        "C1": "Attribue la bande large 2 500–3 200 cm−1 à O–H acide.",
+        "C2": "Relie les bandes vers 1 700 cm−1 aux C=O ester et acide."
+      },
+      "Q3": {
+        "C1": "Calcule F = Cb/C0 ≈ 0,2, rapport inversé.",
+        "C2": "Parle de matériel propre, commentaire hors sujet."
+      },
+      "Q4": {
+        "C1": "Met AH et HO- en réactifs.",
+        "C2": "Met A- et H2O en produits, équation équilibrée."
+      },
+      "Q5": {
+        "C1": "Dit proportions stœchiométriques et changement de réactif limitant."
+      },
+      "Q6": {},
+      "Q7": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
