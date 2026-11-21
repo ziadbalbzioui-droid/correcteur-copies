@@ -1,0 +1,470 @@
+[
+  {
+    "eleve_id": "E011",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "1) Nous avons 922 MWh sur 31 jours. Soit 922/31 ≈ 29,7 MWh par jour.",
+      "Q3": "1) Nous avons la réduction : 2H+ + 2e− = H2, qui a lieu à l'électrode reliée à la borne −.\n2) Nous avons l'oxydation : 2H2O = O2 + 4H+ + 4e−, à l'électrode reliée à la borne +.\n3) Donc la réduction se fait à la borne −, l'oxydation à la borne +.",
+      "Q4": "1) On multiplie la première demi-équation par 2 pour avoir 4 électrons, d'où la combinaison.\n2) Soit 2H2O → 2H2 + O2.",
+      "Q5": "1) Q = I·Δt = n(e−)·F, soit n(e−) = I·Δt/F.\n2) Conversions : Δt = 407 s et I = 7,25.10^-3 A.\n3) Donc n(e−) = 7,25.10^-3 × 407 / 96500 ≈ 3,06.10^-5 mol.",
+      "Q6": "1) D'où n(H2) = 2·n(e−) = 2 × 3,06.10^-5 = 6,12.10^-5 mol.\n2) M(H2) = 2,0 g/mol.\n3) Donc m = 6,12.10^-5 × 2,0 = 1,22.10^-5 g.",
+      "Q7": "1) On a E = U·I·Δt, soit 4,74 × 7,25.10^-3 × 407 pour l'essai.\n2) Or il faut 400 fois plus de dihydrogène que dans l'essai, d'où E400 = E × 400.10^3 / 1,22.10^-5 ≈ 4,6.10^11 J.",
+      "Q8": "1) Conversion : 4,6.10^11 / 3 600 ≈ 1,28.10^6 Wh.\n2) Donc c'est cohérent avec Q1, on n'a pas besoin de comparer."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Calcul 922/31 ≈ 29,7 MWh écrit clairement après les données."
+      },
+      "Q3": {
+        "C1": "Demi-équation de réduction 2H+ + 2e− = H2 correctement écrite.",
+        "C2": "Demi-équation d'oxydation de l'eau écrite et équilibrée.",
+        "C3": "Réduction à la borne −, oxydation à la borne + précisées."
+      },
+      "Q4": {
+        "C1": "Première demi-équation doublée pour obtenir 4 électrons, combinaison annoncée.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite.",
+        "C2": "Δt convertie en 407 s et I convertie en ampères.",
+        "C3": "Valeur 3,06.10^-5 mol obtenue par calcul."
+      },
+      "Q6": {
+        "C1": "Écrit n(H2) = 2·n(e−) : rapport inversé.",
+        "C2": "M(H2) = 2,0 g/mol bien indiquée.",
+        "C3": "Masse 1,22.10^-5 g : puissance de 10 fausse dans le calcul."
+      },
+      "Q7": {
+        "C1": "Expression E = U·I·Δt correctement écrite.",
+        "C2": "Valeur de E non écrite, seule l'expression apparaît.",
+        "C3": "Proportionnalité justifiée par un argument faux sur les 400 fois.",
+        "C4": "E400 ≈ 4,6.10^11 J calculé avec sa masse fausse, reporté."
+      },
+      "Q8": {
+        "C1": "Conversion écrite en Wh avec puissance de 10 erronée, pas en MWh.",
+        "C2": "Conclusion de cohérence donnée sans comparaison chiffrée."
+      }
+    },
+    "reports_erreur": ["Q7.C4"],
+    "ajustement": "Q7 C2 raté par omission : la valeur intermédiaire de E n'est pas écrite, car elle contredirait C1 validé et l'erreur décrite."
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "Q1. Energie moyenne par jour : 922/31 ≈ 29,7 MWh (c'est-a-dire 922 MWh repartis sur 31 jours).\nConclusion : 29,7 MWh par jour.",
+      "Q3": "Q3. Reduction (electrode reliee a la borne −) : 2H3O+ + 2e− = H2 + 2H2O.\nOxydation (electrode reliee a la borne +) : 2H2O = O2 + 4H+ + 4e−.\nConclusion : la reduction se fait a la borne −, l'oxydation a la borne +.",
+      "Q4": "Q4. On multiplie la reduction par 2 pour avoir le meme nombre d'electrons (4 e−), puis on additionne.\nDonc 2H2O → 2H2 + O2 (c'est-a-dire la decomposition de l'eau).",
+      "Q5": "Q5. Q = I×Δt = n(e−)×F.\nConversions : I = 7,25 mA = 7,25.10^-3 A et Δt = 6 min 47 s = 407 s.\nDonc n(e−) = 7,25.10^-3 x 407 / 96500 ≈ 3,06.10^-5 mol.",
+      "Q6": "Q6. D'apres la reduction, 2 electrons donnent 1 H2 : n(H2) = n(e−)/2 = 1,5.10^-5 mol.\nM(H2) = 2,0 g/mol.\nDonc m = 1,5.10^-5 x 2,0 = 3,0.10^-5 g.\nConclusion : m = 3,0.10^-5 g.",
+      "Q7": "Q7. Energie au laboratoire : E = 4,74 x 7,25.10^-3 x 407 = 14,0 J (c'est-a-dire l'energie electrique recue par l'electrolyseur).\nPour 400 kg, on obtient bien l'energie attendue, donc E400 = 14,0 x 400.10^3 / 3,0.10^-5 ≈ 1,87.10^11 J.\nConclusion : E400 ≈ 1,87.10^11 J.",
+      "Q8": "Q8. Conversion en MWh : 1,87.10^11 / 3 600 = 5,19.10^7 Wh, soit 51,9 MWh.\nComparaison avec 29,7 MWh : 51,9 MWh > 29,7 MWh, donc l'eolienne seule ne suffit pas, il en faudrait presque deux.\nConclusion : eolienne insuffisante."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "922/31 ≈ 29,7 MWh écrit avec une explication entre parenthèses."
+      },
+      "Q3": {
+        "C1": "Réduction écrite avec H3O+ au lieu de H+, espèce fausse.",
+        "C2": "Demi-équation d'oxydation de l'eau correctement écrite.",
+        "C3": "Électrodes et bornes associées à réduction et oxydation."
+      },
+      "Q4": {
+        "C1": "Multiplication de la réduction par 2 pour 4 électrons indiquée.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit correctement."
+      },
+      "Q5": {
+        "C1": "Seule la substitution numérique apparaît, sans relation littérale.",
+        "C2": "Conversions de I en ampères et de Δt en secondes faites.",
+        "C3": "Valeur 3,06.10^-5 mol obtenue après calcul."
+      },
+      "Q6": {
+        "C1": "Relation n(H2) = n(e−)/2 écrite et justifiée par la réduction.",
+        "C2": "M(H2) = 2,0 g/mol indiquée.",
+        "C3": "Masse 3,0.10^-5 g calculée à partir d'une quantité arrondie à 1,5."
+      },
+      "Q7": {
+        "C1": "Pas d'expression littérale, seulement une substitution numérique.",
+        "C2": "Énergie 14,0 J donnée pour le laboratoire.",
+        "C3": "Justification circulaire : le résultat attendu sert d'argument.",
+        "C4": "E400 ≈ 1,87.10^11 J, fausse à cause de la masse arrondie."
+      },
+      "Q8": {
+        "C1": "Conversion en MWh écrite, 51,9 MWh issue de sa valeur fausse.",
+        "C2": "Comparaison avec 29,7 MWh et commentaire présents."
+      }
+    },
+    "reports_erreur": ["Q8.C1"],
+    "ajustement": "Q5 C1 et Q7 C1 ratés par omission de la relation littérale : l'inversion de rapports (Q5) et le facteur oublié (Q7) seraient incompatibles avec Q5 C3 et Q7 C2 validés."
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "1- je calcule 922/31 ≈ 29,7 MWh (par jour)",
+      "Q3": "1- 2H+ + 2e− = H2\n2- 2H2O = O2 + 4H+ + 4e−\nje dis : reduction a l'electrode reliee a la borne −, oxydation a la borne +",
+      "Q4": "1- je multiplie la 1re par 2 pour avoir 4 e−\n2- je somme : 2H2 + O2 → 2H2O",
+      "Q5": "1- n(e−) = I·Δt/F\n2- Δt = 407 s ; I = 7,25.10^-3 A\n3- n(e−) = 7,25.10^-3 × 407 / 96500 ≈ 3,06.10^-5 mol",
+      "Q6": "1- n(H2) = n(e−)/2 = 1,53.10^-5 mol\n2- M(H2) = 2,0 g/mol\n3- m = 1,53.10^-5 × 2,0 ≈ 3,06.10^-5 g",
+      "Q7": "",
+      "Q8": "1- E400 = 1,83.10^11 J\n2- conversion : 1,83.10^11 / 3 600 = 5,08.10^6 Wh\n3- je compare a 29,7 MWh : l'eolienne suffit largement, c'est coherent"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Division 922/31 ≈ 29,7 MWh écrite, résultat correct."
+      },
+      "Q3": {
+        "C1": "Réduction 2H+ + 2e− = H2 écrite correctement.",
+        "C2": "Demi-équation de l'eau équilibrée écrite correctement.",
+        "C3": "Électrodes et bornes associées à réduction et oxydation."
+      },
+      "Q4": {
+        "C1": "Première demi-équation doublée annoncée pour obtenir 4 électrons.",
+        "C2": "Bilan écrit 2H2 + O2 → 2H2O : réactifs et produits inversés."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite.",
+        "C2": "Δt = 407 s et I en ampères, conversions faites.",
+        "C3": "Quantité d'électrons 3,06.10^-5 mol calculée."
+      },
+      "Q6": {
+        "C1": "Relation n(H2) = n(e−)/2 écrite avant le calcul.",
+        "C2": "M(H2) = 2,0 g/mol donnée.",
+        "C3": "Masse m ≈ 3,06.10^-5 g calculée correctement."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Conversion en Wh avec puissance de 10 fausse, pas de MWh.",
+        "C2": "Comparaison avec 29,7 MWh et commentaire, fondés sur sa valeur."
+      }
+    },
+    "reports_erreur": ["Q8.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "",
+      "Q3": "Q3.\n- H+ + 2e− = H2\n- 2H2O = O2 + 4H+ + 2e−\n- Donc l'électrolyse produit H2 et O2.",
+      "Q4": "Q4.\n- On combine les demi-équations avec le même nombre d'électrons (x2)\n- Bilan : 2H2O → 2H2 + H2O2",
+      "Q5": "Q5.\n- n = I·Δt·F\n- AN : I = 7,25 mA ; Δt = 6 min 47 s\n- AN : n = 7,25 × 407 × 96500 ≈ 2,85×10^8",
+      "Q6": "Q6.\n- n(H2) = n(e−) car une mole d'électrons donne une mole de H2\n- L'hydrogène est le gaz le plus léger de tous.\n- AN : m = 2,85×10^8 × 2,0 = 5,69×10^8 g",
+      "Q7": "Q7.\n- E = U·I·(−Δt)\n- AN : E = 4,74 × (7,25×10-3 + 407) ≈ 1,93×10^3 J\n- AN : E400 = E × 400 / 5,69×10^8 ≈ 1,36×10-2 J",
+      "Q8": "Q8.\n- AN : 1,36×10-2 × 3 600 ≈ 49,0 Wh\n- Comparaison : je compare à 29,7 MWh, c'est largement suffisant donc cohérent"
+    },
+    "justifications": {
+      "Q3": {
+        "C1": "Réduction écrite avec mauvais coefficient : H+ + 2e− = H2.",
+        "C2": "Demi-équation de l'eau écrite sans équilibrage des charges.",
+        "C3": "Aucune électrode ni borne associée, passage direct à la conclusion."
+      },
+      "Q4": {
+        "C1": "Combinaison des demi-équations annoncée avec même nombre d'électrons.",
+        "C2": "Bilan écrit 2H2O → 2H2 + H2O2 : mauvaise espèce produite."
+      },
+      "Q5": {
+        "C1": "Relation écrite n = I·Δt·F, sans division par F.",
+        "C2": "Données recopiées sans conversion de mA ni de minutes.",
+        "C3": "Valeur 2,85×10^8 mol obtenue sans conversion, non 3,06×10-5."
+      },
+      "Q6": {
+        "C1": "Affirme n(H2) = n(e−) sans relation de proportion correcte.",
+        "C2": "Remarque de cours sur l'hydrogène, sans masse molaire donnée.",
+        "C3": "Masse 5,69×10^8 g calculée à partir de sa quantité fausse."
+      },
+      "Q7": {
+        "C1": "Relation écrite avec signe erroné : E = U·I·(−Δt).",
+        "C2": "Calcul aux parenthèses fausses donnant 1,93×10^3 J.",
+        "C3": "Proportion écrite avec 400 sans conversion en grammes.",
+        "C4": "E400 écrite 1,36×10-2 J, avec puissance de 10 fausse."
+      },
+      "Q8": {
+        "C1": "Conversion faite en Wh par multiplication de 3 600.",
+        "C2": "Comparaison avec 29,7 MWh faite, avec commentaire de suffisance."
+      }
+    },
+    "reports_erreur": ["Q8.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "Q1. Déterminer, en MWh, l'énergie moyenne produite chaque jour. D'après le document 1, l'éolienne produit 922 MWh sur 31 jours. Donc 922/31 ≈ 29,7 MWh par jour.",
+      "Q3": "Q3. Écrire les demi-équations des deux couples. D'après le document 2 : 2H+ + 2e− = H2 pour la réduction, et 2H2O = O2 + 4H+ + 4e− pour l'oxydation.\nConclusion : la réduction a lieu à l'électrode reliée à la borne −, l'oxydation à celle reliée à la borne +.",
+      "Q4": "Q4. En déduire l'équation de la réaction. Cf. document 1 : on combine les demi-équations avec le même nombre d'électrons (2 × réduction + oxydation).\nDonc 2H2O → 2H2 + O2.",
+      "Q5": "Q5. Exprimer en fonction de I, Δt et F la quantité d'électrons. Donc n(e−) = I·Δt/F.\nConversions : Δt = 407 s, I en A (7,25×10-3 A).\nApplication : n(e−) = 7,25×10-3 × 407 / 96500 ≈ 3,06×10-5 mol.\nConclusion : n(e−) ≈ 3,06×10-5 mol.",
+      "Q6": "Q6. Montrer que la masse de dihydrogène vaut 3,06×10-5 g. D'après le document 1 : n(H2) = n(e−)/2 = 1,53×10-5 mol.\nM(H2) = 2,0 g/mol.\nDonc m = 1,53×10-5 × 2,0 ≈ 3,06×10-5 g.",
+      "Q7": "Q7. Calculer l'énergie nécessaire pour produire 400 kg de dihydrogène. Démarche : E = U·I·Δt. Application : E = 4,74 × 7,25×10-3 × 407 ≈ 14,0 J pour 3,06×10-5 g.\nProportionnalité : 400 kg = 4,00×10^5 g, donc E400 = 14,0 × 4,00×10^5 / 3,06×10-5 ≈ 1,8×10^11 J.",
+      "Q8": "Q8. Vérifier si ce résultat est cohérent avec Q1. Conversion en MWh : 1,83×10^11 J / 3 600 ≈ 5,08×10^7 Wh, soit environ 51 MWh.\nComparaison : 51 MWh > 29,7 MWh, donc l'éolienne seule ne suffit pas, il en faudrait deux (sauf électrolyseur plus performant).\nConclusion : résultat cohérent avec Q1, éolienne insuffisante."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "922/31 ≈ 29,7 MWh écrit après citation du document 1."
+      },
+      "Q3": {
+        "C1": "Demi-équation de réduction 2H+ + 2e− = H2 correctement écrite.",
+        "C2": "Demi-équation d'oxydation de l'eau écrite et équilibrée.",
+        "C3": "Réduction à la borne −, oxydation à la borne + indiquées."
+      },
+      "Q4": {
+        "C1": "Combinaison des demi-équations avec même nombre d'électrons évoquée.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit correctement."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F donnée littéralement.",
+        "C2": "Conversions Δt = 407 s et I en A explicitées.",
+        "C3": "Quantité d'électrons 3,06×10-5 mol calculée."
+      },
+      "Q6": {
+        "C1": "Relation n(H2) = n(e−)/2 écrite avec justification.",
+        "C2": "M(H2) = 2,0 g/mol indiquée.",
+        "C3": "Masse 3,06×10-5 g obtenue par calcul."
+      },
+      "Q7": {
+        "C1": "Expression E = U·I·Δt donnée avant l'application numérique.",
+        "C2": "Énergie 14,0 J au laboratoire calculée.",
+        "C3": "Proportionnalité avec 400 kg = 4,00×10^5 g écrite.",
+        "C4": "E400 ≈ 1,8×10^11 J obtenue par proportionnalité."
+      },
+      "Q8": {
+        "C1": "Conversion en MWh : environ 51 MWh écrits.",
+        "C2": "Comparaison avec 29,7 MWh et commentaire présents."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "Q1. 922/31 ≈ 29,7 MWh ⇒ moy/jour",
+      "Q3": "Q3. 2H+ + 2e− = H2 ⇒ réduction\n2H2O = O2 + 4H+ + 4e− ⇒ oxydation\nÉlectrode reliée à la borne − ⇒ réduction ; borne + ⇒ oxydation",
+      "Q4": "Q4. combinaison : × 2 pour avoir 4 e− ⇒ 2H2O → 2H2 + O2",
+      "Q5": "Q5. n(e−) = I·Δt/F\nΔt = 407 s ; I = 7,25×10-3 A\nn(e−) = 7,25×10-3 × 407 / 96500 ≈ 3,06×10-5 mol",
+      "Q6": "Q6. n(H2) ⇒ 1,53×10-5 mol\nM(H2) = 2,0 g/mol\nm = 1,53×10-5 × 2,0 ≈ 3,06×10-5 g",
+      "Q7": "",
+      "Q8": "Q8. E = 1,8×10^11 J ⇒ 1,8×10^11 / 3 600 = 5,0×10^7 Wh\nDonc c'est du même ordre ⇒ cohérent."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "922/31 ≈ 29,7 MWh écrit sous forme de flèches, valeur juste."
+      },
+      "Q3": {
+        "C1": "Réduction 2H+ + 2e− = H2 écrite correctement.",
+        "C2": "Oxydation de l'eau écrite et équilibrée correctement.",
+        "C3": "Électrodes associées aux réactions, borne − et borne + indiquées."
+      },
+      "Q4": {
+        "C1": "Combinaison annoncée avec multiplication par 2 pour 4 électrons.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite.",
+        "C2": "Δt = 407 s et I en ampères convertis.",
+        "C3": "Quantité 3,06×10-5 mol obtenue."
+      },
+      "Q6": {
+        "C1": "Relation de proportion absente, seul n(H2) = 1,53×10-5 mol écrit.",
+        "C2": "M(H2) = 2,0 g/mol écrite.",
+        "C3": "Masse ≈ 3,06×10-5 g calculée correctement."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Conversion en Wh écrite, sans passage en MWh.",
+        "C2": "Conclusion de cohérence donnée sans chiffre de comparaison."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "1) R : 922/30 ≈ 30,7 MWh env. par jour",
+      "Q3": "1) 2H+ + 2e− = H2 (réduc.)\n2) 2H2O = O2 + 4H+ + 2e−\nR : réduction à l'électrode reliée à la borne −, oxydation à la borne +.",
+      "Q4": "1) R : 2H2O → 2H2 + O2",
+      "Q5": "1) n(e−) = F/(I×Δt)\n2) Δt = 6,47 min ; I = 7,25 mA\n3) R : 96500/(7,25×6,47) ≈ 2,06.10^2 mol",
+      "Q6": "1) n(H2) = n(e−)/2 = 2,06.10^2/2 = 1,03.10^2 mol\n2) M(H2) = 2,0 g/mol\n3) R : m = 1,03.10^2 × 2,0 = 2,06.10^2 g",
+      "Q7": "1) E = U·I\n2) R : E = 4,74 × 7,25.10^-3 ≈ 0,00344 J\n3) 400 kg = 4,00.10^5 g\n4) R : E400 = 0,00344 × 4,00.10^5 / 206 ≈ 6,7 J",
+      "Q8": "1) 6,7 J x 3600 = 24120 Wh\n2) R : 24120 Wh est bien inférieur à 29,7 MWh, donc l'éolienne suffit, cad c'est cohérent"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Division par 30 au lieu de 31 : 30,7 MWh écrits."
+      },
+      "Q3": {
+        "C1": "Demi-équation 2H+ + 2e− = H2 écrite correctement.",
+        "C2": "Demi-équation de l'eau écrite sans équilibrage des charges.",
+        "C3": "Réduction et oxydation associées aux bornes correctement indiquées."
+      },
+      "Q4": {
+        "C1": "Passage direct au bilan, sans combinaison annoncée.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit."
+      },
+      "Q5": {
+        "C1": "Expression F/(I·Δt) écrite, rapport inversé.",
+        "C2": "Δt écrite 6,47 min, sans conversion en secondes.",
+        "C3": "Valeur 2,06.10^2 mol, puissance de 10 erronée."
+      },
+      "Q6": {
+        "C1": "Relation n(H2) = n(e−)/2 écrite avec les valeurs de Q5.",
+        "C2": "M(H2) = 2,0 g/mol donnée.",
+        "C3": "Masse 2,06.10^2 g calculée à partir de sa quantité fausse."
+      },
+      "Q7": {
+        "C1": "Expression E = U·I donnée, sans Δt.",
+        "C2": "Énergie 0,00344 J écrite, puissance de 10 fausse.",
+        "C3": "Proportionnalité avec 400 kg = 4,00.10^5 g écrite.",
+        "C4": "E400 ≈ 6,7 J calculée à partir de sa masse fausse, reporté."
+      },
+      "Q8": {
+        "C1": "Multiplication par 3600 au lieu de division, pas de MWh.",
+        "C2": "Comparaison avec 29,7 MWh faite, avec commentaire de suffisance."
+      }
+    },
+    "reports_erreur": ["Q6.C3", "Q7.C4", "Q8.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "1. On sait que 922 MWh sur 31 jours ⇒ 922/31 ≈ 29,7 MWh par jour. Il me semble.",
+      "Q3": "",
+      "Q4": "4. Je pense qu'on combine les 2 demi-équations avec le même nombre d'électrons ⇒ 2H2O + 4H+ + 4e− → 2H2 + O2 + 4H+ + 4e−",
+      "Q5": "5. On a n(e−) = I·Δt/F. Il me semble : Δt = 407 s, I = 7,25.10^-3 A. Donc n(e−) = 7,25.10^-3 × 407 / 96500 ≈ 3,06.10^-5 mol.",
+      "Q6": "6. On a n(H2) = n(e−)/2 ⇒ 1,53.10^-5 mol. M(H2) = 2,0 g/mol. Donc m = 1,53.10^-5 × 6,0 ≈ 9,2.10^-5 g.",
+      "Q7": "",
+      "Q8": "8. On a E = 1,83.10^11 J ⇒ 1,83.10^11 × 3 600 = 6,59.10^14 Wh. Il me semble que c'est cohérent avec Q1."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "On a 922/31 ≈ 29,7 MWh, présenté avec une hésitation."
+      },
+      "Q3": {},
+      "Q4": {
+        "C1": "Combinaison des demi-équations avec même nombre d'électrons, dite hésitante.",
+        "C2": "Bilan avec H+ et électrons gardés des deux côtés."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite, présentée avec hésitation.",
+        "C2": "Δt = 407 s et I = 7,25.10^-3 A convertis correctement.",
+        "C3": "Quantité d'électrons 3,06.10^-5 mol calculée."
+      },
+      "Q6": {
+        "C1": "Relation n(H2) = n(e−)/2 écrite, suivie du résultat 1,53.10^-5 mol.",
+        "C2": "M(H2) = 2,0 g/mol écrite.",
+        "C3": "Masse calculée avec 6,0 recopié, donnant 9,2.10^-5 g."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Multiplication par 3 600 au lieu de division, pas de MWh.",
+        "C2": "Aucune comparaison à 29,7 MWh, seulement une impression de cohérence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E019",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "Question 1 :\n922/31 ≈ 29,7 MWh\nConclusion : 29,7 MWh par jour en moyenne.",
+      "Q3": "Question 3 :\nH2 = 2H+ + 2e−\n2H2O = O2 + 4H+ + 4e−\nNous avons : réduction à l'électrode reliée à la borne +, oxydation à la borne −.",
+      "Q4": "Question 4 :\nNous multiplions la 1re par 2 pour avoir 4 e−, puis nous additionnons.\nDonc 2H2O → 2H2 + O2.",
+      "Q5": "Question 5 :\nn(e−) = I·Δt/F\nΔt = 407 s ; I = 7,25×10-3 A\nn(e−) = 7,25×10-3 × 407 / 96500 ≈ 3,06×10-5 mol",
+      "Q6": "Question 6 :\nn(H2) = n(e−) = 3,06×10-5 mol\nM(H2) = 2,0 g/mol\nDonc m = 3,06×10-5 × 1,0 = 3,06×10-5 g",
+      "Q7": "Question 7 :\nE = U·I·Δt\nE = 4,74 × 7,25×10-3 × 407 ≈ 1,40×10-1 J\nE400 = 1,40×10-1 × 400 / 3,06×10-5 ≈ 1830065 J",
+      "Q8": "Question 8 :\n1830065 / 3600 ≈ 508 Wh, soit 5,08×10-4 MWh\nComparaison : 5,08×10-4 MWh très inférieur à 29,7 MWh, donc l'éolienne suffit largement.\nConclusion : cohérent."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "922/31 ≈ 29,7 MWh écrit, calcul posé ligne par ligne."
+      },
+      "Q3": {
+        "C1": "Réduction écrite H2 = 2H+ + 2e−, réactifs et produits inversés.",
+        "C2": "Demi-équation de l'eau équilibrée écrite correctement.",
+        "C3": "Électrode reliée à la borne + associée à la réduction, inversée."
+      },
+      "Q4": {
+        "C1": "Première demi-équation doublée annoncée pour obtenir 4 électrons.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite.",
+        "C2": "Δt = 407 s et I en ampères, conversions faites.",
+        "C3": "Valeur 3,06×10-5 mol calculée."
+      },
+      "Q6": {
+        "C1": "Écrit n(H2) = n(e−), sans relation de moitié.",
+        "C2": "M(H2) = 2,0 g/mol bien donnée.",
+        "C3": "Masse 3,06×10-5 g obtenue, avec M = 1,0 utilisé au calcul."
+      },
+      "Q7": {
+        "C1": "Expression E = U·I·Δt écrite avant le calcul.",
+        "C2": "Énergie 1,40×10-1 J : puissance de 10 erronée.",
+        "C3": "Proportion avec 400 sans conversion des kg en g.",
+        "C4": "E400 = 1830065 J, décimales de calculatrice recopiées."
+      },
+      "Q8": {
+        "C1": "Conversion en MWh écrite, 5,08×10-4 MWh, valeur fausse.",
+        "C2": "Comparaison à 29,7 MWh et commentaire présents, sur valeur fausse."
+      }
+    },
+    "reports_erreur": ["Q8.C1", "Q8.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E020",
+    "exercice_id": "hope-l-espoir-du-dihydrogene-vert",
+    "reponses": {
+      "Q1": "1.1 Rép : 922/31 ≈ 29,7 MWh (cf. document 1, 922 MWh sur 31 jurs)",
+      "Q3": "1.3\n- 2H+ + 2e− = H2 (d'après le doc 2)\n- 2H2O = O2 + 4H+ + 4e−\n- réduction à l'électrode reliée à la borne −, oxydation à la borne +",
+      "Q4": "1.4\n- Rép : combinaison des demi-équations avec le même nombre d'électrons (x2)\n- 2H2O → 2H2 + O2",
+      "Q5": "1.5\nDonnées : I = 7,25 mA ; Δt = 6 min 47 s ; F = 96 500 C/mol\n- n(e−) = I·Δt/F\n- I = 7,25×10^-3 A ; Δt = 407 s\n- Rép : n(e−) = 7,25×10^-3 × 407 / 96500 ≈ 3,06×10^-5 mol",
+      "Q6": "1.6\n- Rép : n(H2) = 1,53×10^-5 mol\n- M(H2) = 2,0 g/mol\n- m = 1,53×10^-5 × 2,1 ≈ 3,2×10^-5 g",
+      "Q7": "1.7\nRép : E400 ≈ 1,75×10^11 J",
+      "Q8": "1.8\n- Conversion : 1,8×10^11 / 3 600 ≈ 5,0×10^7 Wh\n- Rép : c'est cohérent avec le 1.1"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "922/31 ≈ 29,7 MWh écrit en citant le document 1."
+      },
+      "Q3": {
+        "C1": "Demi-équation de réduction 2H+ + 2e− = H2 écrite, citant le doc 2.",
+        "C2": "Demi-équation de l'oxydation de l'eau écrite et équilibrée.",
+        "C3": "Électrodes et bornes associées à réduction et oxydation."
+      },
+      "Q4": {
+        "C1": "Combinaison des demi-équations avec même nombre d'électrons indiquée.",
+        "C2": "Bilan 2H2O → 2H2 + O2 écrit."
+      },
+      "Q5": {
+        "C1": "Relation n(e−) = I·Δt/F écrite sous les données.",
+        "C2": "Δt = 407 s et I = 7,25×10^-3 A convertis.",
+        "C3": "Quantité d'électrons 3,06×10^-5 mol calculée."
+      },
+      "Q6": {
+        "C1": "Affirme n(H2) = 1,53×10^-5 mol sans justification.",
+        "C2": "M(H2) = 2,0 g/mol bien notée dans les données.",
+        "C3": "Masse calculée avec 2,1 recopié à la place de 2,0."
+      },
+      "Q7": {
+        "C1": "Résultat seul, aucune expression littérale E = U·I·Δt.",
+        "C2": "Énergie 14,0 J absente, seul E400 est donné.",
+        "C3": "Proportionnalité avec 400 kg absente, aucune démarche écrite.",
+        "C4": "E400 ≈ 1,75×10^11 J donné, dérivé de sa masse fausse, reporté."
+      },
+      "Q8": {
+        "C1": "Conversion écrite en Wh, sans passage en MWh.",
+        "C2": "Conclusion de cohérence sans comparaison chiffrée."
+      }
+    },
+    "reports_erreur": ["Q7.C4"],
+    "ajustement": null
+  }
+]

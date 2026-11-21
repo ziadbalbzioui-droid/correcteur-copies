@@ -1,0 +1,431 @@
+[
+  {
+    "eleve_id": "E009",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1- P = 1,1 bar = 1,1.10^5 Pa et T = 25 + 273 = 298 K\nJe calcule n = PV/(RT) donc PV = nRT\nJ'utilise m = −n·M\nm = −(1,1.10^5 × 180 000 × 4,0)/(8,314 × 298)\nDonc m ≈ 3,2.10^7 g = 32 t",
+      "Q2": "2- J'utilise Pa = −ρair·V·g car la poussée est verticale vers le haut, donc opposée à g.",
+      "Q3": "3- Je lis ρair ≈ 0,87 kg/m³ sur la figure 1 à 3 000 m.\nJe calcule Pa = 0,87 × 180 000 × 9,8\nPa ≈ 1,5.10^5 N",
+      "Q4": "4- Je pense que la poussée augmente car le dirigeable « monte ».\nConclusion : elle augmente avec l'altitude.",
+      "Q5": "5- D'après la 1re loi de Newton (principe d'inertie), le mouvement est rectiligne uniforme donc les forces se compensent.\nJ'écris P/Pa = 1 donc P = Pa en valeur.",
+      "Q6": "6- Je calcule la charge max avec mcharge = Pa − mHe − md\nmcharge = 1,5.10^5 − 32.10^3 − 65.10^3\nDonc mcharge ≈ 5,3.10^2 t",
+      "Q7": "7- Je calcule vA/vB = SA/SB = (0,15/3,0)² ≈ 2,5.10^-3\nDonc vA est négligeable devant vB.",
+      "Q8": "8- Je pose vB² = 2g/H\nvB = √(2 × 9,8/30) ≈ 0,81 m/s",
+      "Q9": "9- Il faut vider 8 t d'eau, je calcule le temps.\nJe calcule le débit Dv = vB × π × dB²\nDv = 0,81 × π × 0,15² ≈ 0,057 m³/s\nΔt = 8/0,057 ≈ 140 s\nConclusion : 140 s, c'est beaucoup trop long, donc la vidange est très rapide."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit m = −n·M : signe moins parasite dans l'expression finale.",
+        "C2": "Conversions écrites : bar en Pa et 25 °C en 298 K.",
+        "C3": "Résultat ≈ 3,2.10^7 g soit 32 t, juste."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Écrit Pa ≈ 1,5.10^5 N : puissance de 10 fausse."
+      },
+      "Q4": {
+        "C1": "Affirme que la poussée augmente car le dirigeable monte."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol rectiligne uniforme.",
+        "C2": "Écrit P/Pa = 1 : rapport inversé, pas de somme vectorielle."
+      },
+      "Q6": {
+        "C1": "Donne la charge max sans condition sur les forces.",
+        "C2": "Écrit mcharge = Pa − mHe − md, Pa non divisée par g.",
+        "C3": "Donne ≈ 5,3.10^2 t : erreur de puissance de 10."
+      },
+      "Q7": {
+        "C1": "Écrit vA/vB = SA/SB : rapport des sections inversé.",
+        "C2": "Rapport ≈ 2,5.10^-3 obtenu, conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Pose vB² = 2g/H sans équation d'énergie ni justification.",
+        "C2": "Écrit vB² = 2g/H : rapport inversé par rapport à H."
+      },
+      "Q9": {
+        "C1": "Écrit 8 t d'eau à vider, sans volume exprimé en m³.",
+        "C2": "Dv ≈ 0,057 m³/s : diamètre utilisé à la place du rayon.",
+        "C3": "Δt ≈ 140 s calculé juste à partir de son débit faux.",
+        "C4": "Conclusion contradictoire : durée longue présentée comme très rapide."
+      }
+    },
+    "reports_erreur": ["Q9.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1.1\n- P = 1.1 bar  T = 25°C\n- PV = nRT → n = PV/RT\n- m = R×T×M/P×V\n- m = 8,314 × 298 × 4 / 1,1×10^5 × 1,8×10^5\n- m ≈ 1,6×10^4\n- Conclusion : la masse ≈ 1,6×10^4",
+      "Q2": "1.2\n- Pa = −ρair·V·g\n- vers le haut, opposé à g donc signe moins",
+      "Q3": "1.3\n- ρair = 0,87 kg/m3 (lu sur la fig 1)\n- Pa = 0,87 × 180 000 × 9,8 ≈ 1,5×10^6 N",
+      "Q4": "1.4\n- cours : la poussée d'Archimède = poids du fluide déplacé\n- l'hélium est moins dense que l'air\n- Conclusion : voir cours",
+      "Q5": "1.5\n- 1re loi de Newton (vol rectiligne uniforme)\n- pour voler il faut Pa > P\n- Conclusion : Pa > P",
+      "Q6": "1.6\n- P ≤ Pa avec la masse totale : mHe + md + mcharge\n- mcharge = Pa/g − mHe − 0,5·md\n- mcharge = 1,5×10^6/9,8 − 1,6×10^4 − 0,5×65 000 ≈ 105 000 kg\n- Conclusion : charge ≈ 105 t",
+      "Q7": "1.7\n- dA = 3,0 ; dB = 0,15\n- vA/vB = dB/dA = 0,15/3,0 = 0,05\n- donc vA négligeable",
+      "Q8": "1.8\n- ½ vB² = g (zB − zA)\n- zB − zA = 30 donc vB² = 2 × 9,8 × 30 = 588\n- vB ≈ 24 m/s",
+      "Q9": "1.9\n- masse d'eau 8 t donc V = 8000 m3\n- Dv = 24 × π × 0,075² ≈ 0,0424 m3/s\n- Δt = 8000/0,0424 ≈ 1,9×10^5 s\n- Conclusion : on peut vider le réservoir."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit m = (R×T×M)/(P×V) : rapport inversé.",
+        "C2": "Résultat donné sans unité, aucune conversion écrite.",
+        "C3": "Résultat ≈ 1,6×10^4 : calcul mal parenthésé, résultat aberrant."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N obtenu par application numérique."
+      },
+      "Q4": {
+        "C1": "Réponse hors sujet : recopie du cours sur la poussée d'Archimède."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol rectiligne uniforme.",
+        "C2": "Écrit Pa > P pour voler, sans relation de compensation."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa écrite avec la masse totale.",
+        "C2": "Écrit mcharge avec un facteur 0,5 sur md, expression fausse.",
+        "C3": "Résultat ≈ 105 t calculé à partir de son mHe faux."
+      },
+      "Q7": {
+        "C1": "Écrit vA/vB = dB/dA : diamètres non élevés au carré.",
+        "C2": "Donne 0,05 comme rapport, sans valeur 2,5×10^-3 ni conclusion chiffrée."
+      },
+      "Q8": {
+        "C1": "Pose ½vB² = g(zB − zA) sans équation de Bernoulli ni simplification.",
+        "C2": "Écrit zB − zA = 30 : signe inversé sur zA − zB."
+      },
+      "Q9": {
+        "C1": "Écrit V = 8000 m3 : confusion entre masse et volume.",
+        "C2": "Dv ≈ 0,0424 m3/s : erreur de puissance de 10.",
+        "C3": "Δt ≈ 1,9×10^5 s : résultat aberrant non repéré.",
+        "C4": "Conclusion sans commentaire critique sur les hypothèses."
+      }
+    },
+    "reports_erreur": ["Q6.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1) Nous avons la relation des gaz parfaits PV = nRT, d'où n = PV/(RT). Or m = n·M, donc m = P·V·M/(R·T).\nConversions : P = 1,1 bar = 1,1×10^5 Pa et θ = 25 °C, soit T = 298 K.\nApplication numérique : m = 1,1×10^5 × 1,8×10^5 × 4,0/(8,314 × 298) ≈ 3,2×10^7 g, soit 32 t.",
+      "Q2": "2) Nous choisissons Pa = −ρair·V·g. En effet la poussée est verticale et dirigée vers le haut, donc opposée à g.",
+      "Q3": "3) Lecture sur la figure 1 : ρair(3 000 m) ≈ 0,87 kg/m³.\nOr Pa = ρair·V·g, soit Pa = 0,87 × 180 000 × 9,8 ≈ 1,5×10^6 N.",
+      "Q4": "4) Pa est proportionnelle à ρair. Diminue, car ρair diminue avec l'altitude : la poussée baisse quand le dirigeable monte.",
+      "Q5": "5) Système : dirigeable. Référentiel terrestre supposé galiléen. Nous utilisons le théorème de l'énergie cinétique : la vitesse est constante, donc l'énergie cinétique ne varie pas.\nOr P − Pa = 0, soit Pa = P en norme.",
+      "Q6": "6) La condition de vol est P ≤ Pa avec la masse totale, soit (mHe + md + mcharge)·g ≤ Pa.\nD'où mcharge = Pa/g − mHe − md.\nApplication : mcharge = 1,53×10^6/9,8 − 32×10^3 − 65×10^3 ≈ 59×10^3 kg, soit ≈ 60 t.",
+      "Q7": "7) Conservation du débit volumique : vA·SA = vB·SB, donc vA/vB = SB/SA = (dB/dA)².\nApplication : (0,15/3,0)² = 2,5×10^−3. Rapport ≈ 2,5×10^−3, d'où vA négligeable devant vB.",
+      "Q8": "8) Bernoulli entre A et B : P_A + ½ρvA² + ρgzA = P_B + ½ρvB² + ρgzB.\nLes pressions PA = PB (pression atmosphérique) et vA ≈ 0, donc ½ρvB² = ρg(zA − zB).\nSoit vB² = 2g(zA − zB) = 2gH, d'où vB = √(2gH) avec zA − zB = H.",
+      "Q9": "9) Masse d'eau à vider : 8 t, donc V = 8 m³ (eau de masse volumique 1000 kg/m³).\nvB = √(2 × 9,8 × 30) ≈ 24 m/s.\nDv = vB × π(dB/2)² ≈ 0,43 m³/s (section π·dB²/4 = 1,77×10^−2 m²).\nΔt = V × Dv = 8 × 0,43 ≈ 3,4 s.\nCommentaire : modèle de fluide parfait, frottements négligés, donc durée sous-estimée ici."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Expression m = P·V·M/(R·T) établie depuis PV = nRT.",
+        "C2": "Conversions explicites : bar en Pa, °C en K.",
+        "C3": "Résultat ≈ 3,2×10^7 g soit 32 t, correct."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N par application numérique."
+      },
+      "Q4": {
+        "C1": "Diminue, car ρair diminue : poussée en baisse avec l'altitude."
+      },
+      "Q5": {
+        "C1": "Cite le théorème de l'énergie cinétique à la place du principe.",
+        "C2": "Écrit P − Pa = 0 : signe erroné dans la relation."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec la masse totale écrite.",
+        "C2": "Expression mcharge = Pa/g − mHe − md donnée.",
+        "C3": "Résultat ≈ 60 t par application numérique."
+      },
+      "Q7": {
+        "C1": "Relation vA/vB = SB/SA = (dB/dA)² après conservation du débit.",
+        "C2": "Rapport ≈ 2,5×10^−3 calculé, puis vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B avec PA = PB et vA ≈ 0 écrits.",
+        "C2": "vB = √(2gH) obtenu avec zA − zB = H."
+      },
+      "Q9": {
+        "C1": "Volume d'eau 8 m³ déduit de la masse 8 t.",
+        "C2": "Débit ≈ 0,43 m³/s avec section π·dB²/4 explicitée.",
+        "C3": "Écrit Δt = V × Dv ≈ 3,4 s : expression fausse.",
+        "C4": "Commentaire sur fluide parfait et frottements, durée sous-estimée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Q1. On utilise la loi des gaz parfaits PV = nRT, donc n = PV/(RT) (c'est-a-dire la quantite de matiere d'helium). La masse vaut m = −n × M (c'est-a-dire le produit de n par la masse molaire).\nApplication : m = −(1,1.10^5 × 180000 × 4,0)/(8,314 × 298,15) = −3,195012.10^7 g\nDonc m ≈ 3,2.10^7 g = 32 t.",
+      "Q2": "Q2. On choisit Pa = −ρair.V.g car la poussee d'Archimede est verticale, dirigee vers le haut et donc opposee a g.",
+      "Q3": "Q3. Lecture sur la figure 1 : ρair = 0,87 kg/m3 a 3 000 m.\nPa = 0,87 x 180 000 x 9,8 ≈ 1,5.10^6 N.",
+      "Q4": "Q4. Pa est proportionnelle a ρair. Diminue, car ρair diminue avec l'altitude. Donc la poussee diminue quand le dirigeable monte.",
+      "Q5": "Q5. D'apres la 1re loi de Newton (principe d'inertie), le mouvement est rectiligne uniforme donc les forces se compensent.\nDonc P/Pa = 1, soit P = Pa en valeur.",
+      "Q6": "Q6. La condition est P ≤ Pa avec la masse totale (helium + dirigeable + charge).\nDonc mcharge = g/Pa − mHe − md\nApplication : mcharge = 1,53.10^6/9,8 − 32.10^3 − 65.10^3 ≈ 59.10^3 kg\nDonc mcharge ≈ 60 t.",
+      "Q7": "Q7. Conservation du debit volumique : vA.SA = vB.SB donc vB/vA = SA/SB = (dA/dB)². Donc vA est negligeable devant vB (c'est-a-dire que vA est tres petit).",
+      "Q8": "Q8. Bernoulli entre A et B : P + ½ρv² + ρgz = constante, donc PA + ½ρvA² + ρgzA = PB + ½ρvB² + ρgzB.\nLes pressions PA et PB sont egales a la pression atmospherique, et vA est negligeable donc vA ≈ 0.\nDonc ½ρvB² = ρg(zA − zB) = ρgH, soit vB² = 2gH et vB = √(2gH) avec zA − zB = H.",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit m = −n × M : signe moins parasite dans la relation.",
+        "C2": "Calcul avec 7 chiffres significatifs, conversions non écrites.",
+        "C3": "Résultat ≈ 3,2.10^7 g soit 32 t, correct."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair.V.g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5.10^6 N par application numérique."
+      },
+      "Q4": {
+        "C1": "Diminue, car ρair diminue avec l'altitude, poussée en baisse."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le mouvement rectiligne uniforme.",
+        "C2": "Écrit P/Pa = 1 : rapport inversé, pas de relation vectorielle."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale hélium, dirigeable, charge.",
+        "C2": "Écrit mcharge = g/Pa − mHe − md : rapport inversé.",
+        "C3": "Résultat ≈ 60 t par application numérique."
+      },
+      "Q7": {
+        "C1": "Écrit vB/vA = SA/SB : rapports inversés dans l'expression.",
+        "C2": "Conclut vA négligeable sans calculer de rapport numérique."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B, PA = PB et vA ≈ 0 écrits.",
+        "C2": "vB = √(2gH) obtenu avec zA − zB = H."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "1- je calcule n = PV/RT\nje pose m = P.V.M/(2RT) avec T = 25\napplication : m = 1,1.10^5 × 180000 × 4 / (2 × 8,314 × 25)\nm = 1,9.10^7 g = 19 t",
+      "Q2": "2- j'utilise Pa = −ρair.V.g\ncar la poussee est verticale vers le haut donc opposee a g",
+      "Q3": "3- rho air = 0,87 kg/m3 (fig 1)\nPa = 0,87 × 180000 × 9,8 ≈ 1,5.10^6 N",
+      "Q4": "4- je pense que la poussee augmente car le dirigeable « monte »",
+      "Q5": "",
+      "Q6": "6- condition P ≤ Pa avec la masse totale (helium + dirigeable + charge)\nmcharge = 1,53.10^6/9,8 − mHe − 65.10^3\nmcharge = 156 122 − 19 000 − 65 000 = 72 122 kg\nmcharge ≈ 72 t",
+      "Q7": "7- je calcule vA/vB = SB/SA = (dB/dA)²\n(0,15/3)² = 2,5.10^-2\ndonc vA negligeable devant vB",
+      "Q8": "8- Bernoulli entre A et B : PA = PB (pression atmos) et vA ≈ 0\n½ρvB² = ρg(zA − zB)\nvB = √(2gH) avec zA − zB = H\nvB = √(2 × 9,8 × 30) ≈ 24 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit m = P.V.M/(2RT) : facteur 2 parasite au dénominateur.",
+        "C2": "Utilise T = 25 sans conversion en kelvin.",
+        "C3": "Écrit 1,9.10^7 g soit 19 t : puissance de 10 erronée."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair.V.g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5.10^6 N par application numérique."
+      },
+      "Q4": {
+        "C1": "Affirme que la poussée augmente car le dirigeable monte."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale hélium, dirigeable, charge.",
+        "C2": "Mélange chiffres et lettres, pas d'expression littérale finale.",
+        "C3": "Donne ≈ 72 t : erreur de calculatrice non repérée."
+      },
+      "Q7": {
+        "C1": "vA/vB = SB/SA = (dB/dA)² écrit.",
+        "C2": "Donne 2,5.10^-2 pour (0,15/3)² : puissance de 10 erronée."
+      },
+      "Q8": {
+        "C1": "Bernoulli entre A et B, PA = PB et vA ≈ 0 écrits.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Q1.\n- m = (R×T)/(P×V×M)\n- AN : m = (8,314 × 298)/(1,1×105 × 1,8×105 × 4,0) ≈ 3,1×10-8",
+      "Q2": "",
+      "Q3": "Q3.\n- Lecture figure 1 : ρair ≈ 0,87 kg/m³ à 3 000 m\n- AN : Pa = 0,87 × 180 000 × 9,8 ≈ 1,5×106 N",
+      "Q4": "",
+      "Q5": "Q5.\n- 1re loi de Newton (vol rectiligne uniforme)\n- vecteurs : P + Pa = 0",
+      "Q6": "Q6.\n- condition : Pa ≥ (md + mcharge) × g\n- mcharge = g/Pa − md\n- AN : mcharge = 1,53×106/9,8 − 65×103 ≈ 92×103 kg\n- soit ≈ 92 t",
+      "Q7": "Q7.\n- vA/vB = dB/dA = 0,15/3,0 = 0,05\n- donc vA négligeable devant vB",
+      "Q8": "Q8.\n- écoulement permanent donc l'énergie se conserve le long d'une ligne de courant\n- AN : vB² = 2 × 9,8 × (zB − zA) = 2 × 9,8 × 30 = 588\n- vB ≈ 24 m/s",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit m = (R×T)/(P×V×M) : rapport inversé.",
+        "C2": "Résultat donné sans unité, conversions jamais écrites.",
+        "C3": "Résultat ≈ 3,1×10-8 : juste à partir de son expression fausse."
+      },
+      "Q2": {},
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×106 N par application numérique."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol rectiligne uniforme.",
+        "C2": "Relation vectorielle P + Pa = 0 écrite."
+      },
+      "Q6": {
+        "C1": "Condition écrite sans la masse de l'hélium.",
+        "C2": "Écrit mcharge = g/Pa − md : rapport inversé.",
+        "C3": "Charge ≈ 92 t calculée avec hélium omis, résultat reporté."
+      },
+      "Q7": {
+        "C1": "Écrit vA/vB = dB/dA = 0,05 : diamètres non élevés au carré.",
+        "C2": "Conclut vA négligeable sans rapport de sections 2,5×10-3."
+      },
+      "Q8": {
+        "C1": "Invoque l'écoulement permanent, sans équation entre A et B.",
+        "C2": "Écrit vB² = 2g(zB − zA) : signe inversé sur zA − zB."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": ["Q6.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Q1. Il faut montrer que la masse d'hélium est proche de 32 t.\nD'après le document 1, on utilise la loi des gaz parfaits : PV = nRT, donc n = PV/(RT).\nOn a m = n × M donc m = P·V·M/(R·T).\nApplication numérique : m = 1,1×105 × 180 000 × 4,0/(8,314 × 298) ≈ 3,2×107 g = 32 t.\nConclusion : la masse d'hélium est bien proche de 32 t.",
+      "Q2": "Q2. Il faut choisir l'expression de la poussée d'Archimède.\nJe choisis Pa = −ρair·V·g : la poussée est verticale, dirigée vers le haut, donc opposée à g (cf. document 2).",
+      "Q3": "Q3. Il faut calculer la poussée à 3 000 m d'altitude.\nD'après le document 1, ρair(3 000 m) ≈ 0,87 kg/m³.\nPa = 0,87 × 180 000 × 9,8 ≈ 1,5×106 N.",
+      "Q4": "Q4. Il faut préciser comment l'intensité de cette force évolue avec l'altitude.\nPa est proportionnelle à ρair. Diminue, car ρair diminue quand l'altitude augmente (cf. document 1).\nConclusion : la poussée diminue avec l'altitude.",
+      "Q5": "Q5. Il faut déterminer la relation entre P et Pa en vol rectiligne uniforme, à l'aide d'une loi de Newton.\nD'après la 1re loi de Newton (principe d'inertie), les forces se compensent.\nDonc P + ½Pa = 0, soit P = ½Pa en valeur.",
+      "Q6": "Q6. Il faut déterminer la charge max à 3 000 m et vérifier qu'elle est proche de 60 t.\nLa condition est (md + mcharge)·g ≤ Pa : le dirigeable doit être porté par la poussée (cf. question 5).\nOn a mcharge = Pa/g − mHe − md.\nApplication : mcharge = 1,53×106/9,8 − 32×103 − 65×103 ≈ 59×103 kg, soit ≈ 60 t.\nConclusion : la charge max est proche de 60 t.",
+      "Q7": "Q7. Il faut montrer que vA est négligeable devant vB.\nD'après la conservation du débit volumique : vA/vB = dB/dA = 0,15/3,0 = 0,05.\nLe rapport des sections vaut SB/SA ≈ 2,5×10-3 (cf. document 2), d'où vA négligeable devant vB.\nConclusion : vA est négligeable.",
+      "Q8": "Q8. Il faut montrer que vB = √(2gH).\n½vB² = g × (zA − zB) = gH donc vB² = 2gH.\nConclusion : vB = √(2gH) avec zA − zB = H.",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Expression m = P·V·M/(R·T) établie via la loi des gaz parfaits.",
+        "C2": "Application numérique sans conversion d'unité écrite.",
+        "C3": "Résultat ≈ 3,2×10^7 g soit 32 t, correct."
+      },
+      "Q2": {
+        "C1": "Choix de −ρair·V·g justifié : vers le haut, opposé à g."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu via le document 1.",
+        "C2": "Pa ≈ 1,5×10^6 N par application numérique."
+      },
+      "Q4": {
+        "C1": "Diminue, car ρair diminue : poussée en baisse avec l'altitude."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol rectiligne uniforme.",
+        "C2": "Écrit P + ½Pa = 0 : facteur ½ parasite dans la relation."
+      },
+      "Q6": {
+        "C1": "Condition écrite sans la masse de l'hélium.",
+        "C2": "Expression mcharge = Pa/g − mHe − md écrite.",
+        "C3": "Résultat ≈ 60 t obtenu par application numérique."
+      },
+      "Q7": {
+        "C1": "Écrit vA/vB = dB/dA = 0,05 : diamètres non élevés au carré.",
+        "C2": "Rapport ≈ 2,5×10^−3 obtenu, puis conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Écrit ½vB² = gH sans justifier la disparition de vA.",
+        "C2": "vB = √(2gH) obtenu avec zA − zB = H."
+      },
+      "Q9": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "cargo-dirigeable",
+    "reponses": {
+      "Q1": "Q1. m = P·V·M/(R·T) ⇒ n = PV/RT\nP = 1,1 bar ⇒ 1,1×10^5 Pa ; θ = 25 °C ⇒ T = 298 K\nm = 1,1×10^5 × 1,8×10^5 × 4,0/(8,314 × 298) ⇒ m ≈ 3,2×10^7 g = 32 t\nDonc m ≈ 32 t",
+      "Q2": "Q2. Pa = −ρair·V·g",
+      "Q3": "Q3. ρair(3 000 m) ≈ 0,87 kg/m³ (fig. 1) ⇒ Pa = 0,87 × 180 000 × 9,8 ≈ 1,5×10^6 N",
+      "Q4": "Q4. Pa ∝ ρair ⇒ Diminue, car ρair diminue ⇒ Pa baisse quand l'altitude augmente",
+      "Q5": "Q5. 1re loi de Newton (vol rectiligne uniforme)\nPour voler ⇒ Pa > P",
+      "Q6": "Q6. P ≤ Pa avec masse totale : (mHe + md + mcharge)·g ≤ Pa\nmcharge = Pa/g − mHe − md\nmcharge = 1,53×10^6/9,8 − 32×10^3 − 65×10^3 ≈ 59×10^3 kg ⇒ ≈ 60 t\nDonc ≈ 60 t",
+      "Q7": "Q7. vA/vB = SB/SA = (dB/dA)² = (0,15/3,0)² ⇒ Rapport ≈ 2,5×10^-3 ⇒ vA négligeable devant vB",
+      "Q8": "Q8. Bernoulli entre A et B ⇒ PA = PB, vA ≈ 0 ⇒ ½ρvB² = ρg(zA − zB) ⇒ vB² = 2gH ⇒ vB = √(2gH) avec zA − zB = H",
+      "Q9": "Q9. V = 8 m³ (8 t d'eau)\nvB = 24 m/s ; S ≈ 0,018 m² ⇒ Dv = 24 × 0,018 ≈ 0,4 m³/s\nΔt = V/Dv = 8/0,4 = 20 s\nConclusion : la vidange prend 20 s, c'est possible."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relation m = P·V·M/(R·T) écrite en tête de réponse.",
+        "C2": "Conversions : bar en Pa, °C en K, avec flèches.",
+        "C3": "Résultat ≈ 3,2×10^7 g soit 32 t, correct."
+      },
+      "Q2": {
+        "C1": "Écrit Pa = −ρair·V·g sans justifier le sens."
+      },
+      "Q3": {
+        "C1": "ρair ≈ 0,87 kg/m³ lu sur la figure 1.",
+        "C2": "Pa ≈ 1,5×10^6 N par application numérique."
+      },
+      "Q4": {
+        "C1": "Diminue, car ρair diminue : poussée baisse avec l'altitude."
+      },
+      "Q5": {
+        "C1": "1re loi de Newton citée pour le vol rectiligne uniforme.",
+        "C2": "Écrit Pa > P pour voler, sans relation de compensation."
+      },
+      "Q6": {
+        "C1": "Condition P ≤ Pa avec masse totale hélium, dirigeable, charge.",
+        "C2": "mcharge = Pa/g − mHe − md écrit.",
+        "C3": "Résultat ≈ 60 t par application numérique."
+      },
+      "Q7": {
+        "C1": "vA/vB = SB/SA = (dB/dA)² écrit.",
+        "C2": "Rapport ≈ 2,5×10^−3 et conclusion vA négligeable."
+      },
+      "Q8": {
+        "C1": "Bernoulli A-B avec PA = PB et vA ≈ 0 écrits.",
+        "C2": "vB = √(2gH) avec zA − zB = H écrit."
+      },
+      "Q9": {
+        "C1": "Volume d'eau 8 m³ déduit de la masse 8 t.",
+        "C2": "Dv ≈ 0,4 m³/s : arrondi trop tôt dans le calcul intermédiaire.",
+        "C3": "Δt ≈ 20 s : résultat final faux à cause de l'arrondi.",
+        "C4": "Conclusion sur la faisabilité, sans commentaire critique du modèle."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q2.C1 rendu par omission : la justification du sens ne peut pas être partielle sans reprendre un élément de la grille, donc la copie ne donne que l'expression choisie."
+  }
+]

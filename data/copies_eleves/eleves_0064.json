@@ -1,0 +1,221 @@
+[
+{"eleve_id": "E011", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "1) Le flux thermique va spontanément du chaud vers le froid. Nous avons l'air de l'intérieur à 20 °C qui cède de la chaleur à l'air extérieur à −53 °C.\nLe transfert se fait donc de l'intérieur vers l'extérieur du fuselage.",
+"Q2": "1) Nous avons ΔT = Rth·Φ, d'où Φ = ΔT/Rth.\n2) Or Rth = e/(2π·λ·r·L), soit Φ = (Tint − Text)·2π·λ·r·L/e, ce qui est bien l'expression demandée.",
+"Q3": "1) ΔT = Tint − Text = 20 − (−53) = 73 K\n2) Φ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 ≈ 7,7.10^3 W, soit Φ ≈ 7,7 kW.",
+"Q4": "",
+"Q5": "1) C'est un phénomène physique, il suffit de faire un bilant.\n2) Nous avons température constante, donc ΔU = 0.\n3) Bilant des puissances : Ppass + PCVC reçues et Φcond cédée, soit Ppass + PCVC − Φcond = 0, d'où PCVC = Φcond − Ppass.",
+"Q6": "1) Nous avons Ppass − Φcond = 14 − 7,7 = +6,3 kW, donc le dispositif chauffe.\n2) Il ne fonctionne donc pas en climatisation.",
+"Q7": "1) Puissance reçue par l'air : 14 kW. Nous avons E = P × Δt, soit E = 14.10^3 × 1 = 1,4.10^4 W.\n2) Or E = Cair·(Tdéf − Tint), d'où Tdéf = Tint + E/Cair. Avec C = 1,9.10^6 J/K : Tdéf = 20 + 1,4.10^4 / 1,9.10^6 ≈ 20,0 °C.\n3) Commentaire : la température monte, les passager risquent d'être inconfortables."
+},
+"justifications": {
+"Q1": {"C1": "Dit que le flux spontané va du chaud vers le froid.", "C2": "Indique le sens de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Écrit la relation ΔT = Rth·Φ pour la paroi.", "C2": "Isole Φ en écrivant Φ = ΔT/Rth.", "C3": "Remplace Rth par e/(2π·λ·r·L) dans l'expression."},
+"Q3": {"C1": "Calcule ΔT = 73 K avec le bon signe.", "C2": "Obtient Φ ≈ 7,7 kW après substitution numérique."},
+"Q4": {},
+"Q5": {"C1": "Réponse vague, parle d'un phénomène sans loi exploitable.", "C2": "Écrit température constante donc ΔU = 0.", "C3": "Bilan des puissances avec Φcond cédée et signes corrects.", "C4": "Aboutit à PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Donne Ppass − Φcond = +6,3 kW, pas PCVC.", "C2": "Conclut sans interpréter le signe, étape manquante.", "C3": "Cite la climatisation seulement pour la rejeter.", "C4": "Unité kW présente dans le résultat +6,3 kW."},
+"Q7": {"C1": "Prend 14 kW comme puissance reçue, sans retirer les pertes.", "C2": "Calcule E avec Δt = 1, heure non convertie.", "C3": "Écrit E = Cair·(Tdéf − Tint) et isole Tdéf.", "C4": "Obtient Tdéf ≈ 20,0 °C avec C recopié à la place de Cair.", "C5": "Écrit l'énergie en W, unité incohérente.", "C6": "Commente l'inconfort des passagers en fin de réponse."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E012", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "Q1. Le transfert thermique par conduction se fait spontanement du chaud vers le froid (c'est-a-dire de la partie la plus chaude vers la partie la plus froide). Conclusion : le flux va de l'interieur vers l'exterieur du fuselage.",
+"Q2": "Q2. La relation entre la chute de temperature et le flux est ΔT = Rth·Φ (c'est-a-dire que la resistance thermique relie les deux). Donc Φ = ΔT/Rth. En remplacant Rth par e/(2π·λ·r·L), on obtient Φ = (Tint − Text)·2π·λ·r·L/e.",
+"Q3": "Q3. ΔT = 20 − (−53) = 73 K, la différence est bien positive. Φ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 ≈ 7,7.10^3 W, soit 7,7 kW. Conclusion : le flux conduit vers l'exterieur est d'environ 7,7 kW.",
+"Q4": "Q4. Cair = ρair·V·cair (c'est-a-dire la masse d'air fois sa capacite thermique massique). Cette valeur est legerement inferieure a C, car C tient aussi compte des sieges et des passagers.",
+"Q5": "Q5. D'apres le premier principe, ΔU = W + Q avec W = 0, donc ΔU = Q. On a donc ΔU = Q ≠ 0 (l'air s'echauffe). Le bilan : Ppass + PCVC recus, Φcond cede, d'ou PCVC = Φcond − Ppass.",
+"Q6": "Q6. PCVC = Φcond − Ppass = 7,7 kW − 14 kW. Le resultat est negatif, donc le dispositif evacue de la chaleur (c'est-a-dire qu'il refroidit l'air). Conclusion : le dispositif fonctionne en climatisation.",
+"Q7": "Q7. Puissance recue par l'air : 14 kW. Energie en 1 h : E = (14 − 7,7).10^3 × 3 600 ≈ 2,3.10^7 J (c'est-a-dire la puissance multipliee par la duree en secondes).\nOn a Tdéf = 20 + 2,3.10^7 W / 1,8.10^6 W/K ≈ 32,8 °C.\nDonc Tdéf ≈ 32,8 °C."
+},
+"justifications": {
+"Q1": {"C1": "Énonce le sens spontané du chaud vers le froid, avec parenthèse.", "C2": "Conclut de l'intérieur vers l'extérieur, sens correct."},
+"Q2": {"C1": "Écrit la relation ΔT = Rth·Φ avec parenthèse explicative.", "C2": "Isole Φ : Φ = ΔT/Rth.", "C3": "Remplace Rth par son expression en e, λ, r, L."},
+"Q3": {"C1": "Écrit ΔT = 73 K avec signe positif, explicitement.", "C2": "Donne Φ ≈ 7,7 kW après calcul."},
+"Q4": {"C1": "Écrit Cair = ρair·V·cair avec parenthèse explicative.", "C2": "Aucune valeur numérique de Cair donnée : omission, voir ajustement.", "C3": "Compare à C : légèrement inférieure, à cause des sièges."},
+"Q5": {"C1": "Cite le premier principe avec W = 0, correctement.", "C2": "Écrit ΔU = Q ≠ 0 au lieu de ΔU = 0.", "C3": "Bilan avec Φcond cédée et puissances reçues, signes corrects.", "C4": "Aboutit à PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Pose 7,7 kW − 14 kW sans écrire le résultat : omission.", "C2": "Interprète le signe négatif : la chaleur est évacuée.", "C3": "Conclut que le dispositif fonctionne en climatisation.", "C4": "Unités kW présentes dans le calcul de PCVC."},
+"Q7": {"C1": "Annonce 14 kW comme puissance reçue, pertes non retirées.", "C2": "Calcule l'énergie sur 1 h avec 3 600 s : 2,3.10^7 J.", "C3": "Pas de relation littérale écrite : omission, Tdéf calculé directement.", "C4": "Donne Tdéf ≈ 32,8 °C.", "C5": "Unités W et W/K mélangées, incohérentes.", "C6": "Aucun commentaire sur l'inconfort des passagers."}
+},
+"reports_erreur": [],
+"ajustement": "Fiche incohérente : Q4.C2 et Q6.C1 sont des reports sans valeur fausse antérieure, rendus par omission ; Q7.C3 rendu par omission ; Q7.C2 écrit via (14 − 7,7) pour rester juste."},
+
+{"eleve_id": "E013", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "1- La chaleur traverse la paroi du fuselage. J'indique le sens : de l'interieur vers l'exterieur.",
+"Q2": "2- J'utilise ΔT = Rth·Φ, donc Φ = ΔT/Rth.\nAvec Rth = 2π.λ.r.L/e",
+"Q3": "3- J'utilise ΔT = 20 − (−53) = 73 K\nΦ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 = 7,7.10^3 W = 7,7 kW",
+"Q4": "4- Cair = cair·V/ρair\nCair = 1,0.10^3 × 1,4.10^3 / 1,3 = 1,4.10^4 / 1,3 = 1,1.10^4 J/K",
+"Q5": "5- La reponse est dans le cours : l'energie interne d'un systeme depend de sa temperature et de son etat. Temperature constante donc ΔU = 0.\nBilan : Ppass + PCVC + Φcond = 0 donc PCVC = 2(Φcond − Ppass).",
+"Q6": "6- Le rayonnement est un transfert d'energie sans support materiel, il ne concerne pas la paroi du fuselage ici.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Définition approximative, pas d'idée de chaud vers froid.", "C2": "Donne le bon sens : de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Écrit la relation ΔT = Rth·Φ correctement.", "C2": "Isole Φ : Φ = ΔT/Rth.", "C3": "Écrit Rth = 2π.λ.r.L/e, e et 2πλrL inversés."},
+"Q3": {"C1": "Écrit ΔT = 73 K avec le signe correct.", "C2": "Donne Φ ≈ 7,7 kW par calcul."},
+"Q4": {"C1": "Écrit Cair = cair·V/ρair, expression inversée.", "C2": "Donne 1,1.10^4 J/K, erreur de puissance de 10.", "C3": "Aucune comparaison avec C ; la réponse s'arrête au calcul."},
+"Q5": {"C1": "Réponse de cours, sans premier principe ni application.", "C2": "Écrit température constante donc ΔU = 0.", "C3": "Compte Φcond comme reçu dans le bilan.", "C4": "Écrit PCVC = 2(Φcond − Ppass), facteur parasite."},
+"Q6": {"C1": "Aucune valeur de PCVC, réponse hors sujet.", "C2": "Aucune interprétation du signe, réponse hors sujet.", "C3": "Pas de mention de la climatisation.", "C4": "Aucune unité de puissance écrite."},
+"Q7": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "Q1.\n- Le transfert est spontané, il va du chaud vers le froid.\n- Conclusion : le flux va de l'extérieur vers l'intérieur.",
+"Q2": "Q2.\n- ΔT = Rth·Φ\n- Φ = ΔT/Rth\n- Rth = e/(2π·λ·r·L), donc Φ = (Tint − Text)·2π·λ·r·L/e",
+"Q3": "Q3.\n- AN : ΔT = 20 − 53 = −33 K\n- AN : Φ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 ≈ 7,7 kW",
+"Q4": "",
+"Q5": "",
+"Q6": "Q6.\n- AN : Ppass − Φcond = 14 − 7,7 = 6,3\n- Donc le dispositif chauffe.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Énonce le transfert spontané du chaud vers le froid.", "C2": "Conclut de l'extérieur vers l'intérieur, contredisant son résultat."},
+"Q2": {"C1": "Écrit la relation ΔT = Rth·Φ.", "C2": "Écrit Φ = ΔT/Rth.", "C3": "Remplace Rth par e/(2π·λ·r·L) dans Φ."},
+"Q3": {"C1": "Écrit ΔT = 20 − 53 = −33 K, valeur et signe faux.", "C2": "Donne Φ ≈ 7,7 kW dans le calcul."},
+"Q4": {},
+"Q5": {},
+"Q6": {"C1": "Calcule Ppass − Φcond = 6,3 au lieu de PCVC.", "C2": "Conclut sans argument sur le signe.", "C3": "Conclut chauffage, la climatisation n'est pas citée.", "C4": "Aucune unité dans le résultat final."},
+"Q7": {}
+},
+"reports_erreur": [],
+"ajustement": "Q3 : ΔT = −33 K et Φ ≈ 7,7 kW (calculé avec 73 K) sont incompatibles sur la même copie ; les deux statuts sont conservés tels quels."},
+
+{"eleve_id": "E015", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "Q1. Indiquer le sens du transfert thermique par conduction : d'après le doc 2, le transfert spontané se fait du chaud vers le froid. Donc de l'intérieur vers l'extérieur à travers le fuselage.",
+"Q2": "Q2. Montrer que Φcond = (Tint − Text)·2π·λ·r·L/e : cf. document 1, la loi du mur relie la chute de température au flux par la résistance thermique. Donc Φ = ΔT/Rth, avec Rth = e/(2π·λ·r·L).",
+"Q3": "Q3. Vérifier que Φcond ≈ 7,7 kW : d'après le doc 2, ΔT = 20 − (−53) = 73 K. Donc Φ = 73 × 0,19 × 2,8 × 60 / 0,30 ≈ 7,8.10^3 W (2π × 0,030 arrondi à 0,19).",
+"Q4": "Q4. Exprimer Cair en fonction de cair, ρair et V : Cair = ρair·V·cair = 1,2 × 1,4.10^3 × 1,0.10^3 ≈ 1,7.10^6 J/K. Cair est légèrement inférieure à C, car C inclut aussi les sièges et les passagers.",
+"Q5": "Q5. Montrer que PCVC = Φcond − Ppass : premier principe appliqué à l'air, ΔU = W + Q avec W = 0. Température constante d'après le doc 2, donc ΔU = 0. Bilan : l'air reçoit Ppass et PCVC et cède Φcond, donc Q = (Ppass + PCVC − Φcond).Δt = 0. Conclusion : PCVC = Φcond − Ppass.",
+"Q6": "Q6. Calculer PCVC et en déduire le mode de fonctionnement : d'après le doc 2, PCVC = Φcond − Ppass = 7,8 − 14 = −6,2 kW. Le signe négatif indique que le dispositif évacue de l'énergie. Conclusion : il fonctionne en climatisation.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Énonce le transfert spontané du chaud vers le froid.", "C2": "Conclut de l'intérieur vers l'extérieur, sens correct."},
+"Q2": {"C1": "Relation décrite en mots, « loi du mur » imprécis, sans formule.", "C2": "Écrit Φ = ΔT/Rth.", "C3": "Remplace Rth par e/(2π·λ·r·L)."},
+"Q3": {"C1": "Écrit ΔT = 73 K avec le bon signe.", "C2": "Arrondit 2π × 0,030 à 0,19 : Φ ≈ 7,8 kW faux."},
+"Q4": {"C1": "Écrit Cair = ρair·V·cair, expression correcte.", "C2": "Recopie ρair = 1,2 au lieu de 1,3 : 1,7.10^6 J/K.", "C3": "Compare : légèrement inférieure à C, explication par les sièges."},
+"Q5": {"C1": "Cite le premier principe avec W = 0, correctement.", "C2": "Écrit température constante donc ΔU = 0.", "C3": "Bilan des puissances, Φcond cédée, signes corrects.", "C4": "Conclut PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Calcule PCVC ≈ −6,2 kW à partir de son Φ, correct.", "C2": "Interprète le signe : énergie évacuée de l'habitacle.", "C3": "Conclut que le dispositif fonctionne en climatisation.", "C4": "Unité kW présente dans le résultat."},
+"Q7": {}
+},
+"reports_erreur": ["Q6.C1"],
+"ajustement": null},
+
+{"eleve_id": "E016", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "Q1. Spontané : chaud ⇒ froid, soit 20 °C ⇒ −53 °C\n=> de l'intérieur vers l'extérieur",
+"Q2": "Q2. ΔT = Rth·Φ ⇒ Φ = ΔT/Rth\nRth = e/(2π·λ·r·L) ⇒ Φ = (Tint − Text)·2π·λ·r·L/e",
+"Q3": "Q3. ΔT = 20 − (−35) ⇒ Φ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 ≈ 7,7 kW",
+"Q4": "Q4. Cair = ρair·V·cair ⇒ 1,3 × 1,4.10^3 × 1,0.10^3 ≈ 1,8.10^6 J/K\n⇒ légèrement inférieure à C (C prend les sièges, les passagers…)",
+"Q5": "Q5. ΔU = W + Q avec W = 0 ⇒ ΔU = Q\nT constante ⇒ ΔU = 0 ⇒ Q = 0\nBilan : Ppass + PCVC − Φcond = 0 ⇒ PCVC = Φcond − Ppass",
+"Q6": "Q6. PCVC = Φcond − Ppass = 7,705714 − 14 = −6,294286\n⇒ Climatisation",
+"Q7": "Q7. Puissance nette reçue : 14 − 7,7 = 6,3 kW\nE = 6,3.10^3 × 3,6.10^3 ≈ 2,2.10^7 J\nE = Cair·(Tdéf − Tint)\nTdéf = 20 + 2,2.10^7 / 1,8.10^6 ≈ 32,2 °C\nDonc Tdéf ≈ 32,2 °C"
+},
+"justifications": {
+"Q1": {"C1": "Écrit le transfert chaud ⇒ froid, spontané.", "C2": "Sens indiqué : de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Relation ΔT = Rth·Φ écrite.", "C2": "Φ = ΔT/Rth écrit.", "C3": "Substitution de Rth dans l'expression finale."},
+"Q3": {"C1": "ΔT écrit avec −35 au lieu de −53, valeur recopiée fausse.", "C2": "Donne Φ ≈ 7,7 kW, calcul correct avec 73 K."},
+"Q4": {"C1": "Écrit Cair = ρair·V·cair.", "C2": "Donne environ 1,8.10^6 J/K.", "C3": "Compare à C, légèrement inférieure, explique par les sièges."},
+"Q5": {"C1": "Écrit le premier principe avec W = 0.", "C2": "Écrit T constante donc ΔU = 0.", "C3": "Bilan avec Φcond cédée et signes corrects.", "C4": "Obtient PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Donne −6,294286, valeur juste mais sans unité.", "C2": "Aucune interprétation du signe, conclusion sans argument.", "C3": "Conclut à la climatisation.", "C4": "Résultat à 7 chiffres, sans unité kW."},
+"Q7": {"C1": "Calcule 6,3 kW de puissance nette, correct.", "C2": "Énergie arrondie trop tôt : 2,2.10^7 J au lieu de 2,3.10^7 J.", "C3": "Écrit E = Cair·(Tdéf − Tint).", "C4": "Tdéf ≈ 32,2 °C, dans la plage attendue.", "C5": "Unités J et °C utilisées correctement.", "C6": "Conclut seulement la valeur, sans commenter pour les passagers."}
+},
+"reports_erreur": ["Q7.C4"],
+"ajustement": "Q3 : ΔT recopié avec −35 mais Φ calculé avec 73 K, incohérence de brouillon conservée ; Q6.C1 donné sans unité, en conflit avec Q6.C4."},
+
+{"eleve_id": "E017", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "1) Le flux va spontanément du chaud vers le froid, cad de l'intérieur vers l'extérieur.",
+"Q2": "2) ΔT = Rth·Φ dc Φ = ΔT/Rth\nRth = e/(2π·λ·r·L) donc Φ = (Tint − Text)·2π·λ·r·L/e",
+"Q3": "3) ΔT = 20 − (−53) = 73 K\nΦ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 ≈ 7,7 kW",
+"Q4": "4) Rép : 1,8.10^6 J/K, légèrement inférieur à C, cad C prend en compte les sièges et les passagers.",
+"Q5": "5) ΔU = W + Q avec W = 0 pcq pas de travail dc ΔU = Q\nT cste dc ΔU = 0 donc Q = 0\nBilan : Ppass + PCVC − Φcond = 0 dc PCVC = Φcond − Ppass",
+"Q6": "6) PCVC = 7,7 − 14 = −6,3 kWh\nsigne − donc l'air perd de l'énergie, dc Climatisation",
+"Q7": "7) Puissance reçue 14 kW\nE = 14.10^2 × 3 600 = 5,04.10^6 J\nE = Cair·(Tdéf − Tint)\nCair = 1,8.10^6 J\nRép : Tdéf = 20 + 5,04.10^6 / 1,8.10^6 = 20 + 2,8 = 22,8000"
+},
+"justifications": {
+"Q1": {"C1": "Dit que le flux va spontanément du chaud vers le froid.", "C2": "Indique le sens : de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Écrit ΔT = Rth·Φ en début de réponse.", "C2": "Isole Φ : Φ = ΔT/Rth.", "C3": "Remplace Rth par son expression en e, λ, r, L."},
+"Q3": {"C1": "Écrit ΔT = 73 K avec le signe correct.", "C2": "Donne Φ ≈ 7,7 kW après calcul."},
+"Q4": {"C1": "Aucune démarche : pas d'expression littérale de Cair.", "C2": "Donne 1,8.10^6 J/K.", "C3": "Compare à C : légèrement inférieure, avec explication."},
+"Q5": {"C1": "Écrit ΔU = W + Q avec W = 0.", "C2": "Écrit température constante, donc ΔU = 0.", "C3": "Bilan avec Φcond cédée, signes corrects.", "C4": "Obtient PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Donne PCVC ≈ −6,3, avec unité kWh erronée.", "C2": "Interprète le signe : l'air perd de l'énergie.", "C3": "Conclut climatisation.", "C4": "Écrit kWh au lieu de kW : conversion oubliée."},
+"Q7": {"C1": "Annonce 14 kW comme puissance reçue, pertes non retirées.", "C2": "Énergie 5,04.10^6 J : puissance de 10 fausse.", "C3": "Écrit E = Cair·(Tdéf − Tint), correct.", "C4": "Tdéf ≈ 22,8 °C, loin de 32 à 33 °C.", "C5": "Cair écrit en J, unité incohérente, chiffres en excès.", "C6": "Aucun commentaire sur les passagers."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C1 (−6,3 kW exigé) et Q6.C4 (kW exclu) sont incompatibles ; valeur écrite en kWh, statuts conservés."},
+
+{"eleve_id": "E018", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "1. On sait que la chaleur sort de l'intérieur vers l'extérieur, il me semble.",
+"Q2": "2. On a la loi d'Ohm, U = R × I, je pense. Donc Φ = ΔT/Rth.\nNous avons Rth = e/(2π·λ·r·L), il me semble.",
+"Q3": "3. On a ΔT = 20 − (−53) = 73 K. Φ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 = 7,7 x 10^3 W soit 7,7 kW. Je pense que le flux est bien de cet ordre.",
+"Q4": "4. On a Cair = ρair·V·cair = 1,3 × 1,4 x 10^3 × 1,0 x 10^3 ≈ 1,8 x 10^6 J/K. Il me semble que c'est légèrement inférieure à C car C tient compte des sièges et des passagers.",
+"Q5": "",
+"Q6": "6. PCVC ≈ −6,3 kJ. Le signe est négatif, donc c'est bien de la climatisation, puisque c'est ce qu'on doit démontrer. Il me semble.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Donne le sens sans aucune justification physique.", "C2": "Donne le sens : de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Cite la loi d'Ohm U = R × I, mauvaise relation.", "C2": "Écrit Φ = ΔT/Rth correctement.", "C3": "Remplace Rth par e/(2π·λ·r·L)."},
+"Q3": {"C1": "Écrit ΔT = 73 K avec le signe correct.", "C2": "Donne Φ ≈ 7,7 kW après calcul."},
+"Q4": {"C1": "Écrit Cair = ρair·V·cair.", "C2": "Donne environ 1,8.10^6 J/K.", "C3": "Compare à C, légèrement inférieure, avec explication."},
+"Q5": {},
+"Q6": {"C1": "Donne −6,3 mais en kJ au lieu de kW, ajustement.", "C2": "Justification circulaire : utilise la conclusion à démontrer.", "C3": "Conclut à la climatisation.", "C4": "Unité kJ fausse pour une puissance."},
+"Q7": {}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C1 (−6,3 kW exigé) et Q6.C4 (unité kW exclue) sont incompatibles ; valeur écrite en kJ, statuts conservés."},
+
+{"eleve_id": "E019", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "Question 1 :\nDe l'extérieur vers l'intérieur",
+"Q2": "Question 2 :\nΔT = Rth·Φ\nΦ = ΔT/(2·Rth)\nRth = e/(2π·λ·r·L)\nΦ = (Tint − Text)·2π·λ·r·L/(2e)",
+"Q3": "Question 3 :\nΔT = −53 − 20 = −73,000000 K\nΦ = 2π × 0,030 × 2,8 × 60 / 0,30 × 73 = 7,7 kW",
+"Q4": "Question 4 :\nCair = cair·V/ρair\nCair = 1,0×10³ × 1,4×10³ / 1,3 = 1,4×10⁴ / 1,3 = 1,1×10⁴ J/K",
+"Q5": "Question 5 :\nΔU = W + Q avec W = 0\nΔU = Q\nDonc PCVC = Φcond − Ppass",
+"Q6": "Question 6 :\nPCVC = Φcond − Ppass = 7,7 − 14 = −6,3\nDonc il faut vérifier le moteur de l'avion.",
+"Q7": "Question 7 :\nPuissance reçue par l'air = PCVC\nE = 6,3×10³ × 3 600 = 2,3×10^7 J\nE = ½·Cair·(Tdéf − Tint)\nTdéf = 20 + 2,3×10^7 / 1,8×10^6 ≈ 32,8 °C"
+},
+"justifications": {
+"Q1": {"C1": "Aucune justification, pas d'idée de chaud vers froid.", "C2": "Sens inversé : de l'extérieur vers l'intérieur."},
+"Q2": {"C1": "Écrit ΔT = Rth·Φ, correct.", "C2": "Écrit Φ = ΔT/(2·Rth), facteur 2 parasite.", "C3": "Remplace Rth dans l'expression, substitution correcte."},
+"Q3": {"C1": "Écrit ΔT = −73,000000 K : signe faux, chiffres en excès.", "C2": "Donne Φ ≈ 7,7 kW."},
+"Q4": {"C1": "Écrit Cair = cair·V/ρair, expression inversée.", "C2": "Donne 1,1×10⁴ J/K, erreur de puissance de 10.", "C3": "Aucune comparaison avec C."},
+"Q5": {"C1": "Cite ΔU = W + Q avec W = 0.", "C2": "Pas d'étape de température, passe à la conclusion.", "C3": "Aucun bilan signé, reprend la conclusion attendue.", "C4": "Écrit PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Donne −6,3, valeur juste mais sans unité.", "C2": "Aucune interprétation du signe, passe à la conclusion.", "C3": "Pas de climatisation, commentaire hors sujet.", "C4": "Unité absente du résultat final."},
+"Q7": {"C1": "Puissance reçue prise égale à PCVC, raisonnement circulaire.", "C2": "Énergie 2,3.10^7 J calculée avec 3 600 s.", "C3": "Écrit E = ½·Cair·(Tdéf − Tint), facteur parasite.", "C4": "Donne Tdéf ≈ 32,8 °C.", "C5": "Unités J et °C employées correctement.", "C6": "Aucun commentaire sur l'inconfort des passagers."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C1 et Q6.C4 incompatibles (valeur sans unité) ; Q4 (1,1×10⁴) et Q7 (Cair = 1,8×10⁶) se contredisent ; Q7.C3 écrit avec ½ sans suivre ce facteur dans le calcul de Tdéf."},
+
+{"eleve_id": "E020", "exercice_id": "bilan-thermique-d-un-avion-en-altitude-de-croisiere",
+"reponses": {
+"Q1": "1.1 Le transfert va du chaud vers le froid, cf. documant 1. Le flux passe de l'intérieur vers l'extérieur.",
+"Q2": "1.2 ΔT = Rth·Φ donc Φ = ΔT/Rth\nDonnées : Rth = e/(2π·λ·r·L)\nRép : Φ = (Tint − Text)·2π·λ·r·L/e",
+"Q3": "1.3 Données : Tint = 20 °C, Text = −53 °C\nΔT = 20 − (−53) = 73 K\nΦ = 73 × 2π × 0,030 × 2,8 × 60 / 0,30 = 7,7 x 10^3 W\nRép : Φ ≈ 7,7 kW",
+"Q4": "1.4 Données : ρair = 1,3 ; V = 1,4 x 10^3 ; cair = 1,0 x 10^3\nCair = ρair·V·cair = 1,3 × 1,4 x 10^3 × 1,0 x 10^3\nRép : Cair ≈ 1,8 x 10^6 J/K. Légèrement inférieure à C, cf. document 1 (sièges et passagers non comptés).",
+"Q5": "1.5 Premier principe : ΔU = W + Q avec W = 0\nTempérature constante donc ΔU = 0\nBilan : Ppass + PCVC − Φcond = 0 (Φcond cédé)\nRép : PCVC = Φcond − Ppass",
+"Q6": "1.6 Données : Φcond = 7,7 ; Ppass = 14\nRép : PCVC = 7,7 − 14 = −6,3 mL\nDonc climatisation.",
+"Q7": "1.7 Données : Ppass = 14 kW ; Φcond = 7,7 kW ; Δt = 1 h = 3 600 s\nPuissance nette reçue : 14 − 7,7 = 6,3 kW\nE = 6,3 × 10³ × 3 600 = 2,3 × 10^7 J\nE = Cair·(Tdéf − Tint)\nTdéf = 20 + 2,3 × 10^7 / 1,8 × 10^6 ≈ 32,8 °C\nRép : Tdéf ≈ 32,8 °C"
+},
+"justifications": {
+"Q1": {"C1": "Dit le transfert du chaud vers le froid, cite le document.", "C2": "Donne le sens : de l'intérieur vers l'extérieur."},
+"Q2": {"C1": "Écrit la relation ΔT = Rth·Φ.", "C2": "Écrit Φ = ΔT/Rth.", "C3": "Substitue Rth dans l'expression finale."},
+"Q3": {"C1": "ΔT = 73 K avec le bon signe, valeurs recopiées.", "C2": "Rép : Φ ≈ 7,7 kW après calcul."},
+"Q4": {"C1": "Écrit Cair = ρair·V·cair après données recopiées.", "C2": "Rép : Cair ≈ 1,8.10^6 J/K.", "C3": "Compare à C, légèrement inférieure, explique par sièges et passagers."},
+"Q5": {"C1": "Cite le premier principe avec W = 0.", "C2": "Écrit température constante, donc ΔU = 0.", "C3": "Bilan avec Φcond cédé, signes corrects.", "C4": "Rép : PCVC = Φcond − Ppass."},
+"Q6": {"C1": "Donne PCVC ≈ −6,3, valeur juste, unité mL fausse.", "C2": "Pas d'interprétation du signe, argument essentiel manquant.", "C3": "Conclut à la climatisation.", "C4": "Unité mL au lieu de kW, conversion oubliée."},
+"Q7": {"C1": "Puissance nette 6,3 kW calculée correctement.", "C2": "Énergie 2,3.10^7 J avec 3 600 s, correct.", "C3": "Écrit E = Cair·(Tdéf − Tint).", "C4": "Tdéf ≈ 32,8 °C, dans la plage attendue.", "C5": "Unités J et °C cohérentes dans les résultats.", "C6": "Aucun commentaire sur l'inconfort des passagers."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C1 (−6,3 kW exigé) et Q6.C4 (kW exclu) sont incompatibles ; valeur écrite en mL, statuts conservés."}
+]
