@@ -1,0 +1,181 @@
+[
+{"eleve_id": "E013", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1- j'identifie : carboxyle → acide carboxylique ; ester → ester",
+"Q4": "4- Catalyseur : H+ absent du bilan, il accélère la réaction",
+"Q5": "",
+"Q6": "6- je calcule la masse d'huile\nm(huile) = 0,91 x 500 = 4,55.10^1 kg\nm(gallate) = 4,55.10^1 x 200 = 9,1.10^3 mg = 9,1 g\nn = 9,1 / 212,2 = 4,3.10^-2 mol\nj'applique le rendement : n(acide) = 4,3.10^-2 x 0,60 = 2,6.10^-2 mol\nm(acide) = 2,6.10^-2 x 170,1 = 4,4.10^-1 g"
+},
+"justifications": {
+"Q1": {"C1": "Donne carboxyle → acide carboxylique, la bonne correspondance.", "C2": "Donne ester → ester pour le groupe modifié."},
+"Q4": {"C1": "Nomme le catalyseur avec les ions H+.", "C2": "Dit absent du bilan et qu'il accélère la réaction."},
+"Q5": {"C1": "Question non traitée : aucun élément de réponse."},
+"Q6": {"C1": "Masse d'huile fausse d'un facteur 10 : 45,5 kg.", "C2": "Donne n ≈ 4,3.10^-2 mol, issu de sa masse fausse.", "C3": "Applique le rendement en multipliant par 0,60.", "C4": "Donne 4,4.10^-1 g, décalé d'une puissance de 10."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "Q1.\n- Les groupes hydroxyle du cycle sont modifiés : ils forment la fonction ester avec le propan-1-ol.",
+"Q4": "Q4.\n- Rôle des ions H+ : catalyseur.\n- Justification : absent du bilan, il accélère la réaction.",
+"Q5": "Q5.\n- L'excès accélère la réaction, c'est son seul intérêt.",
+"Q6": ""
+},
+"justifications": {
+"Q1": {"C1": "Cite les groupes hydroxyle du cycle comme groupes modifiés.", "C2": "Donne la fonction ester obtenue, avec le bon mot."},
+"Q4": {"C1": "Donne catalyseur pour les ions H+.", "C2": "Justifie par absence dans le bilan et accélération de la réaction."},
+"Q5": {"C1": "Dit seulement que l'excès accélère la réaction."},
+"Q6": {"C1": "Question non traitée : aucun élément de réponse.", "C2": "Question non traitée : aucun élément de réponse.", "C3": "Question non traitée : aucun élément de réponse.", "C4": "Question non traitée : aucun élément de réponse."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "Q1. Identifier les groupes caractéristiques modifiés. D'après le document 1, le groupe carboxyle (carboxyle → acide carboxylique) appartient à la famille des acides carboxyliques. Il est transformé en une fonction dérivée oxygénée. Conclusion : le groupe modifié est bien le groupe carboxyle.",
+"Q4": "Q4. Indiquer le rôle des ions H+ lors de la transformation. Justification : absent du bilan, ce rôle accélère la réaction. Donc les ions H+ jouent le rôle d'activateur.",
+"Q5": "Q5. Indiquer l'intérêt d'introduire le propan-1-ol en excès. D'après le doc 2, l'excès déplace l'équilibre. Donc l'excès sert à augmenter le rendement de la synthèse.",
+"Q6": "Q6. Déterminer la masse d'acide gallique nécessaire pour 500 L d'huile. D'après le doc 2, la masse volumique vaut 0,91 kg/L.\nMasse d'huile : m(huile) = 0,91 × 50 = 45,5 kg\nMasse de gallate : m(gallate) = 45,5 × 200 = 9 100 mg = 9,1 g\nQuantité de matière : n(gallate) = 9,1 / 212,2 = 0,043 mol\nRendement : n(acide) = 0,043 × 0,60 = 0,026 mol\nMasse : m(acide gallique) = 0,026 × 170,1 = 4,4 g\nDonc la masse est faible pour 500 L d'huile."
+},
+"justifications": {
+"Q1": {"C1": "Donne carboxyle → acide carboxylique, en citant le document 1.", "C2": "Parle de fonction dérivée oxygénée, terme imprécis."},
+"Q4": {"C1": "Parle d'activateur, terme imprécis à la place du mot du cours.", "C2": "Justifie : absent du bilan, rôle qui accélère la réaction."},
+"Q5": {"C1": "Écrit augmenter le rendement après le déplacement d'équilibre."},
+"Q6": {"C1": "Calcule avec 50 L au lieu de 500 : masses fausses.", "C2": "n = 0,043 mol, calcul juste à partir de sa masse fausse.", "C3": "Multiplie par 0,60 au lieu de diviser : n = 0,026 mol.", "C4": "Donne 4,4 g avec commentaire, juste à partir de sa valeur."}
+},
+"reports_erreur": ["Q6.C2", "Q6.C4"], "ajustement": null},
+
+{"eleve_id": "E016", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "Q1. groupe carboxyle ⇒ acide carboxylique ; groupe ester ⇒ ester. Conclusion : c'est le groupe modifié.",
+"Q4": "Q4. Catalyseur (H+ absent du bilan ⇒ accélère la réaction). Conclusion : catalyseur.",
+"Q5": "Q5. Excès de propan-1-ol ⇒ augmenter le rendement (équilibre déplacé) ⇒ on a plus de",
+"Q6": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit carboxyle ⇒ acide carboxylique, correspondance attendue.", "C2": "Écrit ester ⇒ ester pour la fonction obtenue."},
+"Q4": {"C1": "Donne catalyseur pour les ions H+.", "C2": "Justifie par absent du bilan et accélération de la réaction."},
+"Q5": {"C1": "Écrit augmenter le rendement après le déplacement de l'équilibre."},
+"Q6": {"C1": "Question non traitée : aucun élément de réponse.", "C2": "Question non traitée : aucun élément de réponse.", "C3": "Question non traitée : aucun élément de réponse.", "C4": "Question non traitée : aucun élément de réponse."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E017", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1) Carboxyle → acide carboxylique. Famille : éther, cad groupe O entre 2 C.",
+"Q4": "4) Catalyseur. Absent du bilan, accélère la réaction, pcq H+ pas consommé.",
+"Q5": "5) Augmenter le rendement, cad avoir + de produit.",
+"Q6": "6) R : les alcools primaires s'oxydent en aldéhydes, c'est vu tjrs en cours."
+},
+"justifications": {
+"Q1": {"C1": "Donne carboxyle → acide carboxylique, correct.", "C2": "Nomme la famille éther au lieu de la bonne."},
+"Q4": {"C1": "Nomme le catalyseur pour les ions H+.", "C2": "Dit absent du bilan et accélère la réaction."},
+"Q5": {"C1": "Dit augmenter le rendement, formulation très courte."},
+"Q6": {"C1": "Répond à côté : rien sur le calcul demandé.", "C2": "Répond à côté : rien sur le calcul demandé.", "C3": "Répond à côté : rien sur le calcul demandé.", "C4": "Répond à côté : rien sur le calcul demandé."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E018", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "",
+"Q4": "4. On a un catalyseur, je pense. Il me sanble que les H+ sont un réactif, ils sont cons- ommés.",
+"Q5": "5. On a intérêt à augmenter le rendement, il me semble.",
+"Q6": "6. On a m(huile) = 455 kg et m(gallate) = 91 g, je pense.\nn(gallate) = 0,04 mol, il me semble.\nm(acide gallique) = 6,8 g."
+},
+"justifications": {
+"Q1": {"C1": "Question non traitée : aucun élément de réponse.", "C2": "Question non traitée : aucun élément de réponse."},
+"Q4": {"C1": "Donne catalyseur, sans trop d'assurance.", "C2": "Justifie par H+ réactif consommé : argument faux."},
+"Q5": {"C1": "Dit qu'il faut augmenter le rendement, avec hésitation."},
+"Q6": {"C1": "Donne m(huile) et m(gallate) sans démarche écrite.", "C2": "Donne n = 0,04 mol sans démarche : valeur fausse.", "C3": "Aucune prise en compte du rendement dans sa réponse.", "C4": "Donne 6,8 g sans commentaire ni démarche."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E019", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "Question 1 : carboxyle → acide carboxylique → ester → ester\nnous avons : groupe modifié = carboxyle, donc",
+"Q4": "Question 4 : catalyseur (H+ absent du bilan) → accélère la réaction\nConclusion : catalyseur",
+"Q5": "Question 5 : augmenter le rendement → nous avons déplacement de l'équilibre → donc augmenter le rendement",
+"Q6": "Question 6 : n = 0,91 x 500 x 200 x 10-3 / 212,2 = 0,4288405 mol ≈ 0,43 mol\nnous avons 0,4288405 x 0,60 = 0,2573043 mol\nm = 0,2573043 x 170,1 = 43,76746 g\nConclusion : 43,76746 g"
+},
+"justifications": {
+"Q1": {"C1": "Écrit carboxyle → acide carboxylique, dans un brouillon.", "C2": "Écrit ester → ester, dans le même brouillon."},
+"Q4": {"C1": "Nomme catalyseur pour les ions H+.", "C2": "Dit absent du bilan et accélère la réaction."},
+"Q5": {"C1": "Écrit augmenter le rendement avec déplacement de l'équilibre."},
+"Q6": {"C1": "Ne donne pas les masses ; n calculée directement, sans les écrire.", "C2": "Donne n ≈ 0,4288405 mol ≈ 0,43 mol, valeur juste.", "C3": "Multiplie par 0,60 : n(acide) = 0,2573043 mol, valeur fausse.", "C4": "Donne 43,76746 g, masse fausse, sans commentaire."}
+},
+"reports_erreur": [], "ajustement": "Q6.C1 raté par omission : la recopie de chiffres ne peut pas produire une valeur fausse sans écrire 455 kg ou 91 g, donc les masses ne sont pas écrites."},
+
+{"eleve_id": "E020", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1.1\n- cf. document 1 : carboxyle → acide carboxylique\n- ester → ester (le grope modifiet)",
+"Q4": "1.4\n- Données : H+ présents au-dessus de la flèche\n- Catalyseur : absent du bilan, accélère la réaction",
+"Q5": "1.5\n- cf. doc 2 : augmenter le rendement",
+"Q6": "1.6\n- Données : V = 500 L ; rho = 0,91 kg/L ; 200 mg/kg ; M = 212,2 g/mol ; rendement 60 %\n- Rép : m(huile) = 0,91 x 500 = 455 kg\n- Rép : m(gallate) = 455 x 200 = 91 000 mg = 91 g\n- n(gallate) = 91 / 212,2 ≈ 0,43 mol\n- n(acide) = 0,43 / 0,60 = 0,71 mol\n- Rép : m(acide) = 0,4 / 0,60 x 170,1 = 113 g"
+},
+"justifications": {
+"Q1": {"C1": "Cite document 1 : carboxyle → acide carboxylique.", "C2": "Donne ester → ester, avec quelques fautes d'orthographe."},
+"Q4": {"C1": "Nomme catalyseur, après le rappel des données.", "C2": "Justifie : absent du bilan, accélère la réaction."},
+"Q5": {"C1": "Écrit augmenter le rendement, en citant le doc 2."},
+"Q6": {"C1": "Donne m(huile) = 455 kg et m(gallate) = 91 g, données recopiées.", "C2": "Calcule n(gallate) ≈ 0,43 mol à partir de 91 g.", "C3": "Divise par 0,60 : n(acide) = 0,71 mol, correct.", "C4": "Donne m ≈ 113 g : arrondi trop tôt à 0,4 mol."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E021", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1. - Groupe carboxyle → acide carboxylique\n- Groupe ester → ester\nConclusion : nous avons le grope modifié, c'est le carboxyle.",
+"Q4": "4. - Catalyseur\n- Justification : absent du bilan, il accélère la réaction\nDonc le H+ est le catalyseur.",
+"Q5": "5. - Ça permet d'augmenter la masse de gallate obtenue, nous avons plus de matière.\nDonc on a plus de masse.",
+"Q6": ""
+},
+"justifications": {
+"Q1": {"C1": "Donne carboxyle → acide carboxylique, avec fautes d'orthographe.", "C2": "Donne ester → ester pour la fonction formée."},
+"Q4": {"C1": "Nomme catalyseur pour les ions H+.", "C2": "Justifie par absent du bilan et accélération de la réaction."},
+"Q5": {"C1": "Parle d'augmenter la masse obtenue, confusion avec le rendement."},
+"Q6": {"C1": "Question non traitée : aucun élément de réponse.", "C2": "Question non traitée : aucun élément de réponse.", "C3": "Question non traitée : aucun élément de réponse.", "C4": "Question non traitée : aucun élément de réponse."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E022", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1- J'identifie les groupes modifiés. Le groupe carboxyle (carboxyle → acide carboxylique) devient un groupe ester (ester → ester).",
+"Q4": "4- Je repère le catalyseur : les ions H+ sont absents du bilan. Ils ne sont pas consommés, le catalyseur accélère la réaction.",
+"Q5": "5- J'utilise l'excès de propan-1-ol pour augmenter le rendement de la synthèse : l'équilibre est déplacé dans le sens direct.",
+"Q6": "6- Données : V = 500 L ; ρ = 0,91 kg/L ; teneur max 200 mg/kg ; M(acide) = 170,1 g/mol ; M(gallate) = 212,2 g/mol ; rendement 60 %.\nJe calcule la masse d'huile : m(huile) = 0,91 × 500 = 455 kg.\nJe calcule la masse de gallate : m(gallate) = 455 × 200 mg = 91 000 mg, soit 91 g.\nJe calcule la quantité : n(gallate) = 91 / 212,2 ≈ 0,43 mol.\nJe prends en compte le rendement : n(acide) ≈ 0,71 mol, ce qui correspond bien aux 60 % attendus.\nJe calcule la masse : m(acide gallique) = 0,71 × 170,1 ≈ 120 g. Masse faible pour 500 L d'huile."
+},
+"justifications": {
+"Q1": {"C1": "Écrit carboxyle → acide carboxylique, en identifiant la famille.", "C2": "Écrit ester → ester pour le groupe obtenu."},
+"Q4": {"C1": "Nomme le catalyseur : les ions H+.", "C2": "Dit absent du bilan et qu'il accélère la réaction."},
+"Q5": {"C1": "Explique l'excès pour augmenter le rendement, bien formulé."},
+"Q6": {"C1": "Calcule m(huile) = 455 kg et m(gallate) = 91 g.", "C2": "Calcule n(gallate) ≈ 0,43 mol à partir de 91 g.", "C3": "Donne 0,71 mol en s'appuyant sur les 60 %, sans calcul.", "C4": "Calcule m ≈ 120 g et commente la faible masse."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E023", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "Q1. Le groupe carboxyle est modifié : carboxyle → acide carboxylique. Il devient un groupe ester (ester → ester).\nConclusion : les groupes modifiés sont le carboxyle et la fonction ester.",
+"Q4": "Q4. Les ions H+ jouent le rôle de catalyseur. Ils ne sont pas consommés. Conclusion : le catalyseur accélère la réaction, il est absent du bilan.",
+"Q5": "Q5. Introduire le propan-1-ol en excès permet d'augmenter le rendement de la synthèse. Conclusion : c'est l'intérêt de l'excès.",
+"Q6": "Q6. La masse d'huile vaut m(huile) = 0,91 × 500 = 455 kg.\nLa masse de gallate vaut m(gallate) = 455 × 200 mg = 91 000 mg, soit 91 g.\nLa quantité de matière vaut n(gallate) = 91 / 212,2 ≈ 0,43 mol.\nLe rendement étant de 60 %, il faut une division par 0,60 : n(acide) = 0,43 / 0,60 ≈ 0,71 mol.\nm(acide gallique) = 0,71 / (0,60 x 170,1) ≈ 7,0.10^-3 g.\nConclusion : la masse est de 7,0.10^-3 g."
+},
+"justifications": {
+"Q1": {"C1": "Écrit carboxyle → acide carboxylique, en phrases complètes.", "C2": "Écrit ester → ester pour le groupe modifié."},
+"Q4": {"C1": "Nomme catalyseur pour les ions H+.", "C2": "Dit absent du bilan et accélère la réaction."},
+"Q5": {"C1": "Dit qu'il faut augmenter le rendement avec l'excès."},
+"Q6": {"C1": "Donne m(huile) = 455 kg et m(gallate) = 91 g, démarche présente.", "C2": "Calcule n(gallate) ≈ 0,43 mol à partir de 91 g.", "C3": "Divise par 0,60 pour obtenir n(acide) ≈ 0,71 mol.", "C4": "Donne 7,0.10^-3 g : parenthèses mal placées, résultat aberrant."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E024", "exercice_id": "le-gallate-de-propyle",
+"reponses": {
+"Q1": "1. Identifier les groupes caractéristiques modifiés. On sait que carboxyle → acide carboxylique. On a ester → ester.",
+"Q4": "4. Indiquer le rôle des ions H+. On a catalyseur : absent du bilan, il accélère la réaction.",
+"Q5": "5. Indiquer l'intérêt d'introduire le propan-1-ol en excès. On a : augmenter le rendement.",
+"Q6": "6. Déterminer la masse d'acide gallique nécessaire pour 500 L d'huile.\nOn a m(huile) = 500 kg\nm(gallate) = 500 x 200 = 100 000 mg = 100 g\nn(gallate) = 100 / 212,2 = 0,5 mol\nn(acide) = 0,5 / 0,60 = 0,83 mol\nm(acide gallique) = 0,83 / (0,60 x 170,1) = 8,1×10^-3 g"
+},
+"justifications": {
+"Q1": {"C1": "Écrit carboxyle → acide carboxylique, bonne famille.", "C2": "Écrit ester → ester, réponse attendue."},
+"Q4": {"C1": "Donne catalyseur pour les ions H+.", "C2": "Justifie : absent du bilan, accélère la réaction."},
+"Q5": {"C1": "Écrit augmenter le rendement comme intérêt de l'excès."},
+"Q6": {"C1": "Donne m(huile) = 500 kg, sans masse volumique.", "C2": "Donne n(gallate) ≈ 0,5 mol, arrondi trop tôt.", "C3": "Divise par 0,60 : n(acide) ≈ 0,83 mol, valeur fausse.", "C4": "Donne m ≈ 8,1×10^-3 g, parenthèses mal placées."}
+},
+"reports_erreur": ["Q6.C3"], "ajustement": null}
+]

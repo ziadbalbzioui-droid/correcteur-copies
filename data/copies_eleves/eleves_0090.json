@@ -1,0 +1,217 @@
+[
+{"eleve_id": "E010", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "1.1 Premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ\n- Q = 4,0×10^3×23 = 9,2×10^4 J\nDonc Q ≈ 9,2×10^4 J",
+"Q2": "1.2 ΔtA = Q/(0,85·PA)\n- ΔtA = 9,2×10^4/(0,85×150) ≈ 7,2×10^2 s ≈ 12 min\n- ΔtB = 28 800 − 722 = 28 078 min\nDonc ΔtB ≈ 28 078 min",
+"Q3": "1.3 Coût des ingrédients : lait 0,74 € + ferments 0,64 €\n- électricité (étape A) : 150×722 ≈ 1,1×10^5 J ≈ 0,03 kWh ≈ 0,01 €\n- total ≈ 0,74 + 0,64 + 0,01 = 1,39 €\n- par yaourt : 1,39/7 ≈ 0,20 €\nDonc 0,20 € contre 0,35 € du commerce, l'argument est vérifié",
+"Q4": "1.4 Conduction, convection et rayonnement\nDonc les trois modes de transfert",
+"Q5": "1.5 Φ0 = 10×0,019×26 ≈ 4,9 W\nDonc le flux diminue",
+"Q6": "1.6 θfinale = 4,0 °C (équilibre thermique)\n- ΔU = m·cY·(θf − θ0)\n- ΔU = 0,19×2,5×10^3×(4,0 − 30) ≈ −1,2×10^4 J ≈ −12 kJ\nDonc perte de 12 kJ",
+"Q7": "1.7 Δt0 = Q/Φ0\n- Δt0 = 12×10^3/4,94 ≈ 2,4×10^3 s (≈ 40 min)\nDonc ≈ 40 min",
+"Q9": "1.9 τ = 0,19×2,5×10^3/(10×0,019) ≈ 2,5×10^3 s ≈ Δt0\nÉquilibre à environ 5τ ≈ 1,25×10^4 s, flux décroissant\nConclusion : refroidissement bien plus long que Δt0"
+},
+"justifications": {
+"Q1": {"C1": "Écrit le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0×10^3×23 = 9,2×10^4 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA).", "C2": "Donne ΔtA ≈ 7,2×10^2 s, soit environ 12 min.", "C3": "Soustrait 722 de 28 800 et écrit le résultat en minutes."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Ne compte que l'étape A, soit environ 0,03 kWh.", "C3": "Divise le total 1,39 € par 7 : environ 0,20 € par yaourt.", "C4": "Compare 0,20 € à 0,35 € et conclut que l'argument est vérifié."},
+"Q4": {"C1": "Cite conduction, convection et rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W.", "C2": "Écrit l'unité W.", "C3": "Conclut que le flux diminue, sans aucune raison donnée."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre thermique.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Donne −12 kJ et l'interprète comme une perte."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,4×10^3 s, soit environ 40 min."},
+"Q9": {"C1": "Donne τ ≈ Δt0 et commente l'équilibre à 5τ, flux décroissant."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E011", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "1) Premier principe : ΔU = Q (W = 0). Or ΔU = C·Δθ, d'où Q = C·Δθ.\nSoit Q = 4,0.10^3×23 = 9,2.10^4 J.",
+"Q2": "2) Nous cherchons ΔtA. On a 0,85·PA·ΔtA = Q donc ΔtA = Q/(0,85·PA).\nSoit ΔtA = 9,2.10^4/(0,85×150) ≈ 7,2.10^2 s ≈ 12 min.\nOr ΔtB = 8 h − ΔtA, d'où ΔtB ≈ 7 h 48 min.",
+"Q3": "3) Coût des ingrédients : lait 0,74 € + ferments 0,64 €.\nÉnergie électrique (étapes A et B) ≈ 0,19 kWh, convertie en kWh à partir des joules.\nSoit le coût électrique ≈ 0,04 €, donc coût total 0,74 + 0,64 + 0,04 = 1,42 €.\nOr coût par yaourt : 1,42/7 ≈ 0,20 €.",
+"Q4": "4) Conduction, convection et rayonnement.",
+"Q5": "5) Φ0 = h·S·(θ0 − θréfri) = 10×0,019×26 ≈ 4,9 W.\nUnité : W.\nLe flux diminue car l'écart de température diminue.",
+"Q6": "6) Équilibre : θfinale = 4,0 °C (équilibre thermique).\nΔU = m·cY·(θf − θ0).\nΔU = 0,19×2,5.10^3×(4,0 − 30) ≈ −1,2.10^4 J ≈ −12 kJ, le système perd environ 12 kJ.",
+"Q7": "7) Δt0 = Q/Φ0 = 12.10^3/4,94 ≈ 2,4.10^3 s ≈ 40 min.",
+"Q9": "9) Calcul : τ = h·S/(m·cY) = 10×0,019/(0,19×2,5.10^3) ≈ 4,0.10^-4 s."
+},
+"justifications": {
+"Q1": {"C1": "Énonce le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0.10^3×23 = 9,2.10^4 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA) à partir de 0,85·PA·ΔtA = Q.", "C2": "Donne ΔtA ≈ 7,2.10^2 s, soit environ 12 min.", "C3": "Écrit ΔtB = 8 h − ΔtA, soit environ 7 h 48 min."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Convertit l'énergie électrique : environ 0,19 kWh.", "C3": "Calcule le coût par yaourt, environ 0,20 €, en divisant par 7.", "C4": "Ne compare pas le coût par yaourt à la référence de 0,35 €."},
+"Q4": {"C1": "Cite les trois modes : conduction, convection, rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W.", "C2": "Écrit l'unité W.", "C3": "Justifie la baisse du flux par la baisse de l'écart de température."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Lit −12 kJ comme une perte d'énergie."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,4.10^3 s, soit environ 40 min."},
+"Q9": {"C1": "Calcule τ avec h·S/(m·cY), sans comparer à Δt0."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E012", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "Q1. Premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ (c'est-a-dire C·(θfab − θamb)).\nQ = 4,0×10^3×23 = 9,2×10^4 J.\nDonc Q = 9,2×10^4 J.",
+"Q2": "Q2. ΔtA = Q/(0,85·PA) (c'est-a-dire le temps pour fournir Q avec 85 % de la puissance).\nΔtA = 9,2×10^4/(0,85×150) ≈ 7,2×10^2 s ≈ 12 min.\nRemarque : la yaourtiere est pratique pour les familles, elle fonctionne toute la nuit.",
+"Q3": "Q3. Coût des ingrédients : lait 0,700×1,05 ≈ 0,74 € et ferments 0,64 €.\nEnergie electrique (etapes A et B) : 1,1×10^5 J + 5,6×10^5 J = 6,7×10^5 J, soit ≈ 0,19 kWh convertie en kWh, donc ≈ 0,04 €.\nCoût total : 0,74 + 0,64 + 0,64 + 0,04 = 2,06 €.\nDonc coût par yaourt : 2,06/7 ≈ 0,29 €. Par rapport à 0,35 €, l'argument est verifie.",
+"Q4": "Q4. Conduction, convection et rayonnement (les trois).",
+"Q5": "Q5. Φ0 ≈ 4,9 W.",
+"Q6": "Q6. θfinale = 4,0 °C (équilibre thermique).\nΔU = m·cY·(θf − θ0) = 0,19×2,5×10^3×(4,0 − 30) ≈ −1,2×10^4 J ≈ −12 kJ.\nDonc le système perd environ 12 kJ (c'est-a-dire il cede cette energie).",
+"Q7": "Q7. Δt0 = Q/Φ0 = 12×10^3/4,94 ≈ 2,4×10^3 s (≈ 40 min).",
+"Q9": "Q9. τ ≈ 2,5×10^3 s ≈ Δt0 (c'est-a-dire les deux durees sont proches).\nConclusion : l'equilibre n'est atteint qu'apres environ 5τ, et le flux diminue donc le refroidissement est bien plus long que Δt0."
+},
+"justifications": {
+"Q1": {"C1": "Écrit le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0×10^3×23 = 9,2×10^4 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA).", "C2": "Donne ΔtA ≈ 7,2×10^2 s, soit environ 12 min.", "C3": "Ajoute une remarque générale sur la yaourtière, sans calcul de ΔtB."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Convertit les joules en kWh, soit environ 0,19 kWh.", "C3": "Divise un total faux, ferments comptés deux fois, par 7 : 0,29 €.", "C4": "Compare 0,29 € à 0,35 € et conclut que l'argument est vérifié."},
+"Q4": {"C1": "Cite conduction, convection et rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W sans démarche écrite.", "C2": "Écrit l'unité W avec le résultat.", "C3": "Ne donne aucune démarche ni justification sur la variation du flux."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre thermique.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Interprète −12 kJ comme une énergie perdue par le système."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,4×10^3 s, soit environ 40 min."},
+"Q9": {"C1": "Compare τ et Δt0 et commente l'équilibre à 5τ, flux décroissant."}
+},
+"reports_erreur": ["Q3.C4"],
+"ajustement": null},
+
+{"eleve_id": "E013", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "1- j'utilise le premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ\nje calcule Q = 4,0.10^2×23 = 9,2.10^3 J",
+"Q2": "2- je calcule ΔtA\nΔtA = Q/(0,85·PA)\nΔtA = 9,2.10^3/(0,85×150) = 7,2.10^1 s\nje trouve que la yaourtiere c'est pratique pour le petit dejeuner",
+"Q3": "",
+"Q4": "4- je cite la conduction et la convection",
+"Q5": "5- je calcule Φ0 = 10×0,019×26 = 4,9\nje trouve que le flux reste constant",
+"Q6": "6- à l'équilibre θfinale = 4,0 °C (équilibre thermique)\nje calcule ΔU = (θf − θ0)/(m·cY) = (4,0 − 30)/(0,19×2,5.10^3) = −5,5.10^-2",
+"Q7": "7- je calcule Δt0 = Q/(2·Φ0) = 12.10^3/(2×4,94) = 1,2.10^3 s\nsoit environ 20 min",
+"Q9": "9- je compare τ = m·cY/(h·S) et Δt0 = 1,2.10^3 s"
+},
+"justifications": {
+"Q1": {"C1": "Écrit le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q avec une mauvaise puissance de 10 : 9,2.10^3 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA).", "C2": "Donne ΔtA = 7,2.10^1 s, avec une mauvaise puissance de 10.", "C3": "Ajoute un commentaire sur la yaourtière, sans calcul de ΔtB."},
+"Q3": {},
+"Q4": {"C1": "Ne cite que deux modes : conduction et convection."},
+"Q5": {"C1": "Donne Φ0 = 4,9 sans unité, valeur juste.", "C2": "N'écrit pas l'unité W : conversion d'unité oubliée.", "C3": "Affirme que le flux reste constant pendant le refroidissement."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre.", "C2": "Écrit (θf − θ0)/(m·cY) : rapport inversé.", "C3": "Donne −5,5.10^-2 sans interpréter le signe."},
+"Q7": {"C1": "Écrit Δt0 = Q/(2·Φ0) avec un facteur 2 en trop.", "C2": "Donne Δt0 = 1,2.10^3 s, soit environ 20 min."},
+"Q9": {"C1": "Compare τ et Δt0 sans aucun commentaire."}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : l'unité W est omise (C2 raté), alors que C1 demande « 4,9 W » : fiche contradictoire, C1 validé sur la valeur seule."},
+
+{"eleve_id": "E014", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "Q1.\n- Argument : Q = W électrique, toute l'énergie du réseau passe au lait.\nAN : Q = 4,0×103×23 = 9,2×104 J",
+"Q2": "Q2.\n- ΔtA = Q/PA\nAN : ΔtA = 9,2×104/150 ≈ 6,1×102 s\nAN : ΔtB = 8 h − ΔtA ≈ 7 h 50 min",
+"Q3": "Q3.\n- Coût des ingrédients : lait 0,74 € + ferments 0,64 €\n- AN : électricité ≈ 0,11 kWh soit ≈ 0,02 €\n- AN : coût total = 0,74 + 0,64 + 0,02 = 1,40 €\n- AN : coût par yaourt = 1,40/70 ≈ 0,02 €\n- comparaison avec 0,35 € : argument vérifié\nDonc l'argument est vérifié",
+"Q4": "Q4.\n- Conduction, convection et rayonnement.",
+"Q5": "Q5.\n- AN : Φ0 = 10×0,019×26 ≈ 4,9\n- le flux diminue car l'écart de température diminue",
+"Q6": "",
+"Q7": "Q7.\n- Δt0 ≈ 2,6×103 s",
+"Q9": "Q9.\n- AN : τ ≈ 2,5×103 s ≈ Δt0 (2,6×103 s)\n- l'équilibre n'est atteint qu'après environ 5τ, flux décroissant, donc refroidissement plus long que Δt0"
+},
+"justifications": {
+"Q1": {"C1": "Donne Q = W électrique comme argument, sans premier principe.", "C2": "Calcule Q = 4,0×103×23 = 9,2×104 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/PA, sans le facteur 0,85.", "C2": "Donne ΔtA ≈ 6,1×102 s, valeur fausse issue de Q/PA.", "C3": "Calcule ΔtB = 8 h − ΔtA ≈ 7 h 50 min avec sa valeur."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Donne l'énergie électrique ≈ 0,11 kWh, puis son coût 0,02 €.", "C3": "Divise 1,40 € par 70 : coût par yaourt ≈ 0,02 €.", "C4": "Compare 0,02 € à 0,35 € et conclut que l'argument est vérifié."},
+"Q4": {"C1": "Cite conduction, convection et rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 sans unité.", "C2": "Omet l'unité W du résultat.", "C3": "Explique la diminution du flux par la baisse de l'écart de température."},
+"Q6": {},
+"Q7": {"C1": "Donne Δt0 sans aucune expression littérale.", "C2": "Donne Δt0 ≈ 2,6×103 s, valeur fausse sans démarche."},
+"Q9": {"C1": "Compare τ ≈ 2,5×103 s à Δt0 et commente l'équilibre à 5τ, flux décroissant."}
+},
+"reports_erreur": ["Q2.C3", "Q3.C4", "Q9.C1"],
+"ajustement": "Q5 : l'unité W est omise (C2 raté), alors que C1 demande « 4,9 W » : fiche contradictoire, C1 validé sur la valeur seule."},
+
+{"eleve_id": "E015", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "Q1. Énergie thermique transférée à {S} lors de l'étape A. Premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ.\nD'après le doc 2 : Q = 4,0×10^3×23 = 9,2×10^4 J.\nConclusion : Q ≈ 9,2×10^4 J.",
+"Q2": "Q2. Calculer ΔtA : durée de l'étape A.\nΔtA ≈ 7,2×10^2 s ≈ 12 min.\nΔtB = 8 h − ΔtA ≈ 7 h 48 min.\nConclusion : ΔtB ≈ 7 h 48 min, cf. document 1.",
+"Q3": "Q3. Coût des ingrédients (lait 0,74 € + ferments 0,64 €).\nÉnergie électrique (étapes A et B) ≈ 0,19 kWh convertie en kWh (1 kWh = 3 600 kJ).\nCoût par yaourt : 1,42/7 ≈ 0,20 €.\n0,20 € contre 0,35 € du commerce : l'argument est vérifié.\nDonc l'argument du coût est vérifié.",
+"Q4": "Q4. Les trois modes : conduction, convection et rayonnement.",
+"Q5": "Q5. Φ0 = h·S·(θ0 − θréfri) = 10×0,019×(30 − 4,0) ≈ 4,9 W.\nUnité : W.\nDonc le flux diminue, car la différence θ − θréfri baisse.",
+"Q6": "Q6. θfinale = 4,0 °C (équilibre thermique).\nΔU = m·cY·(θf − θ0)\nΔU = 0,19×2,5×10^3×(4,0 − 30) ≈ −1,2×10^4 J\nIl s'agit d'une perte d'environ 12 kJ.",
+"Q7": "Q7. Δt0 = Q/Φ0\nΔt0 = 12×10^3/4,94 ≈ 2,5×10^3 s ≈ 42 min",
+"Q9": "Q9. τ ≈ 2,5×10^3 s ≈ Δt0.\nL'équilibre n'est atteint qu'après environ 5τ, le flux diminue donc le refroidissement dure plus longtemps que Δt0.\nConclusion : refroidissement bien plus long que Δt0."
+},
+"justifications": {
+"Q1": {"C1": "Écrit le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0×10^3×23 = 9,2×10^4 J."},
+"Q2": {"C1": "Ne donne aucune expression littérale de ΔtA.", "C2": "Donne ΔtA ≈ 7,2×10^2 s, soit environ 12 min.", "C3": "Écrit ΔtB = 8 h − ΔtA ≈ 7 h 48 min."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Convertit l'énergie électrique ≈ 0,19 kWh en kWh.", "C3": "Donne 0,20 € par yaourt en divisant le total par 7.", "C4": "Compare 0,20 € à 0,35 € et conclut que l'argument est vérifié."},
+"Q4": {"C1": "Cite les trois modes : conduction, convection, rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W.", "C2": "Écrit l'unité W.", "C3": "Explique la baisse du flux par la baisse de l'écart de température."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre thermique.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Interprète −12 kJ comme une perte d'énergie."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,5×10^3 s, soit environ 42 min."},
+"Q9": {"C1": "Compare τ ≈ 2,5×10^3 s à Δt0 et commente l'équilibre à 5τ."}
+},
+"reports_erreur": ["Q9.C1"],
+"ajustement": "Q2 : C1 raté par omission de l'expression de ΔtA, car C2 et C3 validés exigent sa valeur : fiche contradictoire."},
+
+{"eleve_id": "E016", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "Q1. Premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ ⇒ Q = 4,0×10^3×23 = 9,2×10^4 J\nConclusion : Q ≈ 9,2×10^4 J",
+"Q2": "Q2. ΔtA ⇒ ΔtA ≈ 7,2×10^2 s ≈ 12 min\nΔtB = 8 h − ΔtA ≈ 7 h 48 min ⇒\nConclusion : ΔtB ≈ 7 h 48 min",
+"Q3": "Q3. Coût des ingrédients : lait 0,74 € + ferments 0,64 €\nÉnergie électrique (étapes A et B) : EA ≈ 0,03 kWh, EB ≈ 0,16 kWh ⇒ ≈ 0,2 kWh convertie en kWh ⇒ 0,04 €\nCoût par yaourt ⇒ (0,74 + 0,64 + 0,04)/7 ≈ 0,20 €\n0,20 € < 0,35 € ⇒ argument vérifié\nConclusion : l'argument est vérifié",
+"Q4": "Q4. Conduction, convection et rayonnement.",
+"Q5": "Q5. Φ0 = 10×0,019×26 ≈ 4,9 W ⇒ unité W\nLe flux diminue car l'écart de température diminue.",
+"Q6": "Q6. θfinale = 4,0 °C (équilibre thermique)\nΔU = m·cY·(θf − θ0) ⇒ ΔU ≈ −1,2×10^4 J ≈ −12 kJ\nConclusion : perte d'énergie de 12 kJ",
+"Q7": "Q7. Δt0 = Q/Φ0 ⇒ Δt0 = 12×10^3/4,94 ≈ 2,4×10^3 s (≈ 40 min)",
+"Q9": "Q9. τ = m·cY/(h·S) = 0,19×2,5×10^3/(10×0,019) ⇒ on compare τ et Δt0 ⇒\nDonc la comparaison reste à faire."
+},
+"justifications": {
+"Q1": {"C1": "Écrit le premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0×10^3×23 = 9,2×10^4 J."},
+"Q2": {"C1": "Ne donne aucune expression de ΔtA avant le calcul.", "C2": "Donne ΔtA ≈ 7,2×10^2 s, soit environ 12 min.", "C3": "Écrit ΔtB = 8 h − ΔtA ≈ 7 h 48 min."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Arrondit EA et EB, et obtient 0,2 kWh convertie en kWh.", "C3": "Donne 0,20 € par yaourt en divisant le total par 7.", "C4": "Compare 0,20 € à 0,35 € : argument vérifié."},
+"Q4": {"C1": "Cite conduction, convection et rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W.", "C2": "Écrit l'unité W.", "C3": "Explique la baisse du flux par la baisse de l'écart de température."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre thermique.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Donne ≈ −12 kJ et l'interprète comme une perte."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,4×10^3 s, soit environ 40 min."},
+"Q9": {"C1": "Donne l'expression de τ mais ni valeur ni comparaison complète."}
+},
+"reports_erreur": [],
+"ajustement": "Q2 : C1 raté par omission de l'expression de ΔtA, car C2 et C3 validés exigent sa valeur : fiche contradictoire."},
+
+{"eleve_id": "E017", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "1) premier principe : ΔU = Q (W = 0) et ΔU = C·Δθ\nQ = 4,0.10^3×23 = 9,2.10^4 J\nRép : Q = 9,2.10^4 J",
+"Q2": "2) ΔtA = Q/(0,85·PA)\nRép : dc ΔtB = 8 h − ΔtA ≈ 7 h 48 min",
+"Q3": "",
+"Q4": "4) Rép : conduction, convection et rayonnement",
+"Q5": "5) Φ0 = 10×0,019×26 = 4,9 W\nRép : le flux reste cst",
+"Q6": "6) θfinale = 4,0 °C (équilibre thermique)\nΔU = m·cY·(θf − θ0)\nRép : ΔU ≈ −12 kJ, perte",
+"Q7": "7) Δt0 = Q/Φ0\nΔt0 = 12.10^3/4,94 ≈ 2,4.10^3 s (≈ 40 min)\nRép : 40 min",
+"Q9": "9) τ ≈ 2,5.10^3 s ≈ Δt0, équilibre vers 5τ, flux diminue donc tjrs plus long\nRép : refroidissement plus long que Δt0"
+},
+"justifications": {
+"Q1": {"C1": "Écrit premier principe avec W = 0 et ΔU = C·Δθ.", "C2": "Calcule Q = 4,0.10^3×23 = 9,2.10^4 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA).", "C2": "Ne donne aucune valeur de ΔtA, seulement l'expression.", "C3": "Donne ΔtB ≈ 7 h 48 min à partir de 8 h."},
+"Q3": {},
+"Q4": {"C1": "Cite les trois modes : conduction, convection, rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 4,9 W.", "C2": "Écrit l'unité W.", "C3": "Affirme que le flux reste constant."},
+"Q6": {"C1": "Donne θfinale = 4,0 °C à l'équilibre thermique.", "C2": "Écrit ΔU = m·cY·(θf − θ0).", "C3": "Donne ≈ −12 kJ et parle de perte."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0.", "C2": "Donne Δt0 ≈ 2,4.10^3 s, soit environ 40 min."},
+"Q9": {"C1": "Donne τ ≈ Δt0, équilibre à 5τ et flux décroissant."}
+},
+"reports_erreur": [],
+"ajustement": "Q2 : C2 raté par omission de la valeur de ΔtA, car C3 validé exige 7 h 48 min : fiche contradictoire."},
+
+{"eleve_id": "E018", "exercice_id": "la-yaourtiere",
+"reponses": {
+"Q1": "1. Je pense que le premier principe donne ΔU = Q (W = 0) et ΔU = C·Δθ.\nIl me semble Q = 4,0 x 10^3 x 23 = 9,2 x 10^4 J.",
+"Q2": "2. On a ΔtA = Q/(0,85·PA), il me semlbe.\nΔtA = 9,2 x 10^4/(0,85 x 150) = 7,2 x 10^2 s ≈ 12 min.\nDonc ΔtB = 8 h − ΔtA ≈ 7 h 48 min, je pense.",
+"Q3": "3. On a : coût des ingrédients (lait 0,74 € + ferments 0,64 €).\nÉnergie électrique (étapes A et B) ≈ 0,19 kWh convertie en kWh, je pense.\nCoût par yaourt : 1,42/7 ≈ 0,20 €, il me semble.\nPar rapport à 0,35 € du commerce, l'argument est vérifié, je pense.",
+"Q4": "4. Je pense : conduction, convection et rayonnement.",
+"Q5": "5. On a θ0 = 43 °C donc Φ0 = 10 x 0,019 x (43 − 4,0) ≈ 7,4 W, il me semble.\nLe flux reste constant, je pense.",
+"Q6": "6. θfinale ≈ 10 °C, je pense\nΔU ≈ −2,3 x 10^4 J, il me semlbe",
+"Q7": "7. Δt0 = Q/Φ0 = 12/7,4 ≈ 1,6 s, je pense",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Énonce le premier principe avec W = 0 et ΔU = C·Δθ, sans assurance.", "C2": "Calcule Q = 4,0 x 10^3 x 23 = 9,2 x 10^4 J."},
+"Q2": {"C1": "Écrit ΔtA = Q/(0,85·PA).", "C2": "Donne ΔtA ≈ 7,2 x 10^2 s, soit environ 12 min.", "C3": "Écrit ΔtB = 8 h − ΔtA ≈ 7 h 48 min."},
+"Q3": {"C1": "Donne lait 0,74 € et ferments 0,64 €.", "C2": "Donne énergie électrique ≈ 0,19 kWh convertie en kWh.", "C3": "Donne coût par yaourt ≈ 0,20 € par division par 7.", "C4": "Compare à 0,35 € et conclut que l'argument est vérifié."},
+"Q4": {"C1": "Cite conduction, convection et rayonnement."},
+"Q5": {"C1": "Donne Φ0 ≈ 7,4 W avec θ0 = 43 °C.", "C2": "Écrit l'unité W.", "C3": "Affirme que le flux reste constant."},
+"Q6": {"C1": "Donne θfinale ≈ 10 °C, sans aucune démarche.", "C2": "Donne ΔU sans expression littérale ni démarche.", "C3": "Donne ΔU ≈ −2,3 x 10^4 J, sans interprétation de perte."},
+"Q7": {"C1": "Écrit Δt0 = Q/Φ0 avant le calcul.", "C2": "Donne Δt0 ≈ 1,6 s : kJ non convertis en J."},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": null}
+]
