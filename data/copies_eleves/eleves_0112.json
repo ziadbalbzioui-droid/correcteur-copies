@@ -1,0 +1,221 @@
+[
+{"eleve_id": "E011", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "1) Il s'agit de l'Effet Doppler : le décalage de fréquence vient du mouvement de la balle par rapport au radar.",
+"Q2": "2) Nous cherchons v0. Or Δf = 2·fE·v/c, d'où v = c·Δf/(2fE).\nfE = 21,125.10^9 Hz (fE converti en Hz).\nv = 3,00.10^8 × 4225 / (2 × 21,125.10^9) = 30,0 m/s, soit v0 ≈ 30 m/s.",
+"Q3": "3) Système : la balle. Référentiel terrestre galiléen. Bilan des forces : seul le poids agit (frottements négligés).\n2e loi de Newton : m·a = m·g, soit a = g.\nDonc ax = 0 ; ay = −g.",
+"Q4": "4) Coordonnées de v0 : v0·cos α et v0·sin α.\nPrimitivation de a : vx = v0·cos α et vy = −g·t + v0·sin α.\nPuis x = v0·cos α·t et y = −g·t² + v0·sin α·t.\nAvec y(0) = 0, pas de terme constant.",
+"Q5": "5) Nous avons t = x/(v0·cos α). On remplace t dans y : y = −g·x²/(v0·cos α)² + v0·sin α·x/(v0·cos α).\nOr sin α/cos α = tan α, d'où y = −g·x²/(v0·cos α)² + x·tan α.",
+"Q6": "6) La joueuse peut agir sur v0 et sur α (h est fixée par le tee).",
+"Q7": "7) Condition : y(d) = 0, soit portée = d.\nNous avons h = 0,030 m et d = 150 m.\ny(150) = −9,81×150²/(30²×cos²39°) + 150×tan 39° ; cos²39° ≈ 0,6040 ; tan 39° ≈ 0,8098.\nDonc y(150) ≈ −285 m.\nDonc la balle tombe avant le trou."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler comme phénomène lié au décalage de fréquence."},
+"Q2": {"C1": "Écrit v = c·Δf/(2fE) avant le calcul numérique.", "C2": "Convertit fE en Hz : 21,125.10^9 Hz.", "C3": "Conclut v0 ≈ 30 m/s après le calcul."},
+"Q3": {"C1": "Pose système, référentiel galiléen et bilan du poids seul.", "C2": "Applique la 2e loi de Newton et obtient a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Primitive a pour obtenir vx et vy.", "C2": "Donne les coordonnées v0·cos α et v0·sin α.", "C3": "Passe directement à la conclusion sans justifier les constantes.", "C4": "Écrit y = −g·t² : facteur ½ oublié.", "C5": "Écrit y(0) = 0 au lieu de y(0) = h."},
+"Q5": {"C1": "Élimine t avec t = x/(v0·cos α) dans y.", "C2": "Écrit le terme en x² à partir de son expression de y(t).", "C3": "Écrit sin α/cos α = tan α et l'utilise."},
+"Q6": {"C1": "Cite v0 comme paramètre que la joueuse peut régler.", "C2": "Cite α comme paramètre que la joueuse peut régler."},
+"Q7": {"C1": "Pose la condition y(d) = 0, soit portée = d.", "C2": "Donne h = 0,030 m et d = 150 m.", "C3": "Calcule avec son expression fausse, sans mention du mode angulaire.", "C4": "Obtient y(150) ≈ −285 m à partir de son expression.", "C5": "Conclut que la balle tombe avant le trou.", "C6": "Ne compare pas le résultat à la référence du trou."}
+},
+"reports_erreur": ["Q5.C2", "Q7.C4"],
+"ajustement": null},
+
+{"eleve_id": "E012", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "Q1. Il s'agit de l'effet photoelectrique (c'est-a-dire l'emission d'electrons par un metal eclaire).",
+"Q2": "",
+"Q3": "Q3. Systeme : la balle. Referentiel terrestre galileen. Bilan des forces : seul le poids agit (frottements negliges).\n2e loi de Newton : m·a = m·g, donc a = g.\nDonc ax = 0 ; ay = −g.",
+"Q4": "Q4. Coordonnees de v0 : v0·sin α et v0·cos α (c'est-a-dire vx = v0·sin α et vy = v0·cos α).\nvy = t/(−g) + v0·cos α et vx = v0·sin α.\nLes constantes sont donnees directement.\nx = t/(v0·cos α).\nConditions initiales : x(0) = 0, y(0) = h.",
+"Q5": "Q5. On remplace t par x/v0 (c'est-a-dire t = x/v0).\ny = −½·g·x²/v0² + v0·sin α·x/v0 + h.\nDonc cos α/sin α = tan α, soit y = −½·g·x²/v0² + x·tan α + h.",
+"Q6": "Q6. La joueuse peut agir sur v0 et sur α.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Répond par l'effet photoélectrique, sans évoquer le décalage de fréquence."},
+"Q2": {},
+"Q3": {"C1": "Pose système, référentiel galiléen et bilan du poids seul.", "C2": "Écrit la 2e loi de Newton et conclut a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Écrit vy = t/(−g) : rapport inversé dans la primitive.", "C2": "Inverse cos et sin dans les coordonnées de v0.", "C3": "Affirme les constantes sans aucun argument.", "C4": "Écrit x = t/(v0·cos α) : rapport inversé.", "C5": "Donne x(0) = 0 et y(0) = h comme conditions initiales."},
+"Q5": {"C1": "Remplace t par x/v0 au lieu de x/(v0·cos α).", "C2": "Écrit le terme en x² à partir de son t erroné.", "C3": "Écrit cos α/sin α = tan α, rapport inversé."},
+"Q6": {"C1": "Cite v0 comme paramètre réglable par la joueuse.", "C2": "Cite α comme paramètre réglable par la joueuse."},
+"Q7": {}
+},
+"reports_erreur": ["Q5.C2"],
+"ajustement": "Q2 et Q7 non traitées : la fiche ne liste aucun critère pour ces questions, justifications vides."},
+
+{"eleve_id": "E013", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "1- Effet Doppler.",
+"Q2": "2- Je pars de Δf = 2·fE·v/c, je isole v : v = 2·fE·(−Δf)/c.\nfE = 21,125 GHz\nv = 2 × 21,125 × (−4225) / 3,00.10^8 = −5,95.10^-7 m/s\nv0 ≈ 5,95.10^-6 m/s",
+"Q3": "3- Balle étudiée. Forces : poids et force de frappe.\nje calcule m·a = −m·g\nj'obtiens ax = 0 ; ay = −g",
+"Q4": "4- je primitive a : vx = v0·sin α et vy = −g·t + v0·cos α (j'utilise v0·sin α et v0·cos α)\nje trouve x = t·v0·sin α ; y = −g·t² + v0·cos α·t + h\ndonc c'est bien le résultat voulu",
+"Q5": "5- je remplace t par x/v0 dans y\ny = −g·x²/v0² + sin α·x/cos α + h\nsin α/cos α = tan α donc y = −g·x²/v0² + x·tan α + h",
+"Q6": "6- Le principe d'inertie dit qu'un corps garde un mouvement rectiligne uniforme si aucune force n'agit.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler comme phénomène lié au décalage."},
+"Q2": {"C1": "Isole v avec un signe faux et Δf mal placé.", "C2": "Garde fE en GHz dans le calcul.", "C3": "Donne v0 ≈ 5,95.10^-6 m/s : puissance de 10 erronée."},
+"Q3": {"C1": "Ajoute une force de frappe au bilan des forces.", "C2": "Écrit m·a = −m·g : erreur de signe.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Primitive a en vx et vy avec les bonnes formes.", "C2": "Inverse cos et sin dans les coordonnées de v0.", "C3": "Passe à la conclusion sans étape intermédiaire.", "C4": "Écrit −g·t² : le facteur ½ disparaît.", "C5": "Justifie la position initiale par le résultat à démontrer."},
+"Q5": {"C1": "Remplace t par x/v0 dans y.", "C2": "Écrit −g·x²/v0² à partir de son t erroné.", "C3": "Écrit sin α/cos α = tan α correctement."},
+"Q6": {"C1": "Ne cite pas v0 ; répond par le principe d'inertie.", "C2": "Ne cite pas l'angle α ; réponse hors sujet."},
+"Q7": {}
+},
+"reports_erreur": ["Q5.C2"],
+"ajustement": "Q7 non traitée : la fiche ne liste aucun critère pour cette question, justifications vides."}
+,
+{"eleve_id": "E014", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "- Effet Doppler.",
+"Q2": "- Relation : v = c·Δf/(2fE).\n- fE = 21,125×109 Hz.\n- AN : v = 3,00×108 × 4225 / 2 × 21,125×109\n  v ≈ 1,34×1022 m/s",
+"Q3": "- Système : balle ; référentiel terrestre galiléen ; bilan des forces : poids seul.\n- 2e loi de Newton : m·a = m·g donc a = g.\n- ax = 0 ; ay = −g.",
+"Q4": "- Coordonnées de v0 : v0·cos α et v0·sin α.\n- Primitivation de a : vx = C1 ; vy = −g·t + C2.\n- Constantes : vx(0) = v0·cos α donc C1 = v0·cos α ; vy(0) = v0·sin α donc C2 = v0·sin α.\n- Primitivation de v : x = v0·cos α·t ; y = −½·g·t² + v0·sin α·t + C3.\n- y(0) = 0 donc C3 = 0.",
+"Q5": "- Je remplace t par x/v0 dans y.\n- Terme en x² : y = −½·g·x²/(v0·cos α) + v0·sin α·x/(v0·cos α).\n- sin α/cos α = tan α donc y = −½·g·x²/(v0·cos α) + x·tan α.",
+"Q6": "- Réponse de cours : le mouvement est une chute libre dans le champ de pesanteur.\n- Elle peut régler l'angle α.",
+"Q7": "- On sait que la balle tombe dans le trou, donc la hauteur est nulle au trou.\n- Données : h = 0,030 ; d = 150.\n- AN : y(150) = −9,81×150²/(2×30²×cos(39) + 150×tan(39) + 0,030 (radians)\n  y(150) ≈ −3,2×104\n- y négatif : la balle passe au-dessus du trou.\n- Donc slam dunk raté."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler comme phénomène physique."},
+"Q2": {"C1": "Écrit v = c·Δf/(2fE) avec les bons symboles.", "C2": "Convertit fE en Hz : 21,125×109 Hz.", "C3": "Calcule v ≈ 1,34×1022 m/s, parenthèses mal placées."},
+"Q3": {"C1": "Pose système, référentiel galiléen et bilan du poids seul.", "C2": "Applique la 2e loi de Newton et écrit a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Primitive a en vx = C1 et vy = −g·t + C2.", "C2": "Écrit les coordonnées v0·cos α et v0·sin α.", "C3": "Détermine les constantes avec les conditions initiales de vitesse.", "C4": "Primitive v en x et y avec le facteur ½.", "C5": "Écrit y(0) = 0 au lieu de y(0) = h."},
+"Q5": {"C1": "Remplace t par x/v0 au lieu de x/(v0·cos α).", "C2": "Oublie le carré de cos α dans le terme en x².", "C3": "Écrit sin α/cos α = tan α et l'utilise."},
+"Q6": {"C1": "Récite un cours sans répondre à la question posée.", "C2": "Cite l'angle α comme paramètre réglable."},
+"Q7": {"C1": "Suppose le trou atteint : raisonnement circulaire.", "C2": "Écrit h et d sans unités.", "C3": "Calcule en radians, sans mode degrés.", "C4": "Obtient y(150) ≈ −3,2×104 : parenthèses mal placées.", "C5": "Interprète y négatif comme passage au-dessus du trou.", "C6": "Conclut slam dunk raté."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "Q1. Nommer le phénomène physique lié au décalage de fréquence : d'après le doc 1, il s'agit de l'Effet Doppler.",
+"Q2": "Q2. Calculer la vitesse initiale v0 de la balle. D'après le doc 2, v0 = 2fE/(c·Δf).\nfE = 21,125×109 Hz (cf. document 1).\nAN : v0 = 2×21,125×109 / (3,00×108×4225) ≈ 0,033 m/s.",
+"Q3": "Q3. Déterminer les expressions de ax et ay. Étude de la balle : forces appliquées : poids et force de frappe.\n2e loi de Newton : m·a = m·g donc a = g.\nDonc ax = 0 ; ay = −g.",
+"Q4": "Q4. Montrer que x(t) = v0·cos(α)·t et y(t) = −½·g·t² + v0·sin(α)·t + h.\n- vx = C1 ; vy = g·t + C2 (cf. document 1).\n- Vitesse initiale : v0x = v0·cos α ; v0y = v0·sin α/2 (je prends la moitié pour vy).\n- Constantes : vx(0) = v0·cos α donc C1 = v0·cos α ; vy(0) = v0·sin α/2 donc C2 = v0·sin α/2 (conditions initiales sur la vitesse).\n- Primitivation de v : x = v0·cos α·t ; y = ½·g·t² + v0·sin α/2·t + C3 (d'après le doc 3).\n- x(0) = 0 ; y(0) = h donc C3 = h.",
+"Q5": "Q5. Déduire l'équation de la trajectoire y(x).\n- t = x/(v0·cos α) (d'après le doc 2).\n- y = ½·g·x²/(v0·cos α)² + (v0·sin α/2)·x/(v0·cos α) + h.\n- Donc y = ½·g·x²/(v0·cos α)² + x·tan α/2 + h.",
+"Q6": "Q6. Indiquer les paramètres initiaux sur lesquels la joueuse peut agir : v0 et α (d'après le doc 3).",
+"Q7": "Q7. Indiquer si la joueuse réussit un slam dunk avec α = 39° et v0 = 30 m/s.\n- Condition : y(d) = 0 (ou portée = d) d'après le doc 1.\n- h = 3,0 m et d = 150 m (cf. document 2).\n- AN : y(150) = −9,81×150²/(2×30²×cos²39) + 150×tan39 + 3,0 ≈ −8,2×10-1 m\n- Donc la balle tombe avant le trou.\n- Conclusion : slam dunk réussi."
+},
+"justifications": {
+"Q1": {"C1": "Donne Effet Doppler après citation du document 1."},
+"Q2": {"C1": "Écrit v0 = 2fE/(c·Δf) : rapport inversé.", "C2": "Convertit fE en Hz : 21,125×109 Hz.", "C3": "Obtient v0 ≈ 0,033 m/s à partir de son expression."},
+"Q3": {"C1": "Liste poids et force de frappe comme forces appliquées.", "C2": "Écrit la 2e loi de Newton et a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Écrit vy = g·t + C2 : erreur de signe.", "C2": "Donne v0y = v0·sin α/2 : facteur ½ introduit.", "C3": "Détermine les constantes avec ses coordonnées fausses.", "C4": "Primitive v en x et y avec sa valeur fausse.", "C5": "Donne x(0) = 0 et y(0) = h comme conditions initiales."},
+"Q5": {"C1": "Élimine le temps avec t = x/(v0·cos α).", "C2": "Écrit le terme en x² issu de son erreur de signe.", "C3": "Écrit x·tan α/2 : facteur oublié, identité absente."},
+"Q6": {"C1": "Cite v0 comme paramètre initial réglable.", "C2": "Cite l'angle α comme paramètre réglable."},
+"Q7": {"C1": "Pose la condition y(d) = 0, soit portée = d.", "C2": "Écrit h = 3,0 m : valeur fausse.", "C3": "Se trompe dans une puissance de 10 en calcul.", "C4": "Obtient y(150) ≈ −8,2×10-1 m : puissance de 10 fausse.", "C5": "Conclut que la balle tombe avant le trou.", "C6": "Conclut slam dunk réussi, contradictoire avec son résultat."}
+},
+"reports_erreur": ["Q2.C3", "Q4.C3", "Q4.C4", "Q5.C2"],
+"ajustement": null},
+
+{"eleve_id": "E016", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "Q1. Effet Doppler ⇒ décalage de fréquence dû au mouvement de la balle.",
+"Q2": "Q2. v = c·Δf/(2fE)\nfE = 21,125 GHz ⇒\nv0 = 3,00×10^8 × 4225 / (2 × 21,125) ⇒ v0 ≈ 3,0×10^10 m/s",
+"Q3": "Q3. Système : balle ⇒ référentiel terrestre galiléen ⇒ bilan : poids seul\n2e loi de Newton ⇒ m·a = m·g ⇒ a = g\nax = 0 ; ay = −2g",
+"Q4": "Q4. a = (0 ; −g) ⇒ Primitivation de a ⇒ vx = C1 ; vy = −g·t + C2\nCoordonnées de v0 : v0·cos α et v0·sin α\nvx = v0·cos α car c'est le résultat voulu ⇒ C1 = v0·cos α\nx = v0·cos α·t ⇒ y = −g·t² + v0·sin α·t + C3\nx(0) = 0 ; y(0) = h ⇒ C3 = h",
+"Q5": "Q5. t = x/(v0·cos α) ⇒ y = −g·x²/(v0·cos α)² + v0·sin α·x/(v0·cos α) + h\nsin α/cos α = tan α ⇒ y = −g·x²/(v0·cos α)² + x·tan α + h",
+"Q6": "Q6. v0 ⇒ réglable par la joueuse ; α ⇒ réglable.",
+"Q7": "Q7. On suppose le trou atteint ⇒ hauteur nulle en d (circulaire)\nDonnées : v0 = 30 m/s ; α = 39° ; h = 0,030 cm ; d = 105 m\nAN : y(150) = −9,81×150²/(30²×cos²39) + 150×tan39 + 0,030 ⇒ y(150) ≈ −285 m\ny < 0 ⇒ la balle passe au-dessus\nDonc slam dunk raté"
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler comme phénomène, avec flèche de conclusion."},
+"Q2": {"C1": "Écrit v = c·Δf/(2fE) avant le calcul.", "C2": "Garde fE en GHz au lieu de Hz.", "C3": "Obtient v0 ≈ 3,0×10^10 m/s à partir de fE en GHz."},
+"Q3": {"C1": "Pose système, référentiel galiléen et bilan du poids seul.", "C2": "Applique la 2e loi de Newton et écrit a = g.", "C3": "Écrit ay = −2g : facteur 2 introduit à tort."},
+"Q4": {"C1": "Primitive a en vx = C1 et vy = −g·t + C2.", "C2": "Donne v0·cos α et v0·sin α comme coordonnées.", "C3": "Justifie les constantes par le résultat voulu, raisonnement circulaire.", "C4": "Écrit y = −g·t² : facteur ½ oublié.", "C5": "Écrit x(0) = 0 et y(0) = h comme conditions initiales."},
+"Q5": {"C1": "Élimine t avec t = x/(v0·cos α).", "C2": "Écrit le terme en x² sans facteur ½.", "C3": "Écrit sin α/cos α = tan α et l'applique."},
+"Q6": {"C1": "Cite v0 comme paramètre réglable par la joueuse.", "C2": "Cite α comme paramètre réglable par la joueuse."},
+"Q7": {"C1": "Suppose le trou atteint : raisonnement circulaire.", "C2": "Écrit h en cm : unité incohérente.", "C3": "Recopie d = 105 m au lieu de 150 m.", "C4": "Obtient y(150) ≈ −285 m à partir de son expression.", "C5": "Interprète y négatif comme passage au-dessus du trou.", "C6": "Conclut slam dunk raté."}
+},
+"reports_erreur": ["Q2.C3", "Q5.C2", "Q7.C4"],
+"ajustement": null}
+,
+{"eleve_id": "E017", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "1) Effet Doppler (pcq décalage de fréq).",
+"Q2": "2) dc v = c·Δf/(2fE)\nfE = 21,125 GHz\nR : v0 ≈ 3,0.10^9 m/s",
+"Q3": "3) Système balle, référentiel terrestre galiléen, bilan des forces : poids seul.\n2e loi : m·a = m·g dc a = g.\nR : ax = 0 ; ay = −g",
+"Q4": "4) vx = C1 ; vy = g·t + C2 dc\nCoordonnées de v0 : v0·cos α et v0·sin α\nDonc vx = v0·cos α et vy = v0·sin α\nx = v0·cos α·t ; y = 4,9·t² + 30·sin39·t + h\nx(0) = 0 ; y(0) = h",
+"Q5": "5) t = x/(v0·cos α) dc\ny = ½·g·x²/(v0·cos α)² + x·tan α + h\nsin α/cos α = tan α",
+"Q6": "",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler avec une justification abrégée."},
+"Q2": {"C1": "Écrit v = c·Δf/(2fE) en début de calcul.", "C2": "Garde fE en GHz au lieu de Hz.", "C3": "Donne v0 ≈ 3,0.10^9 m/s : puissance de 10 erronée."},
+"Q3": {"C1": "Indique système, référentiel galiléen et bilan du poids seul.", "C2": "Applique la 2e loi de Newton et écrit a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Écrit vy = g·t + C2 : signe de g inversé.", "C2": "Écrit les coordonnées v0·cos α et v0·sin α.", "C3": "Passe à la conclusion sans écrire les constantes.", "C4": "Mélange valeurs numériques et lettres, sans expression finale.", "C5": "Écrit x(0) = 0 et y(0) = h comme conditions initiales."},
+"Q5": {"C1": "Élimine t avec t = x/(v0·cos α).", "C2": "Écrit le terme en x² issu de son signe erroné.", "C3": "Écrit sin α/cos α = tan α."},
+"Q6": {},
+"Q7": {}
+},
+"reports_erreur": ["Q5.C2"],
+"ajustement": "Q6 et Q7 non traitées : la fiche ne liste aucun critère pour ces questions, justifications vides."},
+
+{"eleve_id": "E018", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "1. On a l'Effet Doppler, je pense.",
+"Q2": "2. On sait que Δf = 2fE·v/c, il me semble que v = c·(−Δf)/(2fE).\nfE = 21,125 x 10^9 Hz\nv = 3,00 x 10^8 x (−4225) / (2 x 21,125 x 10^9) => v = −30 m/s, je pense que v0 ≈ 30 m/s",
+"Q3": "3. Il n'y a pas d'autre force, c'est comme ça.\nOn a m·a = −m·g\n=> ax = 0 ; ay = −g",
+"Q4": "4. On a a = (0 ; −g) => Primitivation de a => vx = C1 ; vy = −g·t + C2\nCoordonnées : v0x = v0·cos α ; v0y = −v0·sin α (je pense)\nDonc C1 = v0·cos α et C2 = −v0·sin α.\nOn a x = v0·cos α·t et y = −½·g·t² − v0·sin α·t + C3\nCar le vent est nul, donc C3 = 0.",
+"Q5": "5. On a t = x/v0 (je pense) => y = −½·g·x²/v0² − v0·sin α·x/v0 + h\n=> y = −½·g·x²/v0² − x·tan α + h",
+"Q6": "6. Je pense que la joueuse peut jouer sur v0 et sur α.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit l'Effet Doppler, en restant hésitant."},
+"Q2": {"C1": "Ajoute un signe moins dans l'expression de v.", "C2": "Écrit fE converti en Hz : 21,125 x 10^9 Hz.", "C3": "Donne v0 ≈ 30 m/s, en hésitant."},
+"Q3": {"C1": "Affirme que seul le poids agit, sans argument.", "C2": "Écrit m·a = −m·g : erreur de signe.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Primitive a en vx = C1 et vy = −g·t + C2.", "C2": "Donne v0y = −v0·sin α : erreur de signe.", "C3": "Conclut les constantes sans argument.", "C4": "Écrit x et y par primitivation avec son signe faux.", "C5": "Justifie la constante C3 par un argument sans rapport."},
+"Q5": {"C1": "Écrit t = x/v0 au lieu de x/(v0·cos α).", "C2": "Écrit −½·g·x²/v0² issu de son t erroné.", "C3": "Écrit −x·tan α : erreur de signe."},
+"Q6": {"C1": "Cite v0 comme paramètre réglable.", "C2": "Cite α comme paramètre réglable."},
+"Q7": {}
+},
+"reports_erreur": ["Q4.C4", "Q5.C2"],
+"ajustement": "Q7 non traitée : la fiche ne liste aucun critère pour cette question, justifications vides."},
+
+{"eleve_id": "E019", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "Question 1 : Effet Doppler.",
+"Q2": "Question 2 : v = c·Δf/fE\nfE = 21,125 GHz\nv0 = 3,00×108 × 4225 / 21,125×109 = 60,0000 m/s",
+"Q3": "Question 3 : Système : balle ; référentiel terrestre galiléen ; bilan des forces (poids seul).\n2e loi : m·a = m·g/2\nax = 0 ; ay = +g",
+"Q4": "Question 4 : vx = 0 ; vy = 9,81·t + C2\nCoordonnées : v0·cos α et v0·sin α\nConstantes : la vitesse du doc 3 n'a pas de rapport.\nx = v0·cos α·t ; y = −½·g·t² + v0·sin α·t\ny(0) = 0",
+"Q5": "Question 5 : y = −4,905·x²/(60·cos 39)² + 0,81·x",
+"Q6": "",
+"Q7": "Question 7 : Doc 3 : masse 46 g, pas de condition.\nDonnées : h = 0,030 m et d = 150 m.\ncos²39 = 0,6039558 ; tan 39 = 0,8097840\ny(150) = −9,81×150²/(2×60²×0,6039558) + 150×0,8097840 ≈ 70,7 m\nDonc la balle passe au-dessus du trou.\nSlam dunk raté."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Effet Doppler sous Question 1."},
+"Q2": {"C1": "Écrit v = c·Δf/fE : facteur 2 oublié.", "C2": "Garde fE en GHz dans la définition.", "C3": "Donne v0 = 60,0000 m/s : trop de chiffres significatifs."},
+"Q3": {"C1": "Pose système, référentiel et bilan du poids seul.", "C2": "Écrit m·a = m·g/2 : facteur oublié.", "C3": "Donne ay = +g : signe inversé."},
+"Q4": {"C1": "Écrit vy = 9,81·t + C2 : expression mixte.", "C2": "Écrit les coordonnées v0·cos α et v0·sin α.", "C3": "Donne des constantes sans rapport avec la question.", "C4": "Écrit x et y avec −½·g·t² et v0·sin α·t.", "C5": "Écrit y(0) = 0 au lieu de y(0) = h."},
+"Q5": {"C1": "Passe directement à la conclusion sans éliminer t.", "C2": "Écrit le terme en x² avec v0 = 60 m/s.", "C3": "Mélange chiffres et lettres sans expression littérale."},
+"Q6": {},
+"Q7": {"C1": "Donne une condition sans rapport avec la question.", "C2": "Écrit h = 0,030 m et d = 150 m.", "C3": "Recopie cos²39 avec 7 chiffres significatifs.", "C4": "Obtient y(150) ≈ 70,7 m à partir de v0 = 60 m/s.", "C5": "Interprète y positif comme passage au-dessus.", "C6": "Conclut slam dunk raté."}
+},
+"reports_erreur": ["Q5.C2", "Q7.C4"],
+"ajustement": "Q6 non traitée : la fiche ne liste aucun critère pour cette question, justifications vides."}
+,
+{"eleve_id": "E020", "exercice_id": "slam-dunk-au-golf",
+"reponses": {
+"Q1": "1.1 Rép : Effet Doppler (d'après le doc 1).",
+"Q2": "1.2 Rép : v0 ≈ 30 m/s",
+"Q3": "1.3 Données : système la balle, référentiel terrestre galiléen (cf. document 1), bilan : poids seul.\n2e loi de Newton : m·a = m·g => a = g\nRép : ax = 0 ; ay = −g",
+"Q4": "1.4 Données : cf. doc 2\n- primitive de a : vx = C1 ; vy = −g·t + C2\n- coordonnées de v0 : v0·cos α et v0·sin α\n- vx(0) = v0·cos α donc C1 = v0·cos α ; vy(0) = v0·sin α donc C2 = v0·sin α (conditions initiales sur la vitesse)\n- x = v0·cos α·t ; y = −½·g·t² + v0·sin α·t + C3\n- x(0) = 0 ; y(0) = h donc C3 = h",
+"Q5": "1.5 - t = x/(v0·cos α) (d'après le doc 3)\n- y = −½·g·x²/(v0·cos α)² + v0·sin α·x/(v0·cos α) + h\n- sin α/cos α = tan α donc y = −½·g·x²/(v0·cos α)² + x·tan α + h",
+"Q6": "1.6 Rép : v0 et α (cf. document 2).",
+"Q7": "1.7 Condition : y(d) = 0 (ou portée = d).\nDonnées : h = 0,030 m ; d = 150 m ; α = 39° ; v0 = 30 m/s.\nCalculatrice en degrés.\nRép : y(150) ≈ −82 m\ny < 0 donc ça ne passe pas (cf. doc 1).\nDonc slam dunk raté."
+},
+"justifications": {
+"Q1": {"C1": "Donne Effet Doppler avec citation du document 1."},
+"Q2": {"C1": "Donne seulement le résultat, sans relation écrite.", "C2": "Ne convertit pas fE : aucune démarche écrite.", "C3": "Donne Rép : v0 ≈ 30 m/s sans démarche."},
+"Q3": {"C1": "Pose système, référentiel et bilan du poids seul.", "C2": "Écrit la 2e loi de Newton avec a = g.", "C3": "Donne ax = 0 ; ay = −g."},
+"Q4": {"C1": "Donne la primitive de a en vx et vy.", "C2": "Écrit v0·cos α et v0·sin α comme coordonnées.", "C3": "Détermine les constantes avec vx(0) et vy(0).", "C4": "Écrit x et y par primitivation de v.", "C5": "Pose x(0) = 0 et y(0) = h comme conditions initiales."},
+"Q5": {"C1": "Élimine t avec t = x/(v0·cos α).", "C2": "Écrit le terme en x² correct.", "C3": "Écrit sin α/cos α = tan α."},
+"Q6": {"C1": "Cite v0 comme paramètre réglable.", "C2": "Cite α comme paramètre réglable."},
+"Q7": {"C1": "Pose la condition y(d) = 0, soit portée = d.", "C2": "Donne h = 0,030 m et d = 150 m.", "C3": "Précise calculatrice en degrés.", "C4": "Obtient y(150) ≈ −82 m.", "C5": "Justification incomplète : l'interprétation n'est pas expliquée.", "C6": "Conclut slam dunk raté."}
+},
+"reports_erreur": [],
+"ajustement": null}
+]
