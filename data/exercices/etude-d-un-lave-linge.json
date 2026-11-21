@@ -1,0 +1,610 @@
+{
+ "id": "etude-d-un-lave-linge",
+ "titre": "Étude d'un lave-linge",
+ "source": "Labolycée — Bac 2026 Métropole J1, exercice 1 (question Q13 du sujet écartée : erreur dans la figure)",
+ "discipline": "physique",
+ "theme": "Gaz parfait ; statique des fluides ; circuit RC ; transferts thermiques",
+ "points_total": 11.0,
+ "contexte": "Cuve cubique de côté a = 60,0 cm (Vc = a³), test : remplissage à moitié ; débit d'eau Dv = 12×10^−3 m³·min−1. Chambre de compression cylindrique de rayon r = 3,0 cm reliée au bas de la cuve ; volume d'air initial V0 = 0,50 L à P0 = 1,01×10^5 Pa ; à l'arrêt du remplissage, hauteur d'eau dans la chambre h = 5,0 mm et pression P2 ; air gaz parfait à température constante (20 °C). Volume d'un cylindre V = π·R²·H. g = 9,81 N·kg−1 ; ρeau = 1,0×10^3 kg·m−3. Statique des fluides : P(z) + ρ·g·z = constante ; points A (surface de l'eau dans la cuve, à a/2) et B (surface de l'eau dans la chambre, à h). Cycle normal : ΔP = 150 Pa. Temporisateur : E = 4,5 V, R, C, interrupteur position 1 (charge) et 2 (décharge) ; le comparateur déclenche quand uR = E/3 ; C = 4,70 mF ; résistances disponibles 470 Ω, 5,0 kΩ, 100 kΩ ; durée voulue ≈ 30 s ; courbe de décharge (figure 3). Chauffage de Veau = 5,7 L de 20 °C à 30 °C, ceau = 4,18×10^3 J·kg−1·K−1, Pél = 2 kW intégralement transmis (Φ = Pél). Flux Φ = hc·S·(θthermo − θeau) ; sans brassage hc = 1,0×10^3, avec brassage 4,0×10^3 W·m−2·K−1 ; S = 0,020 m². Figures 4 et 5 : simulation (avec brassage) de la température de l'eau (30 °C atteints en 120 s sans tartre, 140 s avec 2 mm de tartre) et du thermoplongeur (≈ 56 °C à 120 s sans tartre).",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Exprimer la durée Δt1 pour remplir la cuve à moitié en fonction de Dv et a, puis la calculer en minutes.",
+   "corrige": "Δt1 = (a³/2)/Dv = 0,600³/(2 × 12×10^−3) = 9 min.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Δt1 = a³/(2Dv)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "a converti en mètres."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Δt1 = 9 min."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Garde a = 60,0 cm et obtient 9×10^6 min."
+    },
+    {
+     "critere": "C1",
+     "desc": "Oublie le facteur ½ (18 min)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Justifier que la pression augmente dans la chambre de compression lors du remplissage.",
+   "corrige": "L'eau qui monte réduit le volume de l'air ; à quantité et température constantes, P·V = constante (Boyle-Mariotte) donc P augmente.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Volume d'air diminue."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "P·V = constante à n et T fixés : P augmente."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Dit que la pression augmente car la température augmente."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Exprimer le volume V2 de l'air à l'arrêt du remplissage en fonction de V0, r et h.",
+   "corrige": "V2 = V0 − π·r²·h.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "V2 = V0 − π r² h."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "V2 = V0 + π r² h."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Exprimer P2 puis montrer que ΔP = P2 − P0 = P0·π·r²·h/(V0 − π·r²·h).",
+   "corrige": "P0·V0 = P2·V2 donc P2 = P0·V0/(V0 − πr²h) ; ΔP = P0·[V0/(V0 − πr²h) − 1] = P0·πr²h/(V0 − πr²h).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "P2 = P0·V0/(V0 − πr²h)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "Mise au même dénominateur menant à l'expression de ΔP."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit P2 = P0·V2/V0."
+    },
+    {
+     "critere": "C2",
+     "desc": "Erreur de signe dans la soustraction."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer ΔP lors du test et commenter par rapport à un cycle normal (ΔP = 150 Pa).",
+   "corrige": "πr²h = π × (3,0×10^−2)² × 5,0×10^−3 = 1,4×10^−5 m³ ; ΔP = 1,01×10^5 × 1,4×10^−5/(0,50×10^−3 − 1,4×10^−5) ≈ 2,9×10^3 Pa, bien supérieur à 150 Pa : en cycle normal la cuve est beaucoup moins remplie.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Conversions (V0 en m³, r et h en m)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "ΔP ≈ 2,9×10^3 Pa."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Bien plus que 150 Pa : cuve moins remplie en cycle normal."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Garde V0 = 0,50 (L) avec r en m."
+    },
+    {
+     "critere": "C3",
+     "desc": "Ne commente pas l'écart."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Retrouver la valeur de ΔP à l'aide de la loi fondamentale de la statique des fluides entre A et B.",
+   "corrige": "ΔP = PB − PA = ρ·g·(zA − zB) = ρ·g·(a/2 − h) = 1,0×10^3 × 9,81 × (0,30 − 0,005) ≈ 2,9×10^3 Pa.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "ΔP = ρ·g·(zA − zB) avec zA − zB = a/2 − h."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "≈ 2,9×10^3 Pa."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend zA − zB = a (60 cm)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Déterminer le volume d'eau contenu dans la cuve en fonctionnement normal (ΔP = 150 Pa).",
+   "corrige": "H = ΔP/(ρg) = 150/(1,0×10^3 × 9,81) = 1,5×10^−2 m ; Veau = a²·H = 0,600² × 1,5×10^−2 ≈ 5,5×10^−3 m³ = 5,5 L.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Hauteur d'eau H ≈ 1,5 cm."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Veau ≈ 5,5 L."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule H = ρ·g/ΔP."
+    },
+    {
+     "critere": "C2",
+     "desc": "Utilise a³ au lieu de a²·H."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que uC + R·C·duC/dt = E lors de la charge.",
+   "corrige": "Loi des mailles E = uR + uC ; loi d'Ohm uR = R·i ; i = C·duC/dt ; d'où E = RC·duC/dt + uC.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Loi des mailles et loi d'Ohm."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "i = C·duC/dt."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Équation obtenue."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "i = C·uC."
+    },
+    {
+     "critere": "C1",
+     "desc": "E = uR − uC."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Avec uC(t) = A·(1 − e^(−t/τ)), déterminer l'expression de A.",
+   "corrige": "Quand t → ∞ le condensateur est chargé : uC = E = A, donc A = E.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Régime permanent (t → ∞) ou report dans l'équation."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "A = E."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "A = −E."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q10",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "En déduire que uR(t) = E·e^(−t/τ).",
+   "corrige": "uR = E − uC = E − E(1 − e^(−t/τ)) = E·e^(−t/τ).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "raisonnement",
+     "attendu": "uR = E − uC puis simplification."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit uR = uC − E."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q11",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Montrer que la date de fin de temporisation vaut tseuil = τ·ln 3.",
+   "corrige": "E·e^(−tseuil/τ) = E/3 donc e^(−tseuil/τ) = 1/3, −tseuil/τ = −ln 3, tseuil = τ ln 3.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "E·e^(−tseuil/τ) = E/3."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Passage au logarithme : tseuil = τ ln 3."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Obtient tseuil = τ/ln 3 ou τ·ln(1/3)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q12",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la résistance à utiliser (parmi 470 Ω, 5,0 kΩ, 100 kΩ) pour une temporisation voisine de 30 s avec C = 4,70 mF.",
+   "corrige": "R = Δt2/(C·ln 3) = 30/(4,70×10^−3 × ln 3) ≈ 5,8×10^3 Ω : on choisit R2 = 5,0 kΩ.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "R = Δt2/(C·ln 3)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "R ≈ 5,8 kΩ."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Choix de R2 = 5,0 kΩ."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Oublie la conversion des mF."
+    },
+    {
+     "critere": "C3",
+     "desc": "Choisit 100 kΩ."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q14",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Déterminer graphiquement la constante de temps τexp du circuit lors de la décharge (figure 3) et commenter.",
+   "corrige": "Tangente à l'origine (ou 37 % de la valeur initiale) : τexp ≈ 24 à 26 s ; Δt2 = τ ln 3 ≈ 26 à 29 s, conforme aux 30 s visées (RC = 23,5 s).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "τexp ≈ 25 s (méthode explicitée)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Cohérent avec RC et la temporisation voulue."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise 63 % de la valeur initiale pour une décharge."
+    }
+   ],
+   "tolerances": [
+    "Toute méthode graphique correcte acceptée (le sujet présentait une ambiguïté sur le signe de uR)."
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "Q15",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Nommer les trois modes de transfert thermique et indiquer celui qui peut être négligé lors du chauffage de l'eau.",
+   "corrige": "Conduction, convection, rayonnement ; le rayonnement est négligeable (température du thermoplongeur trop basse).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Les trois modes."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Rayonnement négligé."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Néglige la convection alors que l'eau est brassée."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q16",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Montrer que le transfert thermique nécessaire pour chauffer l'eau de 20 °C à 30 °C vaut environ 0,24 MJ.",
+   "corrige": "Q = ρ·V·c·Δθ = 1,0×10^3 × 5,7×10^−3 × 4,18×10^3 × 10 ≈ 2,4×10^5 J = 0,24 MJ.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Q = m·c·Δθ avec m = ρ·V."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Q ≈ 0,24 MJ."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Garde V = 5,7 (L) avec ρ en kg·m−3."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q17",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Calculer la durée de fonctionnement du thermoplongeur Δt3 en minutes.",
+   "corrige": "Δt3 = Q/Pél = 2,4×10^5/2×10^3 ≈ 1,2×10^2 s ≈ 2 min.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Δt3 = Q/P."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "≈ 2 min."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule P/Q."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q18",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Déterminer la température du thermoplongeur, avec et sans brassage, quand l'eau atteint 30 °C.",
+   "corrige": "θthermo = θeau + Φ/(hc·S) : avec brassage 30 + 2×10^3/(4,0×10^3 × 0,020) = 55 °C ; sans brassage 30 + 100 = 130 °C.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "θthermo = θeau + Φ/(hc·S)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Avec brassage ≈ 55 °C."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Sans brassage ≈ 130 °C."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie d'ajouter θeau."
+    },
+    {
+     "critere": "C2",
+     "desc": "Inverse les coefficients avec/sans brassage."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q19",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "À l'aide des figures 4 et 5, déterminer la durée de chauffage sans tartre puis la température atteinte par le thermoplongeur, et comparer à Q18.",
+   "corrige": "120 s pour passer de 20 à 30 °C sans tartre ; à 120 s, θthermo ≈ 56 °C, proche des 55 °C calculés.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Durée ≈ 120 s puis θthermo ≈ 56 °C."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Cohérent avec la valeur avec brassage de Q18."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Lit la courbe « avec tartre »."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q20",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "À l'aide de la figure 4, montrer que le tartre augmente la consommation énergétique d'environ 15 %.",
+   "corrige": "Avec tartre 140 s au lieu de 120 s : 140/120 ≈ 1,17 (120 × 1,15 = 138 s) ; à puissance constante E = P·Δt augmente d'environ 15 %.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "lecture",
+     "attendu": "Durées 120 s et 140 s."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "E = P·Δt à P constante : augmentation ≈ 15 %."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Compare les températures au lieu des durées."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

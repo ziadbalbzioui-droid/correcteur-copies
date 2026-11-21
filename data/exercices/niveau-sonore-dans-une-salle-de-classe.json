@@ -1,0 +1,205 @@
+{
+ "id": "niveau-sonore-dans-une-salle-de-classe",
+ "titre": "Niveau sonore dans une salle de classe",
+ "source": "Labolycée — Bac 2026 Métropole J2 (sujet SI, partie sciences physiques), exercice A",
+ "discipline": "physique",
+ "theme": "Intensité sonore",
+ "points_total": 5.0,
+ "contexte": "Niveau ambiant Lamb = 35 dB quand les élèves sont silencieux. Voix de l'enseignante : 70 dB à 1,0 m. I0 = 1,0×10^−12 W·m−2 ; L = 10·log(I/I0) ; source ponctuelle : I = k/d². Dernier rang à 8,0 m. La voix est audible si son niveau dépasse de 15 dB celui du bruit ambiant. Bavardages : surplus d'intensité Ibavardage = 1,0×10^−8 W·m−2 qui s'ajoute au bruit ambiant de 35 dB.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que l'intensité sonore reçue à 1,0 m de l'enseignante vaut I1m = 1,0×10^−5 W·m−2.",
+   "corrige": "I = I0·10^(L/10) = 1,0×10^−12 × 10^7 = 1,0×10^−5 W·m−2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Inversion de la relation : I = I0·10^(L/10)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "I1m = 1,0×10^−5 W·m−2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Écrit I = I0·10^L ou I = 10·log(L)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Erreur de puissance : 1,0×10^−6."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "En déduire que l'intensité sonore à 8,0 m vaut environ I8m = 1,6×10^−7 W·m−2.",
+   "corrige": "I ∝ 1/d² : distance multipliée par 8, intensité divisée par 64 : I8m = 1,0×10^−5/64 = 1,6×10^−7 W·m−2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Intensité divisée par d² (facteur 8² = 64)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "I8m ≈ 1,6×10^−7 W·m−2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Divise par 8 seulement (1,3×10^−6)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Multiplie par 64."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Rappeler comment se nomme ce type d'atténuation sonore.",
+   "corrige": "Atténuation géométrique.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "connaissance",
+     "attendu": "Atténuation géométrique."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Atténuation par absorption."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "Montrer que le niveau de la voix à 8,0 m vaut environ 52 dB et conclure sur l'audibilité au dernier rang quand les élèves sont silencieux.",
+   "corrige": "L8m = 10 log(1,6×10^−7/1,0×10^−12) ≈ 52 dB ; 52 − 35 = 17 dB > 15 dB : la voix est audible.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "L8m ≈ 52 dB."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Écart 52 − 35 = 17 dB comparé à 15 dB."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Voix audible au dernier rang."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule 10 log(I8m) sans diviser par I0."
+    },
+    {
+     "critere": "C2",
+     "desc": "Compare 52 dB à 15 dB seulement."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Montrer que le bruit ambiant et les bavardages représentent une intensité totale d'environ 1,3×10^−8 W·m−2.",
+   "corrige": "Les intensités s'additionnent : Itot = I0·10^3,5 + 1,0×10^−8 = 3,2×10^−9 + 1,0×10^−8 ≈ 1,3×10^−8 W·m−2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Ce sont les intensités qui s'additionnent (pas les niveaux)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "Itot ≈ 1,3×10^−8 W·m−2."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Additionne les niveaux en décibels."
+    },
+    {
+     "critere": "C2",
+     "desc": "Oublie l'intensité du bruit ambiant de 35 dB."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "L'enseignante ne change pas son niveau d'intensité sonore. Déterminer si l'élève du dernier rang peut encore suivre le cours.",
+   "corrige": "Ltot = 10 log(1,3×10^−8/1,0×10^−12) ≈ 41 dB ; 52 − 41 = 11 dB < 15 dB : l'élève ne peut plus suivre correctement.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "Ltot ≈ 41 dB."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Écart de 11 dB < 15 dB : cours plus suivi correctement."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule Ltot = 35 + 40 = 75 dB."
+    },
+    {
+     "critere": "C2",
+     "desc": "Conclut que c'est audible sans comparer à 15 dB."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "id": "la-depollution-par-les-plantes-pour-extraire-du-nickel",
+ "titre": "La dépollution par les plantes pour extraire du nickel",
+ "source": "Labolycée — Bac 2026 Centres étrangers 1 J1, exercice 2",
+ "discipline": "chimie",
+ "theme": "Oxydoréduction ; électrolyse",
+ "points_total": 5.0,
+ "contexte": "Photosynthèse : CO2 et eau transformés en glucose C6H12O6 et dioxygène grâce à la lumière ; couples O2(g)/H2O(ℓ) et CO2(g)/C6H12O6(aq). Phyllanthus rufuschaneyi : jusqu'à 12,7 % de nickel en masse dans la plante séchée ; jusqu'à 1,0 kg de plante séchée récolté sur 100 m². Électrolyse : Ni2+(aq) + 2e− → Ni(s) à une électrode (montage figure 1). e = 1,6×10^−19 C ; NA = 6,02×10^23 mol−1 ; F = 96 500 C·mol−1 ; M(Ni) = 58,7 g·mol−1 ; Q = I·Δt ; I = 2,0 A ; pas de réaction parasite. Batterie Li-NMC 622 : électrode à 60 % de nickel en masse, mélectrode = 0,53 kg ; 1 ha = 1,0×10^4 m² ; pertes de 45 % du nickel entre extraction et purification.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Écrire les demi-équations électroniques des couples mis en jeu lors de la photosynthèse.",
+   "corrige": "6 CO2 + 24 H+ + 24 e− = C6H12O6 + 6 H2O ; 2 H2O = O2 + 4 H+ + 4 e−.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Demi-équation CO2/C6H12O6 équilibrée."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Demi-équation O2/H2O équilibrée."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Charges équilibrées avec H+ et e− (nombre d'électrons correct)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie les H+ dans la demi-équation du glucose."
+    },
+    {
+     "critere": "C3",
+     "desc": "Écrit 12 électrons au lieu de 24."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "En déduire l'équation de la réaction de photosynthèse.",
+   "corrige": "6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Combinaison des demi-équations (×1 et ×6) pour éliminer les électrons."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "equation",
+     "attendu": "Équation bilan simplifiée correcte."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Laisse des H+ et des électrons dans le bilan."
+    },
+    {
+     "critere": "C2",
+     "desc": "Coefficients faux (CO2 + H2O → C6H12O6 + O2)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Nommer la forme d'énergie produite lors de la photosynthèse.",
+   "corrige": "Énergie chimique (stockée dans le glucose).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Énergie chimique."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Énergie lumineuse ou thermique."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Déterminer la masse maximale de nickel récupérée sur un terrain de 100 m².",
+   "corrige": "m = 0,127 × 1,0 kg ≈ 0,13 kg.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "12,7 % de la masse de plante séchée."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "m ≈ 0,13 kg."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Calcule 12,7 kg."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Indiquer s'il s'agit d'une oxydation ou d'une réduction : Ni2+ + 2e− → Ni.",
+   "corrige": "Réduction : l'oxydant Ni2+ capte des électrons.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Réduction (gain d'électrons)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oxydation."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.75,
+   "textuel": false,
+   "enonce": "Reproduire un schéma simplifié du montage d'électrolyse et indiquer le sens des électrons, le sens conventionnel du courant et le dépôt de nickel.",
+   "corrige": "Électrons sortant de la borne − du générateur vers l'électrode où se fait la réduction (cathode, dépôt de nickel) ; courant en sens inverse des électrons à l'extérieur de l'électrolyseur.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Sens des électrons vers l'électrode reliée au pôle −."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Sens conventionnel du courant opposé à celui des électrons."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Dépôt de nickel sur l'électrode où arrivent les électrons (réduction)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Place le dépôt à l'anode."
+    },
+    {
+     "critere": "C2",
+     "desc": "Courant et électrons dans le même sens."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Déterminer la durée de l'électrolyse permettant de purifier 1,3×10^2 g de nickel (I = 2,0 A).",
+   "corrige": "n(Ni) = 130/58,7 = 2,2 mol ; n(e−) = 2·n(Ni) = 4,4 mol ; Q = n(e−)·F = I·Δt donc Δt = 4,4 × 96 500/2,0 ≈ 2,1×10^5 s ≈ 59 h.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "n(Ni) ≈ 2,2 mol."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "n(e−) = 2 n(Ni)."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Δt = n(e−)·F/I."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Δt ≈ 2,1×10^5 s (≈ 59 h)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Oublie le facteur 2 et trouve ≈ 30 h."
+    },
+    {
+     "critere": "C3",
+     "desc": "Calcule Δt = I/(n·F)."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q8",
+   "points": 0.25,
+   "textuel": true,
+   "enonce": "Commenter la durée de l'électrolyse et proposer une solution pour la réduire.",
+   "corrige": "Durée très longue ; on peut augmenter l'intensité du courant.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Durée longue et solution : augmenter I."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Propose de diminuer l'intensité."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q9",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Calculer le nombre de batteries qu'on pourrait produire avec le nickel extrait de 1 000 hectares de plantes séchées. Commenter. (Résolution de problème)",
+   "corrige": "Après 45 % de pertes : 0,55 × 0,127 = 6,99×10^−2 kg pour 100 m² ; 1 000 ha = 1,0×10^7 m² donne 6,99×10^3 kg ; nickel par batterie : 0,60 × 0,53 = 0,318 kg ; N = 6,99×10^3/0,318 ≈ 2,2×10^4 batteries : beaucoup, mais il faut une surface polluée immense.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Masse de nickel après pertes et pour 1 000 ha (≈ 7,0×10^3 kg)."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "Nickel par batterie 0,318 kg et N ≈ 2,2×10^4."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Commentaire nuancé (grand nombre mais surface énorme)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie les pertes de 45 % (ou garde 45 %)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Utilise la masse totale de l'électrode au lieu de 60 % de celle-ci."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}
