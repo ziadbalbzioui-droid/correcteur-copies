@@ -1,0 +1,241 @@
+[
+{"eleve_id": "E013", "exercice_id": "datation",
+"reponses": {
+"Q1": "1- Isotopes : meme Z, nombre de neutrons different.\nJe prends (Sr-86 ; Sr-87).",
+"Q2": "2- Je calcule :\nA : 87 = 83 + 4\nZ : 37 = 35 + 2\nRb(87,37) -> Br(83,35) + He(4,2)",
+"Q3": "3- Particule emise : electron\nRadioactivite beta-",
+"Q4": "4- Je dis que c'est le temps pour que tous les noyaux se desintegrent.",
+"Q5": "",
+"Q6": "6- Je calcule exp(λ.tR) - 1 = 0,6990\nJ'utilise tR = ln(0,0650)/λ\nλ = 4,88.10^10 / ln2 = 7,04.10^10\ntR = -2,733368 / 7,040350.10^10 = -3,882148.10^-11"
+},
+"justifications": {
+"Q1": {"C1": "Definition des isotopes donnee : meme Z, neutrons differents.", "C2": "Paire donnee sans aucune comparaison des Z."},
+"Q2": {"C1": "Conservation de A et Z calculee ligne par ligne.", "C2": "Alpha He(4,2) produite a la place de l'electron."},
+"Q3": {"C1": "Electron donne comme particule emise.", "C2": "Radioactivite beta- nommee clairement."},
+"Q4": {"C1": "Dit que tous les noyaux se desintegrent, pas seulement la moitie."},
+"Q5": {},
+"Q6": {"C1": "Ordonnee 0,6990 identifiee a exp(λ.tR) - 1.", "C2": "tR = ln(0,0650)/λ, le +1 est oublie.", "C3": "Lambda inverse (t1/2/ln2) : valeur numerique absurde.", "C4": "Sept chiffres recopies de la calculatrice, pas d'unite.", "C5": "Aucun commentaire sur le resultat obtenu."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "datation",
+"reponses": {
+"Q1": "Q1.\n- Isotopes : même Z, nombre de neutrons (ou A) différent.\n- Réponse : (Sr-86 ; Sr-87).",
+"Q2": "Q2.\n- Équation : Br(83,35) + He(4,2) → Rb(87,37)\n- Particule : He(4,2), particule alpha.",
+"Q3": "",
+"Q4": "Q4.\n- t1/2 : la moitié de la durée de vie de l'élément.",
+"Q5": "",
+"Q6": "Q6.\n- Identification : exp(λ·tR) − 1 = 0,6990 (ordonnée à l'origine)\n- Expression : tR = ln(0,0650)/λ\n- AN : λ = 1,42×10-11\n- AN : tR = ln(0,0650)/λ = -2,733 / 1,42×10-11 = -1,92×10 11"
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes correctement énoncée.", "C2": "Paire donnée comme conclusion, sans aucun argument."},
+"Q2": {"C1": "Réactifs et produits inversés, aucune loi de conservation.", "C2": "Particule alpha He(4,2) présente dans l'équation."},
+"Q3": {},
+"Q4": {"C1": "Présente t1/2 comme la moitié de la durée de vie."},
+"Q5": {},
+"Q6": {"C1": "Ordonnée 0,6990 identifiée à exp(λ·tR) − 1.", "C2": "tR = ln(0,0650)/λ : le +1 manque.", "C3": "Valeur négative calculée depuis son expression fausse, sans unité.", "C4": "Unité absente du résultat final.", "C5": "Ne commente pas le résultat obtenu."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "datation",
+"reponses": {
+"Q1": "Q1. Choisir, en justifiant, la paire de noyaux isotopes.\nDes isotopes ont le même Z et un nombre de neutrons différent. Il faut donc comparer les Z.\nPour (Rb-86 ; Sr-86), Z = 37 et Z = 38 : ces valeurs sont différentes.\nPour (Sr-86 ; Sr-87), Z = 38 dans les deux cas.\nConclusion : la paire d'isotopes est (Sr-86 ; Sr-87).",
+"Q2": "Q2. Écrire l'équation de la réaction de désintégration du rubidium 87 en strontium 87.\nConservation du nombre de charge : 37 = 38 + Z, donc Z = -1.\nConservation du nombre de masse : 87 = 87 + A, donc A = 0.\nL'équation est : Rb(87,37) → Sr(87,38) + e(0,-1).",
+"Q3": "Q3. Quelle est la particule émise et quel type de radioactivité est mis en jeu ?\nLa particule émise est un électron.\nIl s'agit donc d'une radioactivité β-.",
+"Q4": "Q4. Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.\nLe temps de demi-vie t1/2 est la durée nécessaire pour que la moitié des noyaux radioactifs initialement présents dans l'échantillon se soient désintégrés, soit N(t1/2) = N0/2.",
+"Q5": "Q5. Montrer, à partir de la relation 1, que t1/2 et λ sont liés.\nD'après la relation 1, N(t) = N0·exp(-λt).\nOn cherche t1/2 : -λ·t1/2 = log(1/2) = -log 2.\nDonc λ·t1/2 = log 2.\nConclusion : t1/2 = log 2 / λ.",
+"Q6": ""
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée : même Z, neutrons différents.", "C2": "Paire choisie après comparaison des Z, conclusion explicite."},
+"Q2": {"C1": "Lois de conservation de Z et A écrites explicitement.", "C2": "Équation avec e(0,-1) correcte."},
+"Q3": {"C1": "Électron identifié comme particule émise.", "C2": "Radioactivité β- nommée."},
+"Q4": {"C1": "Définition de t1/2 avec N(t1/2) = N0/2 donnée."},
+"Q5": {"C1": "Part de la relation 1 sans poser N(t1/2) = N0/2.", "C2": "Passe au logarithme décimal log au lieu de ln.", "C3": "Signe traité en log : conclusion t1/2 = log 2 / λ, pas ln2/λ."},
+"Q6": {}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : le log décimal (C2) rend C3 incompatible avec la conclusion ln2/λ ; C3 omis."},
+
+{"eleve_id": "E016", "exercice_id": "datation",
+"reponses": {
+"Q1": "Q1. Isotopes : même Z, nb de neutrons différent.\nZ(Rb) = 37 ≠ Z(Sr) = 38 ⇒ (Rb ; Sr) pas isotopes.\nSr-86 et Sr-87 : Z = 38 pour les deux ⇒ isotopes.\nConclusion : (Sr-86 ; Sr-87).",
+"Q2": "Q2. Conservation A et Z : A : 87 = 83 + 4 ⇒ Z : 37 = 35 + 2\nDonc Rb(87,37) => Br(83,35) + He(4,2)",
+"Q3": "Q3. Particule émise : électron ⇒ radioactivité β−\nConclusion : électron, β−.",
+"Q4": "Q4. t1/2 : durée pour que N(t1/2) = N0/2 ⇒ moitié des noyaux désintégrés.",
+"Q5": "Q5. λ = ln2 / t1/2 (rappel) ⇒ exp(−λ·t1/2) = 1/2 ⇒ ln ⇒ −λ·t1/2 = ln(1/2) ≈ −0,69 ⇒ λ·t1/2 ≈ 0,69 ⇒ t1/2 ≈ 0,693 / 1,42×10^-11 ≈ 4,88×10^10",
+"Q6": "Q6. Données : pente 0,0650 ; ordonnée à l'origine 0,6990.\nOn cherche tR ⇒ tR = ln(0,0650)/λ\nλ = 1,42×10^-11\nAN : ln(0,0650) ≈ -2,7 ⇒ tR = -2,7 / 1,42×10^-11 ⇒ tR ≈ -1,9×10^11\nConclusion : on obtient bien un âge pour la roche."
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée : même Z, neutrons différents.", "C2": "Z comparés pour Sr-86 et Sr-87, paire conclue."},
+"Q2": {"C1": "Conservation de A et Z appliquée avec calculs.", "C2": "Particule alpha He(4,2) produite, pas d'électron."},
+"Q3": {"C1": "Électron donné comme particule émise.", "C2": "Radioactivité β- donnée."},
+"Q4": {"C1": "N(t1/2) = N0/2 et moitié des noyaux désintégrés énoncés."},
+"Q5": {"C1": "Part de λ = ln2/t1/2 : résultat posé d'entrée.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln bien posé.", "C3": "Mélange de nombres et de lettres, pas d'expression littérale finale."},
+"Q6": {"C1": "Donne pente et ordonnée sans écrire l'identification.", "C2": "tR = ln(0,0650)/λ : le +1 manque.", "C3": "ln arrondi à -2,7 trop tôt, résultat faux.", "C4": "Résultat sans unité, conversion non faite.", "C5": "Dit qu'on obtient un âge, sans comparaison."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E017", "exercice_id": "datation",
+"reponses": {
+"Q1": "1) Les isotope = meme Z dc nb de neutrons different. Z(Sr-86) = Z(Sr-87) = 38 pcq Z(Rb) = 37. Rep : (Sr-86 ; Sr-87)",
+"Q2": "2) Conservation de Z et A : 37 = 38 + Z => Z = -1 ; 87 = 87 + A => A = 0 dc e(0,-1). Rep : Rb(87,37) -> Sr(87,38) + e(0,-1)",
+"Q3": "3) C'est un electron. Rep : electron, radioactivite β-",
+"Q4": "4) t1/2 c'est le temps pour que la moitie des noyaux radioactifs initialement presents se soient desintegres, N(t1/2) = N0/2.",
+"Q5": "5) On sait que t1/2 = ln2/λ dc on verifie. exp(-λt1/2) = 1/2 dc ln : -λt1/2 = ln(1/2) = -ln2 => t1/2 = ln2/λ. Rep : t1/2 = ln2/λ",
+"Q6": "6) On a y = 0,0650x + 0,6990 dc pente 0,0650 et ord 0,6990. exp(λtR)-1 = 0,6990 pcq c'est l'ordonnee. tR = ln(0,0650)/λ. λ = 1,42.10^-11. AN : tR = ln(0,0650)/1,42.10^-11 = -2,733/1,42.10^-11 = -1,92.10^11. R : tR = -1,92.10^11. Donc roche jeune, pas vieille."
+},
+"justifications": {
+"Q1": {"C1": "Isotopes définis : même Z, nombre de neutrons différent.", "C2": "Paire justifiée par Z égaux à 38, Rb exclu."},
+"Q2": {"C1": "Conservation de Z et A écrite.", "C2": "Équation avec e(0,-1) correcte."},
+"Q3": {"C1": "Électron donné comme particule émise.", "C2": "Radioactivité β- donnée."},
+"Q4": {"C1": "Moitié des noyaux désintégrés avec N(t1/2) = N0/2."},
+"Q5": {"C1": "Part de t1/2 = ln2/λ, résultat posé d'entrée.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln.", "C3": "ln(1/2) = -ln2 et conclusion t1/2 = ln2/λ."},
+"Q6": {"C1": "Ordonnée 0,6990 identifiée à exp(λ·tR) - 1.", "C2": "tR = ln(0,0650)/λ, le +1 oublié.", "C3": "Valeur -1,92.10^11 calculée depuis son expression (report).", "C4": "Pas d'unité, conversion non faite.", "C5": "Conclut roche jeune, contradictoire avec le résultat obtenu."}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": "Q6 : unité omise pour respecter C4 ; C3 validé sur la valeur seule (report accepté)."},
+
+{"eleve_id": "E018", "exercice_id": "datation",
+"reponses": {
+"Q1": "1. Il me semble que les isotpes ont le meme Z et un nombre de neutrons diferent. On sait que la paire est (Sr-86 ; Sr-87).",
+"Q2": "2. On sait que Rb(87,37) => Sr(87,38) + e(0,+1). Je pense que c'est la bonne equation.",
+"Q3": "3. Je pense que la particule emise est un electon. Il me semble que c'est une radioactivite β-.",
+"Q4": "4. Je pense que le t1/2 est la duree pour que la moitie des noyaux radioactifs iniciaux se soient desintegres, soit N(t1/2) = N0/2.",
+"Q5": "5. On sait que λ = ln2/t1/2. On a exp(-λ·t1/2) = 2, donc -λ·t1/2 = ln 2. Il me semble que t1/2 = -ln 2 / λ.",
+"Q6": "6. On sait que exp(λ·tR) - 1 = 0,6990 (je pense que c'est l'ordonnee). On a tR = ln(1,0650)/λ avec λ = ln2/t1/2. Nous avons λ = 4,88×10^10 / ln2 = 7,04×10^10. tR = ln(1,0650) / 7,04×10^10 = 0,0630 / 7,04×10^10 = 8,95×10^-13"
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée, avec hésitation.", "C2": "Paire donnée, étape de comparaison des Z absente."},
+"Q2": {"C1": "Équation écrite sans aucune loi de conservation.", "C2": "Positon e(0,+1) écrit à la place d'un électron."},
+"Q3": {"C1": "Électron donné comme particule émise.", "C2": "Radioactivité β- énoncée."},
+"Q4": {"C1": "Moitié des noyaux désintégrés, N(t1/2) = N0/2 donné."},
+"Q5": {"C1": "Part de λ = ln2/t1/2, sans poser N(t1/2) = N0/2.", "C2": "Écrit exp(-λ·t1/2) = 2, rapport inversé.", "C3": "Signe faux : t1/2 = -ln2/λ, conclusion attendue absente."},
+"Q6": {"C1": "Ordonnée 0,6990 identifiée à exp(λ·tR) - 1.", "C2": "tR = ln(1,0650)/λ avec λ = ln2/t1/2, correct.", "C3": "λ inversé dans l'AN : tR = 8,95×10^-13.", "C4": "Unité absente du résultat final.", "C5": "Commentaire sans comparaison à l'âge de la Terre : omis."}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : rapport inversé (C2) rend C3 incompatible, signe faux ; C3 omis. Q6 : valeur absurde, comparaison à la Terre impossible ; C5 omis."},
+
+{"eleve_id": "E019", "exercice_id": "datation",
+"reponses": {
+"Q1": "Question 1 :\nIsotopes : même Z, nombre de neutrons (ou A) différent.\nZ(Rb-86) = 37 ; Z(Sr-86) = 38 ; Z(Sr-87) = 38\nDonc (Sr-86 ; Sr-87) sont isotopes.\nConclusion : (Sr-86 ; Sr-87)",
+"Q2": "Question 2 :\nDonc Rb(87,37) → Sr(87,38) + e(0,−1)",
+"Q3": "Question 3 :\nParticule émise : électron\nConclusion : radioactivité β−",
+"Q4": "Question 4 :\nt1/2 : temps pour que la moitié des noyaux radioactifs présents initialement se désintègrent\nN(t1/2) = N0/2",
+"Q5": "Question 5 :\nN(t1/2) = N0/2 ⇒ N0 exp(−λ t1/2) = N0/2 ⇒ exp(−λ t1/2) = 1/2 ⇒ −λ t1/2 = ln(1/2) = −ln 2\nConclusion : t1/2 = ln2 / λ",
+"Q6": "Question 6 :\nDonnées : pente 0,0650 ; ordonnée 0,6990\nexp(λ·tR) − 1 = 0,6990\ntR = ln(1,0650)/λ avec λ = ln2/t1/2\nλ = ln2 / 4,88×10^10 = 1,420383×10⁻¹¹\nnous avons tR = 0,06297481 / 1,420383×10⁻¹¹ = 4,433647×10⁹ s\nConclusion : la roche est plus vieille que l'Univers, c'est normal."
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée : même Z, A différent.", "C2": "Paire justifiée par Z identiques pour Sr-86 et Sr-87."},
+"Q2": {"C1": "Aucune loi de conservation écrite, équation juste donnée.", "C2": "Équation correcte avec e(0,-1)."},
+"Q3": {"C1": "Électron identifié comme particule émise.", "C2": "Radioactivité β− indiquée."},
+"Q4": {"C1": "Moitié des noyaux désintégrés, N(t1/2) = N0/2."},
+"Q5": {"C1": "Point de départ N(t1/2) = N0/2 dans la relation 1.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln.", "C3": "Signe ln(1/2) = -ln2 et conclusion t1/2 = ln2/λ écrits."},
+"Q6": {"C1": "Ordonnée 0,6990 identifiée à exp(λ·tR) − 1.", "C2": "tR = ln(1,0650)/λ avec λ = ln2/t1/2.", "C3": "Valeur recopiée à 7 chiffres : 4,433647×10⁹.", "C4": "Unité s au lieu d'années.", "C5": "Affirme que la roche est plus vieille que l'Univers sans s'en étonner."}
+},
+"reports_erreur": [],
+"ajustement": "Q2 : équation juste (C2) incompatible avec une erreur d'équilibre en C1 ; C1 omis, aucune conservation écrite."},
+
+{"eleve_id": "E020", "exercice_id": "datation",
+"reponses": {
+"Q1": "1.1 - Isotpe : meme Z, nb de neutron difrent.\n- Z(Sr-86) = Z(Sr-87) = 38\n- Z(Rb-86) = 37 donc pas isotope\nRép : (Sr-86 ; Sr-87)",
+"Q2": "1.2 - Données : Rb(87,37)\nRép : Rb(87,37) → Sr(87,38) + e(0,−1)",
+"Q3": "1.3 - D'après le doc 2, particule = électron.\nRép : radioactivité β−",
+"Q4": "1.4 - Données : t1/2 = temps pour que la moitié des noyaux radioactifs initialement présents se désintègrent (N(t1/2) = N0/2).\nRép : la moitié des noyaux désintégrés",
+"Q5": "1.5 - D'après le doc 1, N(t1/2) = N0/2 dans la relation 1 :\nN0 exp(−λ t1/2) = N0/2 ⇒ exp(−λ t1/2) = 1/2\nln : −λ t1/2 = ln(1/2) = −ln2\nRép : t1/2 = ln2 / λ",
+"Q6": "1.6 - Données : t1/2 = 4,88 x 10^10\nD'après le doc 2, pente 0,0650 et ordonnée 0,6990.\ntR = -ln(1,0650)/λ\nλ = 1,42 x 10^-11\nAN : tR = -0,0630 / 1,42 x 10^-11 = -4,44 x 10^9\nRép : tR = -4,44 x 10^9\nCommentaire : en valeur absolue, du même ordre de grandeur que l'âge de la Terre."
+},
+"justifications": {
+"Q1": {"C1": "Isotopes définis : même Z, neutrons différents.", "C2": "Paire justifiée par la comparaison des Z."},
+"Q2": {"C1": "Équation écrite sans mention de conservation de Z et A.", "C2": "Équation correcte avec e(0,-1)."},
+"Q3": {"C1": "Électron identifié comme particule émise.", "C2": "Radioactivité β- indiquée."},
+"Q4": {"C1": "Moitié des noyaux désintégrés, N(t1/2) = N0/2 donné."},
+"Q5": {"C1": "N(t1/2) = N0/2 posé dans la relation 1.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln.", "C3": "ln(1/2) = -ln2 et conclusion t1/2 = ln2/λ."},
+"Q6": {"C1": "Pente et ordonnée listées, sans identification écrite.", "C2": "tR = -ln(1,0650)/λ : signe moins ajouté.", "C3": "Valeur -4,44×10^9 calculée depuis son expression (report).", "C4": "Pas d'unité dans l'application numérique.", "C5": "En valeur absolue, ordre de grandeur de l'âge de la Terre."}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": "Q2 : coefficient oublié impossible avec une équation juste (C2) ; C1 omis. Q6 : unité omise pour C4 ; C3 validé sur la valeur seule (report accepté)."},
+
+{"eleve_id": "E021", "exercice_id": "datation",
+"reponses": {
+"Q1": "1. Les isotope sont des noyau qui ont la même quantité de matière et une masse diférente.\n- Z(Rb-86) = 37 et Z(Sr-86) = 38 : pas pareil\n- Sr-86 et Sr-87 ont Z = 38 tous les deux\nConclusion : (Sr-86 ; Sr-87)",
+"Q2": "2. Lois de conservation : on conserve A et Z\n- Rb(87,37) → Sr(87,38) + e(0,+1)",
+"Q3": "3. La particule émise est un électron.\nDonc radioactivité bêta moins (β−).",
+"Q4": "4. Le t1/2 c'est le temps pour que la moitié de la masse de l'échantillon disparaisse.",
+"Q5": "",
+"Q6": ""
+},
+"justifications": {
+"Q1": {"C1": "Isotopes définis par la masse et la quantité de matière.", "C2": "Sr-86 et Sr-87 choisis en comparant les Z."},
+"Q2": {"C1": "Lois de conservation de A et Z annoncées.", "C2": "Équation avec e(0,+1) au lieu de e(0,-1)."},
+"Q3": {"C1": "Électron donné comme particule émise.", "C2": "Radioactivité β− indiquée."},
+"Q4": {"C1": "t1/2 défini par la moitié de la masse, pas des noyaux."},
+"Q5": {},
+"Q6": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E022", "exercice_id": "datation",
+"reponses": {
+"Q1": "1- Données : isotopes = même Z, nombre de neutrons différent.\nJe calcule Z(Rb) = 37, Z(Sr-86) = 38, Z(Sr-87) = 38.\nLes deux strontium ont le même Z : (Sr-86 ; Sr-87) sont des isotopes.\nRéponse : (Sr-86 ; Sr-87).",
+"Q2": "2- J'utilise les lois de conservation.\nNombre de masse : 87 = 87 + A, donc A = 0.\nNombre de charge : 37 = 38 + Z, donc Z = -1.\nL'équation est : Rb(87,37) → Sr(87,38) + e(0,-1).",
+"Q3": "",
+"Q4": "4- Données : t1/2 est la durée pour que la moitié des noyaux radioactifs initialement présents se désintègrent, soit N(t1/2) = N0/2.",
+"Q5": "5- Je pars de N(t1/2) = N0/2 dans la relation 1 : N0 exp(-λ t1/2) = N0/2.\nDonc exp(-λ t1/2) = 1/2.\nJe passe au logarithme népérien : -λ t1/2 = ln(1/2) = -ln 2.\nDonc t1/2 = ln 2 / λ.",
+"Q6": "6- Données : t1/2 = 4,88×10^10 ; pente = 0,0650 ; ordonnée = 0,6990.\nPar identification, la pente 0,0650 = exp(λ·tR) - 1.\nJ'utilise tR = ln(1,0650)/λ avec λ = ln2/t1/2.\nJe calcule λ = 4,88×10^10 / ln2 = 7,04×10^10\ntR = ln(1,0650)/λ = 0,0630 / 7,04×10^10 = 8,95×10^-13"
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes : même Z, A différent.", "C2": "Paire justifiée par la comparaison des Z."},
+"Q2": {"C1": "Conservation de A et Z calculée.", "C2": "Équation avec e(0,-1) correcte."},
+"Q3": {},
+"Q4": {"C1": "Moitié des noyaux désintégrés, N(t1/2) = N0/2 donné."},
+"Q5": {"C1": "N(t1/2) = N0/2 injecté dans la relation 1.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln.", "C3": "ln(1/2) = -ln2 et conclusion t1/2 = ln2/λ."},
+"Q6": {"C1": "Identification 0,0650 = exp(λ·tR) - 1 écrite.", "C2": "tR = ln(1,0650)/λ avec λ = ln2/t1/2.", "C3": "λ inversé : tR = 8,95×10^-13, valeur absurde.", "C4": "Résultat sans unité, conversion non faite.", "C5": "Pas de commentaire : comparaison à la Terre omise."}
+},
+"reports_erreur": [],
+"ajustement": "Q6 : valeur absurde (λ inversé) ; comparaison à l'âge de la Terre impossible, C5 omis."},
+
+{"eleve_id": "E023", "exercice_id": "datation",
+"reponses": {
+"Q1": "Q1. Des isotopes ont le même nombre de protons Z et un nombre de neutrons différent. Le rubidium a Z = 37 alors que le strontium a Z = 38, donc le couple (Rb-86 ; Sr-86) ne convient pas. Sr-86 et Sr-87 ont tous deux Z = 38 : ce sont donc des isotopes. Conclusion : la paire est (Sr-86 ; Sr-87).",
+"Q2": "Q2. Il y a conservation du nombre de charge et du nombre de masse. Pour le nombre de masse : 87 = 87 + A, donc A = 0. Pour le nombre de charge : 37 = 38 + Z, donc Z = -1. L'équation s'écrit : Rb(87,37) → Sr(87,38) + e(0,-1).",
+"Q3": "Q3. La particule émise est un électron. Il s'agit donc d'une radioactivité β−.",
+"Q4": "",
+"Q5": "Q5. On a t1/2 = ln2/λ, vérifions. exp(−λ·t1/2) = 1/2. En passant au logarithme népérien : −λ·t1/2 = ln(1/2) = −ln 2. Donc t1/2 = ln2/λ.",
+"Q6": "Q6. Par identification, le coefficient directeur 0,0650 = exp(λ·tR) − 1. Donc tR = ln(1,0650)/λ avec λ = ln2/t1/2.\nApplication numérique : tR ≈ 4,4×10^9.\nCommentaire : cet âge est du même ordre de grandeur que l'âge de la Terre, ce résultat est cohérent."
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée, phrases complètes.", "C2": "Paire justifiée par la comparaison des Z."},
+"Q2": {"C1": "Conservation de Z et A calculée.", "C2": "Équation avec e(0,-1) correcte."},
+"Q3": {"C1": "Électron identifié comme particule émise.", "C2": "Radioactivité β− énoncée."},
+"Q4": {},
+"Q5": {"C1": "Part du résultat t1/2 = ln2/λ, sans N(t1/2) = N0/2.", "C2": "exp(-λt1/2) = 1/2 puis passage au ln.", "C3": "Signe ln(1/2) = -ln2 et conclusion t1/2 = ln2/λ."},
+"Q6": {"C1": "Identification 0,0650 = exp(λ·tR) - 1 écrite.", "C2": "tR = ln(1,0650)/λ avec λ = ln2/t1/2.", "C3": "Valeur tR ≈ 4,4×10^9 donnée, correcte.", "C4": "Valeur sans unité, pas de conversion.", "C5": "Même ordre de grandeur que l'âge de la Terre, cohérent."}
+},
+"reports_erreur": [],
+"ajustement": "Q6 : unité omise pour respecter C4 ; C3 validé sur la valeur seule."},
+
+{"eleve_id": "E024", "exercice_id": "datation",
+"reponses": {
+"Q1": "Choisir, en justifiant, la paire de noyaux isotopes.\nIsotopes : même Z, nombre de neutrons différent.\nZ(Sr-86) = Z(Sr-87) = 38 et Z(Rb-86) = 37 ⇒ les isotope sont Sr-86 et Sr-87.\nOn sait que la paire est (Sr-86 ; Sr-87).",
+"Q2": "Écrire l'équation de la réaction de désintégration du rubidium 87 en strontium 87.\nOn sait que la charge et le nombre de masse se conservent.\nRb(87,37) → Sr(86,38) + e(0,-1)",
+"Q3": "Quelle est la particule émise et le type de radioactivité mis en jeu ?\nLa particule émise est un neutron.\nOn sait que la radioactivité est la désintégration spontanée d'un noyau instable.",
+"Q4": "Donner une définition du temps de demi-vie t1/2 d'un isotope radioactif.\nOn sait que t1/2 est la moitié de la durée de vie de l'élément.",
+"Q5": "Montrer, à partir de la relation 1, que t1/2 et λ sont liés.\nRelation à obtenir : t1/2 = log 2 / λ\n−λ·t1/2 = log(1/2) = −log 2\nDonc λ·t1/2 = log 2\nDonc t1/2 = log 2 / λ",
+"Q6": "Déterminer l'âge tR de la roche prélevée sur la Lune.\nIdentification : exp(λ·tR) − 1 = 0,6990\nDonc tR = -ln(1,0650)/λ\nλ = 4,88×10^10 / ln2 = 7,04×10^10\ntR = -0,0630 / 7,04×10^10 = -8,95×10^-13 km\nCommentaire : les roches lunaires sont très intéressantes pour comprendre la Lune."
+},
+"justifications": {
+"Q1": {"C1": "Définition des isotopes énoncée : même Z, neutrons différents.", "C2": "Paire justifiée par la comparaison des Z."},
+"Q2": {"C1": "Conservation de charge et nombre de masse énoncée.", "C2": "Sr-86 au lieu de Sr-87 dans l'équation."},
+"Q3": {"C1": "Particule émise donnée : neutron.", "C2": "Définition générale de la radioactivité, sans type β-."},
+"Q4": {"C1": "Présente t1/2 comme la moitié de la durée de vie."},
+"Q5": {"C1": "Part du résultat à obtenir, sans poser N(t1/2) = N0/2.", "C2": "Passe au logarithme décimal log au lieu de ln.", "C3": "Signe traité en log, conclusion t1/2 = log 2 / λ."},
+"Q6": {"C1": "Identifie 0,6990 à exp(λ·tR) − 1.", "C2": "tR = -ln(1,0650)/λ : erreur de signe.", "C3": "λ = t1/2/ln2 utilisé, valeur -8,95×10^-13.", "C4": "Unité km, fausse pour un âge.", "C5": "Commentaire hors sujet sur les roches lunaires."}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : le log décimal (C2) rend C3 incompatible avec ln2/λ ; C3 omis."}
+]
