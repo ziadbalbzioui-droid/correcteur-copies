@@ -1,0 +1,530 @@
+[
+  {
+    "eleve_id": "E013",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1- J'utilise la 2e loi de Newton : ΣF⃗ = m·a⃗ (vecteurs).",
+      "Q3": "1- Le mobile descend donc la force va vers le bas. Résultante portée par Ox.\n2- je lis fig 3b : la droite part de v = 0,1 m/s.",
+      "Q4": "1- je calcule x = ½×4,92×0,3 = 0,738000 m",
+      "Q5": "1- je lis sur la figure 3a : x(0,3 s) ≈ 0,18 m\n2- le modele est faux puisque l'ecart existe, c'est ce qu'on voulait montrer\n3- l'ecart vient de g mal connu",
+      "Q6": "",
+      "Q7": "1- je rappelle le cours : le poids est la force de la Terre sur l'objet, P = m·g"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec les vecteurs, formule correcte.",
+        "C2": "Aucune mention de la condition de référentiel."
+      },
+      "Q3": {
+        "C1": "Justifie par le mouvement descendant, sans appliquer la loi.",
+        "C2": "Lit mal la vitesse initiale sur la figure 3b.",
+        "C3": "Affirme que la résultante est portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Oublie le carré de t : résultat 0,738 m.",
+        "C2": "Résultat à six chiffres recopiés, unité m présente."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,18 m sur la figure 3a, correct.",
+        "C2": "Justification circulaire : le modèle faux est ce qu'il fallait démontrer.",
+        "C3": "Passe directement à la conclusion, sans étape intermédiaire.",
+        "C4": "Attribue l'écart à g mal connu."
+      },
+      "Q6": {},
+      "Q7": {
+        "C1": "Aucune comparaison chiffrée, réponse hors sujet.",
+        "C2": "Aucune affirmation sur l'égalité des valeurs.",
+        "C3": "Aucune explication de l'écart proposée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Q1. ΣF⃗ = m·a⃗ (vecteurs)\nQ2. Condition : référentiel galiléen.",
+      "Q3": "Q1. Projection de la 2e loi de Newton sur Oy : ΣFy = m·ay\nQ2. Dans la modélisation, ay = 0.\nQ3. Donc la résultante est verticale.",
+      "Q4": "Q1. x = ½·ax·t\nQ2. AN : x = ½ × 4,92 × 0,3 = 0,738 m",
+      "Q5": "Q1. Lecture fig 3a : x(0,3 s) ≈ 0,18 m.\nQ2. La courbe v(t) est une droite donc le modèle est juste.\nQ3. Le modèle est faux puisque c'est ce qu'il fallait démontrer.\nQ4. Il faudrait refaire la mesure un autre jour, la météo peut jouer.",
+      "Q6": "",
+      "Q7": ""
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec les vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Écrit la projection sur Oy, ΣFy = m·ay, correcte.",
+        "C2": "Pose ay = 0 dans la modélisation, correct.",
+        "C3": "Conclut que la résultante est verticale, sans lien avec Ox."
+      },
+      "Q4": {
+        "C1": "Expression sans carré de t, donne 0,738 m.",
+        "C2": "Unité m et trois chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,18 m sur la figure 3a, correct.",
+        "C2": "Argument sur la droite faux, sans rapport avec la comparaison.",
+        "C3": "Justification circulaire, le modèle faux est à démontrer.",
+        "C4": "Commentaire hors sujet sur la météo."
+      },
+      "Q6": {},
+      "Q7": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Report d'erreur impossible : aucune valeur fausse antérieure dans sa copie ; erreur d'expression (t sans carré) donnée à la place."
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Écrire la deuxième loi de Newton. Dans le référentiel fixe du laboratoire, la somme des forces extérieures est égale à m·a⃗ : ΣF⃗ = m·a⃗. Conclusion : la deuxième loi de Newton est ainsi énoncée.",
+      "Q3": "En exploitant la modélisation, justifier que la résultante des forces est dirigée selon Ox. D'après le doc 1, ay = 0 dans la modélisation. La projection de la 2e loi de Newton sur Oy donne ΣFy = m·ay = 0. Donc la résultante n'a pas de composante sur Oy. Conclusion : la résultante est portée par Ox, car ax = 4,92 m/s² ≠ 0.",
+      "Q4": "Déterminer x à t = 0,3 s avec la modélisation. Cf. le modèle : x = ½·ax·t². Donc x = ½ × 4,92 × (0,3)² = 0,2214 m, soit x ≈ 0,22 m.",
+      "Q5": "Déterminer graphiquement la position à t = 0,3 s : cf. document 1, x ≈ 0,16 m. Donc le modèle ne décrit pas tout à fait la réalité. L'écart vient des frottements, négligés dans le modèle.",
+      "Q6": "Déterminer graphiquement l'accélération avec la figure 3b. Cf. document 2, lecture de deux points de la droite : (0 ; 0) et (0,40 s ; 1,9 m/s). Conclusion : on calcule v/t en un seul point de la figure 3a : 0,16 m / 0,30 s = 0,53 m/s, donc a = 0,53 m/s.",
+      "Q7": "La valeur obtenue est-elle exactement celle du modèle ? Non, ce n'est pas exactement la même valeur, d'après le doc 2. Donc il y a un écart."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, formule correcte.",
+        "C2": "Remplace galiléen par « fixe », terme imprécis."
+      },
+      "Q3": {
+        "C1": "Écrit la projection sur Oy, ΣFy = m·ay, correcte.",
+        "C2": "Cite ay = 0 dans la modélisation, correct.",
+        "C3": "Conclut résultante portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Donne x ≈ 0,22 m avec la formule correcte.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,16 m, graduation mal lue sur le document.",
+        "C2": "Aucune comparaison chiffrée avec la valeur du modèle.",
+        "C3": "Reste vague, pas de relation mesure-modèle énoncée.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Calcule v/t sur un seul point lu sur la figure 3a.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Résultat en m/s, unité fausse, pas m/s²."
+      },
+      "Q7": {
+        "C1": "Aucune comparaison chiffrée, passe directement au constat.",
+        "C2": "Affirme que ce n'est pas exactement la même valeur, correct.",
+        "C3": "Aucune explication avancée pour l'écart."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Condition : référentiel galiléen ⇒ ΣF⃗ = m·a⃗ (vecteurs).",
+      "Q3": "Projection de la 2e loi de Newton sur Oy ⇒ ΣFy = m·ay. ay = 0 dans la modélisation ⇒ ΣFy = 0 ⇒ pas de composante sur Oy. Conclusion : Résultante portée par Ox (ax = 4,92 ≠ 0).",
+      "Q4": "x = ½ × 4,92 × 0,3² = 0,2214 m ⇒ x ≈ 0,22 m",
+      "Q5": "Lecture graphique : x(0,3 s) ≈ 0,17 m ⇒ valeur mesurée plus petite que le modèle. Donc l'écart vient des frottements négligés dans le modèle ⇒ modèle faux, c'est bien ce qu'il fallait montrer.",
+      "Q6": "a = coefficient directeur de v(t) ⇒ v ≈ 1,9 m/s à t = 0,40 s ⇒ a = 1,9 / 0,40 = 4,75 ≈ 4,8 m/s²",
+      "Q7": "Pas exactement la même valeur ⇒ frottements. Conclusion : l'écart vient des frottements."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Projection sur Oy écrite, ΣFy = m·ay, correcte.",
+        "C2": "ay = 0 posé clairement dans la modélisation, correct.",
+        "C3": "Résultante portée par Ox concluse, correct."
+      },
+      "Q4": {
+        "C1": "Trouve x ≈ 0,22 m avec le calcul correct.",
+        "C2": "Unité seulement au résultat, pas d'étape d'application unitaire."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,17 m, graduation imprécise.",
+        "C2": "Justification circulaire : conclut que le modèle est faux.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Pose a comme coefficient directeur de v(t), correct.",
+        "C2": "Lit un seul point de la droite, sans second point.",
+        "C3": "Donne a ≈ 4,8 m/s², correct."
+      },
+      "Q7": {
+        "C1": "Conclut sans comparer les deux valeurs.",
+        "C2": "Affirme pas exactement la même valeur, correct.",
+        "C3": "Explique l'écart par les frottements, correct."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Erreur de conversion d'unité impossible (aucune conversion dans cet exercice) : C2 raté par omission, unité seulement au résultat."
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1) dc ΣF⃗ = m·a⃗ (vecteurs)\n2) Condition : référentiel galiléen",
+      "Q3": "1) pcq le mobile descend, la force va vers le bas\n2) doc 2 : accélération verticale donc ay non nul\n3) Rép : résultante verticale",
+      "Q4": "1) x = 0,5 × 4,92 × 0,3² = 0,2214 m\n2) Rép : x ≈ 0,22",
+      "Q5": "1) doc 3b : 1,4 m/s à 0,3 s\n2) ça colle pas avec le modele donc il est faux\n3) Rép : le modele est faux\n4) ecart du a g mal connu",
+      "Q6": "1) a = coefficient directeur de v(t)\n2) Lecture de deux points de la droite : (0 ; 0) et (0,40 ; 1,9)\n3) Rép : a = 4,75 m/s",
+      "Q7": "1) oui le modele est tjrs juste pcq m = 0,275 kg\n2) c'est exactement la meme valeur\n3) l'ecart vient de la masse du mobile"
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Justifie par le mouvement descendant, sans utiliser la loi.",
+        "C2": "Interprète mal le document : affirme ay non nul.",
+        "C3": "Conclut résultante verticale, pas portée par Ox."
+      },
+      "Q4": {
+        "C1": "Trouve x ≈ 0,22 avec un calcul correct, unité m dans le calcul.",
+        "C2": "Résultat final écrit sans unité, présente seulement dans le calcul."
+      },
+      "Q5": {
+        "C1": "Lit une vitesse sur la figure 3b au lieu de la position.",
+        "C2": "Justification circulaire, utilise la conclusion à démontrer.",
+        "C3": "Affirmation sans justification, aucune comparaison mesure-modèle.",
+        "C4": "Attribue l'écart à g mal connu."
+      },
+      "Q6": {
+        "C1": "Pose a comme coefficient directeur de v(t), correct.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Donne 4,75 m/s : unité m/s au lieu de m/s²."
+      },
+      "Q7": {
+        "C1": "Argument faux, la masse ne valide pas le modèle.",
+        "C2": "Affirme que c'est exactement la même valeur.",
+        "C3": "Explique l'écart par la masse du mobile."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1. On sait que ΣF⃗ = m·a⃗ (vecteurs), je pense.\n2. Condition : référentiel galiléen, il me semble.",
+      "Q3": "1. On a ay = 0 dans la modélisation ⇒ Résultante portée par Ox.",
+      "Q4": "1. On a x = ½ × 4,92 × 0,3² = 0,2214 m ⇒ il me semble x ≈ 0,22 m.",
+      "Q5": "1. Il me semble que x ≈ 0,2 m à t = 0,3 s.\n2. Il me semble que la valeur mesurée est plus petite que le modèle, donc le modèle est faux.\n3. Je pense que l'écart vient des frottements négligés.",
+      "Q6": "1. On a a = v/t, je lis v = 1,9 m/s à t = 0,40 s sur la figure 3a ⇒ a = 1,9 / 0,40² = 11,9 m/s².",
+      "Q7": "1. Il me semble que ce n'est pas exactement la même valeur, je pense."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, hésitant mais correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Donne seulement le résultat, aucune projection écrite.",
+        "C2": "Écrit ay = 0 dans la modélisation, correct.",
+        "C3": "Écrit résultante portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Trouve x ≈ 0,22 m avec la formule correcte.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Donne x ≈ 0,2 m sans lire le document.",
+        "C2": "Justification circulaire : conclut le modèle faux, à démontrer.",
+        "C3": "Dit la valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Calcule v/t sur un seul point lu sur la figure 3a.",
+        "C2": "Lit une seule valeur, lecture graphique fausse.",
+        "C3": "Donne a = 11,9 m/s², erreur de parenthèses non vue."
+      },
+      "Q7": {
+        "C1": "Conclut sans comparaison ni argument.",
+        "C2": "Affirme que ce n'est pas exactement la même valeur.",
+        "C3": "Ne compare pas au résultat de référence, aucune explication."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E019",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Question 2 :\nΣF⃗ = m·a⃗ (vecteurs)\nCondition : référentiel galiléen\nDonc la 2e loi de Newton est vérifiée.",
+      "Q3": "Question 3 :\nay = 0 dans la modélisation\nLe poids est vertical donc la force reste dans le sens du plan.\nLe mobile part de O sans vitesse, c'est une bonne base.",
+      "Q4": "Question 4 :\nx = ½ × 4,92 × 0,3² = 0,2214 m\nDonc x ≈ 0,22 m",
+      "Q5": "Question 5 :\nx ≈ 0,18 m (figure 3a)\n0,18 m < 0,22 m\nDonc la valeur mesurée est plus petite que le modèle.\nL'écart vient des frottements négligés dans le modèle.",
+      "Q6": "Question 6 :\nSur la figure 3a : v = 1,9 m/s à t = 0,40 s\na = v/t = 1,9 / 0,40 = 4,75\nDonc a ≈ 4,8 m/s²",
+      "Q7": "Question 7 :\n4,8 < 4,92 m/s²\nC'est exactement la même valeur."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Argument faux sur la force, sans projection de la loi.",
+        "C2": "Écrit ay = 0 dans la modélisation, correct.",
+        "C3": "Commentaire hors sujet, pas de résultante portée par Ox."
+      },
+      "Q4": {
+        "C1": "Donne x ≈ 0,22 m, formule et calcul corrects.",
+        "C2": "Pas de conversion requise ; unité seulement au résultat."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,18 m sur la figure 3a, correct.",
+        "C2": "Compare 0,18 m à 0,22 m, comparaison correcte.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Ne parle pas de coefficient directeur, pose v/t seulement.",
+        "C2": "Lit une seule valeur, pas deux points de la droite.",
+        "C3": "Donne a ≈ 4,8 m/s², correct."
+      },
+      "Q7": {
+        "C1": "Compare 4,8 et 4,92 m/s², correct.",
+        "C2": "Affirme que c'est exactement la même valeur.",
+        "C3": "Aucune conclusion ni commentaire, réponse incomplète."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Conversion d'unité impossible (aucune requise) : C2 raté par omission, unité déjà présente en C1."
+  },
+  {
+    "eleve_id": "E020",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1.2 Rép : ΣF⃗ = m·v⃗\n- Données : m = 0,275 kg ; g = 9,80 m/s²\n- Condition : référentiel galiléen.",
+      "Q3": "1.3 Projection de la 2e loi de Newton sur Oy : ΣFy = m·ay\ncf. doc 2, la courbe monte donc ay existe\n- Résultante portée par Ox.",
+      "Q4": "1.4 Données : ax = 4,92 m/s² ; t = 0,3 s\nRép : x = ½ × 4,92 × 0,3² = 0,2214 m\nRép : x ≈ 0,22",
+      "Q5": "1.5 Données : x mesuré = 0,18 m (doc 1)\n- x ≈ 0,18 m\n- Rép : la valeur mesurée est plus petite que le modèle, cf. doc 1.\n- L'écart vient des frottements négligés dans le modèle.\n- La pente est bien à 30°, donc c'est ok.",
+      "Q6": "1.6 Lecture de deux points de la droite : (0 ; 0) et (0,40 ; 1,9)\nRép : a ≈ 4,8 m/s² (1,9 / 0,40 = 4,75)",
+      "Q7": "1.7 4,8 < 4,92 : pas exactement la même valeur\nRép : l'écart vient des frottements (non pris en compte dans le modèle)."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·v⃗, grandeur fausse à la place de a.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Écrit la projection sur Oy, ΣFy = m·ay, correcte.",
+        "C2": "Lit trop vite le graphe, affirme que ay existe.",
+        "C3": "Conclut résultante portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Donne x ≈ 0,22 par la formule correcte.",
+        "C2": "Unité absente du résultat final, présente seulement au calcul."
+      },
+      "Q5": {
+        "C1": "Donne x ≈ 0,18 m, lecture correcte du document.",
+        "C2": "Argument sur la pente, sans rapport avec la comparaison.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Ne justifie pas que a est le coefficient directeur.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Donne a ≈ 4,8 m/s² avec 1,9 / 0,40, correct."
+      },
+      "Q7": {
+        "C1": "Compare 4,8 et 4,92 m/s², correct.",
+        "C2": "Affirme pas exactement la même valeur, correct.",
+        "C3": "Explique l'écart par les frottements, correct."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E021",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1. Le travail d'une fôrce est W = F·d·cos(α).\n2. Donc l'énergie reste constante.",
+      "Q3": "1. Le mobile descend donc la force est verticale.\n2. Nous avons ay = 0 dans la modélisation.\n3. Conclusion : la résultante est verticale.",
+      "Q4": "1. x = 4,92 × 0,3² ≈ 0,44 m\n2. Donc x ≈ 0,44 m.",
+      "Q5": "1. On lit sur la figure 3b v ≈ 1,4 m/s à 0,3 s.\n2. Pcq la pente est bonne, le résultat est normal.\n3. Donc le modèle est faux, nous avons démontré l'écart.\n4. L'écart vient des frottements négligés dans le modèle.",
+      "Q6": "1. v/t = 1,9 / 0,40 ≈ 4,75 m/s en lisant v = 1,9 m/s sur la figure 3a.\n2. Conclusion : a ≈ 4,75 m/s.",
+      "Q7": "1. La masse du mobile est 0,275 kg donc le modèle est bon.\n2. Nous avons exactement la même valeur."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Ne donne pas ΣF⃗ = m·a⃗, réponse hors sujet.",
+        "C2": "Ne mentionne pas le référentiel, hors sujet."
+      },
+      "Q3": {
+        "C1": "Justifie par « le mobile descend », sans loi de Newton.",
+        "C2": "Écrit ay = 0 dans la modélisation, correct.",
+        "C3": "Conclut résultante verticale, pas portée par Ox."
+      },
+      "Q4": {
+        "C1": "Oublie le ½, donne x ≈ 0,44 m.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit une vitesse sur la figure 3b, pas la position.",
+        "C2": "Argument sur la pente, faux et sans rapport.",
+        "C3": "Justification circulaire, le modèle faux est démontré d'avance.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Calcule v/t sur un seul point lu sur la figure 3a.",
+        "C2": "Aucune lecture de deux points de la droite.",
+        "C3": "Donne a ≈ 4,75 m/s, unité m/s au lieu de m/s²."
+      },
+      "Q7": {
+        "C1": "Argument faux : la masse ne valide pas le modèle.",
+        "C2": "Affirme avoir exactement la même valeur.",
+        "C3": "Aucune explication ni commentaire sur l'écart."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E022",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "1- Données : m = 0,275 kg.\nJ'utilise la 2e loi de Newton : ΣF⃗ = m·a⃗ (vecteurs).\nCondition : référentiel galiléen.",
+      "Q3": "1- Je projette la 2e loi de Newton sur Oy : ΣFy = m·ay.\n2- Données : ay = 0 dans la modélisation.\n3- J'obtiens ΣFy = 0, donc pas de composante sur Oy.\nRésultante portée par Ox, avec ax = 4,92 m/s² ≠ 0.",
+      "Q4": "1- Données : ax = 4,92 m/s² ; t = 0,3 s.\n2- J'utilise x = ½·ax·t².\n3- Je calcule : x = ½ × 4,92 × 0,3² = 0,2214 m.\n4- J'arrondis : x ≈ 0,22 m.",
+      "Q5": "1- Je lis sur la figure 3a : x(0,3 s) ≈ 0,18 m.\n2- Comparaison avec 0,22 m : 0,18 m < 0,22 m.\n3- Donc la valeur mesurée est plus petite que le modèle.\n4- J'explique l'écart par les frottements négligés dans le modèle.",
+      "Q6": "1- Données : a = coefficient directeur de v(t).\n2- Je lis deux points de la droite : (0 ; 0) et (0,40 ; 1,9).\n3- a = 1,9 / 0,40 ≈ 4,7 m/s².",
+      "Q7": "1- Je compare : 4,7 m/s² < 4,92 m/s².\n2- Ce n'est pas exactement la même valeur.\n3- J'explique l'écart par les frottements, qui ne sont pas négligeables."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec les vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Projette la 2e loi sur Oy, ΣFy = m·ay, correct.",
+        "C2": "Donne ay = 0 dans la modélisation, correct.",
+        "C3": "Conclut résultante portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Obtient x ≈ 0,22 m par le calcul correct.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit x ≈ 0,18 m sur la figure 3a, correct.",
+        "C2": "Compare avec 0,22 m, comparaison correcte.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Pose a comme coefficient directeur de v(t), correct.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Donne a ≈ 4,7 m/s² : arrondi intermédiaire, résultat faux."
+      },
+      "Q7": {
+        "C1": "Compare mon a (4,7) à 4,92 : report d'erreur de Q6.",
+        "C2": "Affirme que ce n'est pas exactement la même valeur, correct.",
+        "C3": "Explique l'écart par les frottements, correct."
+      }
+    },
+    "reports_erreur": ["Q7.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E023",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Q1. La deuxième loi de Newton s'écrit ΣF⃗ = m·a⃗ (vecteurs).\nQ2. Condition : référentiel galiléen.",
+      "Q3": "Q1. La projection de la 2e loi de Newton sur Oy donne ΣFy = m·ay.\nQ2. Dans la modélisation, ay = 0 donc ΣFy = 0.\nQ3. Conclusion : résultante portée par Ox, car ax ≈ 4,92 m/s² ≠ 0.",
+      "Q4": "Q1. Calcul : x = ½ × 4,92 × 0,3² = 0,2214 m.\nQ2. Donc x ≈ 0,22 m.",
+      "Q5": "Q1. On lit sur la figure 3b v ≈ 1,4 m/s à t = 0,3 s.\nQ2. Comparaison avec 0,22 m : la valeur mesurée est plus petite que le modèle.\nQ3. L'écart vient des frottements négligés dans le modèle. Conclusion : le modèle est une approximation.",
+      "Q6": "Q1. a est le coefficient directeur de v(t).\nQ2. Lecture de deux points de la droite : (0 ; 0) et (0,40 ; 1,9).\nQ3. Donc a ≈ 4,8 m/s² (1,9 / 0,40 = 4,75).",
+      "Q7": "Q1. On compare : 4,8 < 4,92 m/s².\nQ2. Ce n'est pas exactement la même valeur.\nQ3. Conclusion : l'écart s'explique par les frottements."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Projette la 2e loi sur Oy, expression correcte.",
+        "C2": "Pose ay = 0 dans la modélisation, correct.",
+        "C3": "Conclut résultante portée par Ox, correct."
+      },
+      "Q4": {
+        "C1": "Donne x ≈ 0,22 m à partir du calcul correct.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit une vitesse sur la figure 3b, au lieu de la position.",
+        "C2": "Comparaison avec 0,22 m présente, phrase correcte.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Explique l'écart par les frottements négligés, correct."
+      },
+      "Q6": {
+        "C1": "Pose a comme coefficient directeur de v(t), correct.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Donne a ≈ 4,8 m/s², correct."
+      },
+      "Q7": {
+        "C1": "Compare 4,8 et 4,92 m/s², comparaison correcte.",
+        "C2": "Pas exactement la même valeur, phrase correcte.",
+        "C3": "Explique l'écart par les frottements, correct."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E024",
+    "exercice_id": "mouvement-sur-un-plan-incline",
+    "reponses": {
+      "Q2": "Écrire la deuxième loi de Newton. On sait que ΣF⃗ = m·a⃗ (vecteurs).\nCondition : référentiel galiléen.",
+      "Q3": "En exploitant la modélisation, justifier que la résultante est dirigée selon Ox.\nOn sait que ay = 0 dans la modélisation.\nProjection de la 2e loi de Newton sur Oy : ΣFy = m·ay\nDonc ΣFy = 0\nRésultante portée par Ox",
+      "Q4": "Calculer x à t = 0,3 s avec la modélisation.\nx = ½ × 4,92 × 0,3²\n= 2,214×10^-1 m\nx ≈ 0,22 m",
+      "Q5": "Déterminer graphiquement la position à t = 0,3 s.\nLecture figure 3b : v ≈ 1,4 m/s à 0,3 s.\nOn a la valeur mesurée plus petite que le modèle.\nLe graphe est une droite donc le modèle est bon.\nL'écart vient de g mal connu.",
+      "Q6": "On sait que a = coefficient directeur de v(t).\nLecture de deux points de la droite : (0 ; 0) et (0,40 ; 1,9).\na = 1,9 / 0,40 = 4,75\na ≈ 4,8 m/s²",
+      "Q7": "On sait que 4,8 < 4,92.\nC'est exactement la même valeur.\nL'écart s'explique par les frottements."
+    },
+    "justifications": {
+      "Q2": {
+        "C1": "Écrit ΣF⃗ = m·a⃗ avec vecteurs, correct.",
+        "C2": "Écrit la condition de référentiel galiléen, correcte."
+      },
+      "Q3": {
+        "C1": "Écrit la projection sur Oy, ΣFy = m·ay, correcte.",
+        "C2": "Pose ay = 0 dans la modélisation, correct.",
+        "C3": "Résultante portée par Ox, conclusion correcte."
+      },
+      "Q4": {
+        "C1": "Obtient x ≈ 0,22 m, calcul et résultat corrects.",
+        "C2": "Unité m et deux chiffres significatifs, correct."
+      },
+      "Q5": {
+        "C1": "Lit v ≈ 1,4 m/s sur la figure 3b, pas la position.",
+        "C2": "Argument faux : une droite ne valide pas le modèle.",
+        "C3": "Valeur mesurée plus petite que le modèle, correct.",
+        "C4": "Attribue l'écart à g mal connu."
+      },
+      "Q6": {
+        "C1": "Pose a comme coefficient directeur de v(t), correct.",
+        "C2": "Lit deux points de la droite, correct.",
+        "C3": "Donne a ≈ 4,8 m/s², correct."
+      },
+      "Q7": {
+        "C1": "Compare 4,8 et 4,92 m/s², comparaison correcte.",
+        "C2": "Affirme que c'est exactement la même valeur, erreur.",
+        "C3": "Explique l'écart par les frottements, correct."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
