@@ -1,0 +1,211 @@
+[
+{"eleve_id": "E011", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "1) Montage 2 : chauffage à reflux.\n2) Chauffe-ballon : la température accélère la réaction. Nous avons donc une réaction plus rapide.\n3) Élément 2 : c'est un phénomène physique.",
+"Q2": "1) L'acide sulfurique joue le rôle de catalyseur, il n'apparaît pas dans le bilan.\n2) Il augmente la vitesse, sans modifier l'état final.",
+"Q3": "1) M(ester) = 88,0 g/mol (AN : 4 × 12,0 + 8 × 1,0 + 2 × 16,0).\n2) Les deux réactifs sont en quantités égales, on additionne : n = 0,150 + 0,150 = 0,300 mol.\nSoit m = 0,300 × 88,0 = 26,4 g.",
+"Q4": "1) τ = xf/xmax.\n2) Tableau d'avancement : à l'équilibre, n(ester) = n(eau) = xf et n(acide) = n(alcool) = n0 − xf.\n3) xmax = n0, d'où xf = τ·n0.\n4) K = xf²/(n0 − xf)² = τ²·n0²/(n0²(1 − τ)²) = τ²/(1 − τ)².",
+"Q5": "Or xf ≤ xmax donc τ ≤ 1, donc τ1 = 0,67.",
+"Q6": "1) n(ester) = τ·n0 = 0,67 × (−0,150) = −0,10 mol, soit 0,10 mol.\n2) m = 0,10 × 88,0 ≈ 8,8 g.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Propose le montage 2 avec chauffage à reflux, sans ambiguïté.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Répond seulement « phénomène physique » pour l'élément 2, sans contenu."},
+"Q2": {"C1": "Identifie l'acide sulfurique comme catalyseur, absent du bilan.", "C2": "Précise qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Calcule M(ester) = 88,0 g/mol à partir de la formule C4H8O2.", "C2": "Additionne les deux quantités, n = 0,300 mol, et obtient 26,4 g."},
+"Q4": {"C1": "Écrit τ = xf/xmax avec les bons avancements.", "C2": "Dresse un tableau d'avancement avec les quantités à l'équilibre.", "C3": "Pose xmax = n0 et xf = τ·n0 correctement.", "C4": "Simplifie jusqu'à τ²/(1 − τ)² après un calcul littéral soigné."},
+"Q5": {"C1": "Retient τ ≤ 1 et choisit τ1 = 0,67."},
+"Q6": {"C1": "Écrit n = τ·n0 avec un signe moins parasite, sans formule m directe.", "C2": "Obtient m ≈ 8,8 g à partir de n = 0,10 mol."},
+"Q7": {}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E012", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "Q1. Le montage adapte est le montage 2 : chauffage a reflux. Chauffe-ballon : la temperature accelere la reaction, ce qui la rend plus rapide. Refrigerant : il condense les vapeurs, evite les pertes (c'est-a-dire que rien ne s'echappe du ballon). Conclusion : le montage 2 est le plus adapte.",
+"Q2": "Q2. Catalyseur : l'acide sulfurique n'apparait pas dans le bilan (c'est-a-dire qu'il n'est pas consomme). Il augmente la vitesse de reaction sans modifier l'etat final. Donc l'ajout sert a aller plus vite.",
+"Q3": "Q3. M(ester) = 4 × 12,0 + 8 × 1,0 + 2 × 16,0 = 88,0 g/mol. Le melange est stoechiometrique donc n = 0,150 mol. Donc m = 0,150 × 88,0 = 13,2 g.",
+"Q4": "Q4. Le taux d'avancement est τ = xmax/xf (c'est-a-dire le rapport de l'avancement maximal sur l'avancement final). Tableau d'avancement : a l'equilibre, n(ester) = n(eau) = xf et n(acide) = n(alcool) = n0 − xf. On a xmax = n0 et xf = τ·n0. Donc K = xf²/(n0 − xf)² = τ²/(1 − τ)².",
+"Q5": "Q5. Conclusion : τ ≤ 1, donc τ1 = 0,67 (τ2 = 2,0 est impossible).",
+"Q6": "Q6. Donc m = τ·n0·M avec τ = 0,67, n0 = 0,150 mol et M = 88,0 g/mol.",
+"Q7": "Q7. Pour ameliorer le rendement, il faut ajouter plus de catalyseur (c'est-a-dire plus d'acide sulfurique). On peut aussi chauffer plus longtemps. Conclusion : ces deux modifications suffisent."
+},
+"justifications": {
+"Q1": {"C1": "Retient le montage 2 avec chauffage à reflux, clairement nommé.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Explique le réfrigérant : il condense les vapeurs et évite les pertes."},
+"Q2": {"C1": "Nomme l'acide sulfurique catalyseur, absent du bilan.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Calcule M(ester) = 88,0 g/mol à partir des masses atomiques.", "C2": "Obtient m = 13,2 g avec n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xmax/xf, inverse de la définition demandée.", "C2": "Pose le tableau d'avancement avec les quantités à l'équilibre.", "C3": "Pose xmax = n0 et xf = τ·n0 correctement.", "C4": "Aboutit à τ²/(1 − τ)² après simplification."},
+"Q5": {"C1": "Retient τ ≤ 1 et choisit τ1 = 0,67."},
+"Q6": {"C1": "Écrit m = τ·n0·M avec les valeurs de l'énoncé.", "C2": "Écrit la formule sans calculer la valeur finale de m."},
+"Q7": {"C1": "Propose seulement d'ajouter plus de catalyseur.", "C2": "Propose seulement de chauffer plus longtemps."}
+},
+"reports_erreur": [], "ajustement": "Q6, C2 rate par omission : le report de τ est impossible, car Q5 fixe τ = 0,67 (VALIDÉ) et C1 impose m = τ·n0·M ; le calcul final est donc omis."},
+
+{"eleve_id": "E013", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "1- Montage 2 : chauffage a reflux. Je le choisis.\n2- Chauffe-ballon : la temperature accelere la reaction.\n3- Je dis que c'est un phenomene physique.",
+"Q2": "1- L'acide sulfurique joue le role d'oxydant.\n2- Il augmente la vitesse, sans modifier l'etat final.",
+"Q3": "",
+"Q4": "Je rappelle le cours sur les reactions acido-basiques : elles sont rapides et totales.",
+"Q5": "",
+"Q6": "",
+"Q7": "1- Elimination de l'eau au fur et a mesure.\n2- Je mets plus de matiere dans le ballon."
+},
+"justifications": {
+"Q1": {"C1": "Nomme le montage 2 avec chauffage à reflux, réponse correcte.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Répond seulement « phénomène physique », sans contenu exploitable."},
+"Q2": {"C1": "Présente l'acide sulfurique comme oxydant, terme mal employé.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {},
+"Q4": {"C1": "Ne donne aucune définition du taux d'avancement, réponse hors sujet.", "C2": "Aucun tableau d'avancement, seulement une remarque sur les acido-basiques.", "C3": "Aucune relation entre xmax, xf et n0 dans la copie.", "C4": "Aucune simplification de K, la question n'est pas traitée."},
+"Q5": {},
+"Q6": {},
+"Q7": {"C1": "Propose d'éliminer l'eau au fur et à mesure, réponse correcte.", "C2": "Propose seulement de mettre plus de matière, définition incomplète."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E014", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "Q1.\n- Montage : c'est un phénomène physique.\n- Chauffe-ballon : la température accélère la réaction.\n- Réfrigérant : condense les vapeurs, évite les pertes.",
+"Q2": "Q2.\n- Catalyseur : il n'apparaît pas dans le bilan.\n- Il augmente le rendement de la réaction.",
+"Q3": "Q3.\n- M(ester) = 88,0 g/mol\n- AN : m = 0,150 × 88,0 = 13,2 g",
+"Q4": "Q4.\n- τ = xmax/xf\n- Au final, n(ester) = n0 + xf et n(eau) = n0 + xf.\n- xmax = n0 et xf = τ·n0\n- AN : K = τ² / (1 − 0,67)²",
+"Q5": "Q5.\n- τ ≤ 1, donc τ1 = 0,67.",
+"Q6": "",
+"Q7": "Q7.\n- Ajouter plus de catalyseur.\n- Excès d'un réactif (l'alcool par exemple)."
+},
+"justifications": {
+"Q1": {"C1": "Donne une réponse vague, sans nommer le montage choisi.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Décrit le réfrigérant : il condense les vapeurs et évite les pertes."},
+"Q2": {"C1": "Nomme le catalyseur, qui n'apparaît pas dans le bilan.", "C2": "Affirme qu'il augmente le rendement, et non la vitesse."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur correcte.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xmax/xf, inverse de la définition.", "C2": "Écrit des quantités finales fausses avec n0 + xf.", "C3": "Pose xmax = n0 et xf = τ·n0 correctement.", "C4": "Mélange nombres et lettres, sans expression littérale finale."},
+"Q5": {"C1": "Retient τ ≤ 1 et choisit τ1 = 0,67."},
+"Q6": {},
+"Q7": {"C1": "Propose seulement d'ajouter du catalyseur, sans élimination.", "C2": "Propose un réactif en excès, l'alcool, réponse correcte."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E015", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "Q1. Choisir un montage adapté à la synthèse.\nMontage 2 : chauffage à reflux.\nChauffe-ballon : la température accélère la réaction.\nConclusion : le cours rappelle que l'estérification est lente et limitée.",
+"Q2": "Q2. Indiquer le rôle de l'acide sulfurique et l'intérêt de son ajout.\nCatalyseur : il n'apparaît pas dans le bilan.\nDonc il augmente la vitesse sans modifier l'état final, d'après le doc 2.",
+"Q3": "Q3. Calculer la masse d'ester si la réaction était totale.\nM(ester) = 88,0 g/mol.\nDonnées : n = 0,150 mol.\nm = 0,150 × 88,0 = 13,2 g.\nConclusion : m = 13,2 g.",
+"Q4": "Q4. Rappeler la définition du taux d'avancement ; montrer que K = τ²/(1 − τ)².\nτ = xf/xmax.\nTableau d'avancement : quantités à l'équilibre, n(ester) = n(eau) = xf et n(acide) = n(alcool) = n0 − xf (cf. document 1).\nxmax = n0 donc xf = τ·n0.\nK = xf²/(n0 − xf)² = τ²·n0²/(n0²(1 − τ)²) = τ²/(1 − τ)².",
+"Q5": "Q5. Choisir le taux d'avancement final réel.\nτ ≤ 1, donc τ1 = 0,67.",
+"Q6": "Q6. Déterminer la masse d'ester produite.\nn = τ·n0 = 0,67 × 0,150 = 0,10 mol.\nm = τ·n0·M = 0,67 × 0,150 × 88,0 = 0,884 g.\nConclusion : m = 0,884 g.",
+"Q7": "Q7. Proposer deux modifications pour améliorer le rendement.\nC'est un phénomène physique qui dépend des conditions.\nOn peut aussi chauffer plus longtemps.\nConclusion : ces deux modifications améliorent le rendement."
+},
+"justifications": {
+"Q1": {"C1": "Nomme le montage 2 avec chauffage à reflux, réponse correcte.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Récite le cours sur la lenteur, sans répondre au rôle des éléments."},
+"Q2": {"C1": "Identifie l'acide sulfurique comme catalyseur, absent du bilan.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol avec la formule C4H8O2.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xf/xmax, bonne définition du taux d'avancement.", "C2": "Dresse le tableau d'avancement avec les quantités à l'équilibre.", "C3": "Pose xmax = n0 et xf = τ·n0 correctement.", "C4": "Aboutit à τ²/(1 − τ)² après simplification."},
+"Q5": {"C1": "Retient τ ≤ 1 et choisit τ1 = 0,67."},
+"Q6": {"C1": "Écrit m = τ·n0·M avec les bonnes grandeurs.", "C2": "Donne m = 0,884 g, erreur de puissance de 10."},
+"Q7": {"C1": "Répond « phénomène physique », sans modification exploitable.", "C2": "Propose seulement de chauffer plus longtemps, rien d'autre."}
+},
+"reports_erreur": [], "ajustement": null},
+
+{"eleve_id": "E016", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "Q1. Montage 2 : chauffage à reflux ⇒ chauffe-ballon : la température accélère la réaction ⇒ réfrigérant : condense les vapeurs, évite les pertes ⇒ donc montage 2.",
+"Q2": "Q2. Catalyseur ⇒ n'apparaît pas dans le bilan ⇒ augmente la vitesse, sans modifier l'état final.",
+"Q3": "Q3. M(ester) = 88,0 g/mol ⇒ m = 0,150 × 88,0 = 13,2 g ⇒ donc 13,2 g.",
+"Q4": "Q4. τ = xf/xmax ⇒ tableau d'avancement : à l'équilibre n(ester) = n(eau) = xf, n(acide) = n(alcool) = n0 − xf ⇒ xmax = n0 ⇒ xf = τ·n0 ⇒ K = τ²/(1 − τ)².",
+"Q5": "Q5. Donc : τ ≤ 1, donc τ1 = 0,67.",
+"Q6": "Q6. n(ester) = τ·n0 = 0,67 × 0,150 = 0,10 mol ⇒ m = 0,10 × 88,0 ≈ 8,8 g. Donc ≈ 8,8 g.",
+"Q7": "Q7. Élimination de l'eau au fur et à mesure ⇒ chauffer plus longtemps."
+},
+"justifications": {
+"Q1": {"C1": "Nomme le montage 2 avec chauffage à reflux, en flèches.", "C2": "Explique que la température accélère la réaction par le chauffe-ballon.", "C3": "Explique le réfrigérant : condense les vapeurs et évite les pertes."},
+"Q2": {"C1": "Nomme catalyseur, absent du bilan, réponse correcte.", "C2": "Écrit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur correcte.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xf/xmax, définition correcte.", "C2": "Dresse le tableau d'avancement avec les quantités à l'équilibre.", "C3": "Écrit xmax = n0 et xf = τ·n0 correctement.", "C4": "Aboutit à τ²/(1 − τ)² après simplification."},
+"Q5": {"C1": "Retient τ ≤ 1 et choisit τ1 = 0,67."},
+"Q6": {"C1": "Passe par la quantité n puis la masse, sans formule directe.", "C2": "Obtient m ≈ 8,8 g à partir de n = 0,10 mol."},
+"Q7": {"C1": "Propose d'éliminer l'eau au fur et à mesure, réponse correcte.", "C2": "Propose seulement de chauffer plus longtemps, rien d'autre."}
+},
+"reports_erreur": [], "ajustement": "Q6, C1 rate par omission : la division par τ ne peut coexister avec ≈ 8,8 g (C2 VALIDÉ) ; le calcul passe donc par n."},
+
+{"eleve_id": "E017", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "1) Pcq c'est un phénomène physique, cad rien de précis.\n2) Chauffe-ballon : la température accélère la réaction.\n3) Réfrigérant : il condense les vapeurs, il évite les pertes.",
+"Q2": "1) Le acide sulfurique est un réactif.\n2) Il augmente la vitesse, sans modifier l'état final.",
+"Q3": "1) M(ester) = 88,0 g/mol\n2) m = 0,150 × 88,0 = 13,2 g\nR : 13,2 g",
+"Q4": "1) τ = xf/xmax\n2) Tableau d'avancement : à l'équilibre n(ester) = xf, n(eau) = xf, n(acide) = n0 − xf, n(alcool) = n0 − xf\n3) xmax = n0 et xf = τ·n0\n4) K = xf²/(n0 − xf)² = τ²/(1 − τ)²",
+"Q5": "R : τ = 2,0 car c'est le plus grand rendement.",
+"Q6": "m = τ·n0·M = 2,0 × 0,150 × 88,0 = 26,4 g\nR : 26,4 g",
+"Q7": "1) Propose d'ajouter plus de catalyseur.\n2) Excès d'un réactif."
+},
+"justifications": {
+"Q1": {"C1": "Répond « phénomène physique », vague, sans nommer le montage.", "C2": "Explique que le chauffe-ballon accélère la réaction par la température.", "C3": "Explique le réfrigérant : condense les vapeurs et évite les pertes."},
+"Q2": {"C1": "Présente l'acide sulfurique comme réactif, erreur de rôle.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur juste.", "C2": "Calcule m = 13,2 g avec n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xf/xmax, bonne définition.", "C2": "Fait le tableau avec les quantités à l'équilibre, correct.", "C3": "Écrit xmax = n0 et xf = τ·n0 correctement.", "C4": "Aboutit à τ²/(1 − τ)² après simplification."},
+"Q5": {"C1": "Choisit 2,0 parce que c'est le plus grand rendement."},
+"Q6": {"C1": "Écrit m = τ·n0·M avec son τ = 2,0 choisi.", "C2": "Donne 26,4 g à partir de son τ, valeur différente du corrigé."},
+"Q7": {"C1": "Propose d'ajouter plus de catalyseur, aucune élimination.", "C2": "Écrit excès d'un réactif, réponse juste."}
+},
+"reports_erreur": ["Q6.C1"], "ajustement": "Erreur de puissance de 10 non reproduite : un nombre faux ne serait pas le résultat réel du calcul reporté (2,0 × 0,150 × 88,0)."},
+
+{"eleve_id": "E018", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "1. On sait qeu le montage 2 : chauffage à reflux est adapté, je pense.\n2. Chauffe-ballon : la température accélère la réaction, il me semble.\n3. Réfrigérant : condense les vapeurs, évite les pertes.",
+"Q2": "1. On sait qeu l'acide sulfurique est un réactif, je pense.\n2. Il augmente le rendement, il me semble.",
+"Q3": "1. On a M(ester) = 88,0 g/mol.\n2. On a m = 0,150 × 88,0 = 13,2 g, il me semble.",
+"Q4": "1. On a τ = xf/xmax.\n2. Tableau d'avancement : à l'équilibre n(ester) = n(eau) = xf et n(acide) = n(alcool) = n0 − xf, nous avons ça.\n3. On a xmax = n0 et xf = τ·n0.\n4. K = xf²/(n0 − xf)² = τ²/(1 − τ)², je pense.",
+"Q5": "1. On a choisit 2,0 car c'est le plus grand rendement, il me semble.",
+"Q6": "1. On a m = τ·n0·M = 0,67 × 0,150 × 88,0 ≈ 8,8 g, je pense.",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Nomme le montage 2 avec chauffage à reflux, avec hésitation.", "C2": "Explique le chauffe-ballon qui accélère la réaction par la température.", "C3": "Explique le réfrigérant : condense les vapeurs, évite les pertes."},
+"Q2": {"C1": "Présente l'acide sulfurique comme réactif, avec hésitation.", "C2": "Dit qu'il augmente le rendement, et non la vitesse."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur juste.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xf/xmax, correct, avec hésitation.", "C2": "Dresse le tableau d'avancement avec les quantités à l'équilibre.", "C3": "Pose xmax = n0 et xf = τ·n0 correctement.", "C4": "Simplifie jusqu'à τ²/(1 − τ)², après hésitation."},
+"Q5": {"C1": "Choisit 2,0 comme taux, « plus grand rendement », avec hésitation."},
+"Q6": {"C1": "Écrit m = τ·n0·M avec les valeurs de l'énoncé.", "C2": "Donne m ≈ 8,8 g, valeur juste, avec hésitation."},
+"Q7": {}
+},
+"reports_erreur": [], "ajustement": "Q6 : report de Q5 non applique : 26,4 g contredirait Q6, C2 VALIDÉ (≈ 8,8 g) ; le calcul utilise donc τ = 0,67."},
+
+{"eleve_id": "E019", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "Question 1 :\nMontage 2 : chauffage à reflux\nChauffe-ballon : la température accélère la réaction\nNous avons aussi le cours : estérification lente et limitée.\nConclusion : montage 2.",
+"Q2": "Question 2 :\nCatalyseur : il n'apparaît pas dans le bilan\nIl augmente la vitesse, sans modifier l'état final\nConclusion : catalyseur.",
+"Q3": "Question 3 :\nM(ester) = 88,0 g/mol\nn = 0,150 mol\nm = 0,150 × 88,0 = 13,2 g\nDonc m = 13,2 g",
+"Q4": "Question 4 :\nτ = xmax/xf\nTableau : à l'équilibre n(ester) = n(eau) = xf, n(acide) = n(alcool) = n0 − xf\nxmax = n0 et xf = τ·n0\nK = xf²/(n0 − xf)² = τ²·n0²/(n0²(1 + τ)²) = τ²/(1 + τ)²",
+"Q5": "Question 5 :\nτ = 2,0, plus grand rendement",
+"Q6": "Question 6 :\nn = τ·n0 = 0,67 × 0,150 = 0,10 mol\nm = τ·n0·M = 0,67 × 0,150 × 88,0 ≈ 8,8 g\nDonc m ≈ 8,8 g.",
+"Q7": "Question 7 :\nÉlimination de l'eau au fur et à mesure\nExcès d'un réactif (l'alcool)"
+},
+"justifications": {
+"Q1": {"C1": "Donne le montage 2 avec chauffage à reflux, réponse juste.", "C2": "Explique le chauffe-ballon et la température, correctement.", "C3": "Récite le cours sur la lenteur, sans répondre à la question."},
+"Q2": {"C1": "Nomme catalyseur, absent du bilan, réponse correcte.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur juste.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xmax/xf, inverse de la définition.", "C2": "Tableau avec les quantités à l'équilibre, correct.", "C3": "Écrit xmax = n0 et xf = τ·n0, correct.", "C4": "Écrit τ²/(1 + τ)², erreur de signe dans la simplification."},
+"Q5": {"C1": "Choisit 2,0 en disant que c'est le plus grand rendement."},
+"Q6": {"C1": "Écrit m = τ·n0·M avec les valeurs de l'énoncé.", "C2": "Donne m ≈ 8,8 g, valeur juste."},
+"Q7": {"C1": "Propose d'éliminer l'eau au fur et à mesure, réponse correcte.", "C2": "Propose un excès d'un réactif, l'alcool, réponse correcte."}
+},
+"reports_erreur": [], "ajustement": "Q6 : report de Q5 (τ = 2,0) non applique : 26,4 g contredirait Q6, C2 VALIDÉ (≈ 8,8 g) ; le calcul utilise τ = 0,67."},
+
+{"eleve_id": "E020", "exercice_id": "une-synthese-non-totale-l-esterification",
+"reponses": {
+"Q1": "1.1 D'après le doc 2, montage 2 : chauffage à reflux.\n1.2 Chauffe-ballon : la température accélère la réaction.\n1.3 Réfrigérant : condense les vapeurs, évite les pertes.",
+"Q2": "2.1 Catalyseur : il n'apparait pas dans le bilan.\n2.2 Augmente la vitesse (sans modifier l'état final).",
+"Q3": "3.1 Données : M(ester) = 88,0 g/mol ; n = 0,150 mol.\n3.2 R : m = 0,150 × 88,0 = 13,2 g",
+"Q4": "4.1 Données : τ = xf/xmax.\n4.2 Tableau d'avancement : quantités à l'équilibre, n(ester) = xf et n(acide) = n0 − xf.\n4.3 xmax = n0 et xf = τ·n0.\n4.4 R : K = τ²/(1 − τ)².",
+"Q5": "",
+"Q6": "6.1 Données : τ = 0,67 ; n0 = 0,150 mol ; M = 88,0 g/mol.\n6.2 n = τ·n0 = 0,67 × 0,150 = 0,10 mol\n6.3 R : m = n × M = 0,10 × 88,0 ≈ 8,8 g",
+"Q7": "7.1 Élimination d'un produit : l'eau au fur et à mesure.\n7.2 Excès d'un réactif."
+},
+"justifications": {
+"Q1": {"C1": "Nomme le montage 2 avec chauffage à reflux, en citant le doc 2.", "C2": "Explique le chauffe-ballon : la température accélère la réaction.", "C3": "Explique le réfrigérant : condense les vapeurs et évite les pertes."},
+"Q2": {"C1": "Nomme catalyseur, qui n'apparaît pas dans le bilan.", "C2": "Dit qu'il augmente la vitesse sans modifier l'état final."},
+"Q3": {"C1": "Donne M(ester) = 88,0 g/mol, valeur juste.", "C2": "Calcule m = 13,2 g à partir de n = 0,150 mol."},
+"Q4": {"C1": "Écrit τ = xf/xmax, définition juste.", "C2": "Dresse le tableau avec les quantités à l'équilibre.", "C3": "Pose xmax = n0 et xf = τ·n0, correct.", "C4": "Simplifie jusqu'à τ²/(1 − τ)² après calcul."},
+"Q5": {},
+"Q6": {"C1": "Passe par la quantité n puis la masse, sans formule directe.", "C2": "Obtient m ≈ 8,8 g à partir de n = 0,10 mol."},
+"Q7": {"C1": "Propose d'éliminer l'eau au fur et à mesure, réponse juste.", "C2": "Propose un excès d'un réactif, réponse juste."}
+},
+"reports_erreur": [], "ajustement": "Q6, C1 rate par omission : le facteur numérique (½ ou 2) ne peut coexister avec ≈ 8,8 g (C2 VALIDÉ) ; le calcul passe donc par n."}
+]
