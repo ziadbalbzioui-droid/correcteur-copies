@@ -87,5 +87,115 @@
 "Q8": {"C1": "Écrit vchariot = Δf·v/(2fE), correct.", "C2": "Utilise c = 3,00.10^8 m/s, pas la vitesse du son.", "C3": "Erreur de puissance de 10 : donne 8,5.10^3 m/s.", "C4": "Ne compare pas le résultat à la valeur de référence."}
 },
 "reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E014", "exercice_id": "radar-pedagogique-equipe-d-un-panneau-solaire", "reponses": {
+"Q1": "Q1.\n- courbe à 600 W/m²\n- Pm = 120 W, valeur courante pour un panneau de ce type",
+"Q2": "Q2.\n- η = Pm/(E·S)\n- S = 0,850 × 0,950 = 0,8075 m²\nAN : η = 120/(600 × 0,81) ≈ 25 %\n- Le panneau a l'air bien fabriqué et propre.",
+"Q3": "Q3.\n- Décalage de fréquence dû au mouvement relatif entre l'émetteur et le récepteur\n- quand le chariot s'approche la fréquence diminue, quand il s'éloigne elle augmente",
+"Q4": "Q4.\n- v7 = (x6 − x8)/(t8 − t6)\n- t8 − t6 = 0,429 s\nAN : v7 = (19,8 − 26,2)/0,429 = −14,9\n- v11 = (32,8 − 39,3)/0,429\nAN : v11 = −15,2",
+"Q5": "",
+"Q6": "Q6.\n- Méthode : coefficient directeur de x(t)\n- point lu : (0,25 s ; 0,030 m)\nAN : t/x = 0,25/0,030 ≈ 8,3 s/m",
+"Q7": "Q7.\n- TR ≈ 30 µs\nAN : f = 1/30.10-6 ≈ 3,3.10^3 Hz\n- fE ≈ 3,3 kHz",
+"Q8": "Q8.\n- vchariot ≈ 2,4 m/s"
+},
+"justifications": {
+"Q1": {"C1": "Retient la courbe à 600 W/m², critère atteint.", "C2": "Donne Pm = 120 W, valeur non lue sur la courbe."},
+"Q2": {"C1": "Écrit η = Pm/(E·S) avant le calcul.", "C2": "Calcule η ≈ 25 % à partir de sa valeur 120 W.", "C3": "Ajoute un commentaire sur la fabrication, hors sujet."},
+"Q3": {"C1": "Nomme le décalage de fréquence dû au mouvement relatif.", "C2": "Inverse le sens : approche donne fréquence plus faible."},
+"Q4": {"C1": "Écrit (x6 − x8)/(t8 − t6) : erreur de signe.", "C2": "Prend 0,429 s comme intervalle de temps.", "C3": "Garde les positions en cm, v7 = −14,9 non convertie.", "C4": "Calcul juste sur expression fausse : v11 = −15,2."},
+"Q5": {},
+"Q6": {"C1": "Donne la méthode du coefficient directeur de x(t).", "C2": "Lit (0,25 s ; 0,030 m), point hors de la droite.", "C3": "Calcule t/x = 8,3 s/m au lieu de la vitesse."},
+"Q7": {"C1": "Donne TR ≈ 30 µs, valeur sans lien avec le document.", "C2": "Calcule f ≈ 3,3.10^3 Hz, erreur de puissance de 10.", "C3": "Conclut fE ≈ 3,3 kHz sans justifier l'égalité."},
+"Q8": {"C1": "Donne seulement vchariot ≈ 2,4 m/s, sans démarche.", "C2": "Ne donne ni relation ni valeur de v utilisée.", "C3": "Donne 2,4 m/s, résultat sans rapport avec le calcul attendu.", "C4": "Aucune comparaison au résultat attendu."}
+},
+"reports_erreur": ["Q2.C2"],
+"ajustement": null},
+{"eleve_id": "E015", "exercice_id": "radar-pedagogique-equipe-d-un-panneau-solaire", "reponses": {
+"Q1": "Q1. Justifier, avec la figure 3, que la puissance électrique maximale vaut Pm = 100 W dans les conditions d'éclairement du radar.\nJe choisis la courbe correspondant à 600 W/m² (cf. document 1). Le maximum de P lu sur cette courbe vaut 100 W.\nConclusion : Pm = 100 W.",
+"Q2": "Q2. Calculer le rendement η du panneau. Conclure.\nS = 0,850 × 0,950 = 0,81 m² (aire du panneau).\nη = Pm/(E·S) = 100/(600 × 0,81) ≈ 21 %.",
+"Q3": "Q3. Décrire qualitativement l'effet Doppler.\nD'après le doc 2, il y a un décalage de fréquence dû au mouvement relatif entre la source et le récepteur.\nSi le chariot se rapproche, la fréquence reçue est plus élevée.\nConclusion : l'effet Doppler modifie la fréquence perçue.",
+"Q4": "Q4. Calculer les vitesses v7 et v11 du chariot aux dates t7 et t11.\nD'après le doc 1 (cf. document 1), v7 = (x8 − x6)/(t8 − t6) avec t8 − t6 = 2×0,429/13 ≈ 0,066 s.\nv7 = (26,2 − 19,8)×10-3/0,066 ≈ 9,7×10-2 m/s.\nv11 = (39,3 − 32,8)×10-3/0,066 ≈ 9,9×10-2 m/s.\nDonc v7 ≈ 9,7×10-2 m/s et v11 ≈ 9,9×10-2 m/s.",
+"Q5": "Q5. Associer, en justifiant, les courbes A et B aux grandeurs x(t) et vx(t).\nCourbe A : elle reste à peu près constante, comme les vitesses calculées en Q4 (cf. document 1), donc A = vx.\nCourbe B : la grandeur augmente avec le temps, donc B = x.",
+"Q6": "Q6. Estimer la vitesse moyenne du chariot à partir d'une des figures 8a ou 8b.\nMéthode : coefficient directeur de x(t). D'après le doc 2, le point (0,25 s ; 0,024 m) appartient à la droite.\nDonc vitesse moyenne = 0,024/0,25 ≈ 9,6×10-1 m/s.",
+"Q7": "Q7. Déterminer la période TR du signal reçu (chariot immobile) et en déduire que fE = 42 kHz.\nD'après le doc 2, TR ≈ 24,5 µs (lecture sur le document).\nDonc f = 1/T ≈ 40,8 kHz.\nChariot immobile donc fE = fR.",
+"Q8": "Q8. Calculer vchariot par effet Doppler (Δf = 22,7 Hz) et comparer aux résultats de Q4 et Q6.\nvchariot = Δf·v/(2fE) avec v = 344,25 m/s à 21 °C (tableau).\nSoit vchariot = 22,7×344,25/(2×40,8×10^3) ≈ 9,6×10-2 m/s.\nComparaison : valeurs proches de Q4 et Q6, donc résultat cohérent."
+},
+"justifications": {
+"Q1": {"C1": "Choisit la courbe à 600 W/m² en citant le document 1.", "C2": "Lit le maximum de P à 100 W sur la courbe."},
+"Q2": {"C1": "Écrit η = Pm/(E·S) avant le calcul.", "C2": "Calcule S en m² puis η ≈ 21 %.", "C3": "Aucune conclusion ni commentaire sur la valeur annoncée."},
+"Q3": {"C1": "Nomme le décalage de fréquence dû au mouvement relatif.", "C2": "Donne le sens : rapprochement, fréquence plus élevée."},
+"Q4": {"C1": "Écrit v7 = (x8 − x6)/(t8 − t6) correctement.", "C2": "Calcule 2×0,429/13 ≈ 0,066 s correctement.", "C3": "Donne v7 ≈ 9,7×10-2 m/s par calcul détaillé.", "C4": "Donne v11 ≈ 9,9×10-2 m/s correctement."},
+"Q5": {"C1": "A identifiée vx : valeurs presque constantes, proches de Q4.", "C2": "B identifiée x : la grandeur croît avec le temps.", "C3": "Ne cite aucune valeur lue sur les figures, seulement le document 1."},
+"Q6": {"C1": "Annonce la méthode du coefficient directeur de x(t).", "C2": "Lit le point (0,25 s ; 0,024 m) d'après le doc 2.", "C3": "Calcule 0,024/0,25 ≈ 9,6×10-1, erreur de puissance de 10."},
+"Q7": {"C1": "Lit TR ≈ 24,5 µs sur le document, lecture imprécise.", "C2": "Calcule f = 1/T ≈ 40,8 kHz à partir de sa période.", "C3": "Écrit chariot immobile donc fE = fR, correct."},
+"Q8": {"C1": "Écrit vchariot = Δf·v/(2fE), correct.", "C2": "Donne v = 344,25 m/s à 21 °C du tableau.", "C3": "Donne 9,6×10-2 m/s, valeur recopiée et non le calcul attendu.", "C4": "Affirme valeurs proches de Q4 et Q6."}
+},
+"reports_erreur": ["Q7.C2"],
+"ajustement": null},
+{"eleve_id": "E016", "exercice_id": "radar-pedagogique-equipe-d-un-panneau-solaire", "reponses": {
+"Q1": "Q1 : E = 600 W/m² ⇒ courbe 600\nP max lu = 100 W\nDonc Pm = 100 W",
+"Q2": "Q2 : η = Pm/(E·S)\nS = 0,81 m²\n100/600 × 0,81 = 0,135 ⇒ ≈ 13,5 %\nDonc résultat conforme à la valeur annoncée (20 %)",
+"Q3": "Q3 : décalage de fréquence dû au mouvement relatif ⇒ source / récepteur\nrapprochement ⇒ fréquence plus élevée\nConclusion : effet Doppler",
+"Q4": "Q4 : v7 = (x8 − x6)/(t8 − t6)\n2×0,429/13 ≈ 0,066 s\nv7 = 6,4×10^-3/0,06 ≈ 1,1×10^-1 m/s\nv11 = 6,5×10^-3/0,066 ≈ 9,9×10^-2 m/s",
+"Q5": "Q5 : A ⇒ x(t) (position)\nB ⇒ x : croissante ⇒ x\nfig 8a ≈ 0,096 m/s ; fig 8b droite par l'origine\nDonc A = x et B = x",
+"Q6": "Q6 : méthode ⇒ coefficient directeur de x(t)\npoint (0,25 s ; 0,024 m) fig 8b\nDonc v = 0,024/0,25 ≈ 9,6×10^-2 m/s",
+"Q7": "Q7 : 5 périodes ⇒ TR ≈ 23,6 µs (118/5)\nf = 1/T ≈ 42 kHz\nchariot immobile ⇒ fE = fR",
+"Q8": "Q8 : vchariot = Δf·v/(2fE)\nv = 344,25 m/s à 21 °C\nvchariot = 22,7×344,25/(2×42×10^3) ≈ 9,3×10^-2 m/s"
+},
+"justifications": {
+"Q1": {"C1": "Retient la courbe correspondant à 600 W/m².", "C2": "Lit le maximum de P à 100 W sur la courbe."},
+"Q2": {"C1": "Écrit η = Pm/(E·S) en tête de calcul.", "C2": "Calcule 100/600 × 0,81 : parenthèses mal placées, 13,5 %.", "C3": "Déclare le résultat conforme à la valeur annoncée."},
+"Q3": {"C1": "Nomme le décalage de fréquence dû au mouvement relatif.", "C2": "Donne le sens : rapprochement, fréquence plus élevée."},
+"Q4": {"C1": "Écrit v7 = (x8 − x6)/(t8 − t6), expression correcte.", "C2": "Donne 2×0,429/13 ≈ 0,066 s, correct.", "C3": "Arrondit τ trop tôt, v7 ≈ 1,1×10^-1 m/s.", "C4": "Donne v11 ≈ 9,9×10^-2 m/s, calcul juste."},
+"Q5": {"C1": "Attribue A à la position x(t), au lieu de vx.", "C2": "Identifie B comme x car la courbe est croissante.", "C3": "Appuie l'association sur la valeur 0,096 m/s et la droite."},
+"Q6": {"C1": "Annonce la méthode du coefficient directeur de x(t).", "C2": "Lit le point (0,25 s ; 0,024 m) sur la figure 8b.", "C3": "Donne v ≈ 9,6×10^-2 m/s, valeur correcte."},
+"Q7": {"C1": "Donne TR ≈ 23,6 µs après 5 périodes, correct.", "C2": "Donne f = 1/T ≈ 42 kHz, correct.", "C3": "Écrit chariot immobile donc fE = fR."},
+"Q8": {"C1": "Écrit vchariot = Δf·v/(2fE), correct.", "C2": "Utilise v = 344,25 m/s à 21 °C.", "C3": "Calcule vchariot ≈ 9,3×10^-2 m/s, correct.", "C4": "Aucune comparaison avec les résultats précédents."}
+},
+"reports_erreur": [],
+"ajustement": "Q5.C1 : inversion A/B incompatible avec B = x validé ; A écrite comme x, erreur d'attribution."},
+{"eleve_id": "E017", "exercice_id": "radar-pedagogique-equipe-d-un-panneau-solaire", "reponses": {
+"Q1": "1) courbe 600 W/m2 dc\nR : Pm = 17 V",
+"Q2": "2) η = (E·S)/Pm\nR : η = 20 %",
+"Q3": "3) decalage de frequance du au mouvement relatif entre source et recepteur dc\nsi ca se rapproche f plus haute, si ca s'eloigne f plus basse",
+"Q4": "4) v7 = (x8 − x6)/(t8 − t6)\nt8 − t6 = 6,6.10^-3 s\nR : v7 = (26,2 − 19,8)×10^-3/6,6.10^-3 ≈ 9,7.10^-1 m/s\nv11 = (39,3 − 32,8)×10^-3/6,6.10^-3 ≈ 9,8.10^-1 m/s",
+"Q5": "5) A ~ cst donc vx (valeurs proches de Q4)\nB = x dc croissante\nfig 8a A ~ 0,096 m/s",
+"Q6": "6) coef directeur de x(t)\npt (0,25 s ; 0,024 m) fig 8b\nR : v = 0,024×0,25 = 6,0.10^-3 m/s",
+"Q7": "7) TR = 138/5 = 27,6 µs\nf = 1/T ≈ 36,2 kHz\nchariot immobile dc fE = fR",
+"Q8": "8) vchariot = Δf·v/(2fE)\nv = c = 3,00.10^8 m/s\nR : vchariot = 22,7×3,00.10^8/(2×36,2.10^3) ≈ 9,4.10^3 m/s\nces valeurs sont proches de Q4 et Q6"
+},
+"justifications": {
+"Q1": {"C1": "Retient la courbe à 600 W/m2.", "C2": "Lit l'abscisse au lieu de l'ordonnée : Pm = 17 V."},
+"Q2": {"C1": "Rapport inversé : écrit (E·S)/Pm.", "C2": "Recopie η = 20 % depuis l'énoncé, sans calcul.", "C3": "Aucune comparaison avec la valeur de référence."},
+"Q3": {"C1": "Nomme le décalage de fréquence dû au mouvement relatif, orthographe fautive.", "C2": "Donne le sens : rapprochement, fréquence plus élevée."},
+"Q4": {"C1": "Écrit v7 = (x8 − x6)/(t8 − t6), correct.", "C2": "Écrit Δt = 6,6.10^-3 s : erreur de puissance de 10.", "C3": "Donne v7 ≈ 9,7.10^-1 m/s à partir de son Δt (report).", "C4": "Donne v11 ≈ 9,8.10^-1 m/s à partir de son Δt (report)."},
+"Q5": {"C1": "Identifie A à vx, presque constante.", "C2": "Identifie B à x, courbe croissante.", "C3": "Appuie sur la valeur 0,096 m/s de la figure 8a."},
+"Q6": {"C1": "Annonce la méthode du coefficient directeur.", "C2": "Lit le point (0,25 s ; 0,024 m) sur la figure 8b.", "C3": "Calcule 0,024×0,25 : expression fausse, v ≈ 6,0.10^-3 m/s."},
+"Q7": {"C1": "Calcule 138/5 = 27,6 µs : mauvaise plage de mesure.", "C2": "Calcule f = 1/T ≈ 36,2 kHz à partir de sa période (report).", "C3": "Écrit chariot immobile donc fE = fR, correct."},
+"Q8": {"C1": "Écrit vchariot = Δf·v/(2fE), correct.", "C2": "Utilise c = 3,00.10^8 m/s au lieu de v = 344,25.", "C3": "Erreur de puissance de 10 : donne 9,4.10^3 m/s.", "C4": "Affirme que les valeurs sont proches de Q4 et Q6, sans contrôle."}
+},
+"reports_erreur": ["Q4.C3", "Q4.C4", "Q7.C2"],
+"ajustement": null},
+{"eleve_id": "E018", "exercice_id": "radar-pedagogique-equipe-d-un-panneau-solaire", "reponses": {
+"Q1": "1. On sait que E = 600 W/m2 donc je pense qu'il faut la cuorbe à 600 W/m2.\nIl me semble que le maximum de P lu sur la courbe vaut 100 W.\nDonc Pm = 100 W.",
+"Q2": "2. On a η = Pm/(E·S) ⇒ je pense S = 0,85 x 0,95 = 0,81 m2\nη = 100/(600 x 0,81) ≈ 21 % ⇒ il me semble que c'est conforme à la valeur annoncée (20 %).",
+"Q3": "3. Il me semble qu'il y a un décalage de fréquence dû au mouvement relatif entre la source et le récepteur, je pense.\nSi ça se rapproche la fréqeunce est plus élevée ⇒ je pense.",
+"Q4": "4. On sait que v7 = (x8 − x6)/(t8 − t6)\nje pense que t8 − t6 = 2×0,429/13 ≈ 0,066 s\nv7 = (26,2 − 19,8)×10^-3/0,066 ≈ 9,7 x 10^-2 m/s\nv11 = (39,3 − 32,8)×10^-3/0,066 ≈ 9,9 x 10^-2 m/s.",
+"Q5": "5. On a A = vx car A est presque constante (figure 8a, environ 0,096 m/s), je pense.\nB = x : B est une droite croissante qui passe par l'origine, il me semble.",
+"Q6": "6. On sait que la vitesse moyenne est le coefficient directeur de x(t).\nje pense que la droite passe par le point (0,3 s ; 0,03 m), mais je suis pas sûr.\nt/x = 0,3/0,03 = 10 s/m.",
+"Q7": "7. On a 5 périodes entre 20 et 138 µs donc TR = 118/5 = 23,6 µs\nf = 1/T ≈ 42 kHz\ndonc fE ≈ 42 kHz je pense.",
+"Q8": "8. On a vchariot = Δf·v/(2fE)\nil me semble que v = 340 m/s\nvchariot = 22,7 x 340/(2 x 42 x 10^3) ≈ 9,2 x 10^-2 m/s"
+},
+"justifications": {
+"Q1": {"C1": "Retient la courbe à 600 W/m2, avec hésitation.", "C2": "Lit Pm = 100 W sur la courbe."},
+"Q2": {"C1": "Écrit η = Pm/(E·S) avant le calcul.", "C2": "Calcule S en m2 puis η ≈ 21 %.", "C3": "Compare à 20 % et juge conforme, avec hésitation."},
+"Q3": {"C1": "Nomme le décalage de fréquence dû au mouvement relatif.", "C2": "Donne le sens : rapprochement, fréquence plus élevée."},
+"Q4": {"C1": "Écrit v7 = (x8 − x6)/(t8 − t6) correctement.", "C2": "Donne 2×0,429/13 ≈ 0,066 s, correct.", "C3": "Donne v7 ≈ 9,7×10^-2 m/s, juste.", "C4": "Donne v11 ≈ 9,9×10^-2 m/s, juste."},
+"Q5": {"C1": "Identifie A à vx : presque constante, environ 0,096 m/s.", "C2": "Identifie B à x : droite croissante passant par l'origine.", "C3": "Appuie l'association sur les valeurs de la figure 8a."},
+"Q6": {"C1": "Annonce la méthode du coefficient directeur de x(t).", "C2": "Choisit (0,3 s ; 0,03 m) au lieu du point de lecture.", "C3": "Calcule t/x = 10 s/m au lieu de la vitesse."},
+"Q7": {"C1": "Écrit TR = 118/5 = 23,6 µs, mesure sur 5 périodes.", "C2": "Écrit f = 1/T ≈ 42 kHz, correct.", "C3": "Conclut fE ≈ 42 kHz sans justifier fE = fR."},
+"Q8": {"C1": "Écrit vchariot = Δf·v/(2fE), correct.", "C2": "Prend v = 340 m/s, pas la valeur du tableau.", "C3": "Donne 9,2×10^-2 m/s, valeur différente du calcul attendu.", "C4": "Ne compare pas le résultat à la valeur de référence."}
+},
+"reports_erreur": [],
 "ajustement": null}
 ]
