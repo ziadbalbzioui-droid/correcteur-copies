@@ -1,0 +1,209 @@
+[
+{"eleve_id": "E001", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1- On sait que l'ouverture doit avoir une dimension comparable à λ (ou inférieure à environ 100 λ).",
+"Q2": "2- On a θ = λ/ℓ.\nNous avons θ en radians.",
+"Q3": "3- On sait que tan θ = (d/2)/D dans le triangle rectangle.\nOn a tan θ ≈ θ donc θ ≈ d/(2D).\nNous avons λ/ℓ = d/(2D) donc ℓ = 2λD/d.",
+"Q4": "4- On a λ = 650 nm = 650×10-9 m et d = 6,0 mm = 6,0×10-3 m.\nNous avons ℓ = 2×650×10-9×3,00/6,0×10-3 = 6,5×10-4 m, soit 0,65 mm.",
+"Q5": "5- On sait que u(ℓ) = 0,65×√((0,5/6,0)²+(0,01/3,00)²) ≈ 0,06 mm, arrondi par excès à 1 chiffre.\nNous avons z = |0,65 − 0,55|/0,06 ≈ 1,7.\nOn a 1,7 < 2 donc la mesure est compatible.",
+"Q6": "6- On lit les températures pendant le régime transitoire : fig 5a T1 = 24 °C et T2 = 21 °C ; fig 5b T1 = 30 °C et T2 = 22 °C.\nDonc on voit que la Mostiglass refroidit bien l'air, son intérêt est confirmé.",
+"Q7": "7- On a v1·S1 = v2·S2 (conservation du débit volumique).\nNous avons S1 = S2 = S0 donc v1 = v2.",
+"Q8": "",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Dit que la dimension de l'ouverture doit être proche de λ."},
+"Q2": {"C1": "Écrit la relation θ = λ/ℓ au début de la réponse.", "C2": "Précise que θ est exprimé en radians."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Obtient θ ≈ d/(2D) avec l'approximation des petits angles.", "C3": "Combine avec θ = λ/ℓ et isole ℓ = 2λD/d."},
+"Q4": {"C1": "Donne ℓ = 6,5×10-4 m après le calcul numérique.", "C2": "Convertit nm et mm en m et précise l'unité du résultat."},
+"Q5": {"C1": "Calcule u(ℓ) ≈ 0,06 mm, arrondi par excès à un chiffre.", "C2": "Calcule le quotient |ℓ − ℓref|/u(ℓ) ≈ 1,7.", "C3": "Compare à 2 et conclut que la mesure est compatible."},
+"Q6": {"C1": "Donne des températures lues en transitoire, sans écarts en permanent.", "C2": "Conclut que la Mostiglass refroidit l'air, intérêt confirmé."},
+"Q7": {"C1": "Écrit la conservation du débit v1·S1 = v2·S2.", "C2": "Note la section constante S0 et conclut v1 = v2."},
+"Q8": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit."},
+"Q9": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit.", "C4": "Question non traitée, rien n'est écrit.", "C5": "Question non traitée, rien n'est écrit."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E002", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1. Il faut un laser monochromatique.",
+"Q2": "2. On a θ = λ/ℓ (d'après le doc 2).\nθ en radians.",
+"Q3": "3. Données : d = 6,0 mm ; D = 3,00 m ; λ = 650 nm.\ntan θ = d/D (cf. document 1).\nθ ≈ d/(2D) pour un petit angle.\nℓ = 2×650×10-9×3,00/6,0×10-3",
+"Q4": "4. λ = 650 nm = 650×10-9 m ; d = 6,0 mm = 6,0×10-3 m\nℓ = 6,5×10-4 m = 0,65 mm",
+"Q5": "5. u(ℓ) ≈ 0,06 mm (arrondi par excès)\nz = |0,65 − 0,55|/0,6 ≈ 0,17 < 2 : compatible",
+"Q6": "6. Données : sans Mostiglass T1 ≈ T2, écart ≈ 0 °C (doc 5a).\nAvec Mostiglass T1 ≈ 32 °C, T2 ≈ 27 °C, écart ≈ 5 °C (doc 5b).\nDonc la Mostiglass rafraîchit l'air : intérêt confirmé.",
+"Q7": "",
+"Q8": "8. vA = 2,0×4,0×10-2/1,8×10-3 ≈ 44 m/s\nvB = 2,0×4,0×10-2/0,95×10-3 ≈ 84 m/s",
+"Q9": "9. Données : ρ = 1,2 ; vA = 44 ; vB = 84\nΔp = 0,6×(84²−44²) = 3,1×103 Pa\nΔp positif, donc la pression augmente.\nT = 32 + 273 = 305 K\nΔT = 305×3,1×102/1,01×105 = 0,94 K"
+},
+"justifications": {
+"Q1": {"C1": "Répond qu'il faut un laser, sans parler de la taille de l'ouverture."},
+"Q2": {"C1": "Écrit θ = λ/ℓ en citant le document 2.", "C2": "Précise que θ est en radians."},
+"Q3": {"C1": "Écrit tan θ = d/D en citant le document 1.", "C2": "Donne θ ≈ d/(2D) pour le demi-angle.", "C3": "Passe directement au numérique, sans expression littérale de ℓ."},
+"Q4": {"C1": "Donne ℓ = 6,5×10-4 m, numériquement correct.", "C2": "Convertit nm et mm en m, unité m indiquée."},
+"Q5": {"C1": "Donne u(ℓ) ≈ 0,06 mm, arrondi par excès.", "C2": "Quotient ≈ 0,17 : division par 0,6 au lieu de 0,06.", "C3": "Compare à 2 et conclut compatible, sur son quotient faux."},
+"Q6": {"C1": "Donne les écarts ≈ 0 °C sans et ≈ 5 °C avec.", "C2": "Conclut que la Mostiglass rafraîchit l'air, intérêt confirmé."},
+"Q7": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit."},
+"Q8": {"C1": "Passe directement aux valeurs numériques, sans relation littérale.", "C2": "Donne vA ≈ 44 m/s.", "C3": "Donne vB ≈ 84 m/s."},
+"Q9": {"C1": "Passe directement au numérique, sans expression littérale de Δp.", "C2": "Donne Δp positif, conclut à une hausse de pression.", "C3": "Convertit la température d'entrée en kelvins, 305 K.", "C4": "Donne ΔT = 0,94 K, avec une puissance de 10 erronée.", "C5": "Ne compare pas au 5 °C mesurés et ne critique pas le modèle."}
+},
+"reports_erreur": ["Q5.C3"],
+"ajustement": "Q3 : C1 écrit tan θ = d/D puis C2 reprend θ ≈ d/(2D), et C3 numérique reprend le facteur 2 ; incohérences de l'élève conservées."},
+
+{"eleve_id": "E003", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1- L'ouverteur doit être de l'ordre de λ, or moins de 100 fois λ.",
+"Q2": "2- θ = 1,0×10-3 rad",
+"Q3": "3- - tan θ = (d/2)/D dans le triangle rectangle\n- θ ≈ d/(2D) soit tan θ ≈ θ\n- donc ℓ = −2Dλ/d d'où",
+"Q4": "4- ℓ = 650×10-9×3,00/6,0×10-3 = 3,3×10-4 m soit 0,33 mm\n- λ = 650 nm = 650×10-9 m\n- d = 6,0 mm = 6,0×10-3 m",
+"Q5": "5- u(ℓ) = 0,33×√((0,5/6,0)²+(0,01/3,00)²) ≈ 0,03 mm\n- z = 0,22/0,03 = 0,73\n- 0,73 < 1 donc c'est OK",
+"Q6": "6- - doc 5a transitoire T1 = 25 °C\n- doc 5b transitoire T1 = 36 °C T2 = 33 °C",
+"Q7": "7- - le débit se conserve, c'est le cours\n- 2,0 × 4,0×10-2 = v2 × 4,0×10-2 d'où",
+"Q8": "8- - vA = 2,0 × 1,8×10-3/4,0×10-2 = 0,09 m/s\n- vB = 2,0 × 0,95×10-2/4,0×10-2 = 0,48 m/s",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit que l'ouverture doit être de l'ordre de λ."},
+"Q2": {"C1": "Donne seulement θ, sans démarche ni relation.", "C2": "Précise l'unité rad pour θ."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Donne θ ≈ d/(2D) en posant tan θ ≈ θ.", "C3": "Écrit ℓ avec un signe moins, le signe est faux."},
+"Q4": {"C1": "Donne ℓ ≈ 3,3×10-4 m, soit 0,33 mm.", "C2": "Convertit nm et mm en m, unité m donnée."},
+"Q5": {"C1": "Calcule u(ℓ) ≈ 0,03 mm à partir de son ℓ.", "C2": "Donne z = 0,73, puissance de 10 fausse sur le quotient.", "C3": "Compare à 1 au lieu de 2, conclut OK."},
+"Q6": {"C1": "Lit des températures en régime transitoire, docs 5a et 5b.", "C2": "Aucune comparaison à la référence demandée dans la réponse."},
+"Q7": {"C1": "Mélange nombres et lettres, sans expression littérale finale.", "C2": "Rappelle le cours sur le débit sans l'appliquer à la situation."},
+"Q8": {"C1": "Donne des calculs numériques, sans relation de débit écrite.", "C2": "Donne vA = 0,09 m/s, sections inversées et SA utilisé.", "C3": "Donne vB ≈ 0,48 m/s, SB écrit avec une puissance fausse."},
+"Q9": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit.", "C4": "Question non traitée, rien n'est écrit.", "C5": "Question non traitée, rien n'est écrit."}
+},
+"reports_erreur": ["Q5.C1"],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "Question 1 : ouverture de taille comparable à λ ⇒ diffraction possible.",
+"Q2": "Question 2 : θ = λ/ℓ ⇒ θ en radians",
+"Q3": "Question 3 : tan θ = (d/2)/D (triangle rectangle) ⇒ tan θ ≈ θ ⇒ θ ≈ d/(2D)\nd'où λ/ℓ = d/(2D) ⇒ ℓ = 2λD/d",
+"Q4": "Question 4 : Données : λ = 650 nm = 650.10^-9 m ; d = 6,0 mm = 6,0.10^-3 m ; D = 3,00 m\nℓ = 6,5.10^-4 m",
+"Q5": "Question 5 : u(ℓ) ≈ 0,06 mm (arrondi par excès à 1 chiffre)\nz = |0,65 − 0,55|/0,06 ≈ 1,7 ⇒ 1,7 < 2 ⇒ compatible",
+"Q6": "Question 6 : sans Mostiglass T1 ≈ T2 soit écart ≈ 0 ; avec Mostiglass T1 = 32 °C et T2 = 27 °C soit écart ≈ 5 °C",
+"Q7": "Question 7 : débit ⇒ v1·S1 = v2·S2\nS1 = S2 = S0 ⇒ v1 = v2",
+"Q8": "Question 8 : v1·S0 = vA·SA = vB·SB ⇒ vA = 2,0×4,0.10^-2/1,8.10^-3 ≈ 44 m/s ; vB = 2,0×4,0.10^-2/0,95.10^-3 ≈ 84 m/s",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit que l'ouverture doit être comparable à λ."},
+"Q2": {"C1": "Écrit la relation θ = λ/ℓ.", "C2": "Précise θ en radians."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Obtient θ ≈ d/(2D) avec tan θ ≈ θ.", "C3": "Combine avec θ = λ/ℓ et obtient ℓ = 2λD/d."},
+"Q4": {"C1": "Donne ℓ = 6,5.10^-4 m.", "C2": "Convertit nm et mm en m, unité m."},
+"Q5": {"C1": "Donne u(ℓ) ≈ 0,06 mm, arrondi par excès.", "C2": "Calcule le quotient ≈ 1,7 à partir de u.", "C3": "Compare à 2 et conclut compatible."},
+"Q6": {"C1": "Donne écart ≈ 0 sans et ≈ 5 °C avec.", "C2": "Ne tire aucune conclusion sur l'intérêt de la Mostiglass."},
+"Q7": {"C1": "Écrit v1·S1 = v2·S2 pour la conservation du débit.", "C2": "Note S constante S0, donc v1 = v2."},
+"Q8": {"C1": "Écrit v1·S0 = vA·SA = vB·SB.", "C2": "Donne vA ≈ 44 m/s.", "C3": "Donne vB ≈ 84 m/s."},
+"Q9": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit.", "C4": "Question non traitée, rien n'est écrit.", "C5": "Question non traitée, rien n'est écrit."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1) ~~Il faut~~ L'ouverture doit être comparable à λ (ou inférieure à environ 100 λ).",
+"Q2": "2) θ = λ/ℓ ⇒ ~~θ en m~~ θ en radians",
+"Q3": "3) tan θ = (d/2)/D (triangle rectangle) ⇒ tan θ ≈ θ ⇒ θ ≈ d/(2D)\n3) Donc ℓ : je recopie la formule du cours.",
+"Q4": "4) ~~ℓ = 6,4×10^-4~~ ℓ ≈ 6,5×10^-4 m\nλ = 650 nm = 650×10^-9 m ; d = 6,0 mm = 6,0×10^-3 m",
+"Q5": "5) u(ℓ) = 0,65×√((0,5/6,0)²+(0,1/3,00)²) ≈ 0,058 mm\nz = |0,65 − 0,55|/0,058 ≈ 1,7\nz ≈ 1,7, on est proche de ℓref.",
+"Q6": "6) Pendant le transitoire : fig 5a T1 ≈ 30 °C, T2 ≈ 29 °C ; fig 5b T1 ≈ 33 °C, T2 ≈ 28 °C\nDonc la Mostiglass refroidit l'air, c'est utile.",
+"Q7": "7) S1/v1 = S2/v2 (débit)\nS1 = S2 = S0 donc v1 = v2",
+"Q8": "8) v1·S0 = vA·SA = vB·SB ⇒ vA ≈ 44 m/s ; vB ≈ 84 m/s",
+"Q9": "9) Δp = ½ρ(1/vA² − 1/vB²) ≈ 2,2×10^-4 Pa\nT = 32 + 273 = 305 K\nΔT = T×Δp/pA = 305×2,2×10^-4/1,01×10^5 ≈ 6,6×10^-7 K\nComparaison : 0 contre 5 °C, le modèle ne tient pas, hypothèses à critiquer (air réel, pertes)."
+},
+"justifications": {
+"Q1": {"C1": "Écrit que l'ouverture doit être comparable à λ."},
+"Q2": {"C1": "Écrit θ = λ/ℓ.", "C2": "Précise que θ est en radians."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Obtient θ ≈ d/(2D) avec tan θ ≈ θ.", "C3": "Ne donne pas la formule de ℓ, renvoie au cours."},
+"Q4": {"C1": "Donne ℓ ≈ 6,5×10^-4 m après une rature.", "C2": "Convertit nm et mm en m, unité m indiquée."},
+"Q5": {"C1": "Écrit u(ℓ) ≈ 0,058 mm, avec u(D) mal recopiée.", "C2": "Calcule le quotient ≈ 1,7 à partir de son u.", "C3": "Conclut que z est proche de ℓref, sans seuil."},
+"Q6": {"C1": "Lit des températures en régime transitoire, sans écarts.", "C2": "Conclut que la Mostiglass refroidit l'air, intérêt confirmé."},
+"Q7": {"C1": "Écrit S1/v1 = S2/v2, rapports inversés.", "C2": "Note S constante S0, donc v1 = v2."},
+"Q8": {"C1": "Écrit v1·S0 = vA·SA = vB·SB.", "C2": "Donne vA ≈ 44 m/s.", "C3": "Donne vB ≈ 84 m/s."},
+"Q9": {"C1": "Écrit Δp avec des rapports inversés (1/v²).", "C2": "Ne donne pas Δp négatif, car son expression inversée donne 2,2×10^-4 Pa.", "C3": "Convertit la température d'entrée en kelvins, 305 K.", "C4": "Calcule ΔT ≈ 6,6×10^-7 K à partir de son Δp.", "C5": "Compare à 5 °C et critique l'air réel et les pertes."}
+},
+"reports_erreur": [],
+"ajustement": "Q3 : C3 rate par omission, la formule finale ne peut pas être recopiée sans satisfaire le critère. Q9 : C2 non écrit, car une expression inversée ne donne pas −3×10^3 Pa."},
+
+{"eleve_id": "E006", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "Q1. Il faut que l'ouverture soit comparable à λ ou inférieur à environ 100 λ.",
+"Q2": "Q2. Données : λ, ℓ. Donc θ = −ℓ/λ",
+"Q3": "",
+"Q4": "Q4. Données : λ = 650 ; D = 3,00 ; d = 6,0 ; ℓ = 6,4999999.10^-4",
+"Q5": "Q5. u(ℓ) = 0,65×√((0,5/6,0)²+(0,1/3,00)²) ≈ 0,058 mm\nz = |0,65 − 0,55|/0,058 ≈ 1,7",
+"Q6": "",
+"Q7": "Q7. v1/S1 = v2/S2 (débit)\nPar Bernoulli, les vitesses sont les mêmes à l'entrée et à la sortie.",
+"Q8": "Q8. vA ≈ 44 m/s\nvB ≈ 85 m/s",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit que l'ouverture est comparable à λ."},
+"Q2": {"C1": "Donne θ = −ℓ/λ, relation inversée avec un signe.", "C2": "Ne précise aucune unité pour θ."},
+"Q3": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit."},
+"Q4": {"C1": "Donne ℓ = 6,4999999.10^-4, avec huit chiffres significatifs.", "C2": "Aucune conversion ni unité écrite pour ℓ."},
+"Q5": {"C1": "Écrit u(ℓ) ≈ 0,058 mm, avec D lu avec une puissance fausse.", "C2": "Donne z ≈ 1,7 à partir de son u.", "C3": "Ne compare pas z à la référence demandée."},
+"Q6": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit."},
+"Q7": {"C1": "Écrit v1/S1 = v2/S2, rapports faux.", "C2": "Invoque Bernoulli au lieu de la conservation du débit."},
+"Q8": {"C1": "Donne seulement des résultats, aucune relation littérale.", "C2": "Donne vA ≈ 44 m/s sans démarche écrite.", "C3": "Donne vB ≈ 85 m/s, valeur fausse sans démarche."},
+"Q9": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit.", "C4": "Question non traitée, rien n'est écrit.", "C5": "Question non traitée, rien n'est écrit."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1- Donner une condition nécessaire : j'utilise que la fente doit etre de dimension comparable a λ (ou inferieure a environ 100 λ).",
+"Q2": "2- Donner la relation : je calcule θ = λ/ℓ",
+"Q3": "3- Donner tan θ : j'utilise le triangle rectangle, tan θ = (d/2)/D\nθ ≈ d/D\nλ/ℓ = θ donc ℓ = 2λD/d",
+"Q4": "4- ℓ = 6,5×10-4 m\nλ = 650 nm = 650×10-9 m\nd = 6,0 mm = 6,0×10-3 m",
+"Q5": "5- u(ℓ) = 0,65 × √((0,5/6,0)² + (0,1/3,00)²) ≈ 0,058 mm\nz = 0,10/0,058 ≈ 1,7\n1,7 < 2 : compatible",
+"Q6": "",
+"Q7": "7- Justifier : j'utilise v1·S1 = v2·S2\nS1 = S2 = S0 donc v1 = v2",
+"Q8": "8- Calculer vA et vB : vA ≈ 44 m/s\nvB = 2,0×0,95×10-3/4,0×10-2 = 0,048 m/s",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit une fente de dimension comparable à λ, ou inférieure à 100 λ."},
+"Q2": {"C1": "Écrit θ = λ/ℓ, la relation attendue.", "C2": "Ne donne pas d'unité pour θ."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Donne θ ≈ d/D, facteur ½ absent.", "C3": "Combine avec θ = λ/ℓ et obtient ℓ = 2λD/d."},
+"Q4": {"C1": "Donne ℓ ≈ 6,5×10-4 m.", "C2": "Convertit nm et mm en m, unité m indiquée."},
+"Q5": {"C1": "Écrit u(ℓ) ≈ 0,058 mm, avec u(D) lu à 0,1 m.", "C2": "Calcule le quotient ≈ 1,7 avec son u.", "C3": "Compare à 2 et conclut compatible."},
+"Q6": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit."},
+"Q7": {"C1": "Écrit v1·S1 = v2·S2, conservation du débit.", "C2": "Donne la section constante S0 et conclut v1 = v2."},
+"Q8": {"C1": "Écrit vB sans relation de débit, rapport des sections inversé.", "C2": "Donne vA ≈ 44 m/s, sans démarche écrite.", "C3": "Donne vB ≈ 0,048 m/s, calcul juste sur rapport inversé."},
+"Q9": {"C1": "Question non traitée, rien n'est écrit.", "C2": "Question non traitée, rien n'est écrit.", "C3": "Question non traitée, rien n'est écrit.", "C4": "Question non traitée, rien n'est écrit.", "C5": "Question non traitée, rien n'est écrit."}
+},
+"reports_erreur": [],
+"ajustement": "Q3 : C2 écrit sans le ½ mais C3 reprend ℓ = 2λD/d, incohérence conservée. Q5 : l'erreur porte sur u(D) (0,1 au lieu de 0,01), non sur un mélange mm/m. Q8 : rapport inversé appliqué à vB seul."},
+
+{"eleve_id": "E008", "exercice_id": "mostiglass-le-vitrage-moustiquaire-rafraichissant",
+"reponses": {
+"Q1": "1.1 L'ouverteur doi etre comparable a λ, or moin de 100 fois λ.",
+"Q2": "1.2 Données : θ = λ/ℓ soit θ en radians",
+"Q3": "1.3 tan θ = (d/2)/D dans le triangle rectangle or tan θ ≈ θ donc θ ≈ d/D\n1.3 la formule de ℓ se déduit du cours",
+"Q4": "1.4 AN : ℓ = 650×10^-9×3,00/6,0×10^-3 = 3,3×10^-4",
+"Q5": "1.5 AN : u(ℓ) = 0,33×√((0,5/6,0)²+(0,01/3,00)²) ≈ 0,3 mm\nz = |0,33 − 0,55|/0,3 ≈ 0,73\nd'où 0,73 < 2 donc compatible",
+"Q6": "1.6 Sans Mostiglass : T1 ≈ T2, écart ≈ 0 °C. Avec : T1 ≈ 32 °C, T2 ≈ 27 °C, écart ≈ 5 °C.\nDonc la Mostiglass refroidit l'air, son intérêt est confirmé.",
+"Q7": "1.7 Débit : v1·S1 = v2·S2 ; par Bernoulli les vitesses sont égales à l'entrée et à la sortie.",
+"Q8": "1.8 v1·S0 = vA·SA = vB·SB\nAN : vA = 2,0×4,0×10^-2/1,8×10^-3 ≈ 4,4 m/s\nAN : vB = 2,0×4,0×10^-2/0,95×10^-3 ≈ 84 m/s",
+"Q9": "1.9 Δp = ½ρ(1/vA² − 1/vB²)\nAN : Δp ≈ 3,1×10^-2 Pa, positif donc la pression augmente\nAN : T = 32\nAN : ΔT = 32×3,1×10^-2/1,01×10^5 ≈ 9,8×10^-3 K\nDonc le modèle est bon."
+},
+"justifications": {
+"Q1": {"C1": "Écrit que l'ouverture doit être comparable à λ."},
+"Q2": {"C1": "Écrit θ = λ/ℓ après les données.", "C2": "Précise que θ est en radians."},
+"Q3": {"C1": "Écrit tan θ = (d/2)/D dans le triangle rectangle.", "C2": "Donne θ ≈ d/D, facteur ½ absent.", "C3": "Ne donne pas la formule de ℓ, renvoie au cours."},
+"Q4": {"C1": "Donne ℓ ≈ 3,3×10^-4, valeur de λD/d sans facteur 2.", "C2": "Donne ℓ sans unité et sans conversion écrite."},
+"Q5": {"C1": "Écrit u(ℓ) ≈ 0,3 mm, puissance de 10 erronée.", "C2": "Calcule z ≈ 0,73 avec son u, faux mais cohérent.", "C3": "Conclut compatible car 0,73 est inférieur à 2."},
+"Q6": {"C1": "Donne écarts ≈ 0 °C sans et ≈ 5 °C avec.", "C2": "Conclut que la Mostiglass refroidit l'air, intérêt confirmé."},
+"Q7": {"C1": "Écrit v1·S1 = v2·S2, conservation du débit.", "C2": "Invoque Bernoulli au lieu de la section constante."},
+"Q8": {"C1": "Écrit v1·S0 = vA·SA = vB·SB.", "C2": "Donne vA ≈ 4,4 m/s, puissance de 10 erronée.", "C3": "Donne vB ≈ 84 m/s, valeur correcte."},
+"Q9": {"C1": "Écrit Δp avec des rapports inversés, expression fausse.", "C2": "Donne Δp positif et conclut à une hausse de pression.", "C3": "Garde T = 32 sans conversion en kelvins.", "C4": "Donne ΔT ≈ 9,8×10^-3 K, puissance de 10 erronée.", "C5": "Ne compare pas à l'expérience et ne critique pas le modèle."}
+},
+"reports_erreur": ["Q5.C2", "Q5.C3"],
+"ajustement": "Q3 : C3 rate par omission, la formule finale ne peut pas être recopiée sans contredire C2. Q4 : aucune unité ni conversion écrite, au lieu de la seule conversion de d oubliée."}
+]
