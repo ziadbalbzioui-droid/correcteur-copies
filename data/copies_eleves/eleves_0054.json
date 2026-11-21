@@ -1,0 +1,404 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "1- On sait que la bouée est soumise à deux forces : le poids P et la poussée d'Archimède A.\nP est verticale, vers le bas, appliquée en G\nA est verticale, vers le haut\nNous avons P et A qui se compensent à l'équilibe.",
+      "Q2": "2- On a A = ρeau×Vbouée×g = 1,00×103×6,7×10-3×9,81 = 65,7 N\nP = m×g = 1,0×9,81 = 9,81 N\nVimm = m/ρeau = 1,0/1,00×103 = 1,0×10-3 m³",
+      "Q3": "3- On a Vimm/Vbouée = 1,0×10-3/6,7×10-3 = 0,15 soit ≈ 15 %\nNous avons 15 % < 20 % donc la condition est respectée",
+      "Q4": "",
+      "Q5": "5- On a SA = π(dA/2)² = π×(55/2)² = 2,4×103 mm²\nDV = SA×vA = 2,4×103×5,6 = 1,3×104",
+      "Q6": "6- On a vB = vA×dA/dB = 5,6×55/33 = 9,3 m/s",
+      "Q7": "7- Le phénomène est l'effet Doppler",
+      "Q8": "",
+      "Q9": "9- Δp = ½×1,00×103×(5,6² − 9,3²) = 500×(31,36 − 86,49) = -2,8×104 Pa\nΔp est négatif donc chute de pression en B qui aspire l'air",
+      "Q10": "10- On a m = C×V (cours)\n172 m³ = 172×103 L\nm = 2×172×103 = 3,44×105 mg = 344 g",
+      "Q11": "11- V = m/6 mg/L (proportionnalité)\nV = 3,44×105/6 = 5,7×104 L soit ≈ 57 m³",
+      "Q12": "12- Δt = V/DV = 57/1,3×104 = 4,4×10-3 s\nsoit 4,4×10-3/3600 = 1,2×10-6 h\nnous avons 4,4×10-3 < 2"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Les deux forces sont nommées : poids P et poussée d'Archimède A.",
+        "C2": "Sens et directions corrects, forces qui se compensent à l'équilibre."
+      },
+      "Q2": {
+        "C1": "Calcule A avec le volume total de la bouée, pas le volume immergé.",
+        "C2": "Donne Vimm = 1,0×10-3 m³ à partir de m et ρeau."
+      },
+      "Q3": {
+        "C1": "Donne la proportion ≈ 15 % à partir de Vimm/Vbouée.",
+        "C2": "Compare 15 % à 20 % et conclut que la condition est respectée."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Écrit SA = π(dA/2)² avec le rayon.",
+        "C2": "Calcule DV avec le diamètre en mm, sans conversion : 1,3×104."
+      },
+      "Q6": {
+        "C1": "Écrit vB = vA×dA/dB, le rapport n'est pas élevé au carré.",
+        "C2": "Donne 9,3 m/s, calcul cohérent avec cette expression."
+      },
+      "Q7": {
+        "C1": "Répond effet Doppler pour le phénomène observé en B."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Calcul juste avec vB = 9,3 m/s : Δp ≈ -2,8×104 Pa.",
+        "C2": "Dit qu'il y a chute de pression qui aspire l'air."
+      },
+      "Q10": {
+        "C1": "Rappelle m = C×V du cours et applique directement.",
+        "C2": "Convertit 172 m³ en 172×103 L et donne m = 344 g."
+      },
+      "Q11": {
+        "C1": "Écrit la relation V = m/6 mg/L, proportionnalité.",
+        "C2": "Trouve 5,7×104 L, soit environ 57 m³."
+      },
+      "Q12": {
+        "C1": "Écrit Δt = V/DV, formule correcte.",
+        "C2": "Calcul juste avec son DV : valeur différente du corrigé.",
+        "C3": "Compare 4,4×10-3 à 2 sans passer en heures."
+      }
+    },
+    "reports_erreur": ["Q9.C1", "Q12.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "1. On sait que la bouée subit P (poids) vers le bas et A (poussée d'Archimède) vers le haut.\nElles se compensent.",
+      "Q2": "2. On a P = A → m·g = ρ·Vimm·g\nDonnées : m = 1,0 kg ; ρ = 1,00×103 kg/m³ ; g = 9,81\nVimm = m/ρ = 1,0/1,00×103 = 1,0×10-3 m³",
+      "Q3": "3. On a Vimm/Vbouée = 1,0×10-3/6,7×10-3 → 0,15 soit ≈ 15 %",
+      "Q4": "4. On a DV en m³/s\nUnités v²·S : (m/s)²·m² → m³/s ok\nDonc DV = v²·S",
+      "Q5": "5. Données : dA = 55 mm ; vA = 5,6 m/s\nS = π·dA² = π×55² = 9,5×103\nDV = v²·S = 5,6²×9,5×103 = 3,0×105",
+      "Q6": "6. On a vB = vA·(dB/dA)² = 5,6×(33/55)² = 2,0 m/s",
+      "Q7": "7. Effet Venturi",
+      "Q8": "8. On a Bernoulli entre A et B, zA = zB\nDonnées : ρ = 1000 ; vA = 5,6 ; vB = 2,0\npB − pA = 500×(31,4 − 4,0)",
+      "Q9": "9. Δp = 500×(31,4 − 4,0) = 1,4×104 Pa\nDonc Δp positif : l'air est refoulé en B",
+      "Q10": "10. On a 6 mg/L\nDonnées : V = 172 m³\nm = 6×172×103 = 1 032 g",
+      "Q11": "11. V = m/6 mg/L (proportionnalité)\nDonnées : Veau = 172 m³\nV = 172 m³",
+      "Q12": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme poids P et poussée d'Archimède A.",
+        "C2": "Sens opposés, verticales, forces qui se compensent."
+      },
+      "Q2": {
+        "C1": "Écrit P = A, égalité des forces à l'équilibre.",
+        "C2": "Calcule Vimm = 1,0×10-3 m³ à partir de m et ρ."
+      },
+      "Q3": {
+        "C1": "Donne ≈ 15 % pour le rapport Vimm/Vbouée.",
+        "C2": "Ne compare pas la proportion au seuil imposé."
+      },
+      "Q4": {
+        "C1": "Vérifie les unités en écrivant DV en m³/s.",
+        "C2": "Retient DV = v²·S comme formule du débit."
+      },
+      "Q5": {
+        "C1": "Écrit S = π·dA², avec le diamètre au lieu du rayon.",
+        "C2": "Donne 3,0×105 avec dA en mm, sans conversion."
+      },
+      "Q6": {
+        "C1": "Écrit vB = vA·(dB/dA)², rapport inversé.",
+        "C2": "Donne 2,0 m/s, calcul juste sur l'expression inversée."
+      },
+      "Q7": {
+        "C1": "Nomme l'effet Venturi en B."
+      },
+      "Q8": {
+        "C1": "Écrit Bernoulli entre A et B avec zA = zB.",
+        "C2": "Passe aux valeurs numériques sans expression littérale."
+      },
+      "Q9": {
+        "C1": "Calcul juste avec vB = 2,0 m/s : Δp = 1,4×104 Pa.",
+        "C2": "Conclut que l'air est refoulé, contradictoire avec Δp positif."
+      },
+      "Q10": {
+        "C1": "Prend 6 mg/L comme quantité à ajouter, sans soustraction.",
+        "C2": "Obtient 1 032 g, valeur fausse, sans conversion explicite."
+      },
+      "Q11": {
+        "C1": "Écrit V = m/6 mg/L, relation de proportionnalité.",
+        "C2": "Recopie 172 m³ de l'énoncé comme volume à brasser."
+      },
+      "Q12": {}
+    },
+    "reports_erreur": ["Q9.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "1- or on a la tension T vers le bas et la force de pression F vers le bas",
+      "Q2": "2- or A = ρ × 6,7×10-3 × 9,81 = 65,7 N\nP = m×g = 9,81 N\nd'où Vimm = m/ρ = 1,0/1000 = 1,0×10-3 m³",
+      "Q3": "3- or Vbouée/Vimm = 6,7×10-3/1,0×10-3 = 6,7",
+      "Q4": "4- or DV = v/S soit la première formule",
+      "Q5": "",
+      "Q6": "6- or vB = 2 × vA × dA/dB\n= 2 × 5,6 × (55×10-3)/(33×10-2) = 1,9 m/s",
+      "Q7": "7- or effet Doppler",
+      "Q8": "8- or la formule du cours p + ½ρv² + ρgz = cste\nd'où pB − pA = ½ρ(vA² − vB²)",
+      "Q9": "9- or Δp = 1000 × (5,6² − 1,9²) = 2,8×104 Pa",
+      "Q10": "10- or la masse = C × V (le cours)\nm = 2 × 172 = 344 mg",
+      "Q11": "11- or l'eau chaude contient moins de dioxygene d'où les poissons souffrent soit l'aerateur est utile",
+      "Q12": "12- or Δt = V/DV\nV = 172 m³ DV = 1,3×10-2\nΔt = 172/(1,3)×10-2 = 1,3 s"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme tension T et force de pression F, mauvais termes employés.",
+        "C2": "Dirige F vers le bas, sens de la poussée inversé."
+      },
+      "Q2": {
+        "C1": "Calcule A avec le volume total de la bouée.",
+        "C2": "Trouve Vimm = 1,0×10-3 m³ par m/ρ."
+      },
+      "Q3": {
+        "C1": "Donne le rapport inversé 6,7, pas la proportion.",
+        "C2": "Pas de comparaison à un seuil de pourcentage."
+      },
+      "Q4": {
+        "C1": "Choisit DV = v/S sans analyser les unités.",
+        "C2": "N'écrit que DV = v/S, sans retenir S·v."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Écrit vB = 2×vA×dA/dB, avec un facteur 2 en trop.",
+        "C2": "Calcule avec 33×10-2 au lieu de 33×10-3, soit 1,9 m/s."
+      },
+      "Q7": {
+        "C1": "Répond effet Doppler pour le phénomène observé en B."
+      },
+      "Q8": {
+        "C1": "Rappelle la formule générale sans l'appliquer à A et B.",
+        "C2": "Isole pB − pA et obtient ½ρ(vA² − vB²)."
+      },
+      "Q9": {
+        "C1": "Oublie le ½ et obtient 2,8×104 Pa.",
+        "C2": "Ne commente pas le signe ni l'aspiration."
+      },
+      "Q10": {
+        "C1": "Rappelle m = C×V du cours, sans justifier l'augmentation.",
+        "C2": "Écrit 344 mg sans conversion de m³ en L."
+      },
+      "Q11": {
+        "C1": "Aucune relation de volume, réponse hors sujet.",
+        "C2": "Aucun résultat de volume dans la réponse."
+      },
+      "Q12": {
+        "C1": "Écrit Δt = V/DV, formule correcte.",
+        "C2": "Parenthèses mal placées, donne 1,3 s.",
+        "C3": "Ne compare pas le résultat à la valeur de référence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "Question 1 : Données : poids P (vertical, vers le bas) ; poussée d'Archimède A (verticale, vers le haut) ⇒ P et A se compensent",
+      "Q2": "Question 2 : Données : m = 1,0 kg ; ρeau = 1,00.10^3 kg/m³ ; g = 9,81 N/kg\nP = A ⇒ m.g = ρeau.Vimm.g ⇒ Vimm = m/ρeau = 1,0.10^-3 m³",
+      "Q3": "Question 3 : Vimm/Vbouée = 1,0.10^-3/6,7.10^-3 ≈ 0,15 soit ≈ 15 %\n15 % < 20 % ⇒ condition respectée",
+      "Q4": "Question 4 : Unités : DV en m³/s ; S·v : m² × m/s = m³/s ⇒ DV = S·v\n(v/S et v²·S ne conviennent pas)",
+      "Q5": "Question 5 : dA = 55 mm = 55.10^-3 m ; rayon = 27,5.10^-3 m\nSA = π(dA/2)² = π×(27,5.10^-3)² = 2,38.10^-3 m²\nDV = SA×vA = 2,38.10^-3×5,6 = 1,3.10^-2 m³/s",
+      "Q6": "Question 6 : vB = vA(dA/dB)² = 5,6 × (55/33)² = 5,6 × 2,78 = 15,6 ≈ 16 m/s",
+      "Q7": "Question 7 : Effet Venturi",
+      "Q8": "Question 8 : Bernoulli entre A et B : pA + ½ρvA² + ρgzA = pB + ½ρvB² + ρgzB\nconduite horizontale ⇒ zA = zB ⇒ pB − pA = ½ρ(vA² − vB²)",
+      "Q9": "Question 9 : Δp = ½×1,00.10^3×(5,6² − 16²) ≈ −1,1.10^5 Pa\nΔp < 0 ⇒ chute de pression ⇒ l'air est aspiré (effet Venturi)",
+      "Q10": "Question 10 : Données : taux de dioxygene 6 mg/L ; Veau = 172 m³\nm = 6 × 172 = 1 032 g",
+      "Q11": "Question 11 : V = m/6 mg/L (proportionnalité)\nV = 1 032/6 ≈ 172 m³",
+      "Q12": "Question 12 : Données : V = 172 m³ ; DV = 1,3.10^-2 m³/s\nΔt = V/DV = 172/0,01 = 1,7.10^4 s soit ≈ 4,8 h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme poids P et poussée d'Archimède A.",
+        "C2": "Directions opposées, sens corrects, forces qui se compensent."
+      },
+      "Q2": {
+        "C1": "Écrit P = A à l'équilibre.",
+        "C2": "Isole Vimm et obtient 1,0.10^-3 m³."
+      },
+      "Q3": {
+        "C1": "Donne ≈ 15 % à partir du rapport des volumes.",
+        "C2": "Compare à 20 % et conclut à une condition respectée."
+      },
+      "Q4": {
+        "C1": "Vérifie les unités, DV en m³/s.",
+        "C2": "Retient DV = S·v comme formule correcte."
+      },
+      "Q5": {
+        "C1": "Écrit SA = π(dA/2)² avec le rayon.",
+        "C2": "Convertit 55 mm et obtient DV = 1,3.10^-2 m³/s."
+      },
+      "Q6": {
+        "C1": "Écrit vB = vA(dA/dB)², rapport au carré.",
+        "C2": "Trouve 15,6, soit ≈ 16 m/s."
+      },
+      "Q7": {
+        "C1": "Nomme l'effet Venturi au point B."
+      },
+      "Q8": {
+        "C1": "Écrit Bernoulli entre A et B avec zA = zB.",
+        "C2": "Isole pB − pA = ½ρ(vA² − vB²) correctement."
+      },
+      "Q9": {
+        "C1": "Calcule Δp ≈ −1,1.10^5 Pa avec vA et vB.",
+        "C2": "Interprète chute de pression et aspiration de l'air."
+      },
+      "Q10": {
+        "C1": "Utilise 6 mg/L comme quantité d'oxygène à ajouter.",
+        "C2": "Omis : pas de conversion m³ → L ni de masse 344 g."
+      },
+      "Q11": {
+        "C1": "Écrit V = m/6 mg/L, proportionnalité.",
+        "C2": "Calcul juste avec sa masse 1 032 g : ≈ 172 m³ (report)."
+      },
+      "Q12": {
+        "C1": "Écrit Δt = V/DV, formule correcte.",
+        "C2": "Arrondit DV à 0,01 m³/s, résultat final faux.",
+        "C3": "Omis : pas de comparaison à 2 h."
+      }
+    },
+    "reports_erreur": ["Q11.C2"],
+    "ajustement": "Q10.C2 et Q12.C3 rendus par omission : avec 6 mg/L (Q10.C1 raté), la masse 344 g et la conclusion « possible » ne peuvent pas apparaître."
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "1) Les deux forces sont le poids P vers le bas et la poussée d'Archimède A vers le haut. ~~Elles s'ajoutent~~ Elles se compensent.",
+      "Q2": "2) P = A ⇒ m×g = ρ×Vimm×g ⇒ ~~Vimm = ρ/m~~ Vimm = m/ρ ≈ 1,0×10^-3 m³",
+      "Q3": "3) Vimm/Vbouée = 1,0×10^-3/6,7×10^-3 ≈ 0,15 ⇒ ≈ 15 %\n~~15 % > 20 %~~ 15 % < 20 % ⇒ condition respectée",
+      "Q4": "4) ~~DV = v/S~~ DV = S·v",
+      "Q5": "5) ~~dA = 55 mm~~ dA = 55×10^-3 m\nSA = π(dA/2)² = π×(27,5×10^-3)² ≈ 2,38×10^-3 m²\nDV = SA×vA ≈ 2,38×10^-3×5,6 ≈ 1,3×10^-2 m³/s",
+      "Q6": "6) vB = vA×(dA/dB)² ≈ ~~5,6×(55/33)~~ 5,6×(55/33)² ≈ 15,6 m/s ≈ 16 m/s",
+      "Q7": "7) ~~Effet de Pascal~~ Effet Venturi",
+      "Q8": "8) ~~pA − pB~~ pA + ½ρvA² = pB + ½ρvB² (sans terme de hauteur)\n⇒ pB − pA = ½ρ(vA² − vB²)",
+      "Q9": "9) ~~Δp > 0~~ Δp = ½×1,00×10^3×(5,6² − 16²) ≈ −1,1×10^5 Pa\nΔp < 0 => chute de pression => aspiration de l'air",
+      "Q10": "10) Il faut ajouter ≈ ~~354~~ 344 g de dioxygène\n172 m³ = 172×10^3 L",
+      "Q11": "11) ~~V = m×6~~ V = m/6 mg/L = 3,4×10^5/6 ≈ 5,6×10^4 L ≈ 56 m³",
+      "Q12": "12) ~~Δt = V×DV~~ Δt = V/DV = 56/1,3×10^-2 ≈ 4,3×10^3 s\n4,3×10^3 s < 2 h (7 200 s) ⇒ possible"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme poids P et poussée d'Archimède A.",
+        "C2": "Sens et directions corrects, forces qui se compensent, après rature."
+      },
+      "Q2": {
+        "C1": "Écrit l'égalité P = A à l'équilibre.",
+        "C2": "Obtient Vimm ≈ 1,0×10^-3 m³ par m/ρ, après rature."
+      },
+      "Q3": {
+        "C1": "Donne ≈ 15 % pour le rapport des volumes.",
+        "C2": "Compare à 20 % et conclut, après une rature."
+      },
+      "Q4": {
+        "C1": "Choisit la formule sans analyse des unités.",
+        "C2": "Retient DV = S·v, après rature sur v/S."
+      },
+      "Q5": {
+        "C1": "Écrit SA = π(dA/2)² avec dA converti en mètres.",
+        "C2": "Trouve DV ≈ 1,3×10^-2 m³/s après conversion."
+      },
+      "Q6": {
+        "C1": "Écrit vB = vA×(dA/dB)², rapport élevé au carré.",
+        "C2": "Trouve ≈ 15,6 m/s, arrondi à ≈ 16 m/s."
+      },
+      "Q7": {
+        "C1": "Nomme l'effet Venturi, après rature."
+      },
+      "Q8": {
+        "C1": "Écrit la relation des pressions et vitesses, sans hauteurs.",
+        "C2": "Isole pB − pA = ½ρ(vA² − vB²) correctement."
+      },
+      "Q9": {
+        "C1": "Calcul juste avec vA et vB : Δp ≈ −1,1×10^5 Pa.",
+        "C2": "Interprète chute de pression et aspiration de l'air."
+      },
+      "Q10": {
+        "C1": "Donne la conclusion 344 g, sans calcul d'augmentation.",
+        "C2": "Convertit 172 m³ en L et donne 344 g."
+      },
+      "Q11": {
+        "C1": "Écrit V = m/6 mg/L, proportionnalité, après rature.",
+        "C2": "Arrondit 3,4×10^5 et obtient ≈ 56 m³."
+      },
+      "Q12": {
+        "C1": "Écrit Δt = V/DV, formule correcte.",
+        "C2": "Calcule ≈ 4,3×10^3 s, résultat décalé par l'arrondi.",
+        "C3": "Compare à 2 h et conclut possible avec son résultat."
+      }
+    },
+    "reports_erreur": ["Q12.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "traitement-des-eaux-d-un-bassin-d-orage",
+    "reponses": {
+      "Q1": "Q1. Un corps plongé dans un fluide subit une force verticale qui dépendent du volume de fluide déplacé. Cette force pousse la bouée vers le bas.",
+      "Q2": "Q2. Données : m = 1,0 kg ; ρeau = 1,00.10^3 kg/m³ ; g = 9,81 N/kg ; Vbouée = 6,7.10^-3 m³\nA = ρeau×Vbouée×g = 65,7 N\nVimm = ρeau/m = 1,00.10^3 m³.",
+      "Q3": "Q3. Données : Vimm = 1,00.10^3 m³ ; Vbouée = 6,7.10^-3 m³\nVimm/Vbouée = 1,00.10^3/6,7.10^-3",
+      "Q4": "Q4. On choisit DV = v²·S.",
+      "Q5": "Q5. Données : dA = 55 mm = 0,055 m ; vA = 5,6 m/s\nS = π·dA² = π×0,055² = 9,5.10^-3 m²\nDV = v²·S = 5,6²·9,5.10^-3 = 0,298 m³/s",
+      "Q6": "Q6. Données : vA = 5,6 m/s ; dA = 55 mm ; dB = 33 mm\nvB = vA·(dB/dA)² = 5,6·(33/55)² = 2,016000 m/s",
+      "Q7": "",
+      "Q8": "",
+      "Q9": "Q9. Données : vA = 5,6 m/s ; vB = 2,016000 m/s\nΔp = 500×(5,6² − 2,016000²) = 13647,872 Pa",
+      "Q10": "Q10. Il faut ajouter 1032 g de dioxygène.",
+      "Q11": "Q11. Données : m = 1032 g\nV = m/6 mg/L = 172,0000 m³",
+      "Q12": "Q12. Données : V = 172 m³ ; DV = 0,298 m³/s\nΔt = V·DV = 172·0,298 = 51,256 s\n51,256 s < 2"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Récite le cours sur la force, sans nommer les deux forces demandées.",
+        "C2": "Dit que la force pousse la bouée vers le bas, sens faux."
+      },
+      "Q2": {
+        "C1": "Écrit A = ρeau×Vbouée×g avec le volume total.",
+        "C2": "Écrit Vimm = ρeau/m, formule inversée, valeur fausse."
+      },
+      "Q3": {
+        "C1": "Écrit seulement le rapport, sans valeur ni pourcentage.",
+        "C2": "Aucune comparaison au seuil, la réponse s'arrête au rapport."
+      },
+      "Q4": {
+        "C1": "Choisit la formule sans analyse des unités.",
+        "C2": "Choisit v²·S comme formule du débit."
+      },
+      "Q5": {
+        "C1": "Écrit S = π·dA², diamètre à la place du rayon.",
+        "C2": "Calcule DV = 0,298 m³/s avec son expression fausse."
+      },
+      "Q6": {
+        "C1": "Écrit vB = vA·(dB/dA)², rapport inversé.",
+        "C2": "Recopie 2,016000 m/s, 7 chiffres de calculatrice."
+      },
+      "Q7": {},
+      "Q8": {},
+      "Q9": {
+        "C1": "Recopie tous les chiffres de la calculatrice pour Δp.",
+        "C2": "Donne Δp seul, sans interpréter le signe."
+      },
+      "Q10": {
+        "C1": "Donne le résultat sans démarche ni justification.",
+        "C2": "Donne 1032 g seul, sans expression littérale ni conversion."
+      },
+      "Q11": {
+        "C1": "Écrit V = m/6 mg/L, la relation attendue.",
+        "C2": "Recopie 172,0000 m³ avec sept chiffres significatifs."
+      },
+      "Q12": {
+        "C1": "Écrit Δt = V·DV, produit au lieu du quotient.",
+        "C2": "Donne 51,256 s, pas d'expression en heures.",
+        "C3": "Compare 51,256 s à 2 sans conversion."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q3.C1, Q3.C2 et Q12.C2 rendus par omission : Vimm faux (Q2.C2) et Δt = V·DV (Q12.C1) rendent ces résultats impossibles."
+  }
+]
