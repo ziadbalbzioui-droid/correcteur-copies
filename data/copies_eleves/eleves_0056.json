@@ -1,0 +1,470 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1- On sait que la riboflavine est le réducteur du couple.\nC17H20N4O6 → C17H18N4O6 + 2H+ + 2e-",
+      "Q2": "2- On sait que oxydation = perte d'électrons.\nIci la riboflavine perd 2 e-, donc elle est réduite.",
+      "Q4": "3- On a le film d'algue Nori qui laisse passer les ions, il ferme le circuit.\nIl assure aussi l'électroneutralité et sépare les réactifs.",
+      "Q5": "4- Nous avons 48 µA = 48×10-6 A et 12 min = 720 s.\nQ = I/Δt = 48×10-6 / 720 ≈ 6,7×10-8 C",
+      "Q6": "5- On a ne = Q·F = 6,7×10-8 × 96 500 ≈ 6,5×10-2 mol",
+      "Q7": "6- On sait que 0,60 mg = 0,60×10-3 g donc n(Q) initiale = 0,60×10-3 / 302,24 ≈ 2,0×10-6 mol.\nLe film d'algue retient la quercétine dans l'électrode, donc le calcul de la consommation n'est pas utile.",
+      "Q8": "7- On sait que c'est la courbe b.",
+      "Q9": "8- On a Q = 4,0×10-2 Ah.\nDonc la pile comestible fait environ 10 µAh : application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Identifie la riboflavine comme réducteur du couple.",
+        "C2": "Écrit la demi-équation avec 2H+ et 2e- côté produits."
+      },
+      "Q2": {
+        "C1": "Rappelle que l'oxydation correspond à une perte d'électrons.",
+        "C2": "Conclut que la riboflavine est réduite, alors qu'elle perd des électrons."
+      },
+      "Q4": {
+        "C1": "Indique que le film laisse circuler les ions et ferme le circuit.",
+        "C2": "Mentionne l'électroneutralité et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit les µA en A et les minutes en secondes.",
+        "C2": "Donne Q ≈ 6,7×10-8 C, à partir de Q = I/Δt."
+      },
+      "Q6": {
+        "C1": "Écrit ne comme un produit de Q et F, au lieu d'un quotient.",
+        "C2": "Donne ne ≈ 6,5×10-2 mol, avec une puissance de 10 fausse."
+      },
+      "Q7": {
+        "C1": "Donne un argument sur le film d'algue au lieu de calculer la consommation.",
+        "C2": "Convertit 0,60 mg en g et donne n(Q) initiale ≈ 2,0×10-6 mol.",
+        "C3": "Aucun pourcentage calculé ni conclusion sur la décharge de la demi-pile."
+      },
+      "Q8": {
+        "C1": "Ne donne aucune explication sur la tension pendant la charge.",
+        "C2": "Désigne la courbe b comme représentant la charge."
+      },
+      "Q9": {
+        "C1": "Donne Q = 4,0×10-2 Ah sans aucune expression littérale écrite.",
+        "C2": "Donne le résultat Q = 4,0×10-2 Ah.",
+        "C3": "Compare à 10 µAh et conclut à une application limitée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q9.C1 rendu par omission : un rapport inversé ne peut donner le résultat 4,0×10-2 Ah exigé en C2."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1. Réducteur du couple : riboflavine.\nC17H18N4O6 + 2H+ + 2e- → C17H20N4O6",
+      "Q2": "2. Données : électrode CA/R, 0,75 mg de riboflavine R. D'après le doc 1.",
+      "Q4": "3. Nori : les ions circulent, ça ferme le circuit.\nCharges équilibrées, réactifs séparés.",
+      "Q5": "4. Données : I = 48 µA = 48×10-6 A ; Δt = 12 min = 720 s.\nQ = I·Δt = 48×10-6 × 720 ≈ 3,5×10-2 C",
+      "Q6": "5. Données : Q = 3,5×10-2 C ; F = 96 500 C/mol.\nne = 3,6×10-7 mol.",
+      "Q7": "6. Données : ne = 3,6×10-7 mol. n(Q) consommée = ne/2 = 1,8×10-7 mol.\nn(Q) initiale = 0,60 mg = 0,60×10-3 g → 0,60×10-3 / 302,24 ≈ 2,0×10-6 mol.\n1,8×10-7 / 2,0×10-6 ≈ 9 %, donc pas déchargée.",
+      "Q8": "7. D'après le doc 2, la tension augmente pendant la charge : courbe a, croissante.",
+      "Q9": "8. Données : E = 0,048 Wh ; U = 1,2 V.\n0,048 × 1,2 = 5,8×10-2 Ah\nDonc la batterie comestible peut remplacer la NiMH."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Identifie la riboflavine comme réducteur du couple.",
+        "C2": "Écrit la demi-équation avec réactifs et produits inversés."
+      },
+      "Q2": {
+        "C1": "Ne donne aucune notion d'oxydation ni de perte d'électrons.",
+        "C2": "Recopie des données de l'énoncé, sans répondre à la question."
+      },
+      "Q4": {
+        "C1": "Indique que les ions circulent et ferment le circuit.",
+        "C2": "Mentionne l'équilibre des charges et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit 48 µA en A et 12 min en secondes.",
+        "C2": "Donne Q ≈ 3,5×10-2 C avec Q = I·Δt."
+      },
+      "Q6": {
+        "C1": "Donne ne = 3,6×10-7 mol sans expression littérale.",
+        "C2": "Donne ne ≈ 3,6×10-7 mol, résultat correct."
+      },
+      "Q7": {
+        "C1": "Écrit n(Q) consommée = ne/2 et donne 1,8×10-7 mol.",
+        "C2": "Convertit 0,60 mg en g et donne n(Q) initiale ≈ 2,0×10-6 mol.",
+        "C3": "Calcule ≈ 9 %, conclut que la demi-pile n'est pas déchargée."
+      },
+      "Q8": {
+        "C1": "Affirme que la tension augmente pendant la charge, d'après le doc 2.",
+        "C2": "Désigne la courbe a, croissante, comme courbe de charge."
+      },
+      "Q9": {
+        "C1": "Passe aux valeurs numériques sans écrire d'expression littérale.",
+        "C2": "Donne 5,8×10-2 Ah, produit de E et U.",
+        "C3": "Conclut que la batterie comestible peut remplacer la NiMH."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q6.C1 rendu par omission : une expression fausse ne peut donner le résultat 3,6×10-7 mol exigé en C2."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1- - Un réducteur cède des électrons, un oxydan capte les éléctrons.\n- C17H18N4O6 + 2H+ + 2e- → C17H20N4O6 soit la réduction.",
+      "Q2": "2- - L'oxydation c'est un gain d'électrons.\n- Or la riboflavine gagne 2 électrons d'où elle est réduite.",
+      "Q4": "3- - Le film d'algue assure la circulation des ions, il ferme le circuit.\n- Il assure l'électroneutralité, soit la séparation des réactifs.",
+      "Q5": "4- - 48 µA = 48×10-6 A\n- 12 min = 720 s\n- d'où Q = 48×10-6 × 720 ≈ 3,5×10-2 C",
+      "Q6": "",
+      "Q7": "",
+      "Q8": "5- - pendant la charge la tension augmente\n- soit la courbe b",
+      "Q9": "6- - Q = E/U\n- Q = 0,048 / 1,2 = 4,0×10-2 Ah\n- or la pile comestible fait 10 µAh d'où application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Récite la définition du réducteur, sans l'appliquer à la pile.",
+        "C2": "Écrit la demi-équation dans le sens de la réduction."
+      },
+      "Q2": {
+        "C1": "Définit l'oxydation comme un gain d'électrons.",
+        "C2": "Conclut que la riboflavine est réduite, car elle gagne des électrons."
+      },
+      "Q4": {
+        "C1": "Indique que les ions circulent et ferment le circuit.",
+        "C2": "Mentionne l'électroneutralité et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Liste la conversion de 48 µA en A et 12 min en secondes.",
+        "C2": "Donne Q ≈ 3,5×10-2 C par le produit I × t."
+      },
+      "Q6": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q7": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent."
+      },
+      "Q8": {
+        "C1": "Affirme que pendant la charge la tension augmente.",
+        "C2": "Désigne la courbe b comme représentant la charge."
+      },
+      "Q9": {
+        "C1": "Écrit Q = E/U comme expression littérale.",
+        "C2": "Donne Q = 4,0×10-2 Ah.",
+        "C3": "Compare à 10 µAh et conclut à une application limitée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "",
+      "Q2": "Question 2 : oxydation = perte d'électrons ⇒ la riboflavine subit une oxydation (elle cède 2 e-).",
+      "Q4": "Question 4 : le film laisse passer les ions, ce qui ferme le circuit ⇒ il équilibre les charges et sépare les réactifs.",
+      "Q5": "Question 5 : Données : I = 48.10^-6 A (48 µA) ; Δt = 720 s (12 min).\nQ = I.Δt = 48.10^-6 × 720 ≈ 3,5.10^-2 C",
+      "Q6": "Question 6 : ne = Q/e = 3,5.10^-2 / 1,6.10^-19 = 2,2.10^17 électrons ⇒ n = 2,2.10^17 / 6,02.10^23 = 3,7.10^-7 mol.",
+      "Q7": "Question 7 : n(Q) consommée = ne/2 = 1,9.10^-7 mol.\nn(Q) initiale : 0,60 mg = 0,60.10^-3 g ⇒ 0,60.10^-3 / 302,24 ≈ 2,0.10^-6 mol.\nPourcentage = 1,9.10^-7 / 2,0.10^-6 ≈ 9,5 %, donc pas déchargée.",
+      "Q8": "Question 8 : la tension augmente pendant la charge ⇒ courbe a (croissante).",
+      "Q9": "Question 9 : Q = E/U = 0,048 / 1,2 ≈ 4,0.10^-2 Ah. Pile comestible (≈ 10 µAh) ⇒ application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q2": {
+        "C1": "Donne oxydation = perte d'électrons comme définition.",
+        "C2": "Conclut que la riboflavine subit une oxydation."
+      },
+      "Q4": {
+        "C1": "Indique que les ions circulent et ferment le circuit.",
+        "C2": "Mentionne l'équilibre des charges et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit 48 µA en A et 12 min en secondes.",
+        "C2": "Donne Q ≈ 3,5.10^-2 C par Q = I.Δt."
+      },
+      "Q6": {
+        "C1": "Écrit ne = Q/e, un nombre d'électrons et non une quantité de matière.",
+        "C2": "Obtient 3,7.10^-7 mol à cause d'un arrondi intermédiaire."
+      },
+      "Q7": {
+        "C1": "Écrit n(Q) consommée = ne/2 à partir du ne de la question 6.",
+        "C2": "Convertit 0,60 mg en g et donne n(Q) initiale ≈ 2,0.10^-6 mol.",
+        "C3": "Calcule ≈ 9,5 %, conclut que la demi-pile n'est pas déchargée."
+      },
+      "Q8": {
+        "C1": "Affirme que la tension augmente pendant la charge.",
+        "C2": "Désigne la courbe a, croissante, comme courbe de charge."
+      },
+      "Q9": {
+        "C1": "Écrit Q = E/U comme expression littérale.",
+        "C2": "Donne Q ≈ 4,0.10^-2 Ah.",
+        "C3": "Compare à la pile comestible de 10 µAh, application limitée."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1) ~~La riboflavine est l'oxydant du couple~~ La riboflavine est le réducteur du couple.\nC17H20N4O6 ⇒ C17H18N4O6 + 2H+ + 2e-",
+      "Q2": "2) ~~Réduction~~ Oxydation = perte d'électrons ⇒ la riboflavine subit une oxydation.",
+      "Q4": "",
+      "Q5": "4) ~~I = 48 µA~~ I = 48 A ⇒ Δt = 12 min\nQ = I × Δt = 48 × 12 ≈ 5,8×10^2 C",
+      "Q6": "5) ne = Q/(−F) = 5,8×10^2 / (−96 500) ≈ −6,0×10^−3 mol",
+      "Q7": "6) n(Q) consommée = ne/2 ≈ −3,0×10^−3 mol\n0,60 mg = 0,60×10^−3 g ⇒ n(Q) initiale ≈ 2,0×10^−6 mol\nPourcentage ≈ −1,5×10^5 %, donc pas déchargée.",
+      "Q8": "7) La tension augmente pendant la charge => courbe a.",
+      "Q9": "8) Q = E/U => Q ≈ 4,0×10^−2 Ah\nPile comestible ≈ 10 µAh, donc application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Identifie la riboflavine comme réducteur du couple, après une rature.",
+        "C2": "Écrit la demi-équation, 2H+ et 2e- du côté des produits."
+      },
+      "Q2": {
+        "C1": "Donne oxydation = perte d'électrons, réduction barrée.",
+        "C2": "Conclut que la riboflavine subit une oxydation."
+      },
+      "Q4": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q5": {
+        "C1": "Garde 48 A et 12 min, sans convertir les unités.",
+        "C2": "Donne Q ≈ 5,8×10^2 C à partir de 48 A."
+      },
+      "Q6": {
+        "C1": "Écrit ne = Q/(−F), avec un signe moins sur F.",
+        "C2": "Donne ne ≈ −6,0×10^−3 mol à partir de son expression."
+      },
+      "Q7": {
+        "C1": "Écrit n(Q) consommée = ne/2 et donne une valeur négative.",
+        "C2": "Convertit 0,60 mg en g et donne n(Q) initiale ≈ 2,0×10^−6 mol.",
+        "C3": "Calcule ≈ −1,5×10^5 %, conclut pas déchargée."
+      },
+      "Q8": {
+        "C1": "Affirme que la tension augmente pendant la charge.",
+        "C2": "Désigne la courbe a."
+      },
+      "Q9": {
+        "C1": "Écrit Q = E/U comme expression littérale.",
+        "C2": "Donne Q ≈ 4,0×10^−2 Ah.",
+        "C3": "Compare la pile comestible (≈ 10 µAh) et conclut application limitée."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "Q1. Données : couple C17H18N4O6/C17H20N4O6.\nLa demi-équation est C17H18N4O6 + 2H+ + 2e- = C17H20N4O6.",
+      "Q2": "",
+      "Q4": "",
+      "Q5": "Q5. Données : I = 48 µA ; t = 12 min.\nQ = 48.10^-6 × 720 ≈ 3,5.10^-2 C",
+      "Q6": "Q6. ne = Q/(2F) = 3,5.10^-2 / (2 × 96 500) ≈ 1,8.10^-7 mol.",
+      "Q7": "Q7. n(Q) consommée = ne = 1,8.10^-7 mol.\nn(Q) initiale = 0,60.10^(-3/302,24) ≈ 0,59 mol.\nDonc la demi-pile est déchargée.",
+      "Q8": "Q8. La tension augmente pendant la charge donc la courbe a.",
+      "Q9": "Q9. Données : E = 0,048 Wh ; U = 1,5 V.\nQ = E/U = 0,048 / 1,5 ≈ 3,2.10^-2 Ah.\nDonc la pile comestible peut remplacer la pile NiMH."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Ne désigne pas la riboflavine, reste sur le couple seul.",
+        "C2": "Écrit la demi-équation dans le sens de la réduction."
+      },
+      "Q2": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q4": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q5": {
+        "C1": "Recopie 48 µA et 12 min, sans conversion écrite.",
+        "C2": "Donne Q ≈ 3,5.10^-2 C."
+      },
+      "Q6": {
+        "C1": "Écrit ne avec un facteur 2 ajouté au dénominateur.",
+        "C2": "Donne ne ≈ 1,8.10^-7 mol à partir de son expression."
+      },
+      "Q7": {
+        "C1": "Prend n(Q) consommée égale à ne, sans diviser par deux.",
+        "C2": "Donne n(Q) initiale ≈ 0,59 mol, parenthèses mal placées.",
+        "C3": "Conclut que la demi-pile est déchargée, sans pourcentage."
+      },
+      "Q8": {
+        "C1": "Écrit que la tension augmente pendant la charge.",
+        "C2": "Désigne la courbe a."
+      },
+      "Q9": {
+        "C1": "Écrit Q = E/U comme expression littérale.",
+        "C2": "Donne Q ≈ 3,2.10^-2 Ah, avec une mauvaise valeur de U.",
+        "C3": "Conclut que la pile comestible peut remplacer la NiMH."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q1.C1 et Q5.C1 rendus par omission : la justification circulaire et le calcul juste de Q supposent ces éléments."
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1- Demi-equation de la riboflavine : je considere la riboflavine comme reducteur du couple.\nC17H20N4O6 = C17H18N4O6 + 2H+ + 2e-",
+      "Q2": "2- En deduire si la riboflavine subit une oxydation ou une reduction : reduction = gain d'electrons, donc la riboflavine subit une oxydation (elle cede 2 e-).",
+      "Q4": "3- Role du film : il assure la circulation des ions, il ferme le circuit.\nElectroneutralite / separation des reactifs : il separe les reactifs et garde la neutralite.",
+      "Q5": "4- Je convertis : I = 48 µA = 48×10-6 A ; t = 12 min = 720 s.\nQ = I × t = 48×10-6 × 720 = 3,5×10-2 C",
+      "Q6": "5- ne = Q/F\n= 3,5×10-2 / 96 500",
+      "Q7": "6- n(Q) consommée = ne/2 = 1,8×10-7 mol\nn(Q) initiale = 0,60 / 302,24 = 2,0×10-3 mol\n1,8×10-7 / 2,0×10-3 = 9×10-5 soit ≈ 9×10-3 %, donc pas déchargée.",
+      "Q8": "7- La tension augmente pendant la charge. Je choisis la courbe b.",
+      "Q9": "8- Q = E/U\nQ = 0,084 / 1,2 = 7,0×10-2 Ah\nPile comestible 10 µAh, donc application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Dit que la riboflavine est le réducteur du couple.",
+        "C2": "Écrit la demi-équation avec 2H+ et 2e- côté produits."
+      },
+      "Q2": {
+        "C1": "Définit la réduction comme un gain d'électrons, au lieu de l'oxydation.",
+        "C2": "Conclut que la riboflavine subit une oxydation."
+      },
+      "Q4": {
+        "C1": "Indique que les ions circulent et ferment le circuit.",
+        "C2": "Mentionne la neutralité électrique et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit 48 µA en A et 12 min en secondes.",
+        "C2": "Donne Q = 3,5×10-2 C à partir de I × t."
+      },
+      "Q6": {
+        "C1": "Écrit ne = Q/F, expression juste.",
+        "C2": "Pose la division sans donner de résultat numérique."
+      },
+      "Q7": {
+        "C1": "Écrit n(Q) consommée = ne/2 et donne 1,8×10-7 mol.",
+        "C2": "Garde la masse en mg, donne n(Q) initiale = 2,0×10-3 mol.",
+        "C3": "Calcule ≈ 9×10-3 %, conclut que la demi-pile n'est pas déchargée."
+      },
+      "Q8": {
+        "C1": "Écrit que la tension augmente pendant la charge.",
+        "C2": "Désigne la courbe b comme courbe de charge."
+      },
+      "Q9": {
+        "C1": "Écrit Q = E/U comme expression littérale.",
+        "C2": "Donne Q = 7,0×10-2 Ah, avec E = 0,084 mal recopié.",
+        "C3": "Compare à 10 µAh et conclut à une application limitée."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": "Q6.C2 rendu par omission : le résultat 3,6×10-7 mol exigé en C2 contredit une expression Q/F correcte en C1."
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1.1 Données : la ribofflavine est le rédukteur du couple.\nC17H20N4O6 → C17H18N4O6 + 2H+ + 2e-",
+      "Q2": "1.2 Oxidation = perte délectrons. Donc la riboflavine subit une réduction.",
+      "Q4": "1.4 Le film permet aux ions de circuler et ferme le circuit. Il garde la charge neutre et sépare les réactifs.",
+      "Q5": "1.5 Données : I = 48 µA = 48×10^-6 A ; t = 12 min = 720 s.\nAN : Q = 48×10^-6 × 720 = 3,5×10^-2 C",
+      "Q6": "1.6 AN : ne = 3,6×10^-7 mol.",
+      "Q7": "1.7 Données : m = 0,60 mg = 0,60×10^-3 g ; M = 302,24 g/mol.\nAN : n(Q) initiale = 0,60×10^-3 / 302,24 = 2,0×10^-5 mol\nn(Q) consommée = ne/2 = 1,8×10^-7 mol\nAN : 1,8×10^-7 / 2,0×10^-5 = 0,009 soit ≈ 0,9 %, d'où pas déchargée.",
+      "Q8": "1.8 Courbe b.",
+      "Q9": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Identifie la riboflavine comme réducteur du couple, malgré des fautes.",
+        "C2": "Écrit la demi-équation avec 2H+ et 2e- côté produits."
+      },
+      "Q2": {
+        "C1": "Définit l'oxydation comme une perte d'électrons.",
+        "C2": "Répond que la riboflavine subit une réduction."
+      },
+      "Q4": {
+        "C1": "Dit que les ions circulent et ferment le circuit.",
+        "C2": "Mentionne la neutralité des charges et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit 48 µA en A et 12 min en secondes.",
+        "C2": "Calcule Q = 3,5×10^-2 C par application numérique."
+      },
+      "Q6": {
+        "C1": "Donne ne = 3,6×10^-7 mol sans expression littérale.",
+        "C2": "Résultat ne = 3,6×10^-7 mol, correct."
+      },
+      "Q7": {
+        "C1": "Écrit n(Q) consommée = ne/2 et donne 1,8×10^-7 mol.",
+        "C2": "Convertit 0,60 mg en g, donne n(Q) initiale = 2,0×10^-5 mol.",
+        "C3": "Calcule ≈ 0,9 %, d'où la demi-pile n'est pas déchargée."
+      },
+      "Q8": {
+        "C1": "Ne donne aucune explication sur la tension pendant la charge.",
+        "C2": "Désigne la courbe b."
+      },
+      "Q9": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": ["Q7.C3"],
+    "ajustement": "Q6.C1 rendu par omission : une expression fausse ne peut donner le résultat 3,6×10^-7 mol exigé en C2."
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "une-batterie-comestible",
+    "reponses": {
+      "Q1": "1- Je considère la riboflavine comme réducteur du couple.\nC17H20N4O6 → C17H18N4O6 + 2H+ + 2e-",
+      "Q2": "2- J'utilise la définition : oxydation = perte d'électrons.\nLa riboflavine perd 2 e-, donc elle subit une oxydation.\nConclusion : la riboflavine subit une oxydation.",
+      "Q4": "3- Le film d'algue laisse passer les ions et ferme le circuit.\nJ'utilise aussi : il garde l'électroneutralité et sépare les réactifs.",
+      "Q5": "4- Je convertis : 48 µA = 48.10-6 A ; 12 min = 720 s.\nJe calcule Q = 48.10-6 × 720 ≈ 3,5.10-2 C.",
+      "Q6": "5- ne ≈ 3,6.10-7 mol.",
+      "Q7": "6- m = 0,60.10-3 g\nn(Q) initiale ≈ 2,0.10-6 mol",
+      "Q8": "7- Courbe a, car c'est la courbe de la charge de la pile.\nConclusion : courbe a.",
+      "Q9": "8- Je pose Q = E/U\nQ = 0,048 / 1,2\nDonc : 10 µAh pour la pile comestible, application limitée."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Considère la riboflavine comme réducteur du couple.",
+        "C2": "Écrit la demi-équation avec 2H+ et 2e- en produits."
+      },
+      "Q2": {
+        "C1": "Utilise la définition : l'oxydation est une perte d'électrons.",
+        "C2": "Conclut que la riboflavine subit une oxydation."
+      },
+      "Q4": {
+        "C1": "Dit que le film laisse circuler les ions et ferme le circuit.",
+        "C2": "Mentionne l'électroneutralité et la séparation des réactifs."
+      },
+      "Q5": {
+        "C1": "Convertit 48 µA en A et 12 min en secondes.",
+        "C2": "Calcule Q ≈ 3,5.10-2 C."
+      },
+      "Q6": {
+        "C1": "Donne seulement le résultat, sans démarche ni expression littérale.",
+        "C2": "Donne ne ≈ 3,6.10-7 mol."
+      },
+      "Q7": {
+        "C1": "Ne calcule pas n(Q) consommée, aucune expression écrite.",
+        "C2": "Donne n(Q) initiale ≈ 2,0.10-6 mol après conversion de 0,60 mg.",
+        "C3": "Aucun pourcentage ni conclusion sur la décharge de la demi-pile."
+      },
+      "Q8": {
+        "C1": "Justifie la courbe a par la courbe de charge, sans sens de variation.",
+        "C2": "Désigne la courbe a."
+      },
+      "Q9": {
+        "C1": "Pose Q = E/U comme expression littérale.",
+        "C2": "Pose la division sans donner le résultat.",
+        "C3": "Compare à 10 µAh et conclut à une application limitée."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q9.C2 rendu par omission du résultat : une expression juste ne donne pas l'erreur de calcul exigée."
+  }
+]
