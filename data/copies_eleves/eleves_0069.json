@@ -1,0 +1,412 @@
+[
+  {
+    "eleve_id": "E007",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "1- Definition de noyaux isotopes : meme nombre de neutrons.",
+      "Q2": "2- Equation de la desintegration du rubidium 87 :\nRb(87,37) → Sr(87,38) + e(0,−1)\nnoyau fils = Sr-87\nj'utilise la conservation de A et Z\nA : 87 = 87\nZ : 37 = 38 − 1",
+      "Q3": "3- Type de desintegration : radioactivite β−",
+      "Q4": "4- Definition de t1/2 : temps au bout duquel la moitie des noyaux de depart a disparu",
+      "Q5": "5- Nombre de demi-vies : N(n·t1/2) = N0/2^n\nje pose la condition N ≥ Nmin\n2^n ≤ N0/Nmin\nN0/Nmin = 5,8×1020 / 2,0×109 = 2,9×1011\nn = 39",
+      "Q6": "6- Duree maximale : 39×t1/2 = 39×49,2×109 ≈ 1,92×1012 a\nje compare a l'age du site (centaines de millions d'annees) → Rb adapte",
+      "Q7": "7- dNRb/dt = NRb(0)·(−λ)·e^(−λt) = −λ·NRb(0)·e^(−λt)\nje retrouve −λ·NRb(t) donc NRb(t) est solution",
+      "Q8": "8- Expression de tf :\nln(Nmin) = ln(NRb(0))·(−λ·tf)\ntf = (1/λ)·ln(NRb(0)/Nmin)",
+      "Q9": "",
+      "Q10": "",
+      "Q11": "11- NRb(0) = NRb(t)·e^(λt)\nje conclus NSr formé = NRb(t)·(e^(λt) − 1)",
+      "Q12": "12- Age de la roche : t = ln(1,0042)/λ = 2,97×108 s"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Ecrit « meme nombre de neutrons » comme definition, sans nombre de protons."
+      },
+      "Q2": {
+        "C1": "Noyau fils Sr-87 identifie correctement sur la ligne de l'equation.",
+        "C2": "Equation ecrite avec e(0,−1) et conservation de A et Z verifiee."
+      },
+      "Q3": {
+        "C1": "Radioactivite β− donnee comme type de desintegration."
+      },
+      "Q4": {
+        "C1": "Definition de t1/2 : moitie des noyaux de depart disparus."
+      },
+      "Q5": {
+        "C1": "Relation N(n·t1/2) = N0/2^n ecrite en tete de reponse.",
+        "C2": "Condition N ≥ Nmin traduite en 2^n ≤ N0/Nmin, valeur 2,9×10^11.",
+        "C3": "Conclut n = 39 sans passer par l'encadrement de 2^n."
+      },
+      "Q6": {
+        "C1": "39×t1/2 ≈ 1,92×10^12 a : calcul juste depuis sa valeur n = 39.",
+        "C2": "Comparaison a l'age du site, conclusion Rb adapte."
+      },
+      "Q7": {
+        "C1": "Derivee −λ·NRb(0)·e^(−λt) correctement ecrite.",
+        "C2": "Retrouve −λ·NRb(t) et conclut que NRb(t) est solution."
+      },
+      "Q8": {
+        "C1": "Passe directement a ln(Nmin), sans ecrire la relation de decroissance.",
+        "C2": "Developpement du ln faux : ln(Nmin) = ln(NRb(0))·(−λ·tf).",
+        "C3": "Expression finale tf = (1/λ)·ln(NRb(0)/Nmin) presente, signe correct."
+      },
+      "Q9": {},
+      "Q10": {},
+      "Q11": {
+        "C1": "Ecrit NRb(0) = NRb(t)·e^(λt) correctement.",
+        "C2": "Donne l'egalite finale sans substitution ni factorisation."
+      },
+      "Q12": {
+        "C1": "Donne t directement, sans identifier le coefficient de la droite.",
+        "C2": "Ecrit t = ln(1,0042)/λ.",
+        "C3": "Resultat 2,97×10^8 ecrit avec l'unite s, sans conversion."
+      }
+    },
+    "reports_erreur": ["Q6.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "1.1 Isotopes : même nonbre de protons, nonbre de neutrons diférent",
+      "Q2": "1.2 Rb(87,37) → Sr(87,38) + e(0,+1)\nnoyau fils Sr-87\nA : 87 = 87 ; Z : 37 = 38 + 1",
+      "Q3": "1.3 Radioactivité β−",
+      "Q4": "1.4 t1/2 : temps pour que la moitié des noyaux de départ se désintègrent",
+      "Q5": "1.5 après n demi-vies : N = N0/(2n)\nN ≥ Nmin soit 2^n ≤ N0/Nmin\nAN : N0/Nmin = 5,8×10^20 / 2,0×10^9 = 2,9×10^11\nsoit n = 39",
+      "Q6": "1.6 Données : t1/2 = 49,2×10^9 a\nAN : tmax = 39 × 49,2×10^9 ≈ 1,92×10^12 a\nor 1,92×10^12 a >> âge du site (centaines de millions d'années), d'où Rb adapté",
+      "Q7": "1.7 dNRb/dt = NRb(0) × (−λ) × e^(−λt) = −λ·NRb(0)·e^(−λt)\nor NRb(t) = NRb(0)·e^(−λt) d'où dNRb/dt = −λ·NRb(t)\nsoit NRb(t) est solution",
+      "Q8": "1.8 Nmin = NRb(0)·e^(−λ·tf)\nDonnées : λ = 1,41×10^-11 ; NRb(0) = 5,8×10^20 ; Nmin = 2,0×10^9\nln(2,0×10^9) = ln(5,8×10^20) + 1,41×10^-11·tf\nd'où tf = (1/λ)·ln(NRb(0)/Nmin)",
+      "Q9": "1.9 Données : λ = 1,41×10^-11 ; NRb(0) = 5,8×10^20 ; Nmin = 2,0×10^9\nAN : tf = (1/1,41×10^-11) × ln(5,8×10^20 / 2,0×10^9)\nAN : ln(2,9×10^11) ≈ 26,4\nsoit tf = 26,4 / 1,41×10^-11 ≈ 1,9×10^11 a\nor même ordre de grandeur que Q6, donc cohérent",
+      "Q10": "1.10 le nombre total de noyaux reste constant donc pas de Sr en plus\nsoit NSr formé(t) = NRb(0) − NRb(t)",
+      "Q11": "1.11 NRb(0) = NRb(t)·e^(λt) (loi de décroissance)\nNSr formé = NRb(t)·e^(λt) − NRb(t)\nsoit NSr formé = NRb(t)·(e^(λt) − 1)",
+      "Q12": "1.12 identification : 0,0042 = e^(λt) − 1\nsoit e^(λt) − 1 = 0,0042 ⇒ t = ln(1,0042)/λ\nAN : t = ln(1,0042)/1,41×10^-11 ≈ 3,0×10^8 a"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Même nombre de protons et nombre de neutrons différent, avec fautes d'orthographe."
+      },
+      "Q2": {
+        "C1": "Noyau fils Sr-87 écrit et identifié sur la ligne de l'équation.",
+        "C2": "Équation écrite avec e(0,+1) : mauvais signe pour la particule."
+      },
+      "Q3": {
+        "C1": "Radioactivité β− donnée comme type de désintégration."
+      },
+      "Q4": {
+        "C1": "Définition de t1/2 : moitié des noyaux de départ désintégrés."
+      },
+      "Q5": {
+        "C1": "Écrit N = N0/(2n) : division par 2n au lieu de 2 puissance n.",
+        "C2": "Condition N ≥ Nmin traduite en 2^n ≤ N0/Nmin, correctement posée.",
+        "C3": "Conclut n = 39 sans encadrement, malgré la valeur 2,9×10^11."
+      },
+      "Q6": {
+        "C1": "39 × t1/2 ≈ 1,92×10^12 a, calcul juste depuis sa valeur n = 39.",
+        "C2": "Comparaison à l'âge du site, conclusion : Rb adapté."
+      },
+      "Q7": {
+        "C1": "Dérivée correcte −λ·NRb(0)·e^(−λt) obtenue avant simplification.",
+        "C2": "Retrouve −λ·NRb(t) et conclut que c'est une solution."
+      },
+      "Q8": {
+        "C1": "Écrit Nmin = NRb(0)·e^(−λ·tf) en tête de réponse.",
+        "C2": "Passage au ln avec valeurs numériques mêlées aux lettres, signe faux.",
+        "C3": "Expression finale tf = (1/λ)·ln(NRb(0)/Nmin) donnée, signe correct."
+      },
+      "Q9": {
+        "C1": "Résultat 1,9×10^11 a, erreur de puissance de 10.",
+        "C2": "Compare à Q6 en affirmant le même ordre de grandeur."
+      },
+      "Q10": {
+        "C1": "Argument sur un nombre total de noyaux constant, sans rapport.",
+        "C2": "NSr formé(t) = NRb(0) − NRb(t) écrit correctement."
+      },
+      "Q11": {
+        "C1": "NRb(0) = NRb(t)·e^(λt) écrit en début de calcul.",
+        "C2": "Substitution puis factorisation menant à NRb(t)·(e^(λt) − 1)."
+      },
+      "Q12": {
+        "C1": "Identification 0,0042 = e^(λt) − 1 écrite explicitement.",
+        "C2": "t = ln(1,0042)/λ obtenu après passage au logarithme.",
+        "C3": "t ≈ 3,0×10^8 a avec unité, calcul avec λ = 1,41×10^-11."
+      }
+    },
+    "reports_erreur": ["Q6.C1"],
+    "ajustement": "Fiche Q8 contradictoire : C2 décrit une copie sans expression littérale finale, incompatible avec C3 VALIDÉ ; expression finale gardée, erreur écrite en mélange chiffres-lettres."
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "1- Les isotopes ont le même nombre de protons mais un nombre de neutrons différents.",
+      "Q2": "2- Je note la transformation : Rb(87,37) → Sr(87,38) + e(0,−1)\nJ'utilise la conservation de A et Z : 87 = 87 et 37 = 38 − 1\nDonc le noyau fils est le Sr-87.",
+      "Q3": "3- Donc il s'agit d'une fission nucléaire.",
+      "Q4": "4- Je définis t1/2 comme la durée au bout de laquelle la moitié des noyaux initiaux se sont désintégrés.",
+      "Q5": "5- Je calcule N après n demi-vies :\nN(n·t1/2) = N0/2^n\nIl reste du Rb pour n = 39 demi-vies.\nConclusion : n max = 39.",
+      "Q6": "6- Je calcule la durée max :\nt = 39 × 49,2.10^9 = 1,92.10^12 a\nJe compare à l'âge du site (quelques centaines de millions d'années), donc le Rb 87 est adapté.",
+      "Q7": "7- Je dérive NRb(t) :\ndNRb/dt = NRb(0)·(−λ)·e^(−λt) = −λ·NRb(0)·e^(−λt)\nConclusion : NRb(t) est bien solution.",
+      "Q8": "8- Je pose Nmin = NRb(0) − λ·tf\nJ'applique le ln : ln(Nmin) = ln(NRb(0))·(−λ·tf)\nDonc tf = (1/λ)·ln(NRb(0)/Nmin)",
+      "Q9": "9- Je calcule tf :\ntf = (1/1,41.10^-11)·ln(5,8.10^20/2,0.10^9)\nln(2,9.10^11) ≈ 26,39\ntf = 26,39/1,41.10^-11 ≈ 1,9.10^12 a\nDonc tf ≈ 1,9.10^12 a, même valeur que Q6.",
+      "Q10": "10- Chaque noyau de Rb désintégré donne un noyau de Sr.\nConclusion : NSr formé(t) = NRb(0) − NRb(t).",
+      "Q11": "11- Je pars de NRb(0) = NRb(t)·e^(λt).\nConclusion : NSr formé = NRb(t)·(e^(λt) − 1).",
+      "Q12": "12- J'identifie le coefficient directeur : 0,0042 = e^(λt) − 1\nDonc t = ln(1,0042)/λ\nt = ln(1,0042)/1,41.10^-11 ≈ 3,0.10^8 a\nConclusion : t ≈ 3,0.10^8 a, cohérent avec plusieurs centaines de millions d'années."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Même nombre de protons, nombre de neutrons différent, en phrase complète."
+      },
+      "Q2": {
+        "C1": "Noyau fils Sr-87 identifié dans la phrase suivant la transformation.",
+        "C2": "Équation avec e(0,−1) et vérification de A et Z."
+      },
+      "Q3": {
+        "C1": "Répond « fission nucléaire » : mauvais type de désintégration."
+      },
+      "Q4": {
+        "C1": "Définition de t1/2 : moitié des noyaux initiaux désintégrés."
+      },
+      "Q5": {
+        "C1": "Écrit N(n·t1/2) = N0/2^n avant de conclure.",
+        "C2": "Affirme qu'il reste du Rb pour 39 demi-vies, sans inégalité.",
+        "C3": "Conclut n max = 39 sans encadrement."
+      },
+      "Q6": {
+        "C1": "39 × 49,2.10^9 ≈ 1,92.10^12 a, calcul juste depuis sa valeur n = 39.",
+        "C2": "Compare la durée à l'âge du site, conclut que le Rb convient."
+      },
+      "Q7": {
+        "C1": "Dérivée −λ·NRb(0)·e^(−λt) correctement calculée.",
+        "C2": "Affirme que NRb(t) est solution, sans retrouver l'équation."
+      },
+      "Q8": {
+        "C1": "Pose Nmin = NRb(0) − λ·tf, relation fausse.",
+        "C2": "Passage au ln faux : ln(NRb(0))·(−λ·tf).",
+        "C3": "Expression finale tf = (1/λ)·ln(NRb(0)/Nmin), signe correct."
+      },
+      "Q9": {
+        "C1": "tf calculé ≈ 1,9.10^12 a avec ln et valeurs correctes.",
+        "C2": "Compare à Q6 et affirme la même valeur."
+      },
+      "Q10": {
+        "C1": "Chaque noyau de Rb désintégré donne un noyau de Sr, idée écrite.",
+        "C2": "NSr formé = NRb(0) − NRb(t) écrit correctement."
+      },
+      "Q11": {
+        "C1": "Écrit NRb(0) = NRb(t)·e^(λt) en début de réponse.",
+        "C2": "Donne l'égalité finale directement, sans substitution ni factorisation."
+      },
+      "Q12": {
+        "C1": "Identifie 0,0042 = e^(λt) − 1 explicitement.",
+        "C2": "t = ln(1,0042)/λ écrit.",
+        "C3": "t ≈ 3,0.10^8 a avec unité, cohérent avec la conclusion."
+      }
+    },
+    "reports_erreur": ["Q6.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "1.1 - isotopes : même nonbre de protons, nonbre de neutrons difrent",
+      "Q2": "1.2 - Rb(87,37) → Sr(87,38) + e(0,−1)\n- noyau fils = Sr-87\n- conserv A et Z ok",
+      "Q3": "1.3 - Donc : fission nucléaire",
+      "Q4": "1.4 - t1/2 = durée pour que la moitié des noyaux de départ se désintègrent",
+      "Q5": "1.5 - N(n·t1/2) = N0/2^(−n)\n- N ≥ Nmin ⇒ 2^n ≤ N0/Nmin\n- N0/Nmin = 5,8×10^20/2,0×10^9 ≈ 2,9×10^11\n- 2^38 < 2,9×10^11 < 2^39 ⇒ n max = 38",
+      "Q6": "1.6 - t max = 38 × 49,2×10^9 ≈ 1,9×10^12 a\n- Rb adapté",
+      "Q7": "1.7 - dNRb/dt = NRb(0)·e^(−λt)",
+      "Q8": "",
+      "Q9": "1.9 - tf = log(5,8×10^20/2,0×10^9)/1,41×10^-11 ≈ 8,1×10^11 a\n- Donc tf ≈ 8,1×10^11 a",
+      "Q10": "1.10 - chaque Rb désintégré donne un Sr\n- Conclusion : NSr formé(t) = NRb(0) − NRb(t)",
+      "Q11": "1.11 - NRb(0) = NRb(t)·e^(−λt)\n- NSr formé = NRb(t)·(e^(λt) − 1)",
+      "Q12": "1.12 - la pente 0,0042 donne directement la vitesse de désintégration\n- t = ln(1,0042)/λ\n- t ≈ 3,0×10^8"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Même nombre de protons et nombre de neutrons différent, orthographe fautive."
+      },
+      "Q2": {
+        "C1": "Noyau fils Sr-87 écrit explicitement après la flèche.",
+        "C2": "Équation avec e(0,−1) et note que A et Z sont conservés."
+      },
+      "Q3": {
+        "C1": "Répond « fission nucléaire » : mauvais type de désintégration."
+      },
+      "Q4": {
+        "C1": "Définition de t1/2 : moitié des noyaux de départ désintégrés."
+      },
+      "Q5": {
+        "C1": "Écrit N(n·t1/2) = N0/2^(−n), signe d'exposant inversé.",
+        "C2": "Condition N ≥ Nmin écrite en 2^n ≤ N0/Nmin.",
+        "C3": "n max = 38 conclu avec l'encadrement 2^38 < ... < 2^39."
+      },
+      "Q6": {
+        "C1": "38 × 49,2×10^9 ≈ 1,9×10^12 a, calcul juste.",
+        "C2": "Conclut Rb adapté, sans comparaison à l'âge du site."
+      },
+      "Q7": {
+        "C1": "Dérivée écrite dNRb/dt = NRb(0)·e^(−λt), sans facteur −λ.",
+        "C2": "Pas de conclusion écrite après la dérivée."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "tf ≈ 8,1×10^11 a obtenu avec log décimal.",
+        "C2": "Aucune comparaison avec Q6 écrite."
+      },
+      "Q10": {
+        "C1": "Idée qu'un Rb désintégré donne un Sr, écrite en tiret.",
+        "C2": "NSr formé = NRb(0) − NRb(t) écrit."
+      },
+      "Q11": {
+        "C1": "Écrit NRb(0) = NRb(t)·e^(−λt) : exposant de signe faux.",
+        "C2": "Recopie NSr formé = NRb(t)·(e^(λt) − 1) sans démonstration."
+      },
+      "Q12": {
+        "C1": "Argument faux : pente 0,0042 présentée comme vitesse de désintégration.",
+        "C2": "t = ln(1,0042)/λ écrit.",
+        "C3": "t ≈ 3,0×10^8 écrit sans unité."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Fiche Q7 contradictoire : C2 décrit une dérivée correcte, incompatible avec C1 RATÉ ; dérivée écrite sans −λ, conclusion absente."
+  },
+  {
+    "eleve_id": "E011",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "1) Nous avons des noyaux qui ont le même nombre de protons mais un nombre de neutrons différent. On les appelle des isotopes.",
+      "Q2": "2) Nous lisons sur le diagramme que la flèche va vers Sr(87,38), donc le noyau fils est le Sr-87. Or A et Z se conservent, d'où :\nRb(87,37) → Sr(87,38) + e(0,−1)",
+      "Q3": "3) Nous avons l'émission d'un électron, il s'agit donc de la radioactivité β−.",
+      "Q4": "4) Nous définissons t1/2 comme la durée au bout de laquelle la moitié des noyaux initialement présents se sont désintégrés.",
+      "Q5": "5) Nous avons N(n·t1/2) = N0/2^n. Nous prenons 38 sans justification, or on peut aller jusqu'à 39, soit n max = 39.",
+      "Q6": "6) Nous calculons la durée maximale : t = 39 × 49,2.10^9 = 1,9.10^3 a.\nNous concluons que le rubidium 87 est adapté.",
+      "Q7": "7) Nous dérivons NRb(t) = NRb(0).e^(−λt) : dNRb/dt = −λ·NRb(0)·e^(−λt).\nNous retrouvons −λ·NRb(t), donc NRb(t) est solution.",
+      "Q8": "8) Nous avons Nmin = NRb(0)·e^(−λ·tf). Nous prenons le logarithme népérien : ln(Nmin/NRb(0)) = −λ·tf. Donc tf = −(1/λ)·ln(Nmin/NRb(0)) = (1/λ)·ln(NRb(0)/Nmin).",
+      "Q9": "9) Nous calculons tf = (1/1,41.10^-11)·ln(5,8.10^20/2,0.10^9).\nOr ln(2,9.10^11) ≈ 26,39, d'où tf ≈ 26,39/1,41.10^-11 ≈ 1,9.10^12 a.",
+      "Q10": "10) Nous savons que chaque noyau de Rb désintégré donne un noyau de Sr. Soit NSr formé(t) = NRb(0) − NRb(t).",
+      "Q11": "11) Nous avons NRb(0) = NRb(t)·e^(λt) d'après la loi de décroissance.\nD'où NSr formé(t) = NRb(t)·(e^(λt) − 1).",
+      "Q12": "12) Nous identifions 0,7105 à e^(λt) − 1.\nSoit t = ln(1,0042)/λ.\nNous trouvons t ≈ 2,97.10^8 s."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Même nombre de protons, nombre de neutrons différent, en phrases complètes."
+      },
+      "Q2": {
+        "C1": "Sr-87 identifié comme noyau fils à partir de la flèche.",
+        "C2": "Équation avec e(0,−1), conservation de A et Z évoquée."
+      },
+      "Q3": {
+        "C1": "Radioactivité β− déduite de l'émission d'un électron."
+      },
+      "Q4": {
+        "C1": "Définition de t1/2 : moitié des noyaux initiaux désintégrés."
+      },
+      "Q5": {
+        "C1": "Écrit N(n·t1/2) = N0/2^n avant de conclure.",
+        "C2": "Donne 38 sans justification, aucune inégalité sur N.",
+        "C3": "Conclut n max = 39 malgré le 38 posé juste avant."
+      },
+      "Q6": {
+        "C1": "Calcule 39 × 49,2.10^9 et écrit 1,9.10^3 a, erreur de calculatrice.",
+        "C2": "Conclut que le rubidium convient, sans comparer à l'âge du site."
+      },
+      "Q7": {
+        "C1": "Dérivée −λ·NRb(0)·e^(−λt) écrite correctement.",
+        "C2": "Retrouve −λ·NRb(t) et conclut à la solution."
+      },
+      "Q8": {
+        "C1": "Écrit Nmin = NRb(0)·e^(−λ·tf) au début.",
+        "C2": "Passage au ln : ln(Nmin/NRb(0)) = −λ·tf.",
+        "C3": "Expression finale tf = (1/λ)·ln(NRb(0)/Nmin) obtenue."
+      },
+      "Q9": {
+        "C1": "tf ≈ 1,9.10^12 a, obtenu avec le logarithme népérien.",
+        "C2": "Aucune comparaison avec Q6 : résultat seul."
+      },
+      "Q10": {
+        "C1": "Idée qu'un Rb désintégré donne un Sr.",
+        "C2": "NSr formé = NRb(0) − NRb(t) écrit."
+      },
+      "Q11": {
+        "C1": "NRb(0) = NRb(t)·e^(λt) écrit correctement.",
+        "C2": "Passe directement à l'égalité finale, sans étape intermédiaire."
+      },
+      "Q12": {
+        "C1": "Identifie 0,7105 à e^(λt) − 1 : mauvais coefficient.",
+        "C2": "t = ln(1,0042)/λ écrit.",
+        "C3": "t ≈ 2,97.10^8 s : unité seconde, sans conversion."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "datation-d-une-roche",
+    "reponses": {
+      "Q1": "Q1. Conclusion : les noyaux isotopes ont le meme nombre de protons (c'est-a-dire le meme Z) mais un nombre de neutrons different.",
+      "Q2": "Q2. La fleche indique la desintegration du Rb-87 en Sr-87, qui est le noyau fils (c'est-a-dire le noyau obtenu). L'equation s'ecrit Rb(87,37) → Sr(87,38) + e(0,−1). Donc la conservation de A et Z est verifiee.",
+      "Q3": "Q3. Conclusion : il s'agit d'une radioactivite β−, car un electron est emis.",
+      "Q4": "Q4. Le temps de demi-vie t1/2 est la duree necessaire pour que la moitie des noyaux initialement presents se soient desintegres.",
+      "Q5": "Q5. Apres n demi-vies, le nombre de noyaux vaut N = N0/(2n). Il faut N ≥ Nmin soit 2^n ≤ N0/Nmin (c'est-a-dire la condition sur les noyaux restants). Comme 2^38 < N0/Nmin < 2^39, on a donc n max = 38.",
+      "Q6": "Q6. La duree maximale vaut 38 × 4,92.10^9 = 1,9.10^11 a (c'est-a-dire 38 demi-vies). Donc cette duree est tres superieure a l'age du site (plusieurs centaines de millions d'annees), ce qui rend le rubidium adapte.",
+      "Q7": "Q7. La derivee vaut dNRb/dt = NRb(0) × (−λ) × e^(−λt) = −λ·NRb(0)·e^(−λt) (c'est-a-dire la derivee de l'exponentielle).",
+      "Q8": "Q8. On a Nmin = NRb(0)·e^(−λ·tf). En prenant le logarithme : ln(Nmin) = ln(NRb(0))·(−λ·tf). Conclusion : tf = (1/λ)·ln(NRb(0)/Nmin).",
+      "Q9": "Q9. Avec le log decimal : tf = log(5,8.10^20/2,0.10^9)/(1,41.10^-11) ≈ 8,1.10^11 a. Donc la date tf est d'environ 8,1.10^11 a (c'est-a-dire le moment ou il reste Nmin noyaux).",
+      "Q10": "Q10. Chaque noyau de Rb desintegre donne un noyau de Sr (c'est-a-dire que le Sr forme compte les Rb disparus). Donc NSr formé(t) = NRb(0) − NRb(t).",
+      "Q11": "Q11. D'apres la decroissance, e^(λt) = NRb(t)/NRb(0) (c'est-a-dire le rapport inverse). Puisque NSr formé(t) = NRb(t)·(e^(λt) − 1), l'egalite est bien verifiee.",
+      "Q12": "Q12. On identifie le coefficient directeur : 0,0042 = e^(λt) − 1 (c'est-a-dire la pente de la droite). Donc t = ln(1,0042)/(2λ). Conclusion : t ≈ 1,5.10^8 a."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Même nombre de protons, nombre de neutrons différent, phrase complète."
+      },
+      "Q2": {
+        "C1": "Sr-87 identifié comme noyau fils après la flèche.",
+        "C2": "Équation avec e(0,−1) et conservation de A et Z vérifiée."
+      },
+      "Q3": {
+        "C1": "Radioactivité β− déduite de l'émission d'un électron."
+      },
+      "Q4": {
+        "C1": "Définition de t1/2 : moitié des noyaux initiaux désintégrés."
+      },
+      "Q5": {
+        "C1": "Écrit N = N0/(2n) : division par 2n au lieu de 2 puissance n.",
+        "C2": "Condition N ≥ Nmin traduite en 2^n ≤ N0/Nmin.",
+        "C3": "n max = 38 justifié par l'encadrement 2^38 < N0/Nmin < 2^39."
+      },
+      "Q6": {
+        "C1": "Durée 38 × 4,92.10^9 ≈ 1,9.10^11 a : mauvaise valeur de t1/2 recopiée.",
+        "C2": "Comparaison à l'âge du site, conclusion : rubidium adapté."
+      },
+      "Q7": {
+        "C1": "Dérivée −λ·NRb(0)·e^(−λt) écrite avec le bon signe.",
+        "C2": "Dérive sans écrire de conclusion sur la solution."
+      },
+      "Q8": {
+        "C1": "Écrit Nmin = NRb(0)·e^(−λ·tf) au départ.",
+        "C2": "Développe ln(Nmin) en ln(NRb(0))·(−λ·tf) : faux.",
+        "C3": "Expression finale tf = (1/λ)·ln(NRb(0)/Nmin), signe correct."
+      },
+      "Q9": {
+        "C1": "tf ≈ 8,1.10^11 a obtenu avec un logarithme décimal.",
+        "C2": "Aucune comparaison avec Q6 : valeur seule donnée."
+      },
+      "Q10": {
+        "C1": "Chaque Rb désintégré donne un Sr, idée exprimée.",
+        "C2": "NSr formé = NRb(0) − NRb(t) écrit."
+      },
+      "Q11": {
+        "C1": "e^(λt) = NRb(t)/NRb(0) : rapports inversés.",
+        "C2": "Utilise l'égalité à démontrer pour conclure, sans démonstration."
+      },
+      "Q12": {
+        "C1": "Identifie 0,0042 = e^(λt) − 1 explicitement.",
+        "C2": "Écrit t = ln(1,0042)/(2λ) : facteur 2 erroné au dénominateur.",
+        "C3": "t ≈ 1,5.10^8 a avec unité, calcul depuis son expression fausse."
+      }
+    },
+    "reports_erreur": ["Q12.C3"],
+    "ajustement": null
+  }
+]
