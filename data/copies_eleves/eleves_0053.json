@@ -1,0 +1,404 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1- On sait que l'acide sufurique est corrosif, donc nous devons porter des gants, des lunettes et une blouse.",
+      "Q2": "2- On a m(acide pur) = 180 × 0,500 = 90 g\nNous avons le titre à 98 %, donc m = 90 / 0,98 ≈ 92 g",
+      "Q3": "3- On a une transformation endothermique, on apporte de l'énergie électrique.",
+      "Q4": "4- On a 2Al + 3H2O = Al2O3 + 6H+ + 3e-\nNous avons une réduction donc la pièce est l'anode.",
+      "Q5": "5- On utilise le couple O2/H2O : 2H2O = O2 + 4H+ + 4e-\nLe cours dit qu'à la cathode il se dégage un gaz, donc on a la réponse.",
+      "Q6": "",
+      "Q8": "8- On sait que I = 0,55 A et Δt = 40 (minutes)\nQ = 0,55 A × 40 min\nn(e-) = F/Q\nn(Al2O3) = n(e-)/2\nNous avons m = 0,55 g",
+      "Q9": "9- On a e = m/(ρ·S) = 0,55/(3,97×25) = 5,5×10-3 cm = 55 µm",
+      "Q10": "10- On sait que ρ = 55/19 = 289 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Mentionne le caractère corrosif et les trois protections attendues."
+      },
+      "Q2": {
+        "C1": "Calcule 180 × 0,500 et trouve 90 g d'acide pur.",
+        "C2": "Divise par 0,98 pour tenir compte du titre, soit environ 92 g."
+      },
+      "Q3": {
+        "C1": "Qualifie la transformation d'endothermique, sans le terme attendu."
+      },
+      "Q4": {
+        "C1": "Écrit 3e- au lieu de 6e- dans la demi-équation.",
+        "C2": "Parle de réduction pour la pièce et la lie à l'anode."
+      },
+      "Q5": {
+        "C1": "Utilise le couple O2/H2O, c'est-à-dire la réaction de l'eau.",
+        "C2": "Donne un gaz sans l'identifier, en récitant le cours."
+      },
+      "Q6": {},
+      "Q8": {
+        "C1": "Écrit Q avec valeurs et unités, sans expression littérale finale.",
+        "C2": "Écrit n(e-) = F/Q, rapport inversé par rapport à la définition.",
+        "C3": "Utilise un rapport de 2 entre électrons et alumine, faux.",
+        "C4": "Garde Δt en minutes, sans conversion en secondes.",
+        "C5": "Donne m = 0,55 g, valeur de l'énoncé recopiée."
+      },
+      "Q9": {
+        "C1": "Calcule e à partir de m = 0,55 g, avec conversion en µm.",
+        "C2": "Ne compare pas l'épaisseur obtenue à la valeur de référence."
+      },
+      "Q10": {
+        "C1": "Fait le rapport inverse 55/19 et trouve 289 %."
+      }
+    },
+    "reports_erreur": ["Q9.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1. Données : corrosif (doc 1)\nCorrosif, donc gants, lunettes et blouse.",
+      "Q2": "2. Données : c = 180 g/L ; V = 0,500 L ; titre 98 % d'après le doc 2\nm pur = 180×0,500 = 90 g\nm = 90/0,98 ≈ 92 g",
+      "Q3": "3. On sait que forcée, le générateur impose le passage des électrons.",
+      "Q4": "4. Données : Al, H2O\n2Al + 3H2O = Al2O3 + 6H+ + 3e-\nOn a réduction donc anode",
+      "Q5": "5. Données : H+ (cf. document 1)\n2H+ + 2e- = H2\nil se forme H2 gazeux",
+      "Q6": "6. On a combinaison avec le facteur 3 : 3 × (2H+ + 2e- = H2), on simplifie les 6e- et 6H+.",
+      "Q8": "8. Données : I = 0,55 A ; t = 40 min\nm = 0,21 g",
+      "Q9": "9. Données : m = 0,21 g ; ρ = 3,97 ; S = 25 cm²\ne = 0,21/(3,97×25) = 2,1×10-3 cm = 21 µm",
+      "Q10": "10. Données : e = 21 µm ; e réelle 19 µm\nρ = 19/21 ≈ 90 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie le pictogramme corrosif aux gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Donne la masse pure 90 g, obtenue par 180×0,500.",
+        "C2": "Applique le titre 98 % : 90/0,98, soit environ 92 g."
+      },
+      "Q3": {
+        "C1": "Qualifie la transformation de forcée, car le générateur impose les électrons."
+      },
+      "Q4": {
+        "C1": "Écrit 3e- au lieu de 6e- dans l'équation.",
+        "C2": "Parle de réduction pour l'anode, ce qui est faux."
+      },
+      "Q5": {
+        "C1": "Écrit 2H+ + 2e- = H2, équation correcte.",
+        "C2": "Indique que le gaz formé est H2."
+      },
+      "Q6": {
+        "C1": "Multiplie la demi-équation H+ par 3, puis simplifie électrons et H+."
+      },
+      "Q8": {
+        "C1": "Aucune relation écrite, seulement une donnée et un résultat.",
+        "C2": "Aucune expression de n(e-), seulement une valeur isolée.",
+        "C3": "Pas de relation avec n(Al2O3), seulement un résultat.",
+        "C4": "Garde t en minutes, aucune valeur en secondes.",
+        "C5": "Donne m = 0,21 g sans démarche, valeur fausse."
+      },
+      "Q9": {
+        "C1": "Calcule e avec m = 0,21 g et convertit en µm : 21 µm.",
+        "C2": "Ne compare pas l'épaisseur à la valeur de référence."
+      },
+      "Q10": {
+        "C1": "Calcule le rendement 19/21 à partir de son épaisseur, soit 90 %."
+      }
+    },
+    "reports_erreur": ["Q9.C1", "Q10.C1"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1- - produi corrosif, d'où gants, lunettes et blouse\n- or travail sou hote",
+      "Q2": "2- - m = 180 x 0,5 / 0,98 = 91,8 g\n- soit ≈ 92 g",
+      "Q3": "3- - Forcée or le générateur impose le passage des électrons",
+      "Q4": "4- - 2Al + 3H2O = Al2O3 + 6H+ + 3e-\n- réduction d'où anode",
+      "Q5": "5- - H2O + e- = H2 + OH-\n- soit un gaz qui sort, c'est dans le cours",
+      "Q6": "6- - on fait 3 x la demi eq. H+ d'où 6e- et 6H+ se simplifient, or 2Al + 3H2O = Al2O3 + 3H2",
+      "Q8": "",
+      "Q9": "9- - e = m/(ρ.S) = 2,3×10-3 cm = 2,3×10-1 µm",
+      "Q10": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie produit corrosif aux gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Ne pose pas la masse pure 90 g, passe directement au calcul.",
+        "C2": "Divise par le titre 0,98 et obtient environ 92 g."
+      },
+      "Q3": {
+        "C1": "Qualifie la transformation de forcée, générateur qui impose les électrons."
+      },
+      "Q4": {
+        "C1": "Écrit 3e- au lieu de 6e- dans l'équation.",
+        "C2": "Dit réduction pour la pièce et la lie à l'anode."
+      },
+      "Q5": {
+        "C1": "Écrit H2O et OH- à la place de H+, espèce incorrecte.",
+        "C2": "Annonce un gaz sans l'identifier, par simple rappel de cours."
+      },
+      "Q6": {
+        "C1": "Multiplie par 3 la demi-équation de H+, puis simplifie électrons et H+."
+      },
+      "Q8": {},
+      "Q9": {
+        "C1": "Convertit 2,3×10-3 cm en 2,3×10-1 µm, conversion fausse.",
+        "C2": "Ne compare pas l'épaisseur à la valeur de référence demandée."
+      },
+      "Q10": {}
+    },
+    "reports_erreur": [],
+    "ajustement": "Fiche impossible à respecter telle quelle (densité utilisée à la place du titre, incompatible avec le 92 g VALIDÉ) : C1 raté par omission."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "Question 1 : Corrosif, donc gants, lunettes et blouse. => travail sous hotte",
+      "Q2": "Question 2 :\nDonnées : c = 180 g/L ; V = 0,500 L ; titre 98 %\nmasse d'acide pur = 180 × 0,500 = 90 g\nmasse commerciale = 90 / 0,98 ≈ 92 g",
+      "Q3": "Question 3 : forcée => le générateur impose le courant.",
+      "Q4": "Question 4 :\n2Al + 3H2O = Al2O3 + 6H+ + 6e-\nLa pièce est l'électrode où a lieu la réaction.",
+      "Q5": "Question 5 :\n2H+ + 2e- = H2 => dégagement de H2 gazeux à la cathode",
+      "Q6": "Question 6 :\n3 × (2H+ + 2e- = H2) + demi-équation de l'aluminium\non simplifie 6e- et 6H+ => 2Al + 3H2O = Al2O3 + 3H2",
+      "Q8": "Question 8 :\nDonnées : I = 0,55 A ; Δt = 40 min = 2 400 s\nQ = 0,55 A × 2 400 s = 1 320 C\nn(e-) = Q/F = 1 320/96 500 ≈ 1,37.10^-2 mol\nn(Al2O3) = n(e-)/6 ≈ 2,28.10^-3 mol\nm = n × M = 2,28.10^-3 × 102 ≈ 0,23 g",
+      "Q9": "Question 9 :\ne = 0,23/(3,97 × 25) ≈ 2,3.10^-3 cm ≈ 23 µm => 23 µm ≥ 15 µm, coloration possible",
+      "Q10": "Question 10 :\nρ = 19/23 ≈ 83 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite le caractère corrosif et les gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Calcule la masse d'acide pur à 90 g avec c et V.",
+        "C2": "Divise par le titre 0,98 pour obtenir environ 92 g."
+      },
+      "Q3": {
+        "C1": "Qualifie la transformation de forcée, car le générateur impose le courant."
+      },
+      "Q4": {
+        "C1": "Donne la demi-équation équilibrée avec 6e-.",
+        "C2": "Justifie seulement par le lieu, sans nommer l'oxydation ni l'anode."
+      },
+      "Q5": {
+        "C1": "Écrit correctement la réduction de l'eau, 2H+ + 2e- = H2.",
+        "C2": "Indique que le gaz formé est H2, dégagé à la cathode."
+      },
+      "Q6": {
+        "C1": "Multiplie par 3 la demi-équation de réduction, puis simplifie électrons et H+."
+      },
+      "Q8": {
+        "C1": "Écrit Q avec valeurs et unités, sans expression littérale finale.",
+        "C2": "Écrit n(e-) = Q/F et applique le calcul numérique.",
+        "C3": "Écrit n(Al2O3) = n(e-)/6 et calcule la valeur.",
+        "C4": "Convertit 40 min en 2 400 s et l'écrit.",
+        "C5": "Obtient m ≈ 0,23 g à partir de n et M."
+      },
+      "Q9": {
+        "C1": "Calcule e ≈ 23 µm avec la conversion cm vers µm.",
+        "C2": "Compare 23 µm à 15 µm et conclut que la coloration est possible."
+      },
+      "Q10": {
+        "C1": "Calcule le rendement 19/23 et obtient environ 83 %."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1) ~~Il faut~~ Corrosif, donc gants, lunettes et blouse",
+      "Q2": "2) Données : ~~c = 180 g/L~~ c = 180 g/L, V = 0,500 L, titre 98 %\nm = 180 × 0,500 / 0,98 ≈ 92 g",
+      "Q3": "3) Forcée ⇒ le générateur impose le courant",
+      "Q4": "4) ~~2Al + 3H2O = Al2O3~~ 2Al + 3H2O = Al2O3 + 6H+ + 6e- ⇒ Oxydation, donc anode",
+      "Q5": "",
+      "Q6": "6) On fait 3 × (2H+ + 2e- = H2) et on simplifie les 6e- et 6H+ ⇒ 2Al + 3H2O = Al2O3 + 3H2",
+      "Q8": "8) ~~Δt = 40 min~~ Δt = 40 min = 2 400 s\nQ = I·Δt = 0,55 × 2 400 = 1 320 C\nn(e-) = Q/F = 1 320/96 500 ≈ 1,37×10^-2 mol\nn(Al2O3) = n(e-)/6 ≈ 2,28×10^-3 mol\nm = n × M ≈ 2,28×10^-3 × 102 ≈ 0,23 g",
+      "Q9": "9) e = m/(ρ·S) = 0,23/(3,97 × 25) ≈ 2,3×10^-3 cm ≈ 23 µm ; 23 µm > 15 µm donc possible",
+      "Q10": "10) ρ = 19/23 ≈ 83 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite le caractère corrosif puis gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Ne pose pas la masse pure 90 g, passe directement au calcul.",
+        "C2": "Tient compte du titre 98 % et obtient m ≈ 92 g."
+      },
+      "Q3": {
+        "C1": "Qualifie la transformation de forcée, générateur qui impose le courant."
+      },
+      "Q4": {
+        "C1": "Écrit l'équation équilibrée avec 6e-, après une rature.",
+        "C2": "Écrit oxydation, donc anode, en fin de réponse."
+      },
+      "Q5": {},
+      "Q6": {
+        "C1": "Combine avec le facteur 3 et simplifie électrons et H+."
+      },
+      "Q8": {
+        "C1": "Écrit Q = I·Δt, relation correcte.",
+        "C2": "Écrit n(e-) = Q/F avec calcul approché.",
+        "C3": "Écrit n(Al2O3) = n(e-)/6, rapport correct.",
+        "C4": "Convertit 40 min en 2 400 s.",
+        "C5": "Obtient m ≈ 0,23 g à partir de n et M."
+      },
+      "Q9": {
+        "C1": "Calcule e ≈ 23 µm avec conversion cm vers µm.",
+        "C2": "Compare 23 µm à 15 µm et conclut possible."
+      },
+      "Q10": {
+        "C1": "Calcule le rendement 19/23 et obtient environ 83 %."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Fiche impossible à respecter telle quelle (densité utilisée à la place du titre, incompatible avec le 92 g VALIDÉ) : C1 raté par omission."
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "Q1. Le produi est corrosif, donc il faut porter des gants, des lunettes et une blouse.",
+      "Q2": "Q2. Données : c = 180 g/L, V = 0,500 L\nm d'acide pur = 90 g\nm commerciale = 90 / 0,98 = 91,83673 g",
+      "Q3": "Q3. La transformation est spontanée.",
+      "Q4": "",
+      "Q5": "Q5. 2H+ + 2e- = H2\nLe gaz formé est du dioxygène.",
+      "Q6": "",
+      "Q8": "",
+      "Q9": "",
+      "Q10": "Q10. Données : e réelle 19 µm, e calculée 23 µm\nRendement = 23/19 = 121 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Cite le caractère corrosif puis gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Écrit la masse d'acide pur 90 g, valeur correcte.",
+        "C2": "Recopie 91,83673 g, sept chiffres significatifs inutiles."
+      },
+      "Q3": {
+        "C1": "Répond spontanée, terme faux pour une électrolyse."
+      },
+      "Q4": {},
+      "Q5": {
+        "C1": "Écrit correctement 2H+ + 2e- = H2.",
+        "C2": "Affirme que le gaz formé est du dioxygène, ce qui est faux."
+      },
+      "Q6": {},
+      "Q8": {},
+      "Q9": {},
+      "Q10": {
+        "C1": "Calcule 23/19 et trouve 121 %, rapport inversé."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1- Preciser en justifiant les precautions :\nCorrosif, donc gants, lunettes et blouse.",
+      "Q2": "2- Determiner la masse d'acide commercial\nx = 1,83 × 500 = 915 g\nx = 1,83 × (500 / 0,98) = 933,7 g",
+      "Q3": "3- Forcée\nle generateur impose le passage des electrons",
+      "Q4": "4- Demi equation : 2Al + 3H2SO4 = Al2O3 + 6H+ + 6e-\nOxydation, donc anode.",
+      "Q5": "5- 2H+ + 2e- = H2\nDonc gaz.",
+      "Q6": "6- je fais 3 x (2H+ + 2e- = H2) + demi eq Al\nje simplifie les 6e- et 6H+",
+      "Q8": "8- Q = -I.Δt\nn(e-) = Q/F\nn(Al2O3) = n(e-)/2\nΔt = 40\nm = 0,23 g",
+      "Q9": "",
+      "Q10": "10- rendement = 19/23 = 83 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie le caractère corrosif aux gants, lunettes et blouse."
+      },
+      "Q2": {
+        "C1": "Utilise la densité 1,83 au lieu du titre massique.",
+        "C2": "Parenthèses mal placées, 933,7 g, résultat aberrant non vu."
+      },
+      "Q3": {
+        "C1": "Donne forcée, avec explication sur le générateur."
+      },
+      "Q4": {
+        "C1": "Met H2SO4 à la place de H2O, mauvaise espèce.",
+        "C2": "Écrit Oxydation, donc anode, sans accent."
+      },
+      "Q5": {
+        "C1": "Écrit 2H+ + 2e- = H2, équation correcte.",
+        "C2": "Conclut à un gaz sans aucun argument ni identification."
+      },
+      "Q6": {
+        "C1": "Multiplie par 3 la demi-équation H+, puis simplifie électrons et H+."
+      },
+      "Q8": {
+        "C1": "Écrit Q = -I.Δt, avec un signe parasite.",
+        "C2": "Écrit n(e-) = Q/F, relation correcte.",
+        "C3": "Écrit n(Al2O3) = n(e-)/2, mauvais coefficient.",
+        "C4": "Écrit Δt = 40 sans unité, minutes non converties.",
+        "C5": "Donne m = 0,23 g sans calcul intermédiaire."
+      },
+      "Q9": {},
+      "Q10": {
+        "C1": "Calcule 19/23 et obtient 83 %, rapport correct."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "traitement-de-surface-d-une-piece-de-jeu-d-echecs",
+    "reponses": {
+      "Q1": "1.1 Corrosif, donc gants, lunettes et blouse. or sous hote",
+      "Q2": "1.2 Données : c = 180 g/L ; V = 0,500 L ; titre 98 %\nAN : m = 180 x 0,5 / 0,98 = 91,8 g\nd'où ≈ 92 g",
+      "Q3": "1.3 Forcée. or le générateur impose les électrons",
+      "Q4": "1.4 2Al + 3H2O = Al2O3 + 6H+ + 6e-\nOxydation d'où anode",
+      "Q5": "1.5 2H+ + 2e- = H2\nAN : gaz formé = dioxygène",
+      "Q6": "1.6 On fait 3 × la demi-éq. H+ soit 6e- et 6H+ se simplifient, d'où 2Al + 3H2O = Al2O3 + 3H2",
+      "Q8": "1.8 Données : I = 0,55 A ; Δt = 40 min\nQ = I·Δt\nAN : Q = 0,55 × 2400 = 1320 C\nn(e-) = 2Q/F\nsoit n(Al2O3) = n(e-)\nAN : Δt = 2400\nAN : m = 0,55 × 2400 × 102 / (6 × 9650) = 2,3 g",
+      "Q9": "1.9 AN : e = m/(ρ.S) = 2,3/(3,97 × 25) = 2,32×10^-2 cm = 232 µm\nd'où 232 µm > 15 µm, possible",
+      "Q10": "1.10 AN : ρ = 19/232 = 8,2 %"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Relie corrosif aux gants, lunettes et blouse, avec hotte."
+      },
+      "Q2": {
+        "C1": "Ne donne pas la masse pure, calcule directement avec le titre.",
+        "C2": "Applique le titre 98 % et trouve environ 92 g."
+      },
+      "Q3": {
+        "C1": "Donne forcée, car le générateur impose le passage des électrons."
+      },
+      "Q4": {
+        "C1": "Donne la demi-équation équilibrée avec 6e-.",
+        "C2": "Écrit oxydation, d'où anode, en fin de calcul."
+      },
+      "Q5": {
+        "C1": "Écrit 2H+ + 2e- = H2, équation correcte.",
+        "C2": "Affirme que le gaz formé est du dioxygène, faux."
+      },
+      "Q6": {
+        "C1": "Combine avec le facteur 3 et simplifie 6e- et 6H+."
+      },
+      "Q8": {
+        "C1": "Écrit Q = I·Δt avant son application numérique.",
+        "C2": "Écrit n(e-) = 2Q/F, facteur 2 ajouté à tort.",
+        "C3": "Écrit n(Al2O3) = n(e-), sans facteur justifié.",
+        "C4": "Écrit Δt = 2400 sans unité.",
+        "C5": "Donne 2,3 g avec 9650 au lieu de 96500, résultat aberrant."
+      },
+      "Q9": {
+        "C1": "Calcule e à partir de m = 2,3 g, avec conversion en µm.",
+        "C2": "Compare 232 µm à 15 µm et conclut que c'est possible."
+      },
+      "Q10": {
+        "C1": "Calcule le rendement à partir de 232 µm, obtient 8,2 %."
+      }
+    },
+    "reports_erreur": ["Q9.C1", "Q10.C1"],
+    "ajustement": "Fiche impossible à respecter telle quelle (erreur de puissance de 10 sur 90 g incompatible avec le 92 g VALIDÉ) : C1 raté par omission."
+  }
+]
