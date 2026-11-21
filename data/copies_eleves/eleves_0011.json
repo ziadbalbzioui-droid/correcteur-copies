@@ -1,0 +1,212 @@
+[
+{
+"eleve_id": "E001",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "1- On sait que les deux couples donnent : BQDS + 2H+ + 2e− = H2BQDS\nAQS + 2H+ + 2e− = H2AQS",
+"Q2": "2- On sait que l'oxydant est une espèce qui cède des électrons.\nBQDS est l'oxydant, H2AQS le réducteur.",
+"Q3": "3- On a le cours : à la borne positive il y a oxydation, les électrons sont libérés.\nDonc BQDS = électrolyte 2.",
+"Q4": "",
+"Q5": "",
+"Q6": "6- On sait que n(e−) = Q/F\nOn a n(e−) = 5,4×106/96500 = 56 mol\nLe cours dit que la quantité de matière se conserve, donc n(BQDS) = n(e−) = 56 mol\nV = 56/1,0 = 56 L\nVréel = 56/0,70 = 80 L",
+"Q7": "7- On a V total = 60 × 80 = 4,8×103 L pour chaque électrolyte",
+"Q8": "8- Le cours dit que la capacité dépend de la quantité de réactifs stockés.",
+"Q9": "9- On a U = 1 V\nP = U×I = 1×250 = 250 W\nE = P×Δt = 250×6,0 = 1,5×103 Wh (Δt en h)",
+"Q10": "10- On a EV = E/(V1+V2) = 1,5×103/(4,8×103 + 4,8×103) ≈ 0,16 Wh/L\n0,16 < 10 Wh/L : non"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation du BQDS avec deux H+ et deux électrons, correcte.", "C2": "Écrit la demi-équation de AQS correctement, avec deux électrons."},
+"Q2": {"C1": "Définit l'oxydant comme espèce qui cède des électrons : définition inversée.", "C2": "Identifie BQDS comme oxydant et H2AQS comme réducteur."},
+"Q3": {"C1": "Récite la règle du cours sans l'appliquer au circuit de l'exercice.", "C2": "Conclut BQDS = électrolyte 2, sans comparer à la référence."},
+"Q4": {},
+"Q5": {},
+"Q6": {"C1": "Écrit n(e−) = Q/F et calcule 56 mol correctement.", "C2": "Pose n(BQDS) = n(e−), facteur 2 absent du calcul.", "C3": "Donne Vth = 56 L, valeur fausse issue de l'oubli du facteur 2.", "C4": "Vréel = 56/0,70 = 80 L, calcul juste sur sa valeur fausse."},
+"Q7": {"C1": "Multiplie correctement par 60, mais à partir du volume reporté de 80 L."},
+"Q8": {"C1": "Donne une généralité du cours, sans solution applicable à la situation."},
+"Q9": {"C1": "Pose U = 1 V au lieu de 60 V : P = 250 W.", "C2": "Énergie juste à partir de P reportée : 1,5×10^3 Wh, Δt en heures."},
+"Q10": {"C1": "EV juste à partir de l'énergie et des volumes reportés : 0,16 Wh/L.", "C2": "Compare 0,16 Wh/L à 10 Wh/L et conclut non : report."}
+},
+"reports_erreur": ["Q7.C1", "Q9.C2", "Q10.C1", "Q10.C2"],
+"ajustement": null
+},
+{
+"eleve_id": "E002",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "1. On a BQDS + 2H+ + 2e− = H2BQDS\nAQS + 2H+ + e− = H2AQS",
+"Q2": "2. Oxydant = espèce qui capte des électrons.\nBQDS oxydant (il est réduit), H2AQS réducteur (il cède des e−).",
+"Q3": "3. On a borne positive : réduction (e− consommés)\ncf. document 1 : BQDS réduit donc BQDS = électrolyte 1",
+"Q4": "",
+"Q5": "5. Données : I = 250 A ; Δt = 6,0 h\nQ = 250 × 6,0 = 1 500 C",
+"Q6": "6. Données : Q = 1500 C ; F = 96500 ; C = 1,0\n1500/96500 = 0,0155 mol → n(BQDS) = 0,0155 mol\nV = 0,0155/1,0 = 0,0155 L\n0,0155 × 0,70 = 0,011 L",
+"Q7": "7. Vtot = 60 × 0,011 = 0,66 L",
+"Q8": "8. x2 la quantité de réactif : plus de volume ou concentration plus forte des électrolytes.",
+"Q9": "9. U = 1 V\nP = 1 × 250 = 250 W\nΔt = 6 × 3600 = 21600 s\nE = 250 × 21600 = 5,4×106 Wh",
+"Q10": "10. On a EV = 5,4×106/(0,66 + 0,66) = 4,1×106 Wh/L"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation de BQDS correctement, avec deux H+ et deux électrons.", "C2": "Demi-équation de AQS avec un seul électron : bilan électrique faux."},
+"Q2": {"C1": "Définit correctement l'oxydant comme espèce qui capte des électrons.", "C2": "Identifie BQDS oxydant et H2AQS réducteur, avec une explication."},
+"Q3": {"C1": "Associe réduction, consommation d'électrons et borne positive : correct.", "C2": "Conclut BQDS = électrolyte 1 en s'appuyant sur le document 1."},
+"Q4": {},
+"Q5": {"C1": "Garde Δt en heures : Q = 1 500 C au lieu d'une conversion en secondes."},
+"Q6": {"C1": "Passe aux valeurs numériques sans écrire l'expression littérale de n(e−).", "C2": "Ne met pas le facteur 2 : n(BQDS) égal à n(e−), sans division.", "C3": "Vth = 0,0155 L, issu de sa valeur fausse de Q : ordre de grandeur faux.", "C4": "Multiplie par 0,70 : Vréel = 0,011 L, à partir de sa valeur reportée."},
+"Q7": {"C1": "Multiplie par 60 le volume reporté de Q6 : 0,66 L, calcul juste."},
+"Q8": {"C1": "Propose de doubler la matière, par le volume ou la concentration des électrolytes."},
+"Q9": {"C1": "Prend U = 1 V : P = 250 W au lieu de 1,5×10^4 W.", "C2": "Convertit Δt en secondes mais garde l'unité Wh : 5,4×10^6 Wh."},
+"Q10": {"C1": "EV juste à partir de l'énergie et des volumes reportés : 4,1×10^6 Wh/L.", "C2": "Donne EV sans le comparer au seuil de 10 Wh/L."}
+},
+"reports_erreur": ["Q7.C1", "Q10.C1"],
+"ajustement": "Q6 : les exemples d'erreur (56 L, 20 L) ne sont pas reproductibles après le report de Q5 (1 500 C) ; valeurs recalculées, statuts inchangés."
+},
+{
+"eleve_id": "E003",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "1-\n- BQDS + 2H+ + 2e− = H2BQDS\n- AQS + 2H+ + e− = H2AQS",
+"Q2": "2-\n- oxidant = espèce qui cède des électrons\n- or BQDS réducteur, H2AQS oxidant",
+"Q3": "3-\n- cours : borne + = oxidasion (libération d'électrons)\n- d'où BQDS = électrolyte 2",
+"Q4": "4- de l'electrolyte 1 vers l'electrolyte 2",
+"Q5": "5-\n- I = 250 A\n- Δt = 6,0 h\n- Q = 250 × 6,0 = 1 500 C",
+"Q6": "6-\n- n(e-) = F/Q = 96500/1500 = 64,3 mol\n- d'où n(BQDS) = n(e-) = 64,3 mol\n- V = 64,3×10-1 = 6,43 L\n- Vréel = 6,43 × 0,70 = 4,5 L",
+"Q7": "7-\n- Vtot = 60 × 4,5 = 270 L",
+"Q8": "8- c'est le cours : la capacite depend du stock de reactifs",
+"Q9": "9-\n- U = 1 V\n- P = 1 × 250 = 250 W\n- E = P × 6 = 1500 Wh (Δt en h)",
+"Q10": "10-\n- EV = 1500 / 270 = 5,6 Wh/L"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation du BQDS correctement, avec deux H+ et deux électrons.", "C2": "Demi-équation de AQS avec un seul électron : bilan faux."},
+"Q2": {"C1": "Définit l'oxydant comme espèce qui cède des électrons : définition fausse.", "C2": "Identifie BQDS réducteur et H2AQS oxydant : inversion des rôles."},
+"Q3": {"C1": "Récite l'oxydation à la borne positive sans l'appliquer au circuit.", "C2": "Conclut BQDS = électrolyte 2 sans comparaison ni argument."},
+"Q4": {"C1": "Aucune justification écrite : pas de mention des H+ produits ou consommés.", "C2": "Donne le sens inverse, seulement le résultat, sans démarche."},
+"Q5": {"C1": "Prend Δt en heures : Q = 1 500 C, sans conversion en secondes."},
+"Q6": {"C1": "Écrit n(e-) = F/Q : rapport inversé dans l'expression littérale.", "C2": "Oublie le facteur 2 : n(BQDS) égal à n(e-).", "C3": "Vth = 6,43 L au lieu de 64,3 L : erreur de puissance de dix.", "C4": "Multiplie par 0,70 : 4,5 L, à partir de sa valeur fausse."},
+"Q7": {"C1": "Multiplie par 60 le volume reporté de Q6 : 270 L, calcul juste."},
+"Q8": {"C1": "Récite le cours sans proposer de solution applicable à la situation."},
+"Q9": {"C1": "Prend U = 1 V : P = 250 W au lieu de 1,5×10^4 W.", "C2": "Énergie juste à partir de la puissance reportée : 1 500 Wh, Δt en heures."},
+"Q10": {"C1": "Divise par un seul volume : 5,6 Wh/L au lieu du volume total.", "C2": "Ne compare pas 5,6 Wh/L au seuil de 10 Wh/L."}
+},
+"reports_erreur": ["Q7.C1", "Q9.C2"],
+"ajustement": "Q6 et Q10 : les exemples d'erreur (56 L, 20 L, 38 Wh/L) ne sont pas reproductibles après le report de Q5 (1 500 C) ; valeurs recalculées, statuts inchangés."
+},
+{
+"eleve_id": "E004",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "Question 1 :\nBQDS + 2H+ + 2e− = H2BQDS\nAQS + 2H+ + 2e− = H2AQS",
+"Q2": "Question 2 :\nOxydant = espèce qui capte des électrons.\nBQDS oxydant, H2AQS réducteur.",
+"Q3": "Question 3 :\nDonnées : électrolyte 1 du côté de l'électrode positive (fig. 1).\n⇒ BQDS = électrolyte 1.",
+"Q4": "Question 4 :\nH+ consommés côté positif (électrolyte 1), produits côté négatif (électrolyte 2)\nd'où les H+ passent de l'électrolyte 2 vers l'électrolyte 1.",
+"Q5": "Question 5 :\nDonnées : I = 250 A ; Δt = 6,0 h\nQ = I·Δt avec Δt en s\nΔt = 6,0 × 3600 = 2,16.10^4 s\nQ = 250 × 2,16.10^4 = 5,4.10^6 C",
+"Q6": "Question 6 :\nne- = -Q/F = -5,4.10^6/96500 ⇒ 56 mol\nn(BQDS) = n(e−)/2 = 56/2 = 28 mol\nVth = 28/1,0 = 28 L\nVréel = Vth/0,70 = 28/0,70 ≈ 40 L",
+"Q7": "Question 7 :\nDonnées : 6 cellules en série\nVtot = 6 × 40 = 240 L",
+"Q8": "Question 8 :\nOn double la quantité de réactif, soit plus de volume soit des électrolytes plus concentrés.",
+"Q9": "Question 9 :\nDonnées : U = 60 V ; I = 250 A ; Δt = 6,0 h\nP = U × I = 60 × 250 = 1,5.10^4 W\nE = P × Δt = 1,5.10^4 × 6,0 = 9,0.10^4 Wh (Δt en h)",
+"Q10": "Question 10 :\nEV = E/(Vtot + Vtot) = 9,0.10^4/(240 + 240) ≈ 188 Wh/L\n188 > 10 Wh/L => oui, la batterie peut se positionner sur le marché."
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation de BQDS correctement, avec 2H+ et 2e−.", "C2": "Écrit la demi-équation de AQS correctement, avec deux électrons."},
+"Q2": {"C1": "Définit correctement l'oxydant comme espèce qui capte des électrons.", "C2": "Identifie BQDS oxydant et H2AQS réducteur, correctement."},
+"Q3": {"C1": "Justification incomplète : l'argument de réduction à la borne positive manque.", "C2": "Conclut BQDS = électrolyte 1, appuyé sur la figure 1."},
+"Q4": {"C1": "Indique H+ consommés côté positif et produits côté négatif : correct.", "C2": "Donne le sens de l'électrolyte 2 vers l'électrolyte 1, correct."},
+"Q5": {"C1": "Écrit Q = I·Δt avec Δt en secondes, calcul juste."},
+"Q6": {"C1": "Écrit ne- = -Q/F : erreur de signe dans l'expression littérale.", "C2": "Applique le facteur 2 : n(BQDS) = n(e−)/2 = 28 mol, juste.", "C3": "Vth ≈ 28 L correct, à concentration 1,0 mol/L.", "C4": "Vréel = Vth/0,70 ≈ 40 L, calcul juste."},
+"Q7": {"C1": "Recopie 6 cellules au lieu de 60 : 240 L, valeur fausse."},
+"Q8": {"C1": "Propose de doubler la matière, par volume ou concentration des électrolytes."},
+"Q9": {"C1": "P = 1,5×10^4 W, calcul juste avec U = 60 V.", "C2": "E = 9,0×10^4 Wh avec Δt en heures, calcul juste."},
+"Q10": {"C1": "EV calculé avec ses 480 L reportés : 188 Wh/L, calcul juste.", "C2": "Compare 188 Wh/L au seuil de 10 Wh/L et conclut oui."}
+},
+"reports_erreur": ["Q10.C1"],
+"ajustement": null
+},
+{
+"eleve_id": "E005",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "1) ~~BQDS + H+ + 2e− = H2BQDS~~ BQDS + 2H+ + 2e− = H2BQDS\nAQS + 2H+ + 2e− = H2AQS",
+"Q2": "2) Oxydant ⇒ espèce qui capte des électrons. ~~H2AQS oxydant~~ BQDS oxydant, H2AQS réducteur.",
+"Q3": "3) Borne positive ⇒ réduction, les électrons sont consommés. BQDS = électrolyte 1 ⇒ BQDS se réduit.",
+"Q4": "",
+"Q5": "5) Q = I·Δt avec Δt en s\nΔt = 6,0 × 3 600 = ~~2,1×10^4~~ ≈ 2,16×10^4 s\nQ = 250 × 2,16×10^4 ≈ 5,4×10^6 C",
+"Q6": "6) n(e−) = ~~Q×F~~ Q/F = 5,4×10^6/96500 ≈ 56 mol ⇒ Vth ≈ 28 L\nVréel = 28 × 0,70 ≈ 20 L",
+"Q7": "7) Vtot = 60 × 20 ≈ 1,2×10^3 L",
+"Q8": "8) Il suffit d'avoir plus d'électrolyte ⇒ ça dure plus longtemps.",
+"Q9": "9) P = U·I = 60 × 250 = 1,5×10^4 W\nE = P·Δt = 1,5×10^4 × 6,0 = 9,0×10^4 Wh (Δt = 6,0 h)",
+"Q10": "10) EV = 9,0×10^4 / (1,2×10^3 + 1,2×10^3) ≈ 38 Wh/L\n38 > 10 Wh/L ⇒ oui"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation du BQDS correctement, après une rature.", "C2": "Demi-équation de AQS juste, avec deux électrons."},
+"Q2": {"C1": "Définit l'oxydant comme espèce qui capte des électrons, correctement.", "C2": "Identifie BQDS oxydant et H2AQS réducteur, après une rature."},
+"Q3": {"C1": "Associe réduction, consommation d'électrons et borne positive : correct.", "C2": "Conclut BQDS = électrolyte 1 avec un argument rapide."},
+"Q4": {},
+"Q5": {"C1": "Écrit Q = I·Δt avec Δt en secondes, calcul de Δt juste."},
+"Q6": {"C1": "Écrit n(e−) = Q/F, valeur juste, avec une rature avant.", "C2": "Pas de relation avec le facteur 2 : justification incomplète, division non écrite.", "C3": "Vth ≈ 28 L donné sans justification, valeur correcte.", "C4": "Multiplie par 0,70 au lieu de diviser : 20 L."},
+"Q7": {"C1": "Multiplie par 60 le volume reporté de Q6 : 1,2×10^3 L, calcul juste."},
+"Q8": {"C1": "Justification incomplète : affirme qu'il faut plus d'électrolyte sans chiffrer."},
+"Q9": {"C1": "P = 1,5×10^4 W, calcul juste avec U = 60 V.", "C2": "E = 9,0×10^4 Wh avec Δt en heures, calcul juste."},
+"Q10": {"C1": "EV calculé avec le volume reporté de Q7 : 38 Wh/L, calcul juste.", "C2": "Compare 38 Wh/L au seuil de 10 Wh/L et conclut oui."}
+},
+"reports_erreur": ["Q7.C1", "Q10.C1"],
+"ajustement": null
+},
+{
+"eleve_id": "E006",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "Q1. Les demi-équation sont BQDS + 2H+ + 2e− = H2BQDS et AQS + 2H+ + e− = H2AQS.",
+"Q2": "Q2. L'oxydant c'est l'espèce qui capte des électrons. BQDS est oxydant et H2AQS est réducteur.",
+"Q3": "Q3. À la borne positive il y a oxydation. Donc BQDS = électrolyte 1.",
+"Q4": "Q4. Les H+ suit les électrons dans le circuit donc de l'électrolyte 2 vers l'électrolyte 1.",
+"Q5": "Q5. Données : I = 250 A, Δt = 6 h. Q = 250 × 6 = 1 500 C.",
+"Q6": "Q6. La batterie transforme l'énergie chimique en énergie électrique.",
+"Q7": "Q7. Vtot = 60 × 39,99999 = 2399,9994 L",
+"Q8": "",
+"Q9": "",
+"Q10": "Q10. EV = 9,0.10^4 / 2399,9994 ≈ 38 Wh/L"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation de BQDS correctement, avec deux électrons.", "C2": "Écrit la demi-équation de AQS avec un seul électron : bilan faux."},
+"Q2": {"C1": "Définit correctement l'oxydant comme espèce qui capte des électrons.", "C2": "Identifie BQDS oxydant et H2AQS réducteur, sans justifier."},
+"Q3": {"C1": "Associe oxydation et borne positive : rôle inversé.", "C2": "Conclut BQDS = électrolyte 1, conclusion correcte."},
+"Q4": {"C1": "Dit que les H+ suivent les électrons : raisonnement faux.", "C2": "Donne le sens de l'électrolyte 2 vers l'électrolyte 1, correct."},
+"Q5": {"C1": "Garde Δt en heures : Q = 1 500 C au lieu de la conversion en secondes."},
+"Q6": {"C1": "Aucune expression de n(e−) : réponse hors sujet.", "C2": "Aucun facteur 2 : réponse hors sujet, pas de calcul de n(BQDS).", "C3": "Aucun Vth : réponse hors sujet.", "C4": "Aucun Vréel : réponse hors sujet."},
+"Q7": {"C1": "Recopie tous les chiffres de la calculatrice, sans arrondi."},
+"Q8": {},
+"Q9": {},
+"Q10": {"C1": "Divise par un seul volume : EV ≈ 38 Wh/L au lieu du total.", "C2": "Pas de comparaison au seuil de 10 Wh/L : aucune conclusion."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E007",
+"exercice_id": "des-batteries-a-flux-redox-organiques",
+"reponses": {
+"Q1": "1- Ecrire les deux demi-equations : je pose 2 H+ et 2 e- pour chaque couple\nBQDS + 2H+ + 2e− = H2BQDS\nAQS + 2H+ + 2e− = H2AQS",
+"Q2": "2- Definir un oxydant : j'utilise la definition du cours\nOxydant = espece qui capte des electrons\nBQDS oxydant, H2AQS reducteur",
+"Q3": "3- Determiner si BQDS est electrolyte 1 ou 2\nje conclus BQDS = electrolyte 1",
+"Q4": "4- Sens des H+ : je dis que les H+ suivent les electrons dans le circuit\nsens : electrolyte 1 vers electrolyte 2",
+"Q5": "5- je calcule Δt en s : Δt = 6,0 × 3600 = 2,16×104 s\nQ = I × Δt = 250 × 2,16×104 = 5,4×106 C",
+"Q6": "6- n(e-) = F/Q = 96500 / 5,4×106 = 1,79×10-2 mol\nje prends n(BQDS) = 1,79×10-2 mol\nVth = 1,79×10-1 L\nVreel = Vth/0,70 = 1,79×10-1 / 0,70 = 2,56×10-1 L",
+"Q7": "7- je calcule Vtot = 2,56×10-1 L",
+"Q8": "8- changer la membrane, c'est la solution",
+"Q9": "9- j'utilise P = U × I = 60 × 250 = 1,5×104 W\nE = P × Δt = 1,5×104 × 2,16×104 = 3,24×108 Wh",
+"Q10": "10- je calcule Vtot2 = 2 × 2,56×10-1 = 5,12×10-1 L\nEV = 3,24×108 / 5,12×10-1 = 6,3×108 Wh/L\n6,3×108 > 10 Wh/L : oui"
+},
+"justifications": {
+"Q1": {"C1": "Écrit la demi-équation de BQDS correctement, avec 2 H+ et 2 électrons.", "C2": "Écrit la demi-équation de AQS correctement, avec deux électrons."},
+"Q2": {"C1": "Définit correctement l'oxydant comme espèce qui capte des électrons.", "C2": "Identifie BQDS oxydant et H2AQS réducteur, correctement."},
+"Q3": {"C1": "Affirme la conclusion sans argument sur la borne positive.", "C2": "Conclut BQDS = électrolyte 1, conclusion juste."},
+"Q4": {"C1": "Dit que les H+ suivent les électrons : raisonnement faux.", "C2": "Donne le sens inverse : de l'électrolyte 1 vers l'électrolyte 2."},
+"Q5": {"C1": "Calcule Δt en secondes puis Q = I×Δt : correct."},
+"Q6": {"C1": "Écrit F/Q au lieu de Q/F : rapport inversé dans l'expression.", "C2": "Ne divise pas par 2 : passe directement à la conclusion.", "C3": "Vth = 0,179 L : erreur de puissance de dix dans le calcul.", "C4": "Vréel = Vth/0,70 juste à partir de sa valeur reportée : 0,256 L."},
+"Q7": {"C1": "Oublie la multiplication par 60 : volume d'un seul électrolyte."},
+"Q8": {"C1": "Affirme une solution sans justification."},
+"Q9": {"C1": "Calcule P juste avec U = 60 V : 1,5×10^4 W.", "C2": "Garde Δt en secondes avec l'unité Wh : 3,24×10^8 Wh."},
+"Q10": {"C1": "EV juste à partir des volumes reportés : 6,3×10^8 Wh/L.", "C2": "Compare 6,3×10^8 Wh/L à 10 Wh/L et conclut oui."}
+},
+"reports_erreur": ["Q6.C4", "Q10.C1"],
+"ajustement": null
+}
+]
