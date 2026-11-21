@@ -1,0 +1,413 @@
+[
+{
+"eleve_id": "E010",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "1.1\n- 9 carbones dans la chaîne, préfixe non\n- suffixe -ol → alcool\nConclusion : nonanol",
+"Q2": "1.2\n- Vfiole = 10·Vpipette\n- pipette jaugée 20 mL, fiole 200 mL\n- compléter jusqu'au trait, puis homogénéiser\nDonc pipette 20 mL → fiole 200 mL",
+"Q3": "1.3\n- équivalence quand le pH = 7\nDonc c'est pH = 7",
+"Q4": "1.4\n- méthode des tangentes\n- VE ≈ 14,4 mL\nConclusion : VE ≈ 14,4 mL",
+"Q5": "1.5\n- équivalence, rapport 1:1 : CapS×VS = C×VE\n- CapS ≈ 2,9×10^-2 mol/L\n- Cap = 10×CapS ≈ 2,9×10^-1 mol/L\nDonc Cap ≈ 2,9×10^-1 mol/L",
+"Q6": "",
+"Q7": "1.7\n- pHE ≈ 8,6\n- BBT, la solution est « neutre »\nConclusion : BBT",
+"Q8": "1.8\n- incolore → rose"
+},
+"justifications": {
+"Q1": {
+"C1": "Écrit 9 carbones dans la chaîne et préfixe non.",
+"C2": "Suffixe -ol lu comme alcool, aucune trace du groupe acide."
+},
+"Q2": {
+"C1": "Écrit Vfiole = 10·Vpipette avec pipette 20 mL, fiole 200 mL.",
+"C2": "Pipette et fiole jaugées citées comme matériel adapté.",
+"C3": "Trait de jauge puis homogénéisation décrits correctement."
+},
+"Q3": {
+"C1": "Équivalence donnée à pH = 7, proportions stœchiométriques absentes."
+},
+"Q4": {
+"C1": "Cite la méthode des tangentes.",
+"C2": "Donne VE ≈ 14,4 mL."
+},
+"Q5": {
+"C1": "Rapport 1:1 écrit avec CapS×VS = C×VE.",
+"C2": "CapS ≈ 2,9×10^-2 mol/L écrit correctement.",
+"C3": "Cap = 10×CapS ≈ 2,9×10^-1, facteur de dilution pris en compte."
+},
+"Q6": {},
+"Q7": {
+"C1": "pHE ≈ 8,6 donné.",
+"C2": "BBT choisi car solution neutre, indicateur TA absent."
+},
+"Q8": {
+"C1": "Incolore → rose écrit correctement."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E011",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "1) La chaîne comporte 9 atomes de carbone, donc le préfixe est non.\nNous avons le suffixe -ol. Or -ol désigne un alcool, d'où le nom nonanol.\nSoit : nonanol.",
+"Q2": "2) Nous prélevons 10,0 mL de solution avec une pipette jaugée et nous les versons dans une fiole jaugée de 200,0 mL.\nLe facteur de dilution vaut donc 200,0 / 10,0 = 20, soit une solution diluée 20 fois.\nNous utilisons la pipette jaugée et la fiole jaugée adaptées au volume.\nNous complétons au trait de jauge avec de l'eau distillée puis nous homogénéisons.",
+"Q3": "3) À l'équivalence, les réactifs sont introduits dans les proportions stœchiométriques.\nOr c'est ce point qui marque le changement de réactif limitant, d'où le virage de l'indicateur.",
+"Q4": "4) Nous appliquons la méthode des tangentes sur la courbe pH-métrique.\nNous lisons l'abscisse du point d'intersection des tangentes : VE ≈ 14,4 mL.",
+"Q5": "5) À l'équivalence, nous avons CapS·VS = C·VE (relation 1:1 entre l'acide et la soude).\nSoit CapS = 1,00.10^-2 × 14,4 / 5,0 = 2,88.10^-3 mol/L.\nD'où Cap = 10 × CapS = 2,88.10^-2 mol/L.",
+"Q6": "6) Nous calculons Cm = Cap × M = 2,88.10^-2 × 158 = 4,55 g/L.\nOr z = |4,55 − 43,06| / 1,2 ≈ 32.",
+"Q7": "7) Le pH à l'équivalence est pHE ≈ 8,6.\nOr la zone de virage de l'indicateur TA est 8,2–9,8, qui contient pHE, d'où le choix de TA.",
+"Q8": "8) Nous observons : incolore → rose."
+},
+"justifications": {
+"Q1": {
+"C1": "Compte 9 carbones et conclut préfixe non, correct.",
+"C2": "Suffixe -ol associé à un alcool, pas au groupe acide."
+},
+"Q2": {
+"C1": "Facteur 20 calculé avec pipette 10 mL et fiole 200 mL.",
+"C2": "Cite pipette et fiole jaugées adaptées au volume.",
+"C3": "Complète au trait de jauge puis homogénéise, étapes présentes."
+},
+"Q3": {
+"C1": "Équivalence décrite avec proportions stœchiométriques, correct."
+},
+"Q4": {
+"C1": "Méthode des tangentes nommée pour la courbe.",
+"C2": "VE ≈ 14,4 mL lu sur la courbe."
+},
+"Q5": {
+"C1": "Relation 1:1 écrite à l'équivalence, correcte.",
+"C2": "CapS écrit 2,88.10^-3 : erreur de puissance de 10.",
+"C3": "Cap = 10 × CapS calculé à partir de sa valeur fausse."
+},
+"Q6": {
+"C1": "Cm = 4,55 g/L, juste à partir de sa Cap fausse.",
+"C2": "z ≈ 32 calculé, aucune conclusion de cohérence écrite."
+},
+"Q7": {
+"C1": "pHE ≈ 8,6 cité, correct.",
+"C2": "Indicateur TA choisi, zone 8,2–9,8 contenant pHE."
+},
+"Q8": {
+"C1": "Incolore → rose donné, correct."
+}
+},
+"reports_erreur": ["Q5.C3", "Q6.C1"],
+"ajustement": "Q6.C2 (VALIDÉ) impossible à valider sans contredire son propre calcul de z (z ≈ 32 à partir de sa Cap fausse) : critère non écrit, rate par omission."
+},
+{
+"eleve_id": "E012",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "Q1. La chaine comporte 8 carbones (c'est-à-dire un préfixe oct-). Le groupe COOH est un groupe carboxyle, donc on a un acide octanoique.\nConclusion : acide octanoique.",
+"Q2": "Q2. On prélève 10,0 mL de solution mere a la pipette jaugee que l'on verse dans une fiole jaugee de 200,0 mL (c'est-à-dire un facteur 20 de dilution). Le matériel utilisé (pipette jaugée et fiole jaugée) est adapté. On complète au trait de jauge avec de l'eau distillee puis on homogeneise.",
+"Q3": "Q3. A l'equivalence, les reactifs sont introduits dans les proportions stoechiometriques (c'est-à-dire les quantités de matière dans les coefficients de la réaction).",
+"Q4": "Q4. Donc le volume équivalent est VE ≈ 14,4 mL.",
+"Q5": "Q5. A l'equivalence, la relation 1:1 donne CapS·VS = C·VE.\nDonc CapS = 1,00.10^-2 × 14,4 / 5,0 = 2,88.10^-2 mol/L.\nCap = 10 × CapS ≈ 2,9.10^-1 mol/L (c'est-à-dire la concentration de la solution commerciale).\nConclusion : Cap ≈ 2,9.10^-1 mol/L.",
+"Q6": "",
+"Q7": "Q7. Le pH à l'equivalence est pHE ≈ 8,6 (lu sur la courbe).\nOn choisit le BBT car la solution est « neutre » (c'est-à-dire pH 7).\nDonc BBT.",
+"Q8": "Q8. Le changement de couleur est : incolore → rose."
+},
+"justifications": {
+"Q1": {
+"C1": "Compte 8 carbones, préfixe oct : erreur de comptage.",
+"C2": "Groupe carboxyle identifié et nom en -oïque donné, correct."
+},
+"Q2": {
+"C1": "Facteur 20 avec pipette 10 mL et fiole 200 mL.",
+"C2": "Pipette et fiole jaugées écrites comme matériel adapté.",
+"C3": "Trait de jauge puis homogénéisation décrits correctement."
+},
+"Q3": {
+"C1": "Proportions stoechiometriques écrites pour l'équivalence."
+},
+"Q4": {
+"C1": "Aucune méthode donnée, seule la valeur de VE est écrite.",
+"C2": "VE ≈ 14,4 mL donné."
+},
+"Q5": {
+"C1": "Relation 1:1 à l'équivalence écrite correctement.",
+"C2": "CapS ≈ 2,9.10^-2 mol/L calculé et écrit correctement.",
+"C3": "Cap ≈ 2,9.10^-1 obtenu par facteur 10 juste."
+},
+"Q6": {},
+"Q7": {
+"C1": "pHE ≈ 8,6 lu sur la courbe, correct.",
+"C2": "BBT choisi car solution neutre, indicateur TA absent."
+},
+"Q8": {
+"C1": "Incolore → rose donné, sans erreur."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E013",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "1- je compte 9 carbones : préfixe non\n- j'utilise le suffixe -ol : c'est un alcool",
+"Q2": "2- je prends 10,0 mL à la pipette jaugee\nje mets dans une fiole jaugee 200,0 mL\nje calcule 200,0 / 10,0 = 20\nj'utilise pipette et fiole jaugees adaptees\nje complete au trait de jauge et j'homogeneise",
+"Q3": "",
+"Q4": "4- je trace la courbe, j'utilise la methode des tangentes\nVE ≈ 14,4 mL",
+"Q5": "5- je calcule CapS × VE = C × VS\nCapS = 1,00.10^-2 × 5,0 / 14,4 = 3,47.10^-3 mol/L\nCap = 10 × 3,47.10^-3 = 3,47.10^-2 mol/L",
+"Q6": "",
+"Q7": "7- pHE ≈ 8,6\nj'utilise TA car la zone 8,2 - 9,8 contient pHE",
+"Q8": ""
+},
+"justifications": {
+"Q1": {
+"C1": "Compte 9 carbones, préfixe non : correct.",
+"C2": "Suffixe -ol lu comme alcool, erreur de nature."
+},
+"Q2": {
+"C1": "Calcul du facteur 20 avec pipette 10 mL, fiole 200 mL.",
+"C2": "Pipette et fiole jaugées citées, adaptées.",
+"C3": "Trait de jauge puis homogénéisation, étapes présentes."
+},
+"Q3": {},
+"Q4": {
+"C1": "Méthode des tangentes nommée.",
+"C2": "VE ≈ 14,4 mL donné."
+},
+"Q5": {
+"C1": "Inverse VS et VE dans la relation, expression fausse.",
+"C2": "CapS 3,47.10^-3 calculé juste sur expression fausse, valeur différente.",
+"C3": "Cap = 3,47.10^-2 juste à partir de sa CapS fausse."
+},
+"Q6": {},
+"Q7": {
+"C1": "pHE ≈ 8,6 écrit, correct.",
+"C2": "Indicateur TA choisi, zone 8,2–9,8 contenant pHE."
+},
+"Q8": {}
+},
+"reports_erreur": ["Q5.C3"],
+"ajustement": null
+},
+{
+"eleve_id": "E014",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "Q1.\n- chaîne de 9 carbones, préfixe non\n- groupe carboxyle COOH : acide nonanoïque",
+"Q2": "Q2.\n- pipette jaugée de 10,0 mL\n- fiole jaugée de 200,0 mL\n- AN : 200,0 / 10,0 = 20\n- matériel adapté : pipette et fiole jaugées\n- compléter au trait de jauge puis homogénéiser",
+"Q3": "Q3.\n- à l'équivalence, réactifs en proportions stœchiométriques",
+"Q4": "",
+"Q5": "Q5.\n- les volumes sont mesurés à la pipette jaugée, donc la mesure est précise\n- AN : CapS = 2,88×10-2 mol/L\n- Cap = 10 × CapS, on retrouve bien la valeur du fabricant",
+"Q6": "",
+"Q7": "",
+"Q8": "Q8.\n- rose → incolore"
+},
+"justifications": {
+"Q1": {
+"C1": "Chaîne de 9 carbones et préfixe non, correct.",
+"C2": "Groupe carboxyle et acide nonanoïque, correct."
+},
+"Q2": {
+"C1": "Pipette 10 mL et fiole 200 mL, facteur 20.",
+"C2": "Pipette et fiole jaugées citées comme adaptées.",
+"C3": "Trait de jauge puis homogénéiser, étapes correctes."
+},
+"Q3": {
+"C1": "Proportions stœchiométriques écrites, correct."
+},
+"Q4": {},
+"Q5": {
+"C1": "Argument sur la pipette, sans rapport avec la relation.",
+"C2": "AN CapS = 2,88×10-2 mol/L, valeur juste.",
+"C3": "Cap = 10 × CapS sans valeur ni justification, circulaire."
+},
+"Q6": {},
+"Q7": {},
+"Q8": {
+"C1": "Écrit rose → incolore, sens inversé."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E015",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "Q1. Justifier le nom : d'après le doc 1, la chaîne comporte 9 atomes de carbone, donc le préfixe est « non ».\nLe groupe COOH est un groupe carboxyle : il correspond à un acide, avec le suffixe -oïque.\nConclusion : acide nonanoïque.",
+"Q2": "Q2. Proposer un protocole pour diluer la solution d'un facteur 10.\nOn prélève 20,0 mL de solution mère avec une pipette jaugée, puis on verse dans une fiole jaugée de 200,0 mL, matériel adapté : le volume de la fiole est donc 10 fois celui de la pipette.\nOn complète jusqu'au trait de jauge avec de l'eau distillée, on bouche et on homogénéise.\nConclusion : protocole de dilution au dixième.",
+"Q3": "Q3. Définir l'équivalence d'un titrage.\nL'équivalence est atteinte quand les réactifs ont été introduits dans les proportions stœchiométriques, c'est-à-dire quand le réactif limitant change.\nConclusion : équivalence atteinte.",
+"Q4": "Q4. Déterminer VE en explicitant la démarche.\nOn applique la méthode des tangentes sur la courbe pH-métrique (doc 2).\nOn lit VE ≈ 14,4 mL.",
+"Q5": "Q5. Déterminer la concentration Cap d'acide pélargonique.\nÀ l'équivalence, la quantité d'acide est égale à celle de la soude versée : CapS × VS = C × VE.\nD'après la relation, CapS = 1,00×10^-2 × 14,4 / 5,0 = 2,88×10^-2 mol/L.\nDonc Cap = 10 × CapS.",
+"Q6": "",
+"Q7": "Q7. Choisir l'indicateur coloré adapté au titrage.\nLe pH à l'équivalence vaut environ 8,6 (cf. courbe).\nOn choisit l'indicateur TA : sa zone de virage (8,2–9,8) contient ce pH.\nConclusion : indicateur TA.",
+"Q8": "Q8. Préciser le changement de couleur observé à l'équivalence.\nLa solution passe de l'incolore au rose."
+},
+"justifications": {
+"Q1": {
+"C1": "Chaîne de 9 carbones, préfixe non : correct et justifié.",
+"C2": "Groupe carboxyle donnant un acide en -oïque : correct."
+},
+"Q2": {
+"C1": "Volume de la fiole 10 fois celui de la pipette, facteur écrit.",
+"C2": "Pipette et fiole jaugées adaptées, bien citées.",
+"C3": "Trait de jauge, bouchage puis homogénéisation décrits."
+},
+"Q3": {
+"C1": "Proportions stœchiométriques citées pour l'équivalence."
+},
+"Q4": {
+"C1": "Méthode des tangentes nommée et appliquée.",
+"C2": "VE ≈ 14,4 mL lu sur la courbe."
+},
+"Q5": {
+"C1": "Relation 1:1 écrite à l'équivalence, bien posée.",
+"C2": "CapS ≈ 2,88×10^-2 mol/L, calcul juste.",
+"C3": "Cap = 10 × CapS écrit sans valeur ni raison de la dilution."
+},
+"Q6": {},
+"Q7": {
+"C1": "pH à l'équivalence ≈ 8,6 donné.",
+"C2": "Indicateur TA choisi, zone 8,2–9,8 contenant le pH."
+},
+"Q8": {
+"C1": "Passage de l'incolore au rose, correct."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E016",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "Q1. 9 C ⇒ préfixe non ; groupe carboxyle ⇒ acide nonanoïque\nConclusion : acide nonanoïque",
+"Q2": "Q2. pipette jaugée ⇒ fiole jaugée adaptée ⇒ compléter au trait de jauge => homogénéiser\nDonc on dilue",
+"Q3": "Q3. équivalence ⇒ réactifs en proportions stœchiométriques ⇒ réactif limitant change",
+"Q4": "Q4. méthode des tangentes ⇒ VE ≈ 14,4 mL",
+"Q5": "Q5. 1:1 à l'équiv. ⇒ CapS·VS = C·VE\nCapS = 1,00×10^-2 × 14,4 = 0,14 => CapS = 0,14 / 5,0 = 2,8×10^-2 mol/L\nCap = 10 × CapS ⇒ 2,8×10^-1 mol/L\nConclusion : Cap ≈ 2,8×10^-1 mol/L",
+"Q6": "Q6. Cm = Cap × M = 0,28 × 158 = 44,2 g/L\nz = |44,2 − 43,06| / 1,2 = 0,95\nConclusion : z ≈ 0,95 ≤ 2 cohérent",
+"Q7": "Q7. pHE ≈ 8,8 ⇒ indicateur TA (zone 8,2–9,8 contient pHE)",
+"Q8": "Q8. transparent => rosé"
+},
+"justifications": {
+"Q1": {
+"C1": "9 C ⇒ préfixe non, correct.",
+"C2": "Groupe carboxyle ⇒ acide nonanoïque, juste."
+},
+"Q2": {
+"C1": "Aucun rapport de volumes écrit, argument essentiel absent.",
+"C2": "Pipette jaugée et fiole adaptée citées.",
+"C3": "Trait de jauge puis homogénéisation, étapes présentes."
+},
+"Q3": {
+"C1": "Proportions stœchiométriques à l'équivalence, correct."
+},
+"Q4": {
+"C1": "Méthode des tangentes nommée.",
+"C2": "VE ≈ 14,4 mL donné."
+},
+"Q5": {
+"C1": "Relation 1:1 écrite à l'équivalence, correcte.",
+"C2": "CapS 2,8×10^-2 : arrondi intermédiaire, résultat faux.",
+"C3": "Cap = 2,8×10^-1 juste à partir de sa CapS."
+},
+"Q6": {
+"C1": "Cm = 44,2 g/L, juste à partir de sa Cap.",
+"C2": "z ≈ 0,95 ≤ 2 cohérent, calcul fait sur sa valeur."
+},
+"Q7": {
+"C1": "pHE ≈ 8,8 lu trop vite, valeur fausse.",
+"C2": "Indicateur TA choisi, zone contenant pHE."
+},
+"Q8": {
+"C1": "Transparent ⇒ rosé : terme imprécis à la place."
+}
+},
+"reports_erreur": ["Q5.C3", "Q6.C1", "Q6.C2"],
+"ajustement": null
+},
+{
+"eleve_id": "E017",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "1) 9 carbones dc préfixe non\nRép : groupe carboxyle cad acide nonanoïque",
+"Q2": "",
+"Q3": "3) À l'équivalence les réactifs sont dans les proportions stœchiométriques pcq la réaction est totale.",
+"Q4": "4) méthode des tangentes, on lit à pH = 7\nRép : VE ≈ 10,2 mL",
+"Q5": "",
+"Q6": "6) Cm = Cap/M = 0,288/158 ≈ 1,8×10^-3 g/L\nRép : cohérent avec 43,06 g/L",
+"Q7": "7) pHE ≈ 8,6",
+"Q8": "8) incolore → rose"
+},
+"justifications": {
+"Q1": {
+"C1": "9 carbones et préfixe non écrits, correct.",
+"C2": "Groupe carboxyle, acide nonanoïque : correct."
+},
+"Q2": {},
+"Q3": {
+"C1": "Proportions stœchiométriques citées à l'équivalence."
+},
+"Q4": {
+"C1": "Méthode des tangentes nommée, correcte.",
+"C2": "Lit VE à pH 7 : VE ≈ 10,2 mL, pas 14,4."
+},
+"Q5": {},
+"Q6": {
+"C1": "Expression Cap/M fausse, calcul juste donnant 1,8×10^-3.",
+"C2": "Conclusion de cohérence sans calcul de z."
+},
+"Q7": {
+"C1": "pHE ≈ 8,6 écrit, correct.",
+"C2": "Pas de choix d'indicateur ni de justification."
+},
+"Q8": {
+"C1": "Incolore → rose donné, correct."
+}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{
+"eleve_id": "E018",
+"exercice_id": "etude-d-un-herbicide",
+"reponses": {
+"Q1": "1. On sait que la chaine a 9 carbones, je pense que le preifxe est non.\nOn a un groupe amine ⇒ nonanamine, il me semble.",
+"Q2": "2. On a Vfiole = 10 × Vpipette, je pense donc on prend 20 mL.\nLe cours dit que la précision vient de la verrerie.\nOn complète au trait de jauge et on homogénéise ⇒ fini.",
+"Q3": "3. On a pH = 7 à l'équivalence, il me semble.",
+"Q4": "4. Nous avons utilisé la méthode des tangentes, il me semble.\nVE ≈ 14,4 mL",
+"Q5": "5. On sait que à l'équivalence n(acide) = n(soude) ⇒ CapS·VS = C·VE, je pense.\nCapS = 1,00 x 10^-2 × 14,4 / 5,0 = 2,88 x 10^-1 mol/L\nFacteur 10 : Cap = 10 × 0,288 = 2,88 mol/L",
+"Q6": "",
+"Q7": "",
+"Q8": "8. On a incolore → rose, il me semble."
+},
+"justifications": {
+"Q1": {
+"C1": "9 carbones et préfixe non écrits correctement.",
+"C2": "Groupe amine au lieu de carboxyle, terme erroné."
+},
+"Q2": {
+"C1": "Relation Vfiole = 10 × Vpipette écrite, correcte.",
+"C2": "Parle de verrerie sans citer pipette et fiole adaptées.",
+"C3": "Trait de jauge puis homogénéisation, étapes correctes."
+},
+"Q3": {
+"C1": "Écrit pH = 7 à l'équivalence, au lieu des proportions."
+},
+"Q4": {
+"C1": "Méthode des tangentes nommée, correcte.",
+"C2": "VE ≈ 14,4 mL donné, correct."
+},
+"Q5": {
+"C1": "Relation 1:1 à l'équivalence écrite, correcte.",
+"C2": "CapS 2,88 x 10^-1 : erreur de puissance de 10.",
+"C3": "Cap = 2,88 mol/L, juste à partir de sa CapS fausse."
+},
+"Q6": {},
+"Q7": {},
+"Q8": {
+"C1": "Incolore → rose écrit, correct."
+}
+},
+"reports_erreur": ["Q5.C3"],
+"ajustement": null
+}
+]
