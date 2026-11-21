@@ -31,7 +31,7 @@ MODELS = {  # tous en 4 bits (AWQ/GPTQ), seuls formats utilisables sur T4 (pas d
     "qwen36_27b": dict(llm=dict(model="QuantTrio/Qwen3.6-27B-AWQ", **COMMUN),
                        chat_kwargs={"enable_thinking": False}),          # dense 27B : meilleur ?, plus lent
     "gemma4_a4b": dict(llm=dict(model="cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit", **COMMUN),
-                       chat_kwargs=None),                                # MoE 26B, 4B actifs (risque fp16)
+                       chat_kwargs=None, attention="FLEX_ATTENTION"),    # Triton : mémoire partagée du T4 insuffisante
     "qwen3_14b": dict(llm=dict(model="Qwen/Qwen3-14B-AWQ", quantization="awq", dtype="half", tensor_parallel_size=2,
                                max_model_len=12288, gpu_memory_utilization=0.92),
                       chat_kwargs={"enable_thinking": False}),           # référence du pilote précédent
@@ -121,6 +121,35 @@ def valider(parsed, fi):
     return sorted(pb)
 
 
+def assurer_libcuda():
+    """Kaggle : FlashInfer compile ses noyaux à la volée et lie -lcuda, cherché dans /usr/local/cuda/lib64/stubs où il
+    n'existe pas. On cherche le vrai libcuda.so* (monté par le pilote) et on le lie à cet endroit."""
+    import ctypes.util
+    import os
+    import subprocess
+    cible_dir = pathlib.Path("/usr/local/cuda/lib64/stubs")
+    if (cible_dir / "libcuda.so").exists():
+        return
+    trouve = []
+    try:
+        trouve += [l.split("=>")[-1].strip() for l in subprocess.run(["ldconfig", "-p"], capture_output=True, text=True).stdout.splitlines() if "libcuda.so" in l]
+    except Exception:
+        pass
+    for motif in ("/usr/lib/x86_64-linux-gnu/libcuda.so*", "/usr/lib64/libcuda.so*", "/usr/local/nvidia/lib64/libcuda.so*",
+                  "/usr/local/nvidia/lib/libcuda.so*", "/usr/local/cuda*/**/libcuda.so*", "/opt/**/libcuda.so*"):
+        trouve += glob.glob(motif, recursive=True)
+    nom = ctypes.util.find_library("cuda")
+    trouve = [f for f in trouve if os.path.exists(f)]
+    print(f"libcuda trouvé : {trouve[:4]} (find_library : {nom})", flush=True)
+    if trouve:
+        try:
+            cible_dir.mkdir(parents=True, exist_ok=True)
+            os.symlink(trouve[0], cible_dir / "libcuda.so")
+            print(f"lien créé : {cible_dir / 'libcuda.so'} → {trouve[0]}", flush=True)
+        except Exception as e:
+            print("lien libcuda impossible :", e, flush=True)
+
+
 def sampling_params(SamplingParams, fi, guide):
     if guide:
         try:  # vLLM récent
@@ -184,10 +213,18 @@ def main():
     if not todo:
         return
 
+    assurer_libcuda()
     from vllm import LLM, SamplingParams  # import tardif
     m = MODELS[a.model]
     t_load = time.time()
-    llm = LLM(**m["llm"], enable_prefix_caching=True)
+    kw = dict(m["llm"], enable_prefix_caching=True)
+    if m.get("attention"):
+        try:
+            llm = LLM(**kw, attention_config={"backend": m["attention"]})
+        except TypeError:
+            llm = LLM(**kw, attention_backend=m["attention"])
+    else:
+        llm = LLM(**kw)
     t_load = time.time() - t_load
     chat_kw = {"chat_template_kwargs": m["chat_kwargs"]} if m["chat_kwargs"] else {}
 
