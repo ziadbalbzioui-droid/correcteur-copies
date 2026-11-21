@@ -1,0 +1,492 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1- On sait que sur OP la trajectoir est une ligne droitte.\nNous avons donc a = 0 m/s²\nLa vitesse est constante, donc c'est un mouvement rectiligne uniforme.",
+      "Q2": "2- On sait que la dérivée discrète de vx : (vx[i+1] - vx[i])/dt\nNous avons donc ax.append((vx[i+1]-vx[i])/dt)\nIdem pour vy, on a ay.append((vy[i+1]-vy[i])/dt)",
+      "Q3": "3- On sait que les écarts entre valeurs successives sont constants (≈ 0,16 m/s² toutes les 1,5 s)\nNous avons aussi la méthode du rapport a/t : a/t ≈ 0,107 pour toutes les valeurs\nProportionnalité, donc augmentation linéaire de a avec t",
+      "Q5": "",
+      "Q6": "6- On a a = v²/r = 15,0²/75,0\na = 225/75,0\na = 3,00 m/s²\nNous traçons le vecteur a de 3,0 cm de longueur, dirigé vers C",
+      "Q7": "7- On sait que dans le référentiel terrestre galiléen le mouvement dépend des forces appliquées\nNous avons P et R se compensent, donc f = m·a dirigée vers C\nSchéma 5",
+      "Q8": "8- On sait que le véhicule doit rester sur la route, donc on a v ≤ vmax pour ne pas glisser\nNous cherchons vmax = r·fmax/m\nSèche : vmax = 75 × 10 400 / 1 200 = 650 m/s\nHumide : vmax = 75 × 7 200 / 1 200 = 450 m/s\nLe cas le plus défavorable est l'humide (450 m/s), donc on choisit le panneau 70 km/h, inférieur à cette vitesse"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit a = 0 m/s² sur OP, portion en ligne droite.",
+        "C2": "Conclut à un mouvement rectiligne uniforme, vitesse constante."
+      },
+      "Q2": {
+        "C1": "Écrit la dérivée discrète de vx avec (vx[i+1]-vx[i])/dt.",
+        "C2": "Écrit la ligne pour vy, même forme que pour vx."
+      },
+      "Q3": {
+        "C1": "Annonce la méthode du rapport a/t, après les écarts.",
+        "C2": "Donne a/t ≈ 0,107 pour toutes les valeurs.",
+        "C3": "Conclut proportionnalité donc augmentation linéaire de a."
+      },
+      "Q5": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q6": {
+        "C1": "Calcule a = 225/75,0 = 3,00 m/s².",
+        "C2": "Trace un vecteur de 3,0 cm dirigé vers C."
+      },
+      "Q7": {
+        "C1": "Rappelle une règle générale du mouvement, sans l'appliquer.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique le schéma 5."
+      },
+      "Q8": {
+        "C1": "Pose v ≤ vmax en s'appuyant sur le résultat à démontrer.",
+        "C2": "Écrit vmax = r·fmax/m, sans racine carrée.",
+        "C3": "Donne 650 m/s et 450 m/s, sans conversion en km/h.",
+        "C4": "Choisit 70 km/h, inférieur à la vitesse humide calculée."
+      }
+    },
+    "reports_erreur": ["Q8.C4"],
+    "ajustement": "Q8.C4 : formulé sans la valeur 76 km/h, interdite par Q8.C3 RATÉ ; choix 70 km/h gardé."
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1. Données : doc 2 (OP)\n→ d'après le doc 2, a augmente sur OP\n→ donc mouvement accéléré",
+      "Q2": "2. Données : v = 15,0 m/s ; dt = 1,50 s\n→ ax = 15,0 / 1,50 = 10,0 m/s²\n→ ay = 15,0 / 1,50 = 10,0 m/s²",
+      "Q3": "3. Données : doc 2 (t et a)\n→ a augmente quand t augmente\n→ a/t ≈ 0,107 pour toutes les valeurs (cf. document 2)\nDonc a ne varie pas comme t",
+      "Q5": "5. On a a = (v²/r)·uN + (dv/dt)·uT (Frenet)\nDonc a = (v²/r)·uN",
+      "Q6": "6. Données : v = 15,0 m/s ; r = 75,0 m\na = v²/r = 15,0²/75,0 = 3,00 m/s²\nvecteur a : de M vers l'extérieur du virage (cf. document 1)",
+      "Q7": "7. Données : doc 3, schéma 5\n→ f s'oppose au mouvement vers l'extérieur du virage (force « centrifuge »)\nSchéma 5",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Affirme que a augmente sur OP, d'après le doc 2.",
+        "C2": "Conclut seulement à un mouvement accéléré sur OP."
+      },
+      "Q2": {
+        "C1": "Donne ax par une division numérique, sans expression littérale.",
+        "C2": "Donne ay par une division numérique, sans expression littérale."
+      },
+      "Q3": {
+        "C1": "Dit seulement que a augmente quand t augmente.",
+        "C2": "Donne a/t ≈ 0,107 pour toutes les valeurs.",
+        "C3": "Conclut que a ne varie pas comme t, malgré son calcul."
+      },
+      "Q5": {
+        "C1": "Donne a = (v²/r)uN + (dv/dt)uT dans Frenet.",
+        "C2": "Écrit a = (v²/r)·uN sans justifier l'annulation de dv/dt."
+      },
+      "Q6": {
+        "C1": "Calcule a = 3,00 m/s² avec v²/r.",
+        "C2": "Oriente le vecteur de M vers l'extérieur, sans longueur."
+      },
+      "Q7": {
+        "C1": "Passe directement à la conclusion, sans loi de la dynamique.",
+        "C2": "Affirme que f s'oppose à l'extérieur du virage, force centrifuge.",
+        "C3": "Indique le schéma 5."
+      },
+      "Q8": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent.",
+        "C4": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q1.C2 : rédigé par omission, « uniforme » seul serait une partie de l'élément interdit ; Q3.C1 : a/t visible en C2 VALIDÉ, méthode non nommée."
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1- \n- il y a pas d'accélération sur OP\n- a = 0\n- or la vitesse reste constante, donc mouvement rectiligne uniforme",
+      "Q2": "2- \n- ax.append((vx[i+1]-vx[i])*dt)\n- Idem pour vy : ay.append((vy[i+1]-vy[i])/dt)",
+      "Q3": "3- \n- le cours dit qu'une grandeur qui varie avec le temps se regarde avec une relation simple\n- on prend le premier point : 0,1587/1,50 ≈ 0,106 m/s³\n- d'où la réponse, soit on a bien vérifié le premier point",
+      "Q5": "5- \n- Frenet : a = (v²/r)·uN + (dv/dt)·uT\n- or v est constante, d'où dv/dt = 0\n- soit a = (v²/r)·uN",
+      "Q6": "6- \n- a = v²/r = 15,0²/75,0 = 3,00 m/s²\n- or on trace le vecteur de 3,0 cm de long, dirigé vers C",
+      "Q7": "7- \n- 2e loi de Newton : somme des forces = m·a\n- or f s'oppose au mouvement vers l'extérieur du virage (force centrifuge)\n- d'où schéma 3",
+      "Q8": "8- \n- le cours dit qu'un véhicule doit tenir le virage grâce au frottement\n- or vmax = √(m/(r·fmax))\n- sèche : vmax = √(1200/(75×10400)) = 0,039 m/s\n- humide : vmax = √(1200/(75×7200)) = 0,047 m/s\n- d'où panneau 30 km/h, soit placé avant le point O"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit a = 0 sur OP, sans parler d'accélération.",
+        "C2": "Conclut mouvement rectiligne uniforme, vitesse constante."
+      },
+      "Q2": {
+        "C1": "Écrit ax en multipliant la différence de vx par dt.",
+        "C2": "Écrit ay avec la différence de vy divisée par dt."
+      },
+      "Q3": {
+        "C1": "Récite une généralité du cours, sans méthode précise.",
+        "C2": "Calcule un seul quotient, pour le premier point.",
+        "C3": "Conclut sans comparer le résultat à la valeur de référence."
+      },
+      "Q5": {
+        "C1": "Donne a = (v²/r)uN + (dv/dt)uT dans Frenet.",
+        "C2": "Écrit v constante, d'où dv/dt = 0."
+      },
+      "Q6": {
+        "C1": "Calcule a = 3,00 m/s² avec v²/r.",
+        "C2": "Trace un vecteur de 3,0 cm, dirigé vers C."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit f s'oppose au mouvement, force centrifuge.",
+        "C3": "Choisit le schéma 3."
+      },
+      "Q8": {
+        "C1": "Récite que le frottement doit tenir le véhicule dans le virage.",
+        "C2": "Écrit vmax = √(m/(r·fmax)), rapport inversé.",
+        "C3": "Donne 0,039 m/s et 0,047 m/s, sans conversion.",
+        "C4": "Propose 30 km/h, sans comparaison à une valeur de référence."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q3.C1 : le quotient calculé (Q3.C2 RATÉ) rend la méthode visible ; rédigé sans la nommer."
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "Question 1 : Sur OP, la trajectoire est une droite ⇒ mouvement rectiligne uniforme",
+      "Q2": "Question 2 : Données : dt, vx, vy\nDérivée discrète de vx : (vx[i+1] - vx[i])/dt => ax.append((vx[i+1]-vx[i])/dt)\nIdem pour vy : ay.append((vy[i+1]-vy[i])/dt) => syntaxe identique",
+      "Q3": "",
+      "Q5": "Question 5 : Frenet : a = (v²/r)·uN + (dv/dt)·uT\nv constante ⇒ dv/dt = 0 donc a = (v²/r)·uN",
+      "Q6": "Question 6 : Données : v = 15,0 m/s ; r = 75,0 m\na = v²/r = 15,0²/75,0 = 3,00 m/s²",
+      "Q7": "Question 7 : 2e loi de Newton : somme des forces = m·a\nP et R se compensent donc f = m·a dirigée vers C\n=> Schéma 5",
+      "Q8": "Question 8 : Il faut v ≤ vmax pour que le véhicule ne glisse pas\nvmax = r·fmax/m\nSèche : vmax ≈ 92 km/h\nHumide : vmax ≈ 76 km/h\nOn choisit une limitation inférieure à 76 km/h (cas le plus défavorable) => panneau 70 km/h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Décrit OP comme une droite, sans donner d'accélération.",
+        "C2": "Conclut à un mouvement rectiligne uniforme."
+      },
+      "Q2": {
+        "C1": "Écrit la dérivée discrète de vx, en formule et en code.",
+        "C2": "Écrit ay pour vy, même syntaxe que le programme."
+      },
+      "Q3": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent."
+      },
+      "Q5": {
+        "C1": "Donne a = (v²/r)uN + (dv/dt)uT dans Frenet.",
+        "C2": "Écrit v constante ⇒ dv/dt = 0."
+      },
+      "Q6": {
+        "C1": "Calcule a = 3,00 m/s² avec v²/r.",
+        "C2": "Ne donne ni longueur ni direction du vecteur."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique le schéma 5."
+      },
+      "Q8": {
+        "C1": "Pose v ≤ vmax sans la condition de force.",
+        "C2": "Écrit vmax = r·fmax/m, sans racine carrée.",
+        "C3": "Donne vmax ≈ 92 km/h (sèche) et 76 km/h (humide).",
+        "C4": "Choisit une limitation inférieure à 76 km/h, cas humide."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q8.C2 : formule sans racine conservée alors que Q8.C3 VALIDÉ donne 92 et 76 km/h sans calcul détaillé ; incohérence assumée."
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "",
+      "Q2": "2) ~~ax.append(vx[i+1]-vx[i])~~ Dérivée discrète de vx : (vx[i+1] - vx[i])/dt => ax.append((vx[i+1]-vx[i])/dt)\nIdem pour vy : ay.append((vy[i+1]-vy[i])/dt) => syntaxe du programme",
+      "Q3": "3) a augmente quand t augmente\n~~a/t ≈ 0,11~~ a/t ≈ 0,107 pour toutes les valeurs\nProportionnalité ⇒ augmentation linéaire",
+      "Q5": "5) Frenet : a = (v²/r)·uN + (dv/dt)·uT\nv constante ⇒ dv/dt = 0\n~~a = (v²/r)~~ donc a = (v²/r)·uN",
+      "Q6": "6) a = v²/r = 15,0²/75,0 ≈ 3,00 m/s²\nVecteur de 3,0 cm dirigé vers C",
+      "Q7": "7) 2e loi de Newton : somme des forces = m·a\nP et R se compensent donc f = m·a dirigée vers C\n~~schéma 3~~ Schéma 5",
+      "Q8": "8) Condition m·v²/r ≤ fmax\nv² ≤ r·fmax/m\nvmax = √(r·fmax/(2m))\nSèche : vmax ≈ 18,0 m/s\nHumide : vmax ≈ 15,0 m/s\nCas le plus défavorable : chaussée humide ⇒ je choisis une limitation inférieure à la vitesse humide, soit 50 km/h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q2": {
+        "C1": "Écrit la dérivée discrète de vx, après une rature.",
+        "C2": "Écrit la ligne pour vy, syntaxe du programme."
+      },
+      "Q3": {
+        "C1": "Dit seulement que a augmente quand t augmente.",
+        "C2": "Donne a/t ≈ 0,107 pour toutes les valeurs, après rature.",
+        "C3": "Conclut proportionnalité, donc augmentation linéaire."
+      },
+      "Q5": {
+        "C1": "Donne a = (v²/r)uN + (dv/dt)uT dans Frenet.",
+        "C2": "Écrit v constante ⇒ dv/dt = 0."
+      },
+      "Q6": {
+        "C1": "Calcule a ≈ 3,00 m/s² avec v²/r.",
+        "C2": "Trace un vecteur de 3,0 cm, dirigé vers C."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique le schéma 5, après rature du schéma 3."
+      },
+      "Q8": {
+        "C1": "Écrit la condition m·v²/r ≤ fmax au début.",
+        "C2": "Écrit vmax = √(r·fmax/(2m)), avec un facteur ½.",
+        "C3": "Donne vmax ≈ 18,0 m/s (sèche) et 15,0 m/s (humide).",
+        "C4": "Choisit 50 km/h, inférieur à la vitesse humide."
+      }
+    },
+    "reports_erreur": ["Q8.C4"],
+    "ajustement": "Q3.C1 : a/t visible en C2 VALIDÉ, méthode non nommée ; Q8.C4 : formulé sans 76 km/h, interdit par Q8.C3 RATÉ."
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "",
+      "Q2": "Q2. Données : dt = 1,50 s. On a ax = (vx[i+1]-vx[i])*dt et ay = dt/(vy[i+1]-vy[i])",
+      "Q3": "Q3. Le mouvement circulaire est un mouvement dont la trajectoire est un cercle. Le cours dit que la vitesse est tangente à la trajectoire.",
+      "Q5": "",
+      "Q6": "Q6. Données : v = 15,0 m/s ; r = 75,0 m. Calcul : a = 15,0²/75,0 = 3,000000 m/s². Le vecteur a est dirigé vers l'extérieur du virage.",
+      "Q7": "Q7. Le schéma 2 est le bon car la force f est dirigé vers le centre du virage, ce qui est ce qu'il faut démontrer.",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q2": {
+        "C1": "Écrit ax en multipliant la différence de vx par dt.",
+        "C2": "Écrit ay avec dt au numérateur, rapport inversé."
+      },
+      "Q3": {
+        "C1": "Ne donne aucune méthode, parle seulement du cercle.",
+        "C2": "Ne donne aucun quotient, parle de vitesse tangente.",
+        "C3": "Ne conclut rien sur la variation de a."
+      },
+      "Q5": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q6": {
+        "C1": "Recopie 3,000000 m/s², avec sept chiffres de calculatrice.",
+        "C2": "Oriente le vecteur vers l'extérieur du virage, sans longueur."
+      },
+      "Q7": {
+        "C1": "Justifie le schéma en supposant ce qui est à démontrer.",
+        "C2": "Affirme que f va vers le centre, sans parler de P ni R.",
+        "C3": "Retient le schéma 2."
+      },
+      "Q8": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent.",
+        "C4": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E007",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1- Sur OP (fig 2) l'acceleration\na = 0\nj'utilise la figure 2 : la vitesse est constante",
+      "Q2": "2- Ecrire les lignes ax et ay\nax = (vx[i+1]-vx[i])*dt\nay = (vy[i+1] - 3,0)/1,50 = 2,0",
+      "Q3": "3- Recopie : verifier que a augmente lineairement\nje regarde v = 15,0 m/s, elle est constante donc rien a dire\na/t = 0,107 pour toutes les valeurs\nProportionnalite donc augmentation lineaire",
+      "Q5": "",
+      "Q6": "6- v/r = 15,0/75,0 = 0,2 m/s²\na = 0,2 m/s²\nvecteur : longueur 0,2 cm, dirige vers C",
+      "Q7": "7- Indiquer le schema\n2e loi de Newton : somme des forces = m·a\nP et R se compensent donc f = m·a dirigee vers C\nschema 5",
+      "Q8": "8- Choisir le panneau\nvmax = √(r·fmax/m)\nseche : vmax = √(75 × 10400 / 1200) = 25,5 m/s = 92 km/h\nhumide : vmax = √(75 × 7200 / 1200) = 21,2 m/s = 76 km/h\nje choisis 70 km/h, inferieur a 76 km/h (cas le plus defavorable)"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit a = 0 pour la portion OP.",
+        "C2": "Écrit que la vitesse est constante, sans nommer le mouvement."
+      },
+      "Q2": {
+        "C1": "Écrit ax avec la différence de vx multipliée par dt.",
+        "C2": "Écrit ay avec des nombres mêlés aux lettres, résultat numérique."
+      },
+      "Q3": {
+        "C1": "Argument sur v constante, sans rapport avec la question.",
+        "C2": "Donne a/t = 0,107 pour toutes les valeurs.",
+        "C3": "Conclut proportionnalité donc augmentation linéaire."
+      },
+      "Q5": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent."
+      },
+      "Q6": {
+        "C1": "Calcule v/r = 0,2 m/s², sans le carré de v.",
+        "C2": "Donne longueur 0,2 cm dirigée vers C, cohérente avec sa valeur."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique le schéma 5."
+      },
+      "Q8": {
+        "C1": "Commence par vmax sans énoncer la condition de tenue.",
+        "C2": "Donne vmax = √(r·fmax/m) avec racine carrée.",
+        "C3": "Donne 92 km/h (sèche) et 76 km/h (humide), converties.",
+        "C4": "Choisit 70 km/h, inférieur à 76 km/h, cas humide."
+      }
+    },
+    "reports_erreur": ["Q6.C2"],
+    "ajustement": "Q1.C2 : rédigé par omission, « uniforme » seul serait une partie de l'élément interdit ; Q3.C1 : a/t visible en C2 VALIDÉ, méthode non nommée."
+  },
+  {
+    "eleve_id": "E008",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1.1 Données : doc 2 (OP) la trajectoire est une lign droite\na = 0 m/s² sur OP\nor le mouvement est rectiligne uniforme",
+      "Q2": "1.2 Données : vx, vy, dt\nDérivée discrète de vx : (vx[i+1] - vx[i])/dt\nax.append((vx[i+1]-vx[i])/dt)\nIdem pour vy : ay.append((vy[i+1]-vy[i])/dt)",
+      "Q3": "1.3 Méthode : rapport a/t\nAN : a/t = 0,1587/1,50 = 1,06×10^-2 m/s³\nProportionnalité, donc augmentation linéaire",
+      "Q5": "1.5 Frenet : a = (v²/r)·uN + (dv/dt)·uT\nv constante ⇒ dv/dt = 0\nor a = (v²/r)·uN",
+      "Q6": "1.6 AN : a = v²/r = 15,0²/75,0 = 3,00 m/s²\nle vecteur fait 3,0 cm, dirigé vers C",
+      "Q7": "1.7 2e loi de Newton : somme des forces = m·a\nor P et R se compensent, donc f = m·a dirigée vers C\nd'où Schéma 5",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit a = 0 m/s² sur OP, d'après le doc 2.",
+        "C2": "Écrit mouvement rectiligne uniforme, trajectoire droite."
+      },
+      "Q2": {
+        "C1": "Écrit la dérivée discrète de vx avec la formule.",
+        "C2": "Écrit ay.append pour vy, syntaxe du programme."
+      },
+      "Q3": {
+        "C1": "Annonce la méthode du rapport a/t.",
+        "C2": "Calcule un premier quotient, avec une puissance de 10 fausse.",
+        "C3": "Conclut proportionnalité, donc augmentation linéaire."
+      },
+      "Q5": {
+        "C1": "Donne a = (v²/r)uN + (dv/dt)uT dans Frenet.",
+        "C2": "Écrit v constante ⇒ dv/dt = 0."
+      },
+      "Q6": {
+        "C1": "Calcule a = 3,00 m/s² par AN.",
+        "C2": "Trace un vecteur de 3,0 cm dirigé vers C."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique Schéma 5."
+      },
+      "Q8": {
+        "C1": "Question non traitée : critère absent.",
+        "C2": "Question non traitée : critère absent.",
+        "C3": "Question non traitée : critère absent.",
+        "C4": "Question non traitée : critère absent."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E009",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1- j'utilise la figure 2 sur OP, a = 0\nConclusion : le mouvement est accéléré",
+      "Q2": "2- ax.append(dt/(vx[i+1]-vx[i]))\nDonc je calcule ay.append((vy[i]-vy[i+1])/dt)",
+      "Q3": "3- a augmente quand t augmente\na/t ≈ 0,107 pour toutes les valeurs\nConclusion : proportionnalité, donc augmentation linéaire",
+      "Q5": "5- a = (v²/r)·uN + (dv/dt)·uT dans Frenet\nDonc a = (v²/r)·uN, on n'a pas besoin de plus",
+      "Q6": "6- je calcule a = v/r = 15,0/75,0 = 0,200 m/s²\nLe vecteur a une longueur de 0,20 cm, dirigé vers C",
+      "Q7": "7- 2e loi de Newton : somme des forces = m·a\nDonc f est dirigée vers le centre\nConclusion : schéma 2",
+      "Q8": "8- Donc v ≤ vmax, le véhicule ne dérape pas\nvmax = √(m/(r·fmax))\nConclusion : vmax ≈ 0,039 m/s (sèche) et 0,047 m/s (humide)\nJe choisis 30 km/h, inférieur à la vitesse humide"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit a = 0 sur OP, à partir de la figure 2.",
+        "C2": "Conclut mouvement accéléré, contradictoire avec a = 0."
+      },
+      "Q2": {
+        "C1": "Écrit ax avec dt au numérateur, rapports inversés.",
+        "C2": "Écrit ay avec signe inversé dans la différence de vy."
+      },
+      "Q3": {
+        "C1": "Dit seulement que a augmente quand t augmente.",
+        "C2": "Donne a/t ≈ 0,107 pour toutes les valeurs.",
+        "C3": "Conclut proportionnalité, donc augmentation linéaire."
+      },
+      "Q5": {
+        "C1": "Donne l'expression de a dans Frenet, avec deux termes.",
+        "C2": "Affirme a = (v²/r)uN sans justifier l'annulation de dv/dt."
+      },
+      "Q6": {
+        "C1": "Calcule v/r = 0,200 m/s², formule fausse.",
+        "C2": "Donne longueur 0,20 cm dirigée vers C, cohérente avec sa valeur."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Affirme que f est dirigée vers le centre, sans justifier.",
+        "C3": "Retient le schéma 2."
+      },
+      "Q8": {
+        "C1": "Affirme v ≤ vmax sans aucune justification.",
+        "C2": "Écrit vmax = √(m/(r·fmax)), rapport inversé.",
+        "C3": "Donne 0,039 m/s et 0,047 m/s, sans conversion.",
+        "C4": "Choisit 30 km/h, inférieur à la vitesse humide."
+      }
+    },
+    "reports_erreur": ["Q6.C2"],
+    "ajustement": "Q3.C1 : a/t visible en C2 VALIDÉ, méthode non nommée ; Q8.C4 : 30 km/h écrit sans 76 km/h, incohérent avec 0,047 m/s."
+  },
+  {
+    "eleve_id": "E010",
+    "exercice_id": "physique-et-raccordement-routier",
+    "reponses": {
+      "Q1": "1.1\n- d'après doc 2, a ≈ 1,50 m/s² sur OP\n- Donc mouvement accéléré",
+      "Q2": "1.2\n- ax = dt/(vx[i+1]-vx[i])\n- Idem pour vy : ay.append((vy[i+1]-vy[i])/dt)",
+      "Q3": "1.3\n- méthode : rapport a/t\n- a/t ≈ 0,3218 (doc 2)\n- Donc tableau bien présenté",
+      "Q5": "1.5\n- Frenet : a = (v²/r)·uN + (dv/dt)·uT\n- v constante ⇒ dv/dt = 0\n- Conclusion : a = (v²/r)·uN",
+      "Q6": "1.6\n- a = v²/r = 15,0²/75,0 ≈ 3,00 m/s²\n- Longueur 3,0 cm, dirigé vers C\n- Donc vecteur tracé de M vers C",
+      "Q7": "1.7\n- 2e loi de Newton : somme des forces = m·a\n- P et R se compensent, donc f = m·a dirigée vers C\n- Conclusion : Schéma 5",
+      "Q8": "1.8\n- Conclusion : v ≤ vmax\n- vmax = √(r·m/fmax)\n- sèche ≈ 10 400 m/s ; humide ≈ 7 200 m/s\n- Donc panneau 50 km/h"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Lit a ≈ 1,50 m/s² sur OP, valeur de l'abscisse.",
+        "C2": "Conclut mouvement accéléré, sans nommer le type de mouvement."
+      },
+      "Q2": {
+        "C1": "Écrit ax avec dt au numérateur, rapport inversé.",
+        "C2": "Écrit ay pour vy, syntaxe du programme."
+      },
+      "Q3": {
+        "C1": "Annonce la méthode du rapport a/t.",
+        "C2": "Donne a/t ≈ 0,3218, valeur recopiée du tableau.",
+        "C3": "Commente la présentation du tableau, hors sujet."
+      },
+      "Q5": {
+        "C1": "Donne l'expression de a dans Frenet.",
+        "C2": "Écrit v constante ⇒ dv/dt = 0."
+      },
+      "Q6": {
+        "C1": "Calcule a ≈ 3,00 m/s² avec v²/r.",
+        "C2": "Donne longueur 3,0 cm, dirigé vers C."
+      },
+      "Q7": {
+        "C1": "Cite la 2e loi de Newton, somme des forces = m·a.",
+        "C2": "Écrit P et R se compensent, donc f = m·a vers C.",
+        "C3": "Indique Schéma 5."
+      },
+      "Q8": {
+        "C1": "Écrit la conclusion v ≤ vmax sans étape intermédiaire.",
+        "C2": "Écrit vmax = √(r·m/fmax), rapport inversé.",
+        "C3": "Donne 10 400 m/s et 7 200 m/s, valeurs de l'énoncé.",
+        "C4": "Propose 50 km/h sans comparer à une valeur."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "Q1.C2 : rédigé par omission, « uniforme » seul serait une partie de l'élément interdit."
+  }
+]
