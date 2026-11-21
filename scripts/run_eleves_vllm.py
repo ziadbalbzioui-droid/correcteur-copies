@@ -85,6 +85,18 @@ def schema(fi):
                 "ajustement": {"type": ["string", "null"]}}}
 
 
+def charger_fiches(root):
+    """fiches_eleves.jsonl.gz en local ; Kaggle décompresse automatiquement les .gz d'un dataset → fiches_eleves.jsonl."""
+    d = pathlib.Path(root) / "data" / "eleves"
+    for f in [d / "fiches_eleves.jsonl.gz", d / "fiches_eleves.jsonl"] + sorted(pathlib.Path(root).rglob("fiches_eleves*")):
+        if f.is_file():
+            with open(f, "rb") as fb:
+                gz = fb.read(2) == b"\x1f\x8b"
+            lignes = gzip.open(f, "rt", encoding="utf-8") if gz else open(f, encoding="utf-8")
+            return [json.loads(l) for l in lignes if l.strip()]
+    sys.exit(f"fiches introuvables ; contenu de {d} : {sorted(p.name for p in d.iterdir()) if d.exists() else 'absent'}")
+
+
 def valider(parsed, fi):
     """Mêmes contrôles que check_eleves.py. Renvoie la liste des problèmes (vide = copie valide)."""
     if not isinstance(parsed, dict):
@@ -141,7 +153,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     exercises = P.load_exercises(root)
     eleves = {e["id"]: e for e in json.load(open(root / "data" / "eleves" / "eleves.json", encoding="utf-8"))}
-    fiches = [json.loads(l) for l in gzip.open(root / "data" / "eleves" / "fiches_eleves.jsonl.gz", "rt", encoding="utf-8")]
+    fiches = charger_fiches(root)
     if a.subset == "haiku":
         faits = set()
         for f in glob.glob(str(root / "data" / "copies_eleves" / "eleves_*.json")):
