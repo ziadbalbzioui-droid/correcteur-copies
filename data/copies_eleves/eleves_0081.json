@@ -1,0 +1,210 @@
+[
+{"eleve_id": "E009", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "1- Éjection d'électrons d'un métal sous l'effet de la lumière\n2- Interprétation photonique : énergie du photon suffisante (≥ travail d'extraction)",
+"Q2": "1- je calcule νS = Wext/h\n2- Wext = 4,3 × 1,60.10^-19 = 6,88.10^-19 J\n3- νS = 6,88.10^-19 / 6,63.10^-34 ≈ 1,0.10^15 Hz\nDonc νS ≈ 1,0.10^15 Hz",
+"Q3": "1- je calcule λ = c.νS\n2- λS ≈ 2,9.10^-7 m (≈ 290 nm)\n3- Donc le domaine est l'infrarouge",
+"Q4": "1- j'affirme que l'effet photoélectrique se produit\n2- Conclusion : l'énergie du photon est suffisante, l'effet photoélectrique se produit",
+"Q5": "1- Bilan : Ephoton = Wext + Ec\n2- je remplace : hν = hνS − ½·me·v²\n3- j'isole v : v² = me/(2h(ν − νS))\nDonc v = √(me/(2h(ν − νS)))",
+"Q6": "1- je calcule ν = c/λ = 3,00.10^8 / 250.10^-9 = 1,2.10^15 Hz\n2- j'utilise v = √(2.h.(ν − νS)/me) avec νS = 1,04.10^15\n3- v ≈ 4,9.10^5 m/s",
+"Q7": "1- le paramètre est la fréquence (ou longueur d'onde)\n2- pour augmenter v il faut augmenter ν (ou diminuer λ)",
+"Q8": "1- Pmax = 140 W et S = 1,346×1,112 m² (1346 mm = 1,346 m)\n2- η = (E·S)/Pmax ≈ 12 %",
+"Q9": "1- on couvre la moitié de la consommation, c'est évident\n2- énergie par m² et par an : 0,10.365.4,4 ≈ 160,6 kWh/m²\n3- surface : (7 500/2) / 160,6 ≈ 23 m²\n4- panneau : 1,346×1,112 ≈ 1,50 m² donc N = 23 / 1,50 ≈ 16 panneaux\nConclusion : il faut 17 panneaux"
+},
+"justifications": {
+"Q1": {"C1": "Contient l'éjection d'électrons sous l'effet de la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Convertit 4,3 eV en J, obtient environ 1,0.10^15.", "C3": "Unité Hz et deux chiffres significatifs."},
+"Q3": {"C1": "Écrit λ = c.νS, formule inversée.", "C2": "Donne λS ≈ 2,9.10^-7 m avec unité.", "C3": "Annonce le domaine infrarouge, sans ultraviolet."},
+"Q4": {"C1": "Affirme l'effet sans comparaison ni argument.", "C2": "Conclusion explicite : énergie suffisante, effet produit."},
+"Q5": {"C1": "Écrit le bilan Ephoton = Wext + Ec.", "C2": "Signe moins dans la relation de remplacement.", "C3": "Rapports inversés dans l'isolement de v."},
+"Q6": {"C1": "Calcule ν puis v ≈ 4,9.10^5 m/s.", "C2": "Unité m/s et chiffres significatifs cohérents."},
+"Q7": {"C1": "Identifie la fréquence comme paramètre.", "C2": "Propose augmenter ν (ou diminuer λ)."},
+"Q8": {"C1": "Formule inversée, E·S au numérateur.", "C2": "Pmax et surface convertie en mètres.", "C3": "Résultat η ≈ 12 % donné."},
+"Q9": {"C1": "Ne chiffre pas l'énergie à produire, affirme sans argument.", "C2": "Recopie 4,4 kWh au lieu de 4,1.", "C3": "Calcule surface et N depuis sa valeur fausse, report.", "C4": "Conclut 17 panneaux, contradictoire avec son calcul."}
+},
+"reports_erreur": ["Q9.C3"],
+"ajustement": "Q3 : C2 validé sans calcul cohérent avec la formule erronée. Q8 : expression inversée conservée, résultat 12 % validé."
+},
+{"eleve_id": "E010", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "1.1 - éjèction d'électrons d'un métal sou l'effè de la lumière\n- interprétation photonique : énergie du photon suffisante (≥ travail d'extraction)",
+"Q2": "1.2 - νS = Wext/h\n- Wext = 4,3 × 1,60×10^-19 = 6,88×10^-19 J\nDonc νS ≈ 1,0×10^15 Hz",
+"Q3": "1.3 - λS = c/νS\n- λS ≈ 2,9×10^-7 m (≈ 290 nm)\n- λ < 400 nm donc ultraviolet",
+"Q4": "1.4 - 250 nm plus petit donc énergie plus faible, pas assez\n- Donc le zinc est un métal courant",
+"Q5": "1.5 - Bilan : Ephoton = Wext + Ec\n- hν = hνS + me·v²\n- Donc v = √(2h(ν − νS)/me)",
+"Q6": "1.6 - ν = c/λ = 3,00×10^8/250×10^-9 ≈ 1,2×10^15 Hz\n- v ≈ 4,9×10^5 m/s",
+"Q7": "1.7 - paramètre : la fréquence (ou longueur d'onde)\n- augmenter ν (ou diminuer λ)",
+"Q8": "1.8 - η = Pél max / Preçue avec Preçue = E·S\n- Pmax = 140 W, S = 1,346×1,112 m² (mm → m)\n- η ≈ 12 %",
+"Q9": "1.9 - Donc énergie à produire = 3 750 kWh\n- 365 j × 0,10 × 4,1 ≈ 150 kWh/m²\n- surface ≈ 25 m² donc N ≈ 17 panneaux (arrondi sup)\n- par panneau ≈ 225 kWh/an, N = 3750/225 ≈ 17\n- Projet réaliste, pas trop de panneaux"
+},
+"justifications": {
+"Q1": {"C1": "Écrit éjection d'électrons sous l'effet de la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Conversion eV en J et valeur 1,0.10^15.", "C3": "Unité Hz et deux chiffres significatifs."},
+"Q3": {"C1": "Écrit λS = c/νS.", "C2": "Valeur 2,9.10^-7 m avec 290 nm.", "C3": "Ultraviolet justifié par λ inférieure à 400 nm."},
+"Q4": {"C1": "Raisonne à l'envers : énergie plus faible pour 250 nm.", "C2": "Commentaire hors sujet sur le zinc."},
+"Q5": {"C1": "Écrit le bilan Ephoton = Wext + Ec.", "C2": "Oublie le facteur ½ dans l'expression.", "C3": "Isole correctement v dans la relation finale."},
+"Q6": {"C1": "Calcule ν = c/λ puis v ≈ 4,9.10^5.", "C2": "Unité m/s et chiffres significatifs cohérents."},
+"Q7": {"C1": "Paramètre : fréquence (ou longueur d'onde).", "C2": "Propose augmenter ν (ou diminuer λ)."},
+"Q8": {"C1": "Écrit η = Pél max / Preçue, Preçue = E·S.", "C2": "Pmax 140 W et surface convertie en mètres.", "C3": "Résultat η ≈ 12 %."},
+"Q9": {"C1": "Écrit énergie à produire 3 750 kWh.", "C2": "Calcule 150 kWh/m² avec 365 jours et 10 %.", "C3": "Surface 25 m² et 17 panneaux.", "C4": "Commente le réalisme du projet."}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : C2 écrit faux (facteur oublié) et C3 correct dans la même copie, conservés tels quels."
+},
+{"eleve_id": "E011", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "1) Nous observons l'éjection d'électrons d'un métal sous l'effet de la lumière.\n2) Interprétation photonique : l'énergie du photon doit être suffisante (≥ travail d'extraction).",
+"Q2": "1) νS = Wext/h\n2) Nous avons Wext = 4,3 eV = 4,3 × 1,60×10^-19 = 6,88×10^-19 J, or νS = 6,88×10^-19 / 6,63×10^-34 ≈ 1,0377×10^15",
+"Q3": "1) λS = νS/c\n2) Soit λS ≈ 2,9×10^-7 m (≈ 290 nm)\n3) 290 nm < 400 nm, d'où ultraviolets",
+"Q4": "1) Or 250 nm est plus petit, donc l'énergie du photon est plus faible.\n2) D'où l'énergie du photon est suffisante, l'effet se produit.",
+"Q5": "1) Nous admettons la relation, il n'y a rien à démontrer.\n2) Soit hν = hνS + ½·me·v²\n3) D'où v² = 2h(ν − νS)/me, donc v = √(2h(ν − νS)/me)",
+"Q6": "1) Nous remplaçons ν par λ = 250×10^-9 m dans la formule : v = √(2×6,63×10^-34×1,04×10^15/9,11×10^-31)\n2) D'où v ≈ 1,2×10^6 m/s",
+"Q7": "1) Le paramètre est la fréquence (ou longueur d'onde).\n2) Il faut augmenter la longueur d'onde λ pour augmenter v.",
+"Q8": "1) η = Pél max / Preçue avec Preçue = E·S\n2) Pmax = 140 W et S = 1,346×1,112 m² (conversion mm → m)\n3) Soit η = 140 / (800×1,346×1,112) ≈ 0,117 soit η ≈ 12 %",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit l'éjection d'électrons sous la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Convertit 4,3 eV en J, valeur 1,0.10^15.", "C3": "Résultat sans unité Hz, cinq chiffres significatifs."},
+"Q3": {"C1": "Écrit λS = νS/c, rapport inversé.", "C2": "Donne λS ≈ 2,9.10^-7 m, soit 290 nm.", "C3": "Ultraviolets justifiés par 290 nm < 400 nm."},
+"Q4": {"C1": "Raisonne à l'envers avec 250 nm, énergie plus faible.", "C2": "Conclut énergie suffisante, effet produit."},
+"Q5": {"C1": "Affirme la relation d'énergie sans argument.", "C2": "Écrit hν = hνS + ½·me·v².", "C3": "Isole v correctement dans l'expression finale."},
+"Q6": {"C1": "Remplace ν par λ dans la formule.", "C2": "Unité m/s et chiffres significatifs cohérents."},
+"Q7": {"C1": "Identifie la fréquence (ou longueur d'onde).", "C2": "Propose augmenter la longueur d'onde."},
+"Q8": {"C1": "Écrit η = Pél max / Preçue, Preçue = E·S.", "C2": "Pmax 140 W et surface convertie en mètres.", "C3": "Résultat η ≈ 12 %."},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": "Q3 : C2 validé alors que la formule écrite est inversée, résultat donné tel quel."
+},
+{"eleve_id": "E012", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "Q1. Ejection d'electrons d'un metal sous l'effet de la lumiere (c'est-à-dire un arrachement d'électrons). Interpretation photonique : energie du photon suffisante (≥ travail d'extraction).",
+"Q2": "Q2. Wext = 4,3 eV = 4,3 x 1,60.10^-19 = 6,88.10^-19 J. Wext = h.νS donc νS = Wext/h = 6,88.10^-19 / 6,63.10^-34 ≈ 1,0.10^15 Hz (c'est-à-dire 1,0 x 10^15 hertz).",
+"Q3": "Q3. λS = c/νS = 3,00.10^8 / 1,04.10^15 ≈ 2,9.10^-7 m (c'est-à-dire 290 nm). Donc le domaine est l'ultraviolet car λ < 400 nm.",
+"Q4": "Q4. Comparaison : λ < λS car 250 nm < 289 nm, donc Ephoton > Wext.\nConclusion : l'energie du photon est suffisante, l'effet photoelectrique se produit.",
+"Q5": "Q5. Bilan : Ephoton = Wext + Ec.\nRemplacement : hν = hνS + ½·me·v².\nDonc v = √(me/(2h(ν − νS))).",
+"Q6": "Q6. ν = c/λ = 3,00.10^8 / 250.10^-9 = 1,2.10^15 Hz.\nv = √(2 x 6,36.10^-34 x (1,2.10^15 − 1,04.10^15) / 9,11.10^-31) ≈ 4,7.10^5 m/s.",
+"Q7": "Q7. C'est l'intensité lumineuse (c'est-à-dire la quantité de lumière) qui influence la vitesse. Il faut augmenter ν (ou diminuer λ).",
+"Q8": "Q8. η = Pél max / Preçue avec Preçue = E·S. Pmax = 140 W et S = 1,346 x 1,112 m2 (mm en m). Donc η = 0,117 %.",
+"Q9": "Q9. Energie a produire = 7 500 kWh.\nEnergie electrique par m2 et par an = 0,10 x 365 x 4,1 ≈ 150 kWh/m2 (365 jours et rendement 10 %).\nSurface = 7 500 / 150 = 50 m2. Un panneau fait 1,50 m2 donc N = 50 / 1,50 ≈ 34 panneaux (arrondi a l'entier superieur).\nDonc projet realiste."
+},
+"justifications": {
+"Q1": {"C1": "Contient l'éjection d'électrons sous l'effet de la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Convertit 4,3 eV en J, valeur 1,0.10^15.", "C3": "Unité Hz et deux chiffres significatifs."},
+"Q3": {"C1": "Écrit λS = c/νS.", "C2": "Donne 2,9.10^-7 m avec unité, 290 nm.", "C3": "Ultraviolet justifié par λ < 400 nm."},
+"Q4": {"C1": "Compare λ et λS : 250 nm < 289 nm.", "C2": "Conclut énergie suffisante, effet produit."},
+"Q5": {"C1": "Écrit le bilan Ephoton = Wext + Ec.", "C2": "Écrit hν = hνS + ½·me·v².", "C3": "Inverse les rapports dans l'isolement de v."},
+"Q6": {"C1": "Recopie h = 6,36 au lieu de 6,63, v ≠ 4,9.10^5.", "C2": "Unité m/s et chiffres significatifs cohérents."},
+"Q7": {"C1": "Répond l'intensité lumineuse, non la fréquence.", "C2": "Propose augmenter ν (ou diminuer λ)."},
+"Q8": {"C1": "Écrit η = Pél max / Preçue, Preçue = E·S.", "C2": "Pmax 140 W et surface convertie en mètres.", "C3": "Donne 0,117 %, pas 12 %."},
+"Q9": {"C1": "Écrit 7 500 kWh comme énergie à produire.", "C2": "Calcule 150 kWh/m² avec 365 jours et 10 %.", "C3": "Donne 50 m² et 34 panneaux, issus de 7 500.", "C4": "Commente le réalisme : projet réaliste pour une toiture."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E013", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "1- Ejection d'electrons d'un metal sous l'effet de la lumiere\n2- Interpretation photonique : energie du photon suffisante (≥ travail d'extraction)",
+"Q2": "1- je calcule νS = Wext/h\n2- Wext = 4,3 × 1,60.10^-19 = 6,88.10^-19 J\n3- νS = 6,88.10^-19 / 6,63.10^-34 = 1,04.10^15",
+"Q3": "λS ≈ 2,9.10^-7 m (≈ 290 nm) : ultraviolet car < 400 nm",
+"Q4": "1- 250 nm < 290 nm donc λ < λS\n2- donc l'effet photoelectrique ne se produit pas",
+"Q5": "1- Ec = Ephoton + Wext\n2- hν = hνS + ½·me·v²\n3- j'utilise pour isoler v : v = √(2h(ν − νS)/me)",
+"Q6": "",
+"Q7": "1- parametre : la frequence (ou longueur d'onde)\n2- augmenter ν (ou diminuer λ)",
+"Q8": "",
+"Q9": "S = 25 m2 donc N = 17 panneaux (arrondi a l'entier superieur)"
+},
+"justifications": {
+"Q1": {"C1": "Contient éjection d'électrons sous la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Convertit 4,3 eV en J, valeur 1,04.10^15.", "C3": "Donne le résultat sans unité Hz."},
+"Q3": {"C1": "Donne seulement le résultat, sans expression littérale.", "C2": "Écrit λS ≈ 2,9.10^-7 m avec unité.", "C3": "Ultraviolet justifié : 290 nm inférieur à 400 nm."},
+"Q4": {"C1": "Compare 250 nm < 290 nm, donc λ < λS.", "C2": "Conclut que l'effet ne se produit pas, contradictoire."},
+"Q5": {"C1": "Écrit Ec = Ephoton + Wext, relation inversée.", "C2": "Écrit hν = hνS + ½·me·v².", "C3": "Isole v : v = √(2h(ν − νS)/me)."},
+"Q6": {},
+"Q7": {"C1": "Identifie la fréquence (ou longueur d'onde) comme paramètre.", "C2": "Propose augmenter ν (ou diminuer λ)."},
+"Q8": {},
+"Q9": {"C1": "Ne chiffre pas l'énergie à produire, seulement le résultat.", "C2": "Pas d'énergie par m², résultat sans démarche.", "C3": "Écrit surface 25 m² et 17 panneaux.", "C4": "Aucun commentaire sur le réalisme du projet."}
+},
+"reports_erreur": [],
+"ajustement": null
+},
+{"eleve_id": "E014", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "Q1.\n- Le métal émet des photons quand on l'éclaire.\n- Interprétation photonique : énergie du photon suffisante (≥ travail d'extraction).",
+"Q2": "Q2.\n- νS = Wext/h\n- AN : νS = 4,3 / 6,63×10-34 = 6,48567×10^33 Hz",
+"Q3": "Q3.\n- λS ≈ 2,9×10-7 m (≈ 290 nm)\n- Domaine ultraviolet car λ < 400 nm",
+"Q4": "",
+"Q5": "",
+"Q6": "Q6.\n- on remplace ν par λ = 250×10-9 m\n- AN : v = √(2×6,63×10-34×1,04×10^15/9,11×10-31) ≈ 1,2×10^6",
+"Q7": "",
+"Q8": "Q8.\n- η = E·S / Pmax\n- AN : η = 800×1,5/140 ≈ 8,6",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit que le métal émet des photons.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Oublie la conversion eV en J, résultat énorme.", "C3": "Six chiffres significatifs, unité Hz présente."},
+"Q3": {"C1": "Donne seulement le résultat, sans expression.", "C2": "Écrit λS ≈ 2,9.10^-7 m avec unité.", "C3": "Ultraviolet justifié par λ < 400 nm."},
+"Q4": {},
+"Q5": {},
+"Q6": {"C1": "Remplace ν par λ = 250×10^-9 dans la formule.", "C2": "Unité absente de v."},
+"Q7": {},
+"Q8": {"C1": "Inverse le rapport, E·S / Pmax.", "C2": "N'utilise pas Pmax ni la conversion des surfaces.", "C3": "Aucun résultat en pourcentage, omission."},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": "Q8 : formule inversée et C2 incompatibles avec un calcul juste, C3 traité par omission."
+},
+{"eleve_id": "E015", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "Q1. Décrire l'effet photoélectrique : éjection d'électrons d'un métal sous l'effet de la lumière, d'après le doc 1.\nInterprétation photonique : énergie du photon suffisante (≥ travail d'extraction).",
+"Q2": "Q2. Calculer la fréquence seuil νS pour le zinc. D'après le doc 1, Wext = 4,3 eV = 4,3 × 1,60×10^-19 = 6,88×10^-19 J.\nWext = h·νS donc νS = Wext/h = 6,88×10^-19 / 6,63×10^-34 ≈ 1,0×10^15 Hz.\nConclusion : νS ≈ 1,0×10^15 Hz.",
+"Q3": "Q3. En déduire la longueur d'onde correspondante. λS = −c/νS = −3,00×10^8 / 1,04×10^15, soit λS ≈ 2,9×10^-7 m (≈ 290 nm).\nLe résultat est donc de l'ordre de 290 nm.",
+"Q4": "Q4. Justifier que l'effet photoélectrique se produit. Calcul : Ephoton = h·c/λ = 6,63×10^-34 × 3,00×10^8 / 250×10^-9 ≈ 7,96×10^-19 J soit 4,97 eV.\nEphoton = 4,97 eV > 4,3 eV = Wext.\nConclusion : l'énergie du photon est suffisante, l'effet photoélectrique se produit.",
+"Q5": "Q5. Montrer, par un bilan d'énergie, que v = √(2h(ν − νS)/me). Bilan : Ephoton = Wext + Ec.\nRemplacement : hν = hνS + me·v².\nIsolement : v² = h(ν − νS)/me donc v = √(h(ν − νS)/me).",
+"Q6": "Q6. Calculer la valeur de cette vitesse. ν = c/λ = 3,00×10^8 / 250×10^-9 = 1,2×10^15 Hz.\nv = √(6,63×10^-34 × (1,2×10^15 − 1,04×10^15) / 9,11×10^-31) ≈ 3,4×10^5 m/s.",
+"Q7": "Q7. Identifier le paramètre de la radiation qui influence la vitesse. Le paramètre est la fréquence (ou longueur d'onde) de la radiation. Il faut augmenter la longueur d'onde λ pour augmenter v.",
+"Q8": "Q8. Calculer le rendement du panneau dans les conditions optimales. Pmax = 140 W ; S = 1,346×1,112 m² (conversion mm → m).\nη = 140 / (E × 1,346×1,112) = 140 / (800 × 1,346×1,112) ≈ 0,117 soit η ≈ 12 %.",
+"Q9": "Q9. Déterminer le nombre de panneaux à installer. Commenter.\nÉnergie à produire : la moitié de 7 500 kWh/an, soit 7 500/2 kWh.\nÉnergie électrique par m² et par an : 365 jours × 0,10 × 4,1 ≈ 150 kWh/m².\nSurface = (7 500/2) / 150 ≈ 25 m². Un panneau fait 1,50 m² donc N ≈ 17 panneaux (arrondi à l'entier supérieur).\nLe projet donne 17 panneaux pour le particulier."
+},
+"justifications": {
+"Q1": {"C1": "Décrit l'éjection d'électrons sous l'effet de la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Convertit 4,3 eV en J, valeur 1,0.10^15.", "C3": "Unité Hz et deux chiffres significatifs."},
+"Q3": {"C1": "Écrit λS = −c/νS, erreur de signe.", "C2": "Donne λS ≈ 2,9.10^-7 m avec unité.", "C3": "Ne conclut pas sur le domaine ultraviolet."},
+"Q4": {"C1": "Compare Ephoton = 4,97 eV et Wext = 4,3 eV.", "C2": "Conclut : énergie suffisante, effet produit."},
+"Q5": {"C1": "Écrit le bilan Ephoton = Wext + Ec.", "C2": "Oublie le facteur ½ dans la relation.", "C3": "Isole v sans facteur 2."},
+"Q6": {"C1": "Calcule ν puis v ≈ 3,4.10^5, reporté de sa formule.", "C2": "Unité m/s et chiffres significatifs cohérents."},
+"Q7": {"C1": "Identifie la fréquence (ou longueur d'onde).", "C2": "Propose d'augmenter la longueur d'onde."},
+"Q8": {"C1": "Mélange de nombres et de lettres, sans expression finale.", "C2": "Pmax = 140 W et S convertie en m².", "C3": "Résultat η ≈ 12 %."},
+"Q9": {"C1": "Énergie à produire justifiée incomplètement (7 500/2).", "C2": "Calcule 150 kWh/m² avec 365 jours et 10 %.", "C3": "Surface ≈ 25 m² puis N ≈ 17 panneaux.", "C4": "Donne le nombre de panneaux sans commenter le réalisme."}
+},
+"reports_erreur": ["Q6.C1"],
+"ajustement": "Q3 : signe moins conservé, valeur positive écrite ensuite pour respecter C2 validé."
+},
+{"eleve_id": "E016", "exercice_id": "l-effet-photoelectrique-et-ses-applications",
+"reponses": {
+"Q1": "Q1. Éjection d'électrons d'un métal sous l'effet de la lumière ⇒ effet photoélectrique\nInterprétation photonique ⇒ énergie du photon suffisante (≥ travail d'extraction)",
+"Q2": "Q2. νS = Wext/h ⇒ 4,8 / 6,63×10^-34 ≈ 7,24×10^33",
+"Q3": "Q3. λS = c/νS = h·c/Wext = 6,63×10^-34 × 3,00×10^8 / (4,3 × 1,60×10^-19) ≈ 2,9×10^-7 m (≈ 290 nm) ⇒ UV car < 400 nm",
+"Q4": "Q4. 250 nm < 290 nm ⇒ λ < λS ⇒ Ephoton > Wext\nDonc énergie du photon suffisante, effet produit",
+"Q5": "Q5. Bilan ⇒ hν = hνS + Ec\nRemplacement ⇒ hν = hνS + me·v²\nDonc v = √(2h(ν − νS)/me)",
+"Q6": "Q6. v = √(2×6,63×10^-34×(1,2×10^15 − 1,04×10^15) / 9,11×10^-28) ≈ 1,5×10^4",
+"Q7": "Q7. Paramètre ⇒ fréquence (ou longueur d'onde)\nAugmenter ν (ou diminuer λ) pour augmenter v",
+"Q8": "Q8. η = Pél max / Preçue avec Preçue = E·S\nPmax = 140 W ; S = 1,346×1,112 m² (1346 mm = 1,346 m) ⇒ η ≈ 12 %",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Écrit éjection d'électrons sous l'effet de la lumière.", "C2": "Interprétation photonique avec énergie suffisante du photon."},
+"Q2": {"C1": "Écrit νS = Wext/h.", "C2": "Recopie 4,8 eV, conversion en J absente.", "C3": "Résultat sans unité Hz."},
+"Q3": {"C1": "Écrit λS = c/νS.", "C2": "Donne 2,9.10^-7 m avec unité.", "C3": "Ultraviolet justifié par 290 nm < 400 nm."},
+"Q4": {"C1": "Compare 250 nm et 290 nm, λ < λS.", "C2": "Conclut énergie suffisante, effet produit."},
+"Q5": {"C1": "Bilan écrit sans argument complet.", "C2": "Écrit hν = hνS + me·v², facteur ½ oublié.", "C3": "Isole v : v = √(2h(ν − νS)/me)."},
+"Q6": {"C1": "Recopie 9,11×10^-28, donne 1,5.10^4 au lieu de 4,9.10^5.", "C2": "Pas d'unité m/s, résultat sans unité."},
+"Q7": {"C1": "Paramètre fréquence (ou longueur d'onde) identifié.", "C2": "Propose augmenter ν (ou diminuer λ)."},
+"Q8": {"C1": "Écrit η = Pél max / Preçue, Preçue = E·S.", "C2": "Pmax 140 W et S convertie en mètres.", "C3": "Résultat η ≈ 12 %."},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": "Q5 : C2 écrit faux et C3 correct dans la même copie, conservés tels quels."
+}
+]
