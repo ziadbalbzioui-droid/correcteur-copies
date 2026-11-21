@@ -141,13 +141,20 @@ def assurer_libcuda():
     nom = ctypes.util.find_library("cuda")
     trouve = [f for f in trouve if os.path.exists(f)]
     print(f"libcuda trouvé : {trouve[:4]} (find_library : {nom})", flush=True)
+    # on écarte les liens cassés et les copies d'autres logiciels (julia…) ; on préfère la bibliothèque du pilote
+    trouve = [os.path.realpath(f) for f in trouve if os.path.exists(os.path.realpath(f)) and "julia" not in f]
+    trouve.sort(key=lambda f: (0 if "/nvidia/" in f else 1))
     if trouve:
-        try:
-            cible_dir.mkdir(parents=True, exist_ok=True)
-            os.symlink(trouve[0], cible_dir / "libcuda.so")
-            print(f"lien créé : {cible_dir / 'libcuda.so'} → {trouve[0]}", flush=True)
-        except Exception as e:
-            print("lien libcuda impossible :", e, flush=True)
+        # /usr/local/cuda/lib64/stubs est en lecture seule sur Kaggle : lien dans /tmp + LIBRARY_PATH (lu par gcc/ld,
+        # hérité par les processus de vLLM et par la compilation ninja de FlashInfer)
+        d = pathlib.Path("/tmp/libcuda_lien")
+        d.mkdir(exist_ok=True)
+        lien = d / "libcuda.so"
+        if not lien.exists():
+            os.symlink(trouve[0], lien)
+        for var in ("LIBRARY_PATH", "LD_LIBRARY_PATH"):
+            os.environ[var] = f"{d}:" + os.environ.get(var, "")
+        print(f"lien créé : {lien} → {trouve[0]} ; LIBRARY_PATH={os.environ['LIBRARY_PATH']}", flush=True)
 
 
 def sampling_params(SamplingParams, fi, guide):
