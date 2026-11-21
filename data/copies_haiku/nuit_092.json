@@ -1,0 +1,554 @@
+[
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__010",
+    "copie": "ax = eU/(md) car le champ est unifrome.\nvx : primitive donc vx = (eU/md) t + C1. vx(0) = 0 donc C1 = 0 dc vx = (eU/md) t\nx : primitive de vx donc x = 1/2 (eU/md) t² + C2, x(0) = 0 donc C2 = 0 cad x = 1/2 (eU/md) t²",
+    "justifications": {
+      "C1": "vx = (eU/md) t + C1 obtenu par primitive de ax, bien écrit.",
+      "C2": "vx(0) = 0 écrit et utilisé pour trouver C1 = 0.",
+      "C3": "x = 1/2 (eU/md) t² + C2 obtenu par primitive de vx.",
+      "C4": "x(0) = 0 écrit et utilisé pour trouver C2 = 0."
+    },
+    "commentaire": "Le fond est juste, mais la rédaction est trop télégraphique : écris des phrases complètes et évite les abréviations.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__011",
+    "copie": "On a ax = eU/(md), champ constant. Primitive : vx = -(eU/md) t + C1. Comme vx(0) = 0, C1 = 0 donc vx = -(eU/md) t.\nPrimitive de vx : x = -(1/2)(eU/md) t² + C2. Donc x(t) = -(1/2)(eU/md) t².",
+    "justifications": {
+      "C1": "Primitive de ax écrite avec un signe moins : la primitive correcte n'apparaît pas.",
+      "C2": "vx(0) = 0 utilisé pour trouver C1 = 0.",
+      "C3": "Primitive de vx faite correctement à partir du vx obtenu, avec l'erreur de signe reportée.",
+      "C4": "x(0) = 0 n'est jamais écrit : la constante C2 disparaît sans justification."
+    },
+    "commentaire": "La structure est claire, mais vérifie le signe de la primitive de ax et justifie chaque constante d'intégration.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__012",
+    "copie": "ax = eU/md pas de vitesse init\nvx = (eU/md)t + C1 , vx(0)=0 => C1=0 \nx = 1/2 (eU/md)t² + C2 et x(0) = 0 donc C2 = 0 . env ok, primitve faite",
+    "justifications": {
+      "C1": "Primitive de ax présente : vx = (eU/md)t + C1.",
+      "C2": "vx(0) = 0 écrit et C1 = 0 déduit.",
+      "C3": "Primitive de vx écrite : x = 1/2 (eU/md)t² + C2.",
+      "C4": "x(0) = 0 écrit et C2 = 0 déduit."
+    },
+    "commentaire": "Le raisonnement est juste mais la rédaction est trop rapide : écris des phrases complètes et relis l'orthographe.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__013",
+    "copie": "On a ax = eU/(md), constante. Primitive : vx = (eU/md) t + C1. Comme vx(0) = 0, C1 = 0, donc vx = (eU/md) t.\nPrimitive de vx : x = (1/2)(md/(eU)) t² + C2. Comme x(0) = 0, C2 = 0, donc x(t) = (1/2)(md/(eU)) t², la relation demandée.",
+    "justifications": {
+      "C1": "ax puis primitive vx = (eU/md) t + C1 correctement écrits.",
+      "C2": "vx(0) = 0 utilisé pour trouver C1 = 0.",
+      "C3": "Primitive de vx écrite avec le rapport inversé (md/(eU)) au lieu de (eU/md).",
+      "C4": "x(0) = 0 écrit et utilisé pour trouver C2 = 0."
+    },
+    "commentaire": "Bonne démarche et rédaction claire, mais relis la primitive de vx : le rapport doit rester eU/md.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__014",
+    "copie": "ax = 1,6×10^-19 × 65×10^3 / (1,67×10^-27 × 5,0×10^-3) = 1,2×10^15 m/s²\ndonc vx = 1,6×10^-19 × 65×10^3 × t / (1,67×10^-27 × 5,0×10^-3) = 1,2×10^15 t\net x = 1,2×10^15 × t²\nle fluor est radioactif donc le mouvement est accéléré",
+    "justifications": {
+      "C1": "Mélange de nombres et de t, aucune primitive de ax écrite en lettres.",
+      "C2": "Aucune condition initiale écrite : les constantes d'intégration sont ignorées.",
+      "C3": "Primitive de vx écrite sans le facteur 1/2.",
+      "C4": "Argument hors sujet (radioactivité du fluor) à la place de la condition x(0) = 0."
+    },
+    "commentaire": "Le calcul numérique arrive trop tôt : écris d'abord les expressions littérales, puis remplace les lettres par les valeurs.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__015",
+    "copie": "a = eU/(md) dc ax = eU/(md). Primitive donc vx = eU/(md) t + C1 avec vx(0)=0 donc C1=0 cad vx = eU/(md) t\nx = 1/2 eU/(md) t² + C2 , x(0)=0 donc C2 = 0 . Donc x(t) = 1/2 eU/(md) t²",
+    "justifications": {
+      "C1": "ax = eU/(md) puis primitive vx = eU/(md) t + C1 écrites.",
+      "C2": "vx(0) = 0 utilisé pour trouver C1 = 0.",
+      "C3": "Primitive de vx écrite : x = 1/2 eU/(md) t² + C2.",
+      "C4": "x(0) = 0 écrit et C2 = 0 déduit."
+    },
+    "commentaire": "Bon raisonnement : pense à écrire les constantes avec leur justification complète et à rédiger la conclusion en phrase.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__016",
+    "copie": "vx(0)=0 car le ion part sans vitesse ~~donc~~ dc on a C1 = 0\nax = eU/md ; primitive vx = (eU/md)t + C1, vx(0) = 0 donc C1=0\nx(0)=0 car ion en O ; primitive de vx : x = 1/2 (eU/md) t² + C2 donc C2 = 0 cad x = 1/2(eU/md)t²",
+    "justifications": {
+      "C1": "ax puis primitive vx = (eU/md)t + C1 présents.",
+      "C2": "vx(0) = 0 écrit (ion sans vitesse initiale) et C1 = 0 déduit.",
+      "C3": "Primitive de vx écrite : x = 1/2 (eU/md)t² + C2.",
+      "C4": "x(0) = 0 écrit, car l'ion part du point O."
+    },
+    "commentaire": "Le fond est correct, mais ton brouillon est difficile à lire : range les étapes dans l'ordre et réduis les abréviations.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q4__017",
+    "copie": "Accélération : ax = eU/(md), constante car le champ est uniforme.\nPrimitive de ax : vx = (eU/(md)) t + C1. Comme vx(0) = 0 (ion émis sans vitesse initiale), C1 = 0 donc vx(t) = (eU/(md)) t.\nPrimitive de vx : x = (1/2)(eU/(md)) t² + C2. Comme x(0) = 0 (ion émis en O), C2 = 0 donc x(t) = (1/2)(eU/(md)) t².\nConclusion : on obtient vx(t) et x(t) sous les formes demandées, avec eU/(md) comme expression littérale.",
+    "justifications": {
+      "C1": "Primitive de ax écrite : vx = (eU/(md)) t + C1.",
+      "C2": "vx(0) = 0 écrit avec sa justification, puis C1 = 0.",
+      "C3": "Primitive de vx écrite : x = (1/2)(eU/(md)) t² + C2.",
+      "C4": "x(0) = 0 écrit avec sa justification, puis C2 = 0."
+    },
+    "commentaire": "Démonstration complète et bien ordonnée, avec des justifications précises à chaque étape.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__002",
+    "copie": "tS = d/v  pas trouvé autre chose\nv = sqrt(2 x 1,6×10^-19 x U / 1,67×10^-27)\nv = sqrt(2 x 1,6×10^-19 x 65×10^3 / 1,67×10^-27) ≈ 3,5×10^6 m/s",
+    "justifications": {
+      "C1": "tS écrit comme d/v, sans équation de x(t) = d.",
+      "C2": "Expression mêlant nombres et U, jamais écrite en lettres seules.",
+      "C3": "Valeur ≈ 3,5×10^6 m/s obtenue et écrite."
+    },
+    "commentaire": "Il manque le calcul du temps à partir de x(t) : écris d'abord l'expression littérale avant de remplacer par les valeurs.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__003",
+    "copie": "x(t) = 1/2 (eU/(md)) t², et on cherche tS tel que x(tS) = d.\nAlors tS² = 2md²/(eU), donc tS = d √(2m/(eU)).\nLa vitesse de sortie vaut vsortie = (eU/(md)) tS = √(2eU/m).\nApplication numérique : vsortie = √(2 × 1,60×10^-19 × 65×10^3 / 1,67×10^-27) ≈ 3,5×10^6 m/s.",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS = d √(2m/(eU)) trouvé.",
+      "C2": "vsortie = √(2eU/m) écrit à partir de (eU/(md)) tS.",
+      "C3": "Valeur ≈ 3,5×10^6 m/s obtenue après application numérique."
+    },
+    "commentaire": "Très bon raisonnement littéral avant le calcul numérique ; garde les unités à chaque étape pour finir sans erreur.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__004",
+    "copie": "tS = d/v donc il faut v\nvsortie = sqrt(2eU/m) avec e la charge et m la masse\nAN : 2eU/m = 2 × 1,6×10^-19 × 65×10^3 / 1,67×10^-27 ≈ 1,2×10^13 donc v ≈ 1,2×10^13 m/s",
+    "justifications": {
+      "C1": "tS pris égal à d/v, sans équation x(tS) = d.",
+      "C2": "Expression vsortie = sqrt(2eU/m) écrite.",
+      "C3": "Racine oubliée : 1,2×10^13 m/s donné à la place de 3,5×10^6 m/s."
+    },
+    "commentaire": "Ton expression littérale est bonne, mais vérifie l'application numérique : une vitesse de 10^13 m/s dépasse celle de la lumière.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__005",
+    "copie": "Pour la sortie : x(tS) = d, soit 1/2 (eU/(md)) tS² = d, d'où tS = d √(2m/(eU)).\nLa vitesse est vsortie = (eU/(md)) tS, donc vsortie = √(2eU/m).\nAvec les valeurs : vsortie ≈ 3,5×10^6 m/s.",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS déterminé à partir de cette équation.",
+      "C2": "vsortie = √(2eU/m) obtenu à partir de tS.",
+      "C3": "Valeur ≈ 3,5×10^6 m/s écrite après application numérique."
+    },
+    "commentaire": "Démarche complète et bien enchaînée, il ne reste qu'à soigner la présentation de l'application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__006",
+    "copie": "Réponse : vsortie ≈ 3,5×10^6 m/s",
+    "justifications": {
+      "C1": "Aucun tS ni équation x(tS) = d, seul le résultat est donné.",
+      "C2": "Pas d'expression littérale de la vitesse de sortie.",
+      "C3": "Valeur ≈ 3,5×10^6 m/s écrite."
+    },
+    "commentaire": "Il manque toute la démarche : écris l'équation du mouvement et l'expression littérale avant le résultat.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__007",
+    "copie": "Donc vsortie ≈ 3,5×10^6 m/s.",
+    "justifications": {
+      "C1": "Aucune détermination de tS.",
+      "C2": "Pas d'expression littérale écrite.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit."
+    },
+    "commentaire": "Le résultat est là mais la démarche manque : justifie chaque étape avec les expressions littérales.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__008",
+    "copie": "Au premier passage l'ion sort avec v = √(m/(2eU)).",
+    "justifications": {
+      "C1": "Passe directement à la conclusion sans déterminer tS.",
+      "C2": "Rapport inversé : m/(2eU) au lieu de 2eU/m.",
+      "C3": "Aucune valeur numérique donnée : critère rate par omission."
+    },
+    "commentaire": "Présentation nette, mais la démarche saute l'étape du temps et le rapport est inversé : vérifie l'homogénéité de ta formule.",
+    "ajustement": "C3 rate par omission (pas de valeur numérique) : l'erreur suggérée (oubli de la racine, ≈ 1,2×10^13) suppose la bonne expression 2eU/m, incompatible avec le rapport inversé de C2."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__009",
+    "copie": "x(tS) = d, donc tS = d √(2m/(eU)).\nvsortie = (eU/(md)) tS = √(2eU/m).\nAN : vsortie ≈ 3,5×10^6 m/s, inférieure à c, donc cohérent.",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS = d √(2m/(eU)) obtenu.",
+      "C2": "vsortie = √(2eU/m) écrit.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit avec une vérification de l'ordre de grandeur."
+    },
+    "commentaire": "Démarche concise et complète, avec une vérification de l'ordre de grandeur : c'est un bon réflexe.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__010",
+    "copie": "x(tS)=d donc 1/2 eU/md tS² = d donc tS = sqrt(2md²/eU)\nvsortie = eU/md × tS = sqrt(2eU/m)\nAN vsortie = 3,5×10^6 m/s ordre de grandeur pcq grand ok",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS déterminé.",
+      "C2": "vsortie = sqrt(2eU/m) écrit.",
+      "C3": "vsortie = 3,5×10^6 m/s écrit."
+    },
+    "commentaire": "Le résultat est juste, mais la rédaction est trop courte : écris des phrases complètes et évite les abréviations comme pcq.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__011",
+    "copie": "On détermine tS avec x(tS) = d, soit tS = d √(2m/(eU)).\nPuis vsortie = (eU/(md))·tS = √(2eU/m).\nApplication numérique : vsortie ≈ 3,5×10^6 m/s, soit quelques millions de mètres par seconde.",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS = d √(2m/(eU)) trouvé.",
+      "C2": "vsortie = √(2eU/m) écrit à partir de tS.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s obtenu."
+    },
+    "commentaire": "Démarche bien ordonnée et résultat cohérent ; garde les expressions littérales jusqu'à la fin.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__012",
+    "copie": "x(tS)=d => tS = d sqrt(2m/eU)\nvsortie = sqrt(m/2eU)",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS trouvé.",
+      "C2": "Expression finale inversée sqrt(m/2eU) au lieu de sqrt(2eU/m).",
+      "C3": "Aucune valeur numérique : critère rate par omission."
+    },
+    "commentaire": "La détermination de tS est bien faite, mais l'expression finale est inversée : reprends le calcul de vsortie à partir de tS.",
+    "ajustement": "C3 rate par omission (aucune valeur numérique) : l'erreur suggérée (oubli de la racine, ≈ 1,2×10^13) est incompatible avec le rapport inversé de C2."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__013",
+    "copie": "la vitesse est constante donc pas besoin de tS\nvsortie ≈ 3,5×10^6 m/s",
+    "justifications": {
+      "C1": "Argument faux (vitesse constante) à la place de la détermination de tS.",
+      "C2": "Aucune expression littérale : critère rate par omission.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit."
+    },
+    "commentaire": "Ton argument sur la vitesse est faux : l'accélération est constante mais la vitesse change à chaque passage ; écris la démarche complète.",
+    "ajustement": "C2 rate par omission (aucune expression littérale) : l'erreur suggérée (rapport inversé) donnerait une valeur incompatible avec le 3,5×10^6 m/s VALIDÉ de C3."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__014",
+    "copie": "tS: x(tS) = d -> tS = d*sqrt(2m/(eU))\nv = (eU/(m*d))*tS = sqrt(2eU/m)\nA.N. v = sqrt(2*1,6*10^-19*65*10^3/1,67*10^-27) ≈ 3,5×10^6 m/s",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS = d sqrt(2m/(eU)) obtenu.",
+      "C2": "vsortie = sqrt(2eU/m) écrit à partir de tS.",
+      "C3": "Valeur ≈ 3,5×10^6 m/s obtenue."
+    },
+    "commentaire": "Démarche complète ; évite toutefois les notations de calculatrice (* et sqrt) dans une copie et écris × et la racine.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__015",
+    "copie": "Théorème de l'énergie cinétique : 1/2 m v² - 0 = eU donc vsortie = sqrt(2eU/m). ~~eU/m~~\nMais il faut aussi tS : x(t) = 1/2 (eU/(md)) t² donc x(tS) = d et tS = d sqrt(2m/(eU)).\nAN : vsortie ≈ 3,5×10^6 m/s",
+    "justifications": {
+      "C1": "x(tS) = d écrit et tS = d sqrt(2m/(eU)) trouvé.",
+      "C2": "vsortie = sqrt(2eU/m) obtenu par le théorème de l'énergie cinétique.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit."
+    },
+    "commentaire": "Bonne méthode énergétique, et le temps de sortie est bien déterminé ; range tes calculs pour rendre la copie plus lisible.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__016",
+    "copie": "On utilise x(tS) = d pour trouver le temps de sortie : tS = d √(2m/(eU)).\nLa vitesse à la sortie est vsortie = (eU/(md)) tS, ce qui donne vsortie = √(2eU/m).\nApplication numérique : vsortie ≈ 3,5×10^6 m/s. L'ordre de grandeur est cohérent avec une tension de 65 kV.",
+    "justifications": {
+      "C1": "x(tS) = d utilisé pour obtenir tS = d √(2m/(eU)).",
+      "C2": "vsortie = √(2eU/m) obtenu à partir de tS.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit après application numérique."
+    },
+    "commentaire": "Copie juste et bien rédigée, avec une vérification de l'ordre de grandeur ; continue à expliciter tes étapes.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q5__017",
+    "copie": "Pour le temps de traversée on prend tS = d / v avec v la vitesse de l'ion. La vitesse en sortie est vsortie = sqrt(2eU/m).\nAN : vsortie ≈ 3,5×10^6 m/s.",
+    "justifications": {
+      "C1": "tS écrit comme d / v, sans équation x(tS) = d.",
+      "C2": "vsortie = sqrt(2eU/m) écrit.",
+      "C3": "vsortie ≈ 3,5×10^6 m/s écrit."
+    },
+    "commentaire": "La valeur finale est bonne, mais le temps de sortie doit venir de l'équation horaire x(t) : écris x(tS) = d.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__002",
+    "copie": "Ec = m * v² = 1,67×10^-27 * (3,53×10^6)² = 2,1×10^-14 J ok",
+    "justifications": {
+      "C1": "Ec = m v² écrit sans le 1/2.",
+      "C2": "Valeur fausse 2,1×10^-14 J : la valeur ≈ 1,0×10^-14 J n'apparaît pas."
+    },
+    "commentaire": "Il manque le 1/2 dans la formule de l'énergie cinétique ; compare ensuite ta valeur à celle de l'énoncé.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__003",
+    "copie": "Ec = 1/2 m v² = 1/2 × 1,67×10^-27 × (3,53×10^6)² = 1,04×10^-14 J ≈ 1,0×10^-14 J.\nLa valeur trouvée est bien celle annoncée, à l'arrondi près.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit en premier.",
+      "C2": "≈ 1,0×10^-14 J obtenu et comparé à l'énoncé."
+    },
+    "commentaire": "Démonstration courte et rigoureuse, avec la formule écrite avant l'application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__004",
+    "copie": "Ec = 1/2 m v² est la formule de base mais ici je passe par le travail de la force électrique.\nEc = e·U = 1,6×10^-19 × 65×10^3 = 1,04×10^-14 J ≈ 1,0×10^-14 J.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit comme formule de base.",
+      "C2": "≈ 1,0×10^-14 J obtenu par le calcul e·U."
+    },
+    "commentaire": "La méthode par le travail de la force électrique est correcte ; pense à rappeler pourquoi elle donne la même énergie.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__005",
+    "copie": "Ec = 1/2 × m × v², avec m = 1,67×10^-27 kg et v = 3,53×10^6 m/s.\nEc = 1,04×10^-14 J, donc Ec ≈ 1,0×10^-14 J, comme annoncé dans l'énoncé.",
+    "justifications": {
+      "C1": "Ec = 1/2 × m × v² écrit avec les données.",
+      "C2": "≈ 1,0×10^-14 J obtenu et comparé à l'énoncé."
+    },
+    "commentaire": "Calcul propre avec les unités indiquées ; la conclusion est bien reliée à l'énoncé.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__006",
+    "copie": "L'énergie cinétique s'écrit Ec = 1/2 m v².\nAN : Ec = 1/2 × 1,67×10^-27 × (3,53×10^6)²\n= 1,04×10^-14 J\nDonc Ec ≈ 1,0×10^-14 J, ce qui confirme la valeur de l'énoncé.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit au départ.",
+      "C2": "≈ 1,0×10^-14 J obtenu et relié à l'énoncé."
+    },
+    "commentaire": "Copie complète et bien ordonnée, qui vérifie bien la valeur demandée.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__007",
+    "copie": "Ec = -(1/2) × m × v² = -(1/2) × 1,67×10^-27 × (3,53×10^6)² = -1,04×10^-14 J\non garde la valeur sans le signe donc Ec ≈ 1,0×10^-14 J",
+    "justifications": {
+      "C1": "Ec écrite avec un signe moins : la formule correcte n'apparaît pas.",
+      "C2": "≈ 1,0×10^-14 J obtenu après retrait du signe."
+    },
+    "commentaire": "Le signe moins vient d'une erreur de manipulation : l'énergie cinétique est positive, écris la formule sans signe.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__008",
+    "copie": "Pour la vérification : Ec = 1/2 m v² avec m = 1,67×10^-27 kg et v = 3,53×10^6 m/s.\nCalcul : Ec = 0,5 × 1,67×10^-27 × 1,246×10^13 = 1,04×10^-14 J.\nLa valeur de l'énoncé est retrouvée à 4 % près : Ec ≈ 1,0×10^-14 J.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit avant le calcul.",
+      "C2": "≈ 1,0×10^-14 J obtenu et comparé à l'énoncé."
+    },
+    "commentaire": "Vérification propre, avec le carré de la vitesse développé avant le calcul : continue ainsi.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__009",
+    "copie": "Ec = m v² = 1,67×10^-27 × 3,53×10^6 = 5,9×10^-21 J. Résultat cohérent avec l'énoncé.",
+    "justifications": {
+      "C1": "Ec = m v² écrit sans le 1/2.",
+      "C2": "Carré de v oublié dans l'application numérique : 5,9×10^-21 J, la valeur ≈ 1,0×10^-14 J est absente."
+    },
+    "commentaire": "Ta formule doit comporter le 1/2 et la vitesse doit être élevée au carré : reprends l'expression et l'application numérique.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__010",
+    "copie": "Ec = 1/2*m*v^2 = 1/2*1,67*10^-27*(3,53*10^6)^2 = 1,04*10^-14 J env 1,0×10^-14 J ok",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit.",
+      "C2": "≈ 1,0×10^-14 J obtenu."
+    },
+    "commentaire": "Le calcul est juste, mais rédige avec des phrases complètes et des notations propres (× au lieu de *).",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__011",
+    "copie": "5,9×10^-21 J (Ec = m v² = 1,67×10^-27 × 3,53×10^6 donc)",
+    "justifications": {
+      "C1": "Formule écrite m v² sans le 1/2.",
+      "C2": "Carré de v oublié : 1,67×10^-27 × 3,53×10^6 donne 5,9×10^-21 J, pas 1,0×10^-14 J."
+    },
+    "commentaire": "Ton résultat est loin de l'énoncé : vérifie la formule de l'énergie cinétique et le calcul du carré de la vitesse.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__012",
+    "copie": "Ec = m v² = 1,67×10^-27 × 3,53×10^6 = 5,9×10^-21 J ok",
+    "justifications": {
+      "C1": "Ec = m v² écrit sans le 1/2.",
+      "C2": "Carré de v oublié, valeur 5,9×10^-21 J : la valeur ≈ 1,0×10^-14 J est absente."
+    },
+    "commentaire": "Ta valeur ne correspond pas à l'énoncé : reprends l'expression de l'énergie cinétique et le carré de la vitesse.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__013",
+    "copie": "Ec = 1/2 m v² ; m = 1,67×10^-27 kg ; v = 3,53×10^6 m/s\nEc = 1,04×10^-14 J soit ≈ 1,0×10^-14 J\non retrouve la valeur de l'énoncé",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit avec les données.",
+      "C2": "≈ 1,0×10^-14 J obtenu et comparé à l'énoncé."
+    },
+    "commentaire": "Copie juste et claire ; ajoute une phrase de conclusion qui relie le calcul à la question posée.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__014",
+    "copie": "On utilise l'expression littérale Ec = 1/2 m v².\nAvec m = 1,67×10^-27 kg et v = 3,53×10^6 m/s, on obtient Ec = 1,04×10^-14 J.\nCela donne Ec ≈ 1,0×10^-14 J, à 4 % près de la valeur de l'énoncé.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit comme expression littérale de départ.",
+      "C2": "≈ 1,0×10^-14 J obtenu, avec la comparaison à l'énoncé."
+    },
+    "commentaire": "Très bonne rédaction avec l'expression littérale avant les nombres ; la comparaison à l'énoncé est bien faite.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__015",
+    "copie": "Ec = 0,5 × m × (3,53×10^6)² = 0,5 × 1,67×10^-27 × 1,25×10^13 = 1,04×10^-14 J ≈ 1,0×10^-14 J",
+    "justifications": {
+      "C1": "Mélange de la lettre m et de nombres pour v, aucune expression littérale finale de Ec.",
+      "C2": "≈ 1,0×10^-14 J obtenu."
+    },
+    "commentaire": "Le résultat numérique est bon, mais écris d'abord la formule en lettres (Ec = 1/2 m v²) avant de remplacer par les valeurs.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__016",
+    "copie": "Ec = 1/2 m v^2 ; AN : Ec = 0,5*1,67*10^-27*(3,53*10^6)^2 = 1,04*10^-14 J ≈ 1,0×10^-14 J. Notre résultat est identique à l'énoncé à l'arrondi près.",
+    "justifications": {
+      "C1": "Ec = 1/2 m v² écrit au départ.",
+      "C2": "≈ 1,0×10^-14 J obtenu et comparé à l'énoncé."
+    },
+    "commentaire": "Calcul correct ; pense à écrire × et les exposants proprement dans une copie.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q6__017",
+    "copie": "Ec = m v² = 1,67×10^-27 × 3,53×10^(6²) = 5,9×10^9 J",
+    "justifications": {
+      "C1": "Ec = m v² écrit, le 1/2 n'apparaît pas.",
+      "C2": "Erreur de calculatrice : 10^(6²) donne 5,9×10^9 J, valeur aberrante et pas 1,0×10^-14 J."
+    },
+    "commentaire": "Ta formule doit comporter le 1/2, et une énergie de 5,9×10^9 J pour un ion devait t'alerter : vérifie l'ordre de grandeur.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__002",
+    "copie": "sortie 70 MeV\n70 x 16 = 1120 passages\n1120 passages / 20 = 56 tours",
+    "justifications": {
+      "C1": "Aucune conversion de MeV vers J.",
+      "C2": "Passages calculés par 70 x 16, sans le quotient Ec,S / Ec par passage.",
+      "C3": "Deux passages par tour jamais mentionnés : on divise par 20 directement.",
+      "C4": "Résultat 56 tours, la valeur 560 n'apparaît pas."
+    },
+    "commentaire": "Ton calcul 70 x 16 n'est pas justifié : convertis d'abord l'énergie en joules puis compte le nombre de passages.",
+    "ajustement": "C1 et C3 rates par omission, car les erreurs suggérées (chiffres aberrants, 1 120 tours) ne sont pas compatibles avec le calcul 70 x 16 puis division par 20 de la copie."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__003",
+    "copie": "Énergie de sortie : Ec,S = 1,12×10^-11 J.\nNombre de passages = Ec,S / Ec par passage = 1,12×10^-11 / 1,0×10^-14 = 1 120 passages.\nL'ion passe deux fois par tour, donc N = 1 120 / 2 = 560 tours.",
+    "justifications": {
+      "C1": "Ec,S donnée directement en joules, sans étape de conversion.",
+      "C2": "Quotient Ec,S / Ec par passage écrit et calculé.",
+      "C3": "Deux passages par tour écrit.",
+      "C4": "N = 560 tours obtenu."
+    },
+    "commentaire": "Démarche bien ordonnée, mais il manque la conversion de l'énergie de MeV en joules : écris-la explicitement.",
+    "ajustement": "C1 rate par omission (étape de conversion absente) : l'erreur suggérée (oubli du facteur 10^6) donnerait environ 10^-3 passage, incompatible avec N = 560 VALIDÉ."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__004",
+    "copie": "Pour avoir N = 560 tours, comme il y a ~~1 tour = 1 passage~~ 2 passages par tour, il faut 1 120 passages. Donc N = 560 tours.",
+    "justifications": {
+      "C1": "Pas de conversion de l'énergie en joules écrite.",
+      "C2": "Nombre de passages déduit de N = 560, c'est-à-dire du résultat à démontrer (justification circulaire).",
+      "C3": "Deux passages par tour écrit.",
+      "C4": "N = 560 tours écrit."
+    },
+    "commentaire": "Tu pars du résultat à démontrer : pars de l'énergie de sortie et calcule le nombre de passages à partir d'elle.",
+    "ajustement": "C1 rate par omission : la conversion est absente, car l'erreur suggérée (oubli du facteur 10^6) rendrait impossible N = 560 VALIDÉ."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__005",
+    "copie": "70 MeV = 70×10^6 × 1,6×10^-19 = 1,12×10^-11 J\nnb passages = 1,12×10^-11 / 1,0×10^-14 = 1120 passages\nN = 1,12×10^3 / 2 = 5,6×10^1 tours",
+    "justifications": {
+      "C1": "Conversion 70 MeV en J écrite : 1,12×10^-11 J.",
+      "C2": "Quotient Ec,S / Ec par passage écrit, avec 1120 passages.",
+      "C3": "Division par 2 faite sans dire qu'il y a deux passages par tour.",
+      "C4": "Erreur de puissance de 10 : 5,6×10^1 tours au lieu de 560."
+    },
+    "commentaire": "La conversion et le nombre de passages sont bons ; explique le lien passages-tours et vérifie la puissance de 10 du résultat final.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__006",
+    "copie": "Conversion : 70 MeV = 70×10^6 × 1,60×10^-19 J = 1,12×10^-11 J.\nNombre de passages : Ec,S / Ec par passage = 1,12×10^-11 / 1,0×10^-14 = 1 120 passages.\nL'ion passe deux fois par tour, donc N = 1 120 / 2 = 560 tours.",
+    "justifications": {
+      "C1": "Conversion de 70 MeV en joules écrite.",
+      "C2": "Quotient Ec,S / Ec par passage écrit et calculé.",
+      "C3": "Deux passages par tour écrit.",
+      "C4": "N = 560 tours obtenu."
+    },
+    "commentaire": "Copie complète et bien construite, chaque étape est justifiée par une formule écrite.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__007",
+    "copie": "70 MeV = 70×10^6×1,6×10^-19 = 1,12×10^-11 J\nça fait 1120 passages car 1,12×10^-11 c'est à peu près 1120 fois 1,0×10^-14 si on compare\ndonc N = 560 tours",
+    "justifications": {
+      "C1": "70 MeV converti en J : 1,12×10^-11 J.",
+      "C2": "Passages obtenus par simple comparaison, sans le quotient Ec,S / Ec par passage.",
+      "C3": "Le fait que l'ion passe deux fois par tour n'est pas écrit.",
+      "C4": "N = 560 tours écrit."
+    },
+    "commentaire": "Bonne conversion, mais le nombre de passages doit venir d'un calcul et non d'une comparaison : écris le quotient.",
+    "ajustement": "C3 rate par omission : l'erreur suggérée (oubli des deux passages, 1 120 tours) est incompatible avec N = 560 VALIDÉ présent dans la copie."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__008",
+    "copie": "Ec,S = 1,12×10^-11 J\nnombre de passages = Ec,S / Ec par passage = 1,12×10^-11 / 1,0×10^-14 = 1120\ndonc N = 560 tours",
+    "justifications": {
+      "C1": "Ec,S écrit en J sans conversion : étape absente.",
+      "C2": "Quotient écrit et calculé : 1120 passages.",
+      "C3": "Conclusion N = 560 tours sans argument sur les deux passages par tour.",
+      "C4": "N = 560 tours présent."
+    },
+    "commentaire": "Le quotient est bien écrit, mais ajoute la conversion de l'énergie et justifie pourquoi on divise le nombre de passages par deux.",
+    "ajustement": "C1 rate par omission : l'erreur suggérée (oubli du facteur 10^6) est incompatible avec N = 560 VALIDÉ, la conversion correcte n'est donc pas écrite."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__009",
+    "copie": "Sortie à 70 MeV. L'ion gagne 1,0×10^-14 J à chaque passage donc il fait 70 tours. Réponse : 70 tours.",
+    "justifications": {
+      "C1": "70 MeV laissé tel quel, sans conversion en joules.",
+      "C2": "Pas de nombre de passages calculé à partir de Ec,S / Ec par passage.",
+      "C3": "Un passage par tour affirmé, deux passages par tour absents.",
+      "C4": "Résultat 70 tours recopié de l'énoncé, 560 absent."
+    },
+    "commentaire": "Réponse brève, mais le raisonnement ne tient pas : convertis l'énergie en joules, compte les passages puis divise par deux.",
+    "ajustement": null
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__010",
+    "copie": "Il faut N = 560 tours donc 1 120 passages, comme il y a deux passages par tour. Donc N = 560 tours.",
+    "justifications": {
+      "C1": "Aucune conversion de l'énergie en joules.",
+      "C2": "Passages déduits du résultat N = 560 : raisonnement circulaire.",
+      "C3": "Deux passages par tour écrit.",
+      "C4": "N = 560 tours écrit."
+    },
+    "commentaire": "Tu pars de la réponse : pars de l'énergie de sortie et calcule le nombre de passages à partir d'elle.",
+    "ajustement": "C1 rate par omission : la conversion est absente, car l'erreur suggérée (oubli du facteur 10^6) rendrait impossible N = 560 VALIDÉ."
+  },
+  {
+    "spec_id": "le-cyclotron-arronax__Q7__011",
+    "copie": "ec = 70 x 1,6×10^-19 = 1,12×10^-17 J\ndonc il y a 1,12×10^-3 passages\nN = 1,12×10^-3 / 2 = 5,6×10^-4 tours",
+    "justifications": {
+      "C1": "70 × 1,6×10^-19 : le facteur 10^6 est oublié.",
+      "C2": "Nombre de passages affirmé sans écrire le quotient Ec,S / Ec par passage.",
+      "C3": "Division par 2 sans mention des deux passages par tour (omission).",
+      "C4": "Calcul juste sur une expression fausse : 5,6×10^-4 tours au lieu de 560."
+    },
+    "commentaire": "Vérifie la conversion de MeV en J, il manque un facteur 10^6 ; écris ensuite le quotient des énergies.",
+    "ajustement": "C3 rate par omission : l'erreur suggérée (1 120 tours) n'est pas compatible avec la chaîne 1,12×10^-17 J puis 1,12×10^-3 passages de la copie."
+  }
+]
