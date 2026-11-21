@@ -1,0 +1,209 @@
+[
+{"eleve_id": "E001", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1- On sait que c'est une espèce formé puis consommé au cours du mécanisme, elle n'apparaît pas dans le bilan.",
+"Q3": "3- On sait qu'un donneur de doublet est une espèce qui cède un doublet d'électrons à une autre espèce.\nOn sait qu'un accepteur est une espèce qui capte un doublet d'électrons.",
+"Q5": "",
+"Q6": "6- ρ = mexp/mmax\nnous avons ρ = 1,53/1,64 = 0,93\ndonc ρ ≈ 93 %",
+"Q7": "7- On a un maximum vers 590 nm sur le spectre\nCouleur complémentaire : orange.",
+"Q8": "",
+"Q9": "9- On a Cmoy = 1,3750 mol/L et σ = 0,237 mol/L",
+"Q10": "10- On a u = 0,237/(√12 × 10-2)\n= 0,237/0,0346\n= 6,8 mol/L\nnous avons C = 1,4 ± 6,8 mol/L",
+"Q11": ""
+},
+"justifications": {
+"Q1": {"C1": "Dit que l'espèce est formée puis consommée pendant le mécanisme, hors bilan."},
+"Q3": {"C1": "Donne une définition générale du donneur, sans l'appliquer à la situation.", "C2": "Donne une définition générale de l'accepteur, sans l'appliquer à NO2−."},
+"Q5": {},
+"Q6": {"C1": "Écrit la formule du rendement, masse expérimentale sur masse maximale.", "C2": "Donne ≈ 93 % comme rendement, calculé avec 1,53 et 1,64."},
+"Q7": {"C1": "Lit un maximum vers 590 nm, valeur mal relevée sur le spectre.", "C2": "Donne l'orange comme couleur complémentaire."},
+"Q8": {},
+"Q9": {"C1": "Retient 1,3750 mol/L pour la moyenne et 0,237 mol/L pour l'écart-type."},
+"Q10": {"C1": "Calcule u avec des parenthèses mal placées, obtient 6,8 mol/L, aberrant.", "C2": "Écrit C = 1,4 ± 6,8 mol/L, arrondi cohérent avec son u (report)."},
+"Q11": {}
+},
+"reports_erreur": ["Q10.C2"],
+"ajustement": null},
+
+{"eleve_id": "E002", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1. On a un catalyseur : il accélère la réaction et il est régénéré.",
+"Q3": "3. Données : étape 1\nSite donneur : celui qui donne, donc le site donneur de l'étape 1.\nSite accepteur : H+ (lacune électronique).",
+"Q5": "5. Données : 0,87 g ; 0,72 g\nn acide ≈ 5,0×10-3 mol ; n naphtol ≈ 5,0×10-3 mol\nLe colorant est plus lourd que les réactifs.\nmmax ≈ 1,6 g (cf. 5,0×10-3 × 328,3)",
+"Q6": "6. Données : 1,53 g ; 1,6 g\n1,53/1,6 = 0,956\nsoit 9,56×10-3 %",
+"Q7": "7. D'après le doc 2 : absorbance max = 0,85\nCouleur : bleu",
+"Q8": "8. Facteur 10 (dilution)\nC ≈ 1,35 mol/L",
+"Q9": "9. Cmoy = 1,3621 mol/L ; σ = 0,009 mol/L",
+"Q10": "10. Données : σ = 0,009\nu = σ/√12 ≈ 0,003\nC = 1,362 ± 0,003",
+"Q11": "11. Données : 1,362 ; 1,360 ; 0,003\nz = |1,362 − 1,360|/0,003 ≈ 0,7\ndésaccord"
+},
+"justifications": {
+"Q1": {"C1": "Parle du catalyseur, notion voisine, sans traiter l'intermédiaire réactionnel."},
+"Q3": {"C1": "Définit le donneur par lui-même : justification circulaire, sans identifier l'espèce.", "C2": "Identifie H+ comme accepteur, avec sa lacune électronique."},
+"Q5": {"C1": "Donne les quantités initiales ≈ 5,0×10-3 mol pour les deux réactifs.", "C2": "Avance que le colorant est plus lourd, argument hors sujet.", "C3": "Donne mmax ≈ 1,6 g."},
+"Q6": {"C1": "Passe directement aux valeurs numériques, sans expression littérale.", "C2": "Donne 9,56×10-3 % : erreur de puissance de 10."},
+"Q7": {"C1": "Lit une absorbance de 0,85 au lieu de la longueur d'onde du maximum.", "C2": "Répond bleu, couleur absorbée et non perçue."},
+"Q8": {"C1": "Donne la concentration sans relation ni argument.", "C2": "Donne facteur 10 et C ≈ 1,35 mol/L."},
+"Q9": {"C1": "Donne Cmoy 1,3621 mol/L et σ 0,009 mol/L."},
+"Q10": {"C1": "Donne u ≈ 0,003 avec la formule σ/√12.", "C2": "Écrit 1,362 ± 0,003 sans unité."},
+"Q11": {"C1": "Calcule z ≈ 0,7 correctement.", "C2": "Conclut au désaccord, les valeurs différant, alors que z est petit."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1- - un intermédiére réactionnel c'est une esspèce formé puis consommé au cours du mécanisme, or elle est pas dans le bilan",
+"Q3": "3- - le donneur c'est une espèce qui cède un doublet électronique à une autre espèce\n- l'accepteur c'est NO2−, il cède son doublet",
+"Q5": "5- - n acide = 0,87 × 173,2 = 150,7 mol\n- n naphtol = 0,72 × 144,2 = 103,8 mol\n- les masses sont presque égales donc ça va\n- mmax = 0,87 + 0,72 = 1,59 g",
+"Q6": "6- - ρ = mexp/mmax\n- ρ = 1,53/(1,59 × 10-2) = 96,2",
+"Q7": "",
+"Q8": "8- - titrage : réaction totale, on dose l'acide\n- C = 0,135 mol/L",
+"Q9": "9- - Cmoy = 1,3261 mol/L\n- σ = 0,237 mol/L",
+"Q10": "10- - u = σ/12 = 0,237/12 ≈ 0,020 mol/L\n- C = 1,3261 ± 0,020 mol/L",
+"Q11": "11- - z = |1,3261 − 1,360 / 0,020| = 66,7\n- désaccord car les valeurs diffèrent"
+},
+"justifications": {
+"Q1": {"C1": "Définit l'intermédiaire comme espèce formée puis consommée, absente du bilan."},
+"Q3": {"C1": "Définit le donneur de façon générale, sans l'appliquer à la situation.", "C2": "Place NO2− en accepteur, donneur et accepteur inversés."},
+"Q5": {"C1": "Multiplie masse par masse molaire : 150,7 mol, expression fausse.", "C2": "Invoque des masses presque égales, argument sans rapport.", "C3": "Additionne les masses des réactifs : mmax ≈ 1,59 g."},
+"Q6": {"C1": "Écrit la formule du rendement, mexp sur mmax.", "C2": "Obtient 96,2 : erreur de parenthèses, résultat aberrant non vu."},
+"Q7": {},
+"Q8": {"C1": "Énonce une réaction totale, sans relation à l'équivalence.", "C2": "Donne C = 0,135 mol/L, dilution oubliée."},
+"Q9": {"C1": "Recopie Cmoy 1,3261 et σ 0,237, valeurs mal relevées."},
+"Q10": {"C1": "Divise σ par 12 : u ≈ 0,020 mol/L.", "C2": "Écrit 1,3261 ± 0,020 mol/L, décimales incohérentes avec u."},
+"Q11": {"C1": "Calcule z = 66,7 à cause de parenthèses mal placées.", "C2": "Conclut au désaccord car les valeurs diffèrent."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "Question 1 : Espèce formée puis consommée au cours du mécanisme ⇒ absente du bilan.",
+"Q3": "Question 3 : Données : étape 1\nDonneur ⇒ un doublet non liant de O−, site riche en électrons\nAccepteur ⇒ H+ (lacune électronique) d'où site accepteur",
+"Q5": "Question 5 : Données : 0,87 g ; 0,72 g\nn acide = 0,87/173,2 = 5,0.10^-3 mol ; n naphtol = 0,72/144,2 = 5,0.10^-3 mol\nd'où quantités initiales ≈ 5,0.10^-3 mol chacune\nproportions stœchiométriques ⇒ 1:1\nmmax = 5,0.10^-3 × 328,3 ⇒ mmax ≈ 1,6 g",
+"Q6": "Question 6 : mmax/mexp = 1,64/1,53 = 1,07 ⇒ 107 %\nOr 100 − 7 = 93 %, d'où ≈ 93 %",
+"Q7": "Question 7 : Spectre ⇒ maximum d'absorption vers 480 nm (bleu)\nCouleur complémentaire ⇒ orange",
+"Q8": "Question 8 : À l'équivalence ⇒ n(acide) = n(soude), stœchiométrie 1:1\nDilution ×10 ⇒ facteur 10 ; C ≈ 1,35 mol/L",
+"Q9": "Question 9 : Cmoy = 1,3621 mol/L ; σ = 0,009 mol/L",
+"Q10": "Question 10 : u = σ/√12 ≈ 0,003 mol/L\nC = 1,362 mol/L ⇒ C = 1,362 ± 0,003 mol/L",
+"Q11": "Question 11 : z = |1,362 − 1,360|/0,003 ≈ 0,7\nz < 2 ⇒ accord"
+},
+"justifications": {
+"Q1": {"C1": "Donne l'intermédiaire comme espèce formée puis consommée, absente du bilan."},
+"Q3": {"C1": "Identifie le donneur : doublet non liant de O−, site riche en électrons.", "C2": "Identifie H+ comme accepteur, avec sa lacune électronique."},
+"Q5": {"C1": "Écrit les quantités initiales ≈ 5,0.10^-3 mol chacune.", "C2": "Conclut aux proportions stœchiométriques des deux réactifs.", "C3": "Donne mmax ≈ 1,6 g."},
+"Q6": {"C1": "Écrit le rapport inversé mmax/mexp, soit 107 %.", "C2": "Obtient ≈ 93 % en retranchant 7 à 100."},
+"Q7": {"C1": "Donne le maximum d'absorption vers 480 nm, bleu.", "C2": "Donne orange comme couleur complémentaire."},
+"Q8": {"C1": "Pose la relation à l'équivalence, stœchiométrie 1:1.", "C2": "Donne facteur 10 et C ≈ 1,35 mol/L."},
+"Q9": {"C1": "Donne 1,3621 mol/L et 0,009 mol/L."},
+"Q10": {"C1": "Donne u ≈ 0,003 avec σ/√12.", "C2": "Donne C = 1,362 mol/L, décimales cohérentes avec u."},
+"Q11": {"C1": "Calcule z ≈ 0,7.", "C2": "Conclut à l'accord car z < 2."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1) ~~Un~~ Formé puis consommé au cours du mécanisme ⇒ n'est pas dans le bilan.",
+"Q3": "3) Donneur ⇒ doublet non liant porté par O−, zone riche en électrons\nAccepteur ⇒ H+ (lacune électronique)",
+"Q5": "5) n(acide) = 0,87/173,2 ≈ ~~5,1×10^-3~~ 5,0×10^-3 mol ; n(naphtol) = 0,72/144,2 ≈ 5,0×10^-3 mol\n⇒ quantités initiales ≈ 5,0×10^-3 mol chacune\n⇒ réactifs en proportions stœchiométriques\n⇒ mmax ≈ 1,6 g",
+"Q6": "6) ~~ρ = mmax/mexp~~ ρ = mexp/mmax ≈ 1,53/1,64 ≈ 0,93\n⇒ ≈ 93 %",
+"Q7": "7) ~~D'après le spectre~~ Maximum d'absorption vers 480 nm (bleu) ⇒ couleur complémentaire : orange",
+"Q8": "8) Relation à l'équivalence (stœchiométrie 1:1) ⇒ n(acide) = n(soude)\n⇒ facteur 10 ⇒ C ≈ 1,35 mol/L",
+"Q9": "9) ~~Cmoy = 1,3750 mol/L~~ Cmoy = 1,3621 mol/L ; σ = 0,009 mol/L",
+"Q10": "10) u = σ/√12 ≈ 0,003 mol/L\nC = 1,362 mol/L ⇒ C ≈ 1,362 ± 0,003 mol/L",
+"Q11": "11) z = |1,362 − 1,360|/0,003 ≈ 0,7\n⇒ désaccord, les valeurs diffèrent"
+},
+"justifications": {
+"Q1": {"C1": "Dit que l'espèce est formée puis consommée au cours du mécanisme."},
+"Q3": {"C1": "Identifie le donneur : doublet non liant de O−, zone riche en électrons.", "C2": "Identifie H+ comme accepteur, avec sa lacune."},
+"Q5": {"C1": "Donne ≈ 5,0×10^-3 mol pour chaque réactif, après une rature.", "C2": "Conclut aux proportions stœchiométriques des réactifs.", "C3": "Donne mmax ≈ 1,6 g."},
+"Q6": {"C1": "Écrit ρ = mexp/mmax, après rature de l'inverse.", "C2": "Donne ≈ 93 % comme valeur de ρ."},
+"Q7": {"C1": "Donne le maximum d'absorption vers 480 nm, bleu.", "C2": "Donne orange comme couleur complémentaire."},
+"Q8": {"C1": "Pose la relation à l'équivalence, stœchiométrie 1:1.", "C2": "Donne facteur 10 et C ≈ 1,35 mol/L."},
+"Q9": {"C1": "Retient Cmoy 1,3621 mol/L et σ 0,009 mol/L, après rature."},
+"Q10": {"C1": "Donne u ≈ 0,003 mol/L avec σ/√12.", "C2": "Donne C = 1,362 mol/L, décimales cohérentes."},
+"Q11": {"C1": "Calcule z ≈ 0,7.", "C2": "Conclut au désaccord car les valeurs diffèrent, sans z < 2."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E006", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "Q1. C'est un phénomène physique qui se passe pendant la réactions.",
+"Q3": "Q3. Données : étape 1.\nLe site donneur est l'azote de NO2−.\nLe site accepteur est H+ (lacune électronique).",
+"Q5": "Q5. Données : 0,87 g et 0,72 g.\nn = 0,87/(173,2.10^-3) = 5,02 mol.\nHNO2 est en excès, c'est lui qui limite la réaction.\nmmax = 5,02 × 328,3 = 1648,066 g.",
+"Q6": "",
+"Q7": "Q7. Le spectre donne un maximum vers 600 nm.\nLe colorant est bleu.",
+"Q8": "Q8. On a C = 0,135 mol/L.",
+"Q9": "Q9. Cmoy = 1,3750 mol/L et σ = 1,370 mol/L.",
+"Q10": "Q10. u = 0,3954849 mol/L\nC = 1,3750 ± 0,3954849",
+"Q11": "Q11. z = |1,3750 − 1,360| × 0,3954849 = 0,0059.\nLa burette était bien rincée, la mesure est fiable."
+},
+"justifications": {
+"Q1": {"C1": "Répond par une formule vague, sans dire que l'espèce est formée puis consommée."},
+"Q3": {"C1": "Désigne l'azote comme site donneur, sans justification.", "C2": "Donne H+ comme accepteur, avec sa lacune électronique."},
+"Q5": {"C1": "Calcule n = 5,02 mol avec des parenthèses mal placées.", "C2": "Désigne HNO2 comme celui qui limite la réaction.", "C3": "Donne mmax = 1648,066 g, sept chiffres significatifs."},
+"Q6": {},
+"Q7": {"C1": "Lit un maximum vers 600 nm, information mal interprétée.", "C2": "Répond bleu, couleur absorbée."},
+"Q8": {"C1": "Donne C = 0,135 mol/L sans aucune justification.", "C2": "Oublie la dilution : 0,135 mol/L."},
+"Q9": {"C1": "Retient Cmoy 1,3750 mol/L et σ 1,370 mol/L."},
+"Q10": {"C1": "Recopie u = 0,3954849 mol/L, sept chiffres.", "C2": "Écrit C = 1,3750 ± 0,3954849 sans conversion ni arrondi."},
+"Q11": {"C1": "Calcule z = 0,0059 avec une expression fausse, multiplication au lieu de division.", "C2": "Commente la burette sans conclure sur l'accord."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1- Definir un intermediaire reactionnel : je dis qu'il est forme puis consomme au cours du mecanisme",
+"Q3": "3- Identifier les sites donneur et accepteur\nje repere le site donneur : doublet non liant de O- (riche en electrons)\nsite accepteur : NO2-",
+"Q5": "5- Quantites initiales\nn acide ≈ 5,0×10-3 mol\nn naphtol ≈ 5,0×10-3 mol\nje conclus : c'est la masse la plus faible qui compte\nmmax ≈ 1,6 g",
+"Q6": "6- ρ = mexp/mmax\nje calcule ρ = 1,53/1,64 = 0,93\nρ ≈ 93 %",
+"Q7": "7- je lis le spectre : maximum d'absorption vers 480 nm (bleu)\ncouleur complementaire : orange",
+"Q8": "8- Relation a l'equivalence (stoechiometrie 1:1)\nje pose n acide = n soude\nfacteur 10 (dilution)\nC ≈ 1,35 mol/L",
+"Q9": "9- Cmoy = 1,3621 mol/L\nsigma = 0,009 mol/L",
+"Q10": "10- u = 0,009/12 = 7,5×10-4 mol/L\nC = 1,362 ± 0,0008",
+"Q11": "11- z = |1,362 − 1,360|/7,5×10-4 ≈ 2,7"
+},
+"justifications": {
+"Q1": {"C1": "Dit que l'intermédiaire est formé puis consommé au cours du mécanisme."},
+"Q3": {"C1": "Donne le site donneur, doublet non liant de O-, riche en électrons.", "C2": "Donne NO2- comme accepteur, sans aucune justification."},
+"Q5": {"C1": "Écrit les quantités initiales ≈ 5,0×10-3 mol chacune.", "C2": "Conclut que la masse la plus faible compte, sans argument.", "C3": "Donne mmax ≈ 1,6 g."},
+"Q6": {"C1": "Écrit ρ = mexp/mmax puis le calcul.", "C2": "Donne ρ ≈ 93 % à partir de 1,53 et 1,64."},
+"Q7": {"C1": "Lit le maximum d'absorption vers 480 nm, bleu.", "C2": "Donne l'orange comme couleur complémentaire."},
+"Q8": {"C1": "Pose la relation à l'équivalence, stœchiométrie 1:1.", "C2": "Donne facteur 10 et C ≈ 1,35 mol/L."},
+"Q9": {"C1": "Donne Cmoy 1,3621 et σ 0,009 mol/L."},
+"Q10": {"C1": "Divise σ par 12 : u = 7,5×10-4 mol/L.", "C2": "Donne C = 1,362 ± 0,0008 sans unité."},
+"Q11": {"C1": "Calcule z ≈ 2,7 avec son u faux, soit le report de Q10.", "C2": "Pas de conclusion sur l'accord : z calculé avec u faux."}
+},
+"reports_erreur": ["Q11.C1"],
+"ajustement": "Q11 C2 (z < 2 : accord) laissé par omission : avec son u faux, z ≈ 2,7 ne permet pas de conclure à l'accord."},
+
+{"eleve_id": "E008", "exercice_id": "coloration-de-la-laine",
+"reponses": {
+"Q1": "1.1 Formé puis consommé au méchanisme, or il n'est pas dans le bilan",
+"Q3": "1.3 Données : étape 1\nsite donneur : doublé non liant de O− (riche en électrons)\nsite accepteur : l'espèce qui accepte, soit celle de l'étape 1, d'où le résultat",
+"Q5": "1.5 AN : n acide = 0,87/173,2 = 5,0×10^-2 mol\nAN : n naphtol = 0,72/144,2 = 5,0×10^-2 mol\nd'où les réactifs sont dans les proportions stœchiométriques\nAN : mmax = 0,87 + 0,72 = 1,59 g",
+"Q6": "1.6 ρ = mexp/mmax\nAN : ρ = 1,53/1,59 = 0,96 soit ≈ 96 %",
+"Q7": "1.7 max d'absorption vers 480 nm (bleu)\ncouleur complémentaire : orange",
+"Q8": "1.8 AN : facteur 10 soit C = 10 × 0,10 × 10,0/13,50 = 0,74 mol/L",
+"Q9": "1.9 Cmoy = 1,3621 mol/L ; σ = 0,009 mol/L",
+"Q10": "1.10 AN : u = 0,009/3,464 = 2,6×10^-4 mol/L\nd'où C = 1,3621 ± 0,0003 mol/L",
+"Q11": "1.11 AN : z = |1,3621 − 1,360|/0,0003 = 7\nd'où z ≈ 7 : désaccord car les valeurs diffèrent"
+},
+"justifications": {
+"Q1": {"C1": "Dit que l'intermédiaire est formé puis consommé au cours du mécanisme."},
+"Q3": {"C1": "Donne le site donneur, doublet non liant de O−, riche en électrons.", "C2": "Définit l'accepteur par le résultat à démontrer, sans identifier H+."},
+"Q5": {"C1": "Écrit n ≈ 5,0×10^-2 mol, erreur de puissance de 10.", "C2": "Conclut que les réactifs sont en proportions stœchiométriques.", "C3": "Additionne les masses : mmax = 1,59 g, sans raisonnement molaire."},
+"Q6": {"C1": "Écrit ρ = mexp/mmax avec les valeurs de l'énoncé.", "C2": "Donne ≈ 96 % : report de son mmax de 1,59 g."},
+"Q7": {"C1": "Lit le maximum d'absorption vers 480 nm, bleu.", "C2": "Donne orange comme couleur complémentaire."},
+"Q8": {"C1": "Donne le calcul de C sans relation à l'équivalence énoncée.", "C2": "Donne facteur 10 et C ≈ 0,74 mol/L : report de son calcul inversé."},
+"Q9": {"C1": "Donne Cmoy 1,3621 mol/L et σ 0,009 mol/L."},
+"Q10": {"C1": "Calcule u = 2,6×10^-4 mol/L, erreur de puissance de 10.", "C2": "Écrit C = 1,3621 ± 0,0003 mol/L : report de son u."},
+"Q11": {"C1": "Calcule z ≈ 7 : report de son u, valeur différente du corrigé.", "C2": "Conclut au désaccord car les valeurs diffèrent."}
+},
+"reports_erreur": ["Q6.C2", "Q8.C2", "Q10.C2", "Q11.C1"],
+"ajustement": null}
+]
