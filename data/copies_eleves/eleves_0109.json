@@ -1,0 +1,519 @@
+[
+  {
+    "eleve_id": "E011",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "1) Nous étudions le mouvement du satellite dans le référentiel géocentrique.",
+      "Q3": "3) Nous avons F = (RT + h)²/(G·m·MT). Le vecteur FOS est dirigé vers le centre O, donc +uN.",
+      "Q4": "4) Nous étudions le satellite S dans le référentiel géocentrique.\nNous avons m·a = FOS, donc a = G·MT/(RT+h)² · uN.\nOr dans Frenet a = (v²/r)·uN + (dv/dt)·uT.\nD'où, par identification selon uT : dv/dt = 0, donc v constante, soit un mouvement uniforme.",
+      "Q5": "5) La période T est la durée nécessaire au satellite pour faire un tour complet autour de la Terre.",
+      "Q6": "6) Le satellite est géostationnaire donc T = TT.\nNous avons TT = 23 h 56 min 4 s = 86 164 s et RT = 6,38.10^6 m.\nOr r = (T²/k)^(1/3) donc h = (T²/k)^(1/3) − RT.\nSoit h = (86164²/9,85.10^-14)^(1/3) − 6,38.10^6 = 3,59.10^7 m, soit environ 36 000 km.",
+      "Q7": "7) Δt1 = 0,12 s pour le satellite géostationnaire.\nΔt2 = 3,5.10^-3 s pour le LEO.\nDonc Δt2 bien plus petit que Δt1, la transmission est nettement plus rapide avec le LEO.",
+      "Q8": "8) Géostationnaire : antenne fixe, large couverture, peu de satellites.\nInconvénient : délai de transmission élevé, soit environ 0,12 s (voir Q7).\nLEO : délai faible.\nOr il faut des milliers de satellites pour le LEO.\nAussi des débris, des pannes, de l'encombrement et un impact environnemental."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme explicitement le référentiel géocentrique dans sa réponse."
+      },
+      "Q3": {
+        "C1": "Norme écrite avec le rapport inversé, (RT + h)²/(G·m·MT).",
+        "C2": "Vecteur dirigé vers le centre O, indiqué comme +uN."
+      },
+      "Q4": {
+        "C1": "Nomme le référentiel mais ne précise ni le système ni le caractère galiléen.",
+        "C2": "Écrit a = G·MT/(RT+h)²·uN, expression correcte.",
+        "C3": "Donne l'expression de a dans Frenet avec (dv/dt)·uT correct.",
+        "C4": "Identifie selon uT : dv/dt = 0, v constante, mouvement uniforme."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit le graphe trop vite, sans écrire la relation T² = k·r³.",
+        "C2": "Écrit géostationnaire donc T = TT.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) − RT, expression correcte.",
+        "C5": "Trouve h = 3,59.10^7 m, soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Donne seulement les résultats, sans formule littérale ni démarche.",
+        "C2": "Donne Δt1 ≈ 0,12 s, valeur correcte.",
+        "C3": "Donne Δt2 = 3,5.10^-3 s, valeur différente du corrigé.",
+        "C4": "Compare explicitement : Δt2 bien plus petit que Δt1."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture et peu de satellites pour le géostationnaire.",
+        "C2": "Cite le délai élevé du géostationnaire, en lien avec Q7.",
+        "C3": "Cite le délai faible du LEO.",
+        "C4": "Mentionne qu'il faut des milliers de satellites pour le LEO.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental pour le LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E012",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "Q1. Le referentiel geocentrique est le referentiel d'etude (c'est-à-dire centré sur le centre O de la Terre).",
+      "Q3": "Q3. La norme de FOS vaut G·m·MT/(RT + h)² (distance RT + h, au carré). Le vecteur s'ecrit FOS = (RT + h)²/(G·m·MT).",
+      "Q4": "Q4. On a m·a = FOS, donc a = G·MT/(RT + h)²·uN.\nDans le repere de Frenet, a = (dv/dt)·uN + (v²/(RT + h))·uT.\nDonc le mouvement est uniforme car il est circulaire.",
+      "Q5": "Q5. T est la duree d'une rotation complete du satellite sur lui-meme (c'est-à-dire autour de son axe).",
+      "Q6": "Q6. D'apres la figure 1, on lit le coefficient directeur k = 9,85.10^-14 s².m^-3.\nLe satellite est geostationnaire donc T = TT.\nOn convertit TT = 23 h 56 min 4 s = 86 164 s et RT = 6,38.10^6 m (c'est-à-dire 6 380 km).\nOn a h = (T²/k)^(1/3).\nAN : h = 4,23.10^7 − 6,38.10^6 = 3,59.10^7 m\nConclusion : h ≈ 3,59.10^7 m ≈ 36 000 km.",
+      "Q7": "Q7. Δt = h/c (c'est-à-dire la distance divisée par la vitesse de la lumière).\nΔt1 = 3,59.10^7/3,00.10^8 = 0,12 s.\nΔt2 = 1,00.10^6/3,00.10^8 = 3,3.10^-2 s.",
+      "Q8": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le référentiel géocentrique, sans accents, dans une phrase complète."
+      },
+      "Q3": {
+        "C1": "Donne la norme G·m·MT/(RT + h)² avec la distance RT + h au carré.",
+        "C2": "Vecteur écrit avec le rapport inversé, sans direction ni sens."
+      },
+      "Q4": {
+        "C1": "Ne précise ni le système ni le référentiel galiléen.",
+        "C2": "Écrit a = G·MT/(RT+h)²·uN, expression correcte.",
+        "C3": "Écrit (dv/dt)·uN dans Frenet au lieu de (dv/dt)·uT.",
+        "C4": "Affirme le mouvement uniforme car circulaire, sans identification selon uT."
+      },
+      "Q5": {
+        "C1": "Définit T comme la rotation du satellite sur lui-même, pas autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit k sur la figure sans relation de proportionnalité entre T² et r³.",
+        "C2": "Écrit géostationnaire donc T = TT, avec la période de rotation.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) sans le terme − RT dans l'expression.",
+        "C5": "Trouve h = 3,59.10^7 m, soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Écrit Δt = h/c avec une explication entre parenthèses.",
+        "C2": "Calcule Δt1 = 0,12 s, valeur correcte.",
+        "C3": "Calcule Δt2 = 3,3.10^-2 s, erreur de puissance de 10.",
+        "C4": "Ne compare pas Δt1 et Δt2, aucune conclusion comparative."
+      },
+      "Q8": {}
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E013",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "1- Referentiel geocentrique.",
+      "Q3": "3- je calcule F = G.m.MT/h² avec le vecteur −uN (sens vers l'extérieur).",
+      "Q4": "4- je pars de m.a = FOS\nje trouve a = (RT+h)²/(G.MT).uN\nje calcule Frenet : a = (dv/dt).uN + (v²/(RT+h)).uT\nselon uT : dv/dt = 0 donc v constante, mouvement uniforme",
+      "Q5": "5- je dis que T est la duree d'un tour complet autour de la Terre.",
+      "Q6": "6- je lis sur le graphe, je prends T² comme abscisse\nle satellite est a la bonne altitude donc T est la periode de rotation\nje garde T = 23,93 h\nr = 4,22.10^7 m\nje calcule h = 4,22.10^7 − RT\nh = 3,59.10^6 m soit 3 590 km",
+      "Q7": "7- je calcule Δt = c/h\nΔt1 = 3,59.10^6/3,00.10^8 = 1,20.10^-2 s\nΔt2 = 1,00.10^6/3,00.10^8 = 3,3.10^-4 s\ndonc Δt2 nettement plus petit que Δt1, le LEO transmet bien plus vite",
+      "Q8": "8- Geo : je vois que le satellite va vite au-dessus de la Terre, donc couverture reduite. Il coute cher a lancer.\nLEO : il est plus proche de la Terre.\nJe dis qu'un seul satellite suffit.\nDuree de vie courte."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le référentiel géocentrique, sans accents."
+      },
+      "Q3": {
+        "C1": "Écrit G·m·MT/h² : h² au lieu de (RT + h)².",
+        "C2": "Donne le vecteur −uN, sens opposé au centre."
+      },
+      "Q4": {
+        "C1": "Ne précise ni le système, ni le référentiel galiléen, ni la loi utilisée.",
+        "C2": "Écrit a = (RT+h)²/(G·MT)·uN, rapport inversé.",
+        "C3": "Écrit (dv/dt) sur uN au lieu de uT dans Frenet.",
+        "C4": "Identifie selon uT : dv/dt = 0, v constante, mouvement uniforme."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit l'abscisse au lieu de l'ordonnée, mauvaise grandeur sur le graphe.",
+        "C2": "Justifie T par la hauteur attendue, raisonnement circulaire.",
+        "C3": "Garde T = 23,93 h, sans conversion en secondes.",
+        "C4": "Écrit h = 4,22.10^7 − RT, mélange de chiffres et de lettres.",
+        "C5": "Trouve h = 3,59.10^6 m, soit 3 590 km, puissance de 10 fausse."
+      },
+      "Q7": {
+        "C1": "Écrit Δt = c/h, formule inversée.",
+        "C2": "Calcule Δt1 = 1,20.10^-2 s avec sa valeur de h.",
+        "C3": "Calcule Δt2 = 3,3.10^-4 s, puissance de 10 erronée.",
+        "C4": "Conclut que Δt2 est nettement plus petit que Δt1."
+      },
+      "Q8": {
+        "C1": "Avantage géostationnaire mal interprété : couverture réduite, satellite rapide.",
+        "C2": "Inconvénient géostationnaire donné : coût de lancement, sans lien avec les durées.",
+        "C3": "Dit le LEO plus proche de la Terre, sans comparer les délais.",
+        "C4": "Affirme qu'un seul satellite suffit pour le LEO.",
+        "C5": "Cite seulement la durée de vie, sans débris, pannes ni impact environnemental."
+      }
+    },
+    "reports_erreur": ["Q7.C2"],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E014",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "Q1.\n- Référentiel géocentrique.",
+      "Q3": "Q3.\n- Norme : G·m·MT/(RT + h)² (distance RT + h au carré).\n- Direction et sens : −uN (vers l'extérieur de la Terre).",
+      "Q4": "Q4.\n- Système : satellite S ; référentiel géocentrique galiléen ; 2e loi de Newton appliquée.\n- m·a = FOS ⇒ a = G·MT/(RT + h)² · uN\n- Frenet : a = (dv/dt)·uN + (v²/(RT + h))·uT\n- Le mouvement est régulier.",
+      "Q5": "Q5.\n- Durée d'un tour complet autour de la Terre.",
+      "Q6": "Q6.\n- D'après la figure 1, T² = k·r³ (proportionnalité), avec k = 9,85×10-14.\n- Géostationnaire : T = 24 h.\n- TT = 23 h 56 min 4 s = 86 164 s ; RT = 6,38×106 m.\n- r = (T²/k)^(1/3) = 4,23×107 m, soit environ 42 000 km.\n- AN : h = 4,23×107 − 6,38×106 = 3,59×107 m\n- h ≈ 3,59×107 m, soit environ 36 000 km.",
+      "Q7": "Q7.\nNON TRAITÉE",
+      "Q8": "Q8.\n- Géostationnaire : antenne fixe, large couverture, peu de satellites.\n- Inconvénient géostationnaire : délai de transmission élevé (lien avec Q7).\n- LEO : délai faible (lien avec Q7).\n- LEO : antenne plus petite, donc installation plus simple.\n- LEO : débris, pannes, encombrement, impact environnemental."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Donne le référentiel géocentrique en tiret."
+      },
+      "Q3": {
+        "C1": "Donne la norme G·m·MT/(RT + h)² avec distance RT + h au carré.",
+        "C2": "Écrit −uN, sens opposé au centre, au lieu de +uN."
+      },
+      "Q4": {
+        "C1": "Précise système, référentiel géocentrique galiléen et 2e loi de Newton.",
+        "C2": "Écrit a = G·MT/(RT + h)² · uN, expression correcte.",
+        "C3": "Écrit (dv/dt) sur uN au lieu de uT dans Frenet.",
+        "C4": "Conclut régulier, sans identification selon uT ni dv/dt."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit la figure : T² = k·r³, relation de proportionnalité.",
+        "C2": "Pose T = 24 h exactement, sans écrire T = TT.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Donne r = (T²/k)^(1/3) sans écrire la soustraction de RT.",
+        "C5": "Obtient h = 3,59×107 m, soit environ 36 000 km."
+      },
+      "Q7": {},
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture et peu de satellites pour le géostationnaire.",
+        "C2": "Signale le délai élevé du géostationnaire, en lien avec Q7.",
+        "C3": "Signale le délai faible du LEO, en lien avec Q7.",
+        "C4": "Cite une antenne plus petite pour le LEO, sans s'appuyer sur les données.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental pour le LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E015",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "Q1. Nommer le référentiel par rapport auquel le mouvement du satellite est étudié : c'est le référentiel géocentrique.",
+      "Q3": "Q3. Donner l'expression vectorielle de FOS dans le repère de Frenet : FOS = G·m·MT/(RT + h)² · uN, dirigée vers le centre O de la Terre (cf. document 1).",
+      "Q4": "Q4. Montrer que le mouvement circulaire de S est uniforme.\nSystème : le satellite S. Référentiel géocentrique supposé galiléen. D'après la 2e loi de Newton appliquée : m·a = FOS, donc a = G·MT/(RT−h)²·uN.\nEn Frenet, a = (v²/r)·uN + (dv/dt)·uT.\nPar identification selon uT : dv/dt = 0, donc v constante, mouvement uniforme.",
+      "Q5": "Q5. Définir la période T du satellite : T est la durée d'un tour complet autour de la Terre.",
+      "Q6": "Q6. Montrer que l'altitude h est d'environ 36 000 km.\nD'après la figure 1 (cf. document 1), T² = k·r³ : proportionnalité, la courbe est une droite passant par l'origine.\nLe satellite étant géostationnaire, sa période est connue.\nConversion : TT = 23 h 56 min 4 s = 86 164 s ; RT = 6,38×106 m.\nDonc r = (T²/k)^(1/3) et h = (T²/k)^(1/3) − RT.\nSoit h = 3,59×107 m ≈ 36 000 km.\nConclusion : h est bien d'environ 36 000 km.",
+      "Q7": "Q7. Comparer la durée de transmission Δt1 et Δt2.\nΔt = h/c : Δt1 = 3,59×107 / 3,00×108 = 1,20×10-2 s.\nΔt2 = 1,00×106 / 3,00×108 = 3,3×10-3 s.\nDonc le LEO est plus rapide.",
+      "Q8": "Q8. Donner les avantages et inconvénients des satellites géostationnaires et LEO pour Internet.\n- Géostationnaire, avantage : couverture de 40 % de la surface (cf. document 2).\n- Géostationnaire, inconvénient : délai de transmission élevé (cf. Q7).\n- LEO, avantage : il est visible à l'œil nu depuis le sol.\n- LEO, inconvénient : il faut des milliers de satellites (cf. document 2).\n- LEO, inconvénient : débris, pannes, encombrement et impact environnemental.\nConclusion : chaque type a ses avantages."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Recopie la question puis nomme le référentiel géocentrique."
+      },
+      "Q3": {
+        "C1": "Donne la norme G·m·MT/(RT + h)², avec RT + h au carré.",
+        "C2": "Précise +uN, dirigé vers le centre O."
+      },
+      "Q4": {
+        "C1": "Précise système, référentiel galiléen et 2e loi de Newton appliquée.",
+        "C2": "Écrit a = G·MT/(RT−h)²·uN, signe erroné sur RT − h.",
+        "C3": "Donne l'expression de a dans Frenet, correcte.",
+        "C4": "Identifie selon uT : dv/dt = 0, v constante, mouvement uniforme."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit la figure : T² = k·r³, proportionnalité avec droite passant par l'origine.",
+        "C2": "Écrit géostationnaire sans justifier l'égalité avec la période.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) − RT avec r = (T²/k)^(1/3).",
+        "C5": "Trouve h = 3,59×107 m, soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Écrit la formule Δt = h/c.",
+        "C2": "Calcule Δt1 = 1,20×10-2 s, erreur de puissance de 10.",
+        "C3": "Calcule Δt2 = 3,3×10-3 s, valeur correcte.",
+        "C4": "Conclut le LEO plus rapide, sans comparaison chiffrée ni explicite."
+      },
+      "Q8": {
+        "C1": "Cite une couverture de 40 % comme avantage, graduation mal lue.",
+        "C2": "Signale le délai de transmission élevé du géostationnaire, lien avec Q7.",
+        "C3": "Commentaire hors sujet sur la visibilité du LEO à l'œil nu.",
+        "C4": "Mentionne qu'il faut des milliers de satellites pour le LEO.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental du LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E016",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "Q1 : référentiel géocentrique =>",
+      "Q3": "Q3 : FOS = G·m·MT/(RT − h)² · (−uN) =>",
+      "Q4": "Q4 : système S, référentiel géocentrique galiléen, 2e loi de Newton ⇒ m·a = FOS ⇒ a = G·MT/(RT+h)²·uN\nFrenet : a = (v²/r)·uN + (dv/dt)·uT\nuT : dv/dt = 0 ⇒ v constante ⇒ mouvement uniforme",
+      "Q5": "Q5 : durée d'un tour complet autour de la Terre = T",
+      "Q6": "Q6 : tout est juste ⇒ méthode Kepler : T²/r³ = 4π²/(G·MT) (MT non donnée) ⇒ on garde le graphe : T² = k·r³, k = 9,85×10^-14 (proportionnel)\nGéostationnaire ⇒ T = TT = 23 h 56 min 4 s = 86 164 s\nRT = 6,38×10^6 m\nh = (T²/k)^(1/3) − RT\nh ≈ 3,59×10^7 m ≈ 36 000 km",
+      "Q7": "Q7 : Δt = c/h ⇒ Δt1 = 3,59×10^7 / 3,00×10^8 = 0,12 s ; Δt2 = 1,00×10^6 / 3,00×10^8 = 3,3×10^-3 s ⇒ LEO plus rapide",
+      "Q8": "Q8 : géo ⇒ antenne fixe, large couverture, peu de satellites\ninconv géo ⇒ délai élevé (lien Q7)\nLEO ⇒ délai faible (lien Q7)\ninconv LEO ⇒ quelques satellites suffisent\ninconv LEO ⇒ débris, pannes, encombrement, impact environnemental\nDonc LEO meilleur pour le délai"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le référentiel géocentrique, en notation très abrégée."
+      },
+      "Q3": {
+        "C1": "Écrit la norme avec RT − h, erreur de signe.",
+        "C2": "Donne −uN, sens opposé au centre."
+      },
+      "Q4": {
+        "C1": "Indique système, référentiel géocentrique galiléen et 2e loi de Newton.",
+        "C2": "Écrit a = G·MT/(RT+h)²·uN, expression correcte.",
+        "C3": "Écrit l'expression de a dans Frenet, correcte.",
+        "C4": "Identifie selon uT : dv/dt = 0, v constante, mouvement uniforme."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Écrit T² = k·r³, proportionnalité lue sur le graphe.",
+        "C2": "Écrit géostationnaire ⇒ T = TT avec la période de rotation.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) − RT, expression correcte.",
+        "C5": "Trouve h ≈ 3,59×10^7 m, soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Écrit la formule Δt = c/h, inversée.",
+        "C2": "Donne Δt1 ≈ 0,12 s, calcul correct.",
+        "C3": "Donne Δt2 ≈ 3,3×10^-3 s, calcul correct.",
+        "C4": "Conclut LEO plus rapide, sans rapport chiffré ni comparaison explicite."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture et peu de satellites pour le géostationnaire.",
+        "C2": "Cite le délai élevé du géostationnaire, lien avec Q7.",
+        "C3": "Cite le délai faible du LEO, lien avec Q7.",
+        "C4": "Dit que quelques satellites suffisent pour le LEO, graduation mal lue.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental du LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E017",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "1) Réferentiel géocentrique.",
+      "Q3": "3) Rép : F = G.m.MT/(RT+h)² dc dirigée vers le centre, cad +uN",
+      "Q4": "4) Système : satellite, référenciel géocentrique galiléen, 2e loi de Newton.\nm.a = FOS donc a = G.MT/(RT+h)².uN\nRép : a = (dv/dt).uN + (v²/r).uT",
+      "Q5": "5) durée d'un tour complet autour de la Terre",
+      "Q6": "6) fig 1 : T² = k.r³ (prop)\ngéostat : T = 24 h\nTT = 86163,7 s ; RT = 6,38.10^3 km\nr = (T²/k)^(1/3) = 4,23.10^7 m\nh = 2.r − RT\nRép : h = 2 × 4,23.10^7 − 6,38.10^3 = 8,46.10^7 m soit 84 600 km",
+      "Q7": "7) Δt = c/h\nΔt1 = 8,46.10^7/3.10^8 = 0,282 s\nΔt2 = 1.10^6/3.10^8 = 3,3.10^-2 s\ndonc Δt2 bcp plus petit que Δt1",
+      "Q8": "8) geo : antenne fixe, grande couv, peu de satellites. inconv geo : cher à lancer. LEO : délai faible (lien Q7). LEO : milliers de satellites. LEO : durée de vie courte.\nR : LEO tjrs plus rapide pour le délai"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit le référentiel géocentrique, avec des fautes d'orthographe."
+      },
+      "Q3": {
+        "C1": "Donne la norme G.m.MT/(RT+h)², distance RT+h au carré.",
+        "C2": "Précise +uN, dirigé vers le centre."
+      },
+      "Q4": {
+        "C1": "Donne système, référentiel géocentrique galiléen et 2e loi de Newton.",
+        "C2": "Écrit a = G.MT/(RT+h)².uN, expression correcte.",
+        "C3": "Écrit (dv/dt) sur uN au lieu de uT dans l'expression de a.",
+        "C4": "Aucune conclusion ni identification selon uT, la question le demandait."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Écrit T² = k.r³ proportionnel, à partir de la figure.",
+        "C2": "Prend T = 24 h, sans écrire T = TT.",
+        "C3": "Donne TT = 86163,7 s et RT en km, trop de chiffres.",
+        "C4": "Écrit h = 2.r − RT, facteur 2 ajouté.",
+        "C5": "Trouve h = 8,46.10^7 m, soit 84 600 km, valeur fausse."
+      },
+      "Q7": {
+        "C1": "Écrit Δt = c/h, formule inversée.",
+        "C2": "Calcule Δt1 = 0,282 s avec sa valeur de h.",
+        "C3": "Calcule Δt2 = 3,3.10^-2 s, puissance de 10 erronée.",
+        "C4": "Compare : Δt2 bien plus petit que Δt1, explicitement."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, grande couverture, peu de satellites pour le géostationnaire.",
+        "C2": "Inconvénient géostationnaire en coût de lancement, sans lien avec les durées.",
+        "C3": "Avantage LEO : délai faible, lien avec Q7.",
+        "C4": "Cite milliers de satellites nécessaires pour le LEO.",
+        "C5": "Cite durée de vie courte, sans débris, pannes ni impact environnemental."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E018",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "1. Il me semble que c'est le référentiel géocentrique, je pense.",
+      "Q3": "3. Je pense que FOS = G·m·MT/(RT + h)² (distance RT + h au carré).\nIl me semble qu'elle va vers le centre, donc +uN.",
+      "Q4": "4. On sait que le système est le satellite, dans le référentiel géocentrique supposé galiléen, et on applique la 2e loi de Newton.\nJe pense que m·a = FOS donc a = G·MT/(RT + h)² · uN.\nOn a en Frenet a = (v²/r)·uN + (dv/dt)·uT.",
+      "Q5": "5. On a T qui est la durée d'un tour complet autour de la Terre.",
+      "Q6": "6. D'après la figure, je pense que T² = k·r³, c'est une droite qui passe par 0. =>\nGéostationnaire => T = TT.\nOn a TT = 86 164 s et RT = 6,38 x 10^6 m.\nDonc h = (T²/k)^(1/2) − RT.\nIl me semble que h = 2,75 x 10^11 m.",
+      "Q7": "7. On sait que Δt = c/h\nh = 2,75 x 10^8 km (je pense)\nΔt1 = 2,75 x 10^8/3,00 x 10^8 = 0,92 s\nΔt2 = 1,00 x 10^6/3,00 x 10^8 = 3,3 x 10^-3 s",
+      "Q8": "8. Géo : antenne fixe, large couverture, peu de satellites.\nInconvénient géo : il faut une grande antenne.\nLEO : il est plus près de la Terre.\nLEO : il faut plusieurs antennes au sol.\nLEO : coût moindre par satellite."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le référentiel géocentrique, avec un ton hésitant."
+      },
+      "Q3": {
+        "C1": "Donne la norme G·m·MT/(RT + h)² avec RT + h au carré.",
+        "C2": "Précise +uN, dirigé vers le centre, avec hésitation."
+      },
+      "Q4": {
+        "C1": "Précise système, référentiel géocentrique galiléen et 2e loi de Newton.",
+        "C2": "Écrit a = G·MT/(RT + h)²·uN, expression correcte.",
+        "C3": "Donne l'expression de a dans Frenet, correcte.",
+        "C4": "S'arrête sans identification selon uT ni conclusion."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Écrit T² = k·r³, droite passant par l'origine, proportionnalité.",
+        "C2": "Écrit géostationnaire => T = TT.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit une racine carrée au lieu d'une racine cubique.",
+        "C5": "Donne h = 2,75 x 10^11 m, résultat aberrant, loin de 36 000 km."
+      },
+      "Q7": {
+        "C1": "Écrit Δt = c/h, formule inversée.",
+        "C2": "Calcule Δt1 = 0,92 s avec h en km, sans conversion.",
+        "C3": "Calcule Δt2 = 3,3 x 10^-3 s, valeur correcte.",
+        "C4": "Ne compare pas Δt1 et Δt2 à la référence demandée."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture, peu de satellites pour le géostationnaire.",
+        "C2": "Cite une grande antenne comme inconvénient, sans lien avec le délai.",
+        "C3": "Dit que le LEO est plus proche, sans comparer les délais.",
+        "C4": "Cite plusieurs antennes au sol pour le LEO, sans s'appuyer sur les données.",
+        "C5": "Cite un coût moindre par satellite, sans débris ni impact environnemental."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E019",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "",
+      "Q3": "Question 3 :\nF = G·m·MT/(RT − h)²\nvecteur +uN, vers le centre",
+      "Q4": "Question 4 :\nNous admettons le mouvement uniforme.\nm·a = FOS\na = G × MT / (6,38×106 + 3,59×107)²\na = v²/(RT + h)\nLe mouvement est uniforme car il est circulaire.",
+      "Q5": "Question 5 :\nT = durée d'un tour complet autour de la Terre.",
+      "Q6": "Question 6 :\nT = 24 h = 86 400 s\nTT = 86 164 s ; RT = 6,38×106 m\nh = (T²/k)^(1/3) − RT\nConclusion : h = 3,59×107 m soit 36 000 km.",
+      "Q7": "Question 7 :\nΔt = h/c\nΔt1 = 3,59×107 / 3,00×108 = 0,120 s\nDonc le LEO est plus lent.",
+      "Q8": "Question 8 :\nGéostationnaire : antenne fixe, large couverture, peu de satellites.\nInconvénient géostationnaire : délai de transmission élevé, environ 0,120 s.\nAvantage LEO : donc le délai est plus long.\nInconvénient LEO : une seule antenne suffit.\nInconvénient LEO : débris, pannes, encombrement, impact environnemental.\nConclusion : le géostationnaire est meilleur."
+    },
+    "justifications": {
+      "Q1": {},
+      "Q3": {
+        "C1": "Écrit la norme avec RT − h, erreur de signe.",
+        "C2": "Donne +uN, vers le centre."
+      },
+      "Q4": {
+        "C1": "Admet le mouvement uniforme pour le démontrer : raisonnement circulaire.",
+        "C2": "Écrit a avec un mélange de chiffres et de lettres, sans expression littérale.",
+        "C3": "Écrit a = v²/(RT + h), définition incomplète sans composantes de Frenet.",
+        "C4": "Affirme uniforme car circulaire, sans identification selon uT."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "N'utilise pas la figure ; la relation T² = k·r³ est absente.",
+        "C2": "Prend T = 24 h exactement au lieu de la période de rotation.",
+        "C3": "Convertit TT en 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) − RT, expression correcte.",
+        "C5": "Trouve h = 3,59×107 m, soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Écrit la formule Δt = h/c.",
+        "C2": "Calcule Δt1 = 0,120 s, valeur correcte.",
+        "C3": "Ne calcule pas Δt2, critère raté par omission.",
+        "C4": "Conclut que le LEO est plus lent, contredisant le calcul attendu."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture et peu de satellites pour le géostationnaire.",
+        "C2": "Cite le délai élevé du géostationnaire, environ 0,120 s, lien avec Q7.",
+        "C3": "Dit que le LEO a un délai plus long, conclusion contradictoire.",
+        "C4": "Affirme qu'une seule antenne suffit pour le LEO.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental du LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": "C3 de Q7 raté par omission : Δt2 non calculé, car recopier tous les chiffres redonnerait la valeur du corrigé."
+  },
+  {
+    "eleve_id": "E020",
+    "exercice_id": "satellites-de-communication",
+    "reponses": {
+      "Q1": "1.1 - Réferenciel géocentrik.",
+      "Q3": "1.3 - Données : G, m, MT, RT + h\nRép : F = G·m·MT/(RT + h)²\n- Direction : +uN, vers le centre (cf. doc 1).",
+      "Q4": "1.4 - Données : système satellite ; référentiel géocentrique galiléen ; 2e loi de Newton.\n- m·a = FOS donc a = G·MT/(RT + h)²·uN\n- Frenet : a = (v²/r)·uN + (dv/dt)·uT\n- Selon uT : dv/dt = 0 donc v constante, mouvement uniforme.",
+      "Q5": "1.5 - T = durée d'un tour complet autour de la Terre.",
+      "Q6": "1.6 - Lecture graphe rapide (cf. doc 1).\nDonnées : k = 9,85 x 10^-14 ; TT = 86 164 s ; RT = 6,38 x 10^6 m\n- géostationnaire donc T = TT\n- h = (T²/k)^(1/3) − RT\nRép : h = 3,59 x 10^7 m soit 36 000 km",
+      "Q7": "1.7 - Données : c = 3,00 x 10^8 m/s\nRép : Δt1 = 0,12 s\nΔt2 = 1,00 x 10^6 / 3,00 x 10^8 = 3,3 x 10^-3 s\nRép : Δt2 bien plus petit que Δt1 (cf. doc 2).",
+      "Q8": "1.8 - Géostationnaire : antenne fixe, large couverture, peu de satellites (cf. doc 2).\n- Inconvénient géo : délai élevé (cf. Q7).\n- LEO : délai faible (cf. Q7).\n- Inconvénient LEO : environ 50 satellites (lecture graphe imprécise).\n- Inconvénient LEO : débris, pannes, encombrement, impact environnemental (cf. doc 2)."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Nomme le référentiel géocentrique, avec fautes d'orthographe."
+      },
+      "Q3": {
+        "C1": "Donne la norme G·m·MT/(RT + h)², avec RT + h au carré.",
+        "C2": "Précise +uN, dirigé vers le centre, cite le document 1."
+      },
+      "Q4": {
+        "C1": "Précise système, référentiel géocentrique galiléen et 2e loi de Newton.",
+        "C2": "Écrit a = G·MT/(RT + h)²·uN, expression correcte.",
+        "C3": "Écrit l'expression de a dans Frenet, correcte.",
+        "C4": "Identifie selon uT : dv/dt = 0, v constante, mouvement uniforme."
+      },
+      "Q5": {
+        "C1": "Définit T comme la durée d'un tour complet autour de la Terre."
+      },
+      "Q6": {
+        "C1": "Lit le graphe trop vite, sans écrire la relation T² = k·r³.",
+        "C2": "Écrit géostationnaire donc T = TT.",
+        "C3": "Recopie TT = 86 164 s et RT en mètres.",
+        "C4": "Écrit h = (T²/k)^(1/3) − RT, expression correcte.",
+        "C5": "Donne h = 3,59 x 10^7 m soit environ 36 000 km."
+      },
+      "Q7": {
+        "C1": "Donne seulement l'application numérique, sans formule Δt = h/c.",
+        "C2": "Donne Δt1 = 0,12 s, valeur correcte.",
+        "C3": "Donne Δt2 = 3,3 x 10^-3 s, valeur correcte.",
+        "C4": "Compare : Δt2 bien plus petit que Δt1, cite le document 2."
+      },
+      "Q8": {
+        "C1": "Cite antenne fixe, large couverture, peu de satellites pour le géostationnaire.",
+        "C2": "Cite le délai élevé du géostationnaire, en lien avec Q7.",
+        "C3": "Cite le délai faible du LEO, en lien avec Q7.",
+        "C4": "Donne environ 50 satellites pour le LEO, valeur fausse.",
+        "C5": "Cite débris, pannes, encombrement et impact environnemental pour le LEO."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
