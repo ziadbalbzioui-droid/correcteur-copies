@@ -1,0 +1,221 @@
+[
+{"eleve_id": "E001", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1- On a un phénomène phisique qui se passe quand on mélange les deux solutions, c'est tout ce qu'on peut dire.",
+"Q2": "1- On sait que les demi-équations sont I2 + 2e- = 2I- pour le couple I2/I- et 2S2O3^2- = S4O6^2- + 2e- pour le couple S4O6^2-/S2O3^2-\n2- On a I2 oxydant car il capte des électrons\n3- Pour S2O3^2- c'est un phénomène physique, il se transforme en S4O6^2-, on n'a pas besoin de plus.",
+"Q3": "",
+"Q4": "1- On sait que d'après le cours la relation est n0(Cu2+) = 2·n1(I2), et on l'applique ici.",
+"Q5": "1- On a n0 = n1 = 2,0×10-2 × 15,0 / 2 = 0,15 mol",
+"Q6": "1- On sait que d'après le cours la masse dépend de la quantité de matière et de la masse molaire.\n2- On a M×0,15 = 63,5×0,15 = 9,525 g",
+"Q7": "1- On sait que d'après le cours il faut enlever ce qui est au-dessus de la limite.\n2- On a 9,525 - 150 = 9,375\n3- N = 9,375 / 90 = 0,10\n4- On arrondit à l'entier supérieur : 1\n5- Donc il faut 0 cycle, la teneur est déjà atteinte."
+},
+"justifications": {
+"Q1": {"C1": "Réponse vague sur un phénomène physique, aucune définition de l'équivalence."},
+"Q2": {"C1": "Les deux demi-équations sont écrites correctement, avec les électrons.", "C2": "I2 est dit oxydant car il capte des électrons.", "C3": "Pour S2O3^2- réponse vague, aucune notion de réducteur."},
+"Q3": {},
+"Q4": {"C1": "Aucun réactif limitant désigné, relation récitée sans application.", "C2": "Pas de lecture des coefficients, relation donnée directement.", "C3": "n0(Cu2+) = 2·n1(I2) écrit clairement, appliqué de façon récitée."},
+"Q5": {"C1": "Facteur 2 oublié : n0 = n1, combinaison fausse.", "C2": "VE en mL, résultat 0,15 mol au lieu de 3,0×10-4."},
+"Q6": {"C1": "Pas de facteur 20, relation récitée du cours.", "C2": "Mélange de lettres et de nombres, sans expression littérale finale.", "C3": "Résultat 9,525 g, calcul juste sur sa valeur fausse."},
+"Q7": {"C1": "Pas de formule de masse à extraire, relation récitée du cours.", "C2": "Soustraction de 150 sans conversion, g et mg mélangés.", "C3": "N = 0,10, pas 2,6 : valeur issue de sa masse fausse.", "C4": "Arrondi à l'entier supérieur écrit, appliqué à son N.", "C5": "Conclut 0 cycle, contradictoire avec son résultat arrondi à 1."}
+},
+"reports_erreur": ["Q7.C4"],
+"ajustement": null},
+
+{"eleve_id": "E002", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1. On a un mélange stœchiométrique, ni excès ni défaut.",
+"Q2": "2. Données : couples I2/I- et S4O6^2-/S2O3^2-\nI2 + 2e- → 2I-\n2S2O3^2- → S4O6^2- + 2e-\nI2 oxydant (capte e-)\nS2O3^2- réducteur (cède e-) cf. document 1",
+"Q3": "",
+"Q4": "4. Données : I- en excès → Cu2+ limitant\n2 Cu2+ pour 1 I2 (coefficients 2 et 1)\n2 × 2,0×10-2 = 4,0×10-2",
+"Q5": "5. Données : c2 = 2,0×10-2 ; VE = 15,0×10-3 L\nn0 = 2,0×10-2 × (15,0×10-3 / 2) / 2 = 7,5×10-5 mol",
+"Q6": "",
+"Q7": "7. Données : m = 381 ; 90\n381 / 90 = 4,2\nsoit 2\ndonc 2 cycles"
+},
+"justifications": {
+"Q1": {"C1": "Mentionne un mélange stœchiométrique, sans excès ni défaut."},
+"Q2": {"C1": "Les deux demi-équations sont écrites, avec les électrons.", "C2": "I2 oxydant car il capte des électrons.", "C3": "S2O3^2- réducteur car il cède des électrons, avec renvoi au document."},
+"Q3": {},
+"Q4": {"C1": "Cu2+ limitant identifié car I- en excès.", "C2": "Coefficients 2 et 1 lus : 2 Cu2+ pour 1 I2.", "C3": "Passe aux nombres, sans relation littérale n0 = 2·n1."},
+"Q5": {"C1": "Expression avec facteur 2 mal placé, combinaison fausse.", "C2": "Résultat 7,5×10-5 mol à cause de parenthèses fausses, pas 3,0×10-4."},
+"Q6": {},
+"Q7": {"C1": "Divise 381 par 90 sans retirer la masse limite.", "C2": "Résultat sans unité, mg/kg absent.", "C3": "N = 4,2, pas 2,6 : valeur fausse sans lien avec l'énoncé.", "C4": "Écrit 2 directement, sans arrondi vers le haut.", "C5": "Donne 2 cycles sans comparer à la référence."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1- - l'équivalensse c'est kant les kantités des 2 réactifs sont égales, or ça veut dire que tout a réagi",
+"Q2": "2- - demi-équasions : I2 + e- → 2I- d'où ; S2O3 2- → S4O6 2- + e-\n- I2 c'est le produit qui fait la réaction, soit l'élément important\n- or dans le cours les réactions redox c'est des échanges d'électrons",
+"Q3": "",
+"Q4": "4- - le réactif limitant c'est celui qui est consommé en premier d'après le cours\n- donc n0(Cu2+) = n1(I2)",
+"Q5": "5- - n1 = 2,0×10-2 × 15,0×10-3 / 2 = 1,5×10-4\n- soit n0 = n1 / 2 = 7,5×10-5 mol",
+"Q6": "6- - or m = n·M donc m = 7,5×10-5 × 63,5 = 4,8×10-3 g\n- d'où dans 1 kg de terre il y a 4,8×10-3 g",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Parle de quantités égales, notion de proportions absente."},
+"Q2": {"C1": "Demi-équations écrites sans équilibre des charges.", "C2": "Pas d'oxydant désigné, réponse incomplète sur I2.", "C3": "Récite le cours redox sans dire quelle espèce réagit."},
+"Q3": {},
+"Q4": {"C1": "Récite le cours, réactif limitant non désigné.", "C2": "Passe directement à la conclusion, pas de lecture.", "C3": "Écrit n0 = n1, facteur 2 oublié."},
+"Q5": {"C1": "Facteur 2 mal placé : n0 = n1/2, combinaison fausse.", "C2": "Résultat 7,5×10-5 mol obtenu par une expression fausse."},
+"Q6": {"C1": "Pas de facteur 20, passe directement à la conclusion.", "C2": "Écrit m = n·M correctement avec ses valeurs.", "C3": "Résultat 4,8×10-3 g, calcul juste sur sa valeur fausse."},
+"Q7": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E004", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "Question 1 : Mélange stœchiométrique, réactifs pris dans les bonnes quantités relatives ⇒ équivalence quand le réactif titré est entièrement consommé.",
+"Q2": "Question 2 : I2 + e- => 2I- ; S2O3^2- => S4O6^2- + e- ⇒ demi-équations non équilibrées en charges\nI2 = oxydant car il capte des électrons\nS2O3^2- = réducteur car il cède des électrons",
+"Q3": "Question 3 : n(I2) = n(S2O3^2-)/2 ⇒ à l'équivalence",
+"Q4": "Question 4 : Données : Cu2+ et I- en excès ⇒ Cu2+ limitant (I- en excès)\nLecture des coefficients : 2 Cu2+ donnent 1 I2 ⇒ n0(Cu2+) = 2·n1(I2)",
+"Q5": "Question 5 : Données : c2 = 2,0.10^-2 mol/L ; VE = 15,0 mL\nn0 = 2·n1 = nE = c2·VE = 2,0.10^-2 × 15,0 = 0,30 mol",
+"Q6": "Question 6 : Facteur 20 : 1 L / 50 mL = 20 ⇒ S0 = 20 × V1\nm = 20 × 0,30 × 63,5 = 381 g",
+"Q7": "Question 7 : Données : m = 381 g = 381 000 mg ; 150 mg ; 90 mg/kg\nMasse à extraire = masse présente − 150 mg = 381 000 − 150 = 380 850 mg/kg\nN = 380 850 / 90 = 4 231,7 ⇒ 4 232 cycles"
+},
+"justifications": {
+"Q1": {"C1": "Mélange stœchiométrique formulé en ses mots, réactifs dans les bonnes quantités."},
+"Q2": {"C1": "Demi-équations écrites sans équilibre des charges, critère non atteint.", "C2": "I2 oxydant car il capte des électrons, correct.", "C3": "S2O3^2- réducteur car il cède des électrons, correct."},
+"Q3": {"C1": "Relation n(I2) = n(S2O3^2-)/2 écrite clairement."},
+"Q4": {"C1": "Cu2+ limitant, I- en excès, bien identifié.", "C2": "2 Cu2+ donnent 1 I2, coefficients lus.", "C3": "n0(Cu2+) = 2·n1(I2) écrit correctement."},
+"Q5": {"C1": "Combinaison n0 = c2·VE écrite, correcte.", "C2": "VE en mL : 0,30 mol au lieu de 3,0.10^-4 mol."},
+"Q6": {"C1": "Facteur 20 justifié par 1 L / 50 mL.", "C2": "Pas de relation m = n·M, calcul direct avec les nombres.", "C3": "Résultat 381 g, calcul juste sur sa valeur fausse."},
+"Q7": {"C1": "Formule masse à extraire = masse présente − 150 mg écrite.", "C2": "mg/kg écrit, unités harmonisées.", "C3": "N ≈ 2,6 absent, obtient 4 231,7.", "C4": "Pas d'arrondi vers l'entier supérieur, passe à 4 232.", "C5": "Nmin = 3 absent, pas de comparaison à la limite."}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": null},
+
+{"eleve_id": "E005", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1) ~~Quand on mélange~~ Les deux réactifs sont mélangés en quantités stœchiométriques ⇒ ils sont consommés en même temps",
+"Q2": "2) ~~S2O3^2- => S4O6^2- + e-~~ 2S2O3^2- = S4O6^2- + 2e- ; I2 + 2e- = 2I- => I2 est l'oxydant car il capte des électrons ; S2O3^2- est le réducteur car il cède des électrons",
+"Q3": "3) ~~n(I2) = n(S2O3^2-)~~ n(I2) = n(S2O3^2-)/2",
+"Q4": "4) ~~Cu2+ est en excès~~ Cu2+ est limitant car I- est en excès ⇒ 2 Cu2+ donnent 1 I2 (coefficients 2 et 1) ⇒ n0(Cu2+) = 2·n1(I2)",
+"Q5": "5) ~~On~~ n1 = nE/2 = 2,0×10^-2 × 1,5×10^-2 / 2 ≈ 1,5×10^-4 ; n0 = n1/2 ≈ 7,5×10^-5 mol",
+"Q6": "6) m = n/M ≈ 7,5×10^-5 / 63,5 ≈ 1,2×10^-6 g",
+"Q7": "7) Masse présente ≈ 1,2×10^-6 g ; masse à extraire = masse présente − 150 mg ≈ 1,2×10^-6 − 150 ; N = (1,2×10^-6 − 150) / 90 ≈ -1,7 ; ~~donc 0 cycle~~ donc 1 cycle"
+},
+"justifications": {
+"Q1": {"C1": "Mélange stœchiométrique formulé autrement, critère atteint."},
+"Q2": {"C1": "Demi-équations correctes des deux couples, sans ambiguïté.", "C2": "I2 oxydant car il capte des électrons, bien dit.", "C3": "S2O3^2- réducteur car il cède des électrons, bien dit."},
+"Q3": {"C1": "Relation n(I2) = n(S2O3^2-)/2 écrite après une rature."},
+"Q4": {"C1": "Cu2+ limitant identifié, I- en excès.", "C2": "Coefficients 2 et 1 lus : 2 Cu2+ donnent 1 I2.", "C3": "n0(Cu2+) = 2·n1(I2) écrit explicitement."},
+"Q5": {"C1": "Facteur 2 mal placé : n0 = n1/2, combinaison fausse.", "C2": "Résultat 7,5×10^-5 mol, pas 3,0×10^-4 mol."},
+"Q6": {"C1": "Facteur 20 absent, masse calculée sans le passage 1 L / 50 mL.", "C2": "Écrit m = n/M, rapport inversé : expression fausse.", "C3": "Résultat 1,2×10^-6 g, pas 0,38 g."},
+"Q7": {"C1": "Formule masse à extraire = masse présente − 150 mg écrite.", "C2": "Mélange g et mg, pas d'unité mg/kg.", "C3": "N ≈ -1,7, pas 2,6.", "C4": "Conclut 1 cycle sans arrondi vers l'entier supérieur.", "C5": "Nmin = 3 absent, omis car N négatif (voir ajustement)."}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C5 omis : la masse de l'élève (1,2×10^-6 g) donne un N négatif, donc Nmin = 3 est impossible à écrire."},
+
+{"eleve_id": "E006", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "Q1. Les réactif sont mis en quantité stœchiométrique, il reste rien en trop.",
+"Q2": "",
+"Q3": "Q3. Données : n(I2) et n(S2O3^2-). n(I2) = n(S2O3^2-).",
+"Q4": "Q4. Données : Cu2+ ; I- ; I2 formé. Donc n0(Cu2+) = 2·n1(I2).",
+"Q5": "Q5. Données : c2 = 2,0.10^-2 ; VE = 15,0 mL. n0 = 2,0.10^-2 × 15,0 / 4 = 0,075 mol.",
+"Q6": "",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Mélange en quantités stœchiométriques formulé avec fautes, critère atteint."},
+"Q2": {},
+"Q3": {"C1": "Écrit n(I2) = n(S2O3^2-) sans le facteur 1/2."},
+"Q4": {"C1": "Ne précise pas quel réactif est limitant.", "C2": "Passe directement à la conclusion, pas de lecture des coefficients.", "C3": "Écrit n0(Cu2+) = 2·n1(I2), relation correcte."},
+"Q5": {"C1": "Facteur mal placé, division par 4 : combinaison fausse.", "C2": "VE en mL, résultat 0,075 mol au lieu de 3,0×10^-4."},
+"Q6": {},
+"Q7": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1- Je recopie : definir l'equivalence d'un titrage\nJ'utilise : les reactifs sont melanges en quantites stoechiometriques",
+"Q2": "2- Je recopie : determiner l'oxydant et le reducteur\nI2 + 2e- = 2I- (couple I2/I-)\n2S2O3 2- = S4O6 2- + 2e- (couple S4O6 2-/S2O3 2-)\nJ'utilise : I2 capte des electrons donc I2 oxydant\nS2O3 2- cede des electrons donc S2O3 2- reducteur",
+"Q3": "3- Je calcule : n(I2) = n(S2O3 2-)/2",
+"Q4": "4- Je regarde : I- en exces donc Cu2+ limitant\nJ'utilise les coefficients : 2 pour Cu2+ et 1 pour I2\nx = n0(Cu2+) = 2·n1(I2)",
+"Q5": "5- Je recopie : En deduire que n0(Cu2+)\nJe calcule : n(S2O3 2-) = 2,0×10-2 × 15,0×10-3 = 3,0×10-4 mol\nx = n0 = 3,0×10-4 / 2 / 2 = 7,5×10-5 mol",
+"Q6": "6- Je recopie : calculer la masse de cuivre presente dans 1 kg de terre\nJ'utilise m = n·M\nm = 7,5×10-5 × 63,5 = 4,8×10-3 g\nDans 1 kg de terre : 4,8×10-3 g",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Parle de quantités stoechiométriques, critère atteint, sans accents."},
+"Q2": {"C1": "Demi-équations des deux couples écrites correctement.", "C2": "I2 oxydant car il capte des électrons.", "C3": "S2O3 2- réducteur car il cède des électrons, bien écrit."},
+"Q3": {"C1": "Relation n(I2) = n(S2O3 2-)/2 écrite clairement."},
+"Q4": {"C1": "Cu2+ limitant identifié, I- en excès.", "C2": "Coefficients 2 et 1 lus explicitement.", "C3": "Relation n0(Cu2+) = 2·n1(I2) écrite."},
+"Q5": {"C1": "Combinaison absente, facteur 2 mal placé, n0 = 7,5×10-5.", "C2": "3,0×10-4 mol présent avec VE en litres."},
+"Q6": {"C1": "Pas de facteur 20, masse donnée sans justification.", "C2": "Formule m = n·M écrite correctement.", "C3": "Résultat 4,8×10-3 g, calcul juste sur sa valeur fausse."},
+"Q7": {}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": null},
+
+{"eleve_id": "E008", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1.1 Les réactifs sont mélangé en kantités stœchiométriques, or ça veut dire que tout se consome",
+"Q2": "1.2 Données : I2/I- ; S4O6 2-/S2O3 2-\nI2 + 2e- = 2I- ; 2S2O3 2- = S4O6 2- + 2e-\nI2 est l'oxydant car il capte des électrons d'où S2O3 2- est le réducteur car il cède des électrons",
+"Q3": "1.3 n(I2) = n(S2O3 2-)/2 soit la moitié",
+"Q4": "1.4 Données : Cu2+ ; I- en excès\nCu2+ limitant car I- en excès\n2 Cu2+ pour 1 I2 → coefficients 2 et 1\nsoit n0(Cu2+) = 2·n1(I2)",
+"Q5": "1.5 Données : c2 = 2,0.10^-2 ; VE = 15,0.10^-3 L\nn0 = c2·VE\nAN : n0 = 2,0.10^-2 × 15,0.10^-3 = 3,0×10^-4 mol",
+"Q6": "1.6 Données : n0 = 3,0×10^-4 mol ; M = 63,5 g/mol\nm = n·M\nAN : m = 3,0×10^-4 × 63,5 = 0,019 g = 19 mg",
+"Q7": "1.7 Données : m = 19 mg ; 150 mg ; 90\nmasse à extraire = masse présente − 150 mg = 19 − 150 = -131 mg\nAN : N = -131 / 90 = -1,5 g/kg soit 2"
+},
+"justifications": {
+"Q1": {"C1": "Réactifs en quantités stœchiométriques, critère atteint malgré les fautes."},
+"Q2": {"C1": "Demi-équations des deux couples correctes, présentes.", "C2": "I2 oxydant car il capte des électrons.", "C3": "S2O3 2- réducteur car il cède des électrons, bien écrit."},
+"Q3": {"C1": "Relation n(I2) = n(S2O3 2-)/2 écrite correctement."},
+"Q4": {"C1": "Cu2+ limitant identifié, I- en excès.", "C2": "Coefficients 2 et 1 lus : 2 Cu2+ pour 1 I2.", "C3": "n0(Cu2+) = 2·n1(I2) écrit, relation correcte."},
+"Q5": {"C1": "n0 = c2·VE écrit, combinaison correcte.", "C2": "3,0×10^-4 mol obtenu, VE en litres."},
+"Q6": {"C1": "Facteur 20 oublié, résultat 19 mg.", "C2": "Formule m = n·M écrite correctement.", "C3": "Pas de 0,38 g, résultat 19 mg : critère omis."},
+"Q7": {"C1": "Masse à extraire = masse présente − 150 mg écrite, formule juste.", "C2": "Unité g/kg incohérente, pas de mg/kg.", "C3": "N ≈ 2,6 absent, N négatif : critère omis.", "C4": "Résultat -1,5 écrit soit 2, sans arrondi vers l'entier supérieur.", "C5": "Nmin = 3 absent, omis car N négatif (voir ajustement)."}
+},
+"reports_erreur": [],
+"ajustement": "Q6.C3, Q7.C3 et Q7.C5 omis : sans le facteur 20 (C1 RATÉ), 0,38 g, N ≈ 2,6 et Nmin = 3 sont inatteignables."},
+
+{"eleve_id": "E009", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1- Je considère un mélange stœchiométrique des réactifs, sans excès ni défaut.",
+"Q2": "2- J'écris les demi-équations : I2 + 2e- = 2I- et 2S2O3^2- = S4O6^2- + 2e-\nI2 est l'oxydant, il capte des électrons\nS2O3^2- est le réducteur, il cède des électrons",
+"Q3": "3- Je calcule n(I2) = n(S2O3^2-)/2",
+"Q4": "4- Je pose : n0(Cu2+) = 2·n1(I2)\nConclusion : donc la relation est celle-là.",
+"Q5": "5- Je calcule n = 2,0.10^-2 × 15,0 = 0,30\nDonc n0 = 0,30 / 2 / 2 = 0,075 mol",
+"Q6": "6- Je calcule : facteur 1 L / 50 mL = 20\nm = n·M = 0,075 × 63,5 = 4,7625 g\nConclusion : m = 4,7625 × 20 = 95,25 g",
+"Q7": ""
+},
+"justifications": {
+"Q1": {"C1": "Mélange stœchiométrique formulé avec ses mots, critère atteint."},
+"Q2": {"C1": "Demi-équations des deux couples correctes, présentes sans ambiguïté.", "C2": "I2 oxydant car il capte des électrons.", "C3": "S2O3^2- réducteur car il cède des électrons."},
+"Q3": {"C1": "Relation n(I2) = n(S2O3^2-)/2 écrite explicitement."},
+"Q4": {"C1": "Ne désigne pas le réactif limitant, affirmation sans argument.", "C2": "Passe à la conclusion sans lire les coefficients.", "C3": "n0(Cu2+) = 2·n1(I2) écrit correctement."},
+"Q5": {"C1": "Facteur 2 mal placé, n0 = 0,075 : combinaison fausse.", "C2": "VE laissé en mL : 0,075 mol au lieu de 3,0×10^-4."},
+"Q6": {"C1": "Facteur 20 écrit avec 1 L / 50 mL, critère atteint.", "C2": "Formule m = n·M écrite correctement.", "C3": "Résultat 95,25 g, calcul juste sur sa valeur fausse."},
+"Q7": {}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": null},
+
+{"eleve_id": "E010", "exercice_id": "phytoremediation",
+"reponses": {
+"Q1": "1.1 - mélange stœchiométrik, les 2 réactifs sont consomés ensemble",
+"Q2": "",
+"Q3": "1.3 - n(I2) = 2·n(S2O3^2-)",
+"Q4": "1.4 - tableau d'avancement\n- Cu2+ limitant car I- en excès\n- lecture : 2 Cu2+ pour 1 I2 (coefficients 2 et 1)\n- n0 - 2x = 0 et n1 = x donc n0(Cu2+) = 2·n1(I2)",
+"Q5": "1.5 - n(S2O3^2-) = 2,0×10^-2 × 15,0 = 0,30\n- n0 = 0,30 / 2 = 0,15 mol",
+"Q6": "1.6 - m = n/M ≈ 0,15 / 63,5 ≈ 2,4×10^-3 g\n- c'est la bonne masse, celle de l'énoncé",
+"Q7": "1.7 - m présente = 2,4 mg\n- 2,4 / 90 ≈ 0,03\n- Conclusion : donc 2 cycles\n- la terre est polluée, c'est grave"
+},
+"justifications": {
+"Q1": {"C1": "Mélange stœchiométrique mentionné en mots déformés, critère atteint."},
+"Q2": {},
+"Q3": {"C1": "Écrit n(I2) = 2·n(S2O3^2-), facteur 1/2 remplacé par 2."},
+"Q4": {"C1": "Cu2+ limitant identifié via le tableau, I- en excès.", "C2": "Coefficients 2 et 1 lus dans le tableau d'avancement.", "C3": "n0(Cu2+) = 2·n1(I2) écrit à partir du tableau."},
+"Q5": {"C1": "Facteur 2 mal placé, n0 = 0,15 : combinaison fausse.", "C2": "VE laissé en mL, 0,15 mol au lieu de 3,0×10^-4."},
+"Q6": {"C1": "Pas de facteur 20, justification circulaire sans argument.", "C2": "Écrit m = n/M, rapport inversé.", "C3": "Résultat 2,4×10^-3 g, pas 0,38 g."},
+"Q7": {"C1": "Pas de retrait de 150 mg, division directe : critère absent.", "C2": "Aucune unité sur le résultat final.", "C3": "N ≈ 0,03, pas 2,6 : critère omis (voir ajustement).", "C4": "Conclut 2 cycles sans arrondi vers l'entier supérieur.", "C5": "Pas de Nmin = 3, commentaire hors sujet à la place."}
+},
+"reports_erreur": [],
+"ajustement": "Q7.C3 omis : avec la masse de l'élève (2,4 mg), N ≈ 2,6 est inatteignable."}
+]
