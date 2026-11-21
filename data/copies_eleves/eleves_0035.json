@@ -1,0 +1,392 @@
+[
+  {
+    "eleve_id": "E001",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "1- On a de la convection : la matière se déplace dans un fluide.",
+      "Q2": "2- On sait que le transfert se fait spontanément du plus chaud vers le plus froid.\nNous avons Q < 0 pour S, donc le transfert va de la bouteille vers l'air du réfrigérateur.",
+      "Q3": "3- On sait que θ(0) = A\nNous lisons B ≈ 7,0 °C sur l'asymptote\nA ≈ 13,5 °C",
+      "Q5": "5- Premier principe : ΔU = Q car W = 0\nNous avons Q = Φ/Δt avec Φ = α·(θ(t) − θréfri)\nDonc θ(t+Δt) − θ(t) = α·(θ(t) − θréfri)/(Δt·ρS·VS·cS)",
+      "Q6": "6- On a θidéale = (θ0 − θréfri)·e^(−t/τ)\nDonc e^(−t/τ) = θidéale/(θ0 − θréfri)\nDonc tidéale = −τ·ln((θidéale − θréfri)/(θ0 − θréfri))",
+      "Q7": "",
+      "Q8": "8- On sait que PV = nRT donc P/T = nR/V\nDans un gaz parfait P/T est toujours constant.",
+      "Q9": "9- Pf ≈ 9,54×10 4 Pa",
+      "Q10": "10- On a 9,54×10 4 Pa au calcul et 1 009,1×10 2 Pa mesurés, donc ça ne colle pas.",
+      "Q11": "",
+      "Q12": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit que la matière se déplace dans un fluide, donc convection."
+      },
+      "Q2": {
+        "C1": "Écrit que le transfert est spontané du plus chaud vers le plus froid.",
+        "C2": "Indique de la bouteille vers l'air du réfrigérateur, avec Q < 0 pour S."
+      },
+      "Q3": {
+        "C1": "Écrit θ(0) = A, relation fausse.",
+        "C2": "Lit B ≈ 7,0 °C sur l'asymptote.",
+        "C3": "Donne A ≈ 13,5 °C avec l'unité."
+      },
+      "Q5": {
+        "C1": "Premier principe avec W = 0 et ΔU = Q, correct.",
+        "C2": "Écrit Q = Φ/Δt, division au lieu de multiplication.",
+        "C3": "Relation finale avec signe inversé dans Φ."
+      },
+      "Q6": {
+        "C1": "Isole l'exponentielle en oubliant θréfri au numérateur.",
+        "C2": "Donne la formule finale de tidéale avec les bons termes."
+      },
+      "Q7": {
+        "C1": "Question non traitée : aucun résultat écrit.",
+        "C2": "Question non traitée : aucune comparaison au graphique."
+      },
+      "Q8": {
+        "C1": "Écrit P/T = nR/V à partir de PV = nRT.",
+        "C2": "Rappelle P/T constant en gaz parfait, sans application."
+      },
+      "Q9": {
+        "C1": "Donne seulement le résultat, sans démarche ni expression littérale.",
+        "C2": "Pf ≈ 9,54×10 4 Pa, valeur correcte."
+      },
+      "Q10": {
+        "C1": "Constate l'écart sans donner de raison physique."
+      },
+      "Q11": {
+        "C1": "Question non traitée : aucune pression lue sur la figure.",
+        "C2": "Question non traitée : aucune comparaison des pressions."
+      },
+      "Q12": {
+        "C1": "Question non traitée : aucune force calculée.",
+        "C2": "Question non traitée : aucune direction ni commentaire."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E002",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "1. On a déplacement de matière → dans un fluide (liquide ou gaz). Cf. document 1.",
+      "Q2": "2. On sait que bouteille plus chaude que l'air → ça va spontanément du chaud au froid\ndonc de la bouteille vers l'air intérieur (Q < 0 pour S) d'après le doc 2.",
+      "Q3": "3. Données : θ(0) ≈ 20,5 °C ; asymptote B ≈ 7,0 °C (doc 1)\n→ A ≈ 13,5 °C",
+      "Q5": "5. On a ΔU = Q car W = 0\nQ = Φ/Δt → donc θ(t+Δt) − θ(t) = α·(θréfri − θ(t))·Δt/(ρS·VS·cS)",
+      "Q6": "6. On a θidéale − θréfri = (θ0 − θréfri)·e^(−t/τ)\n→ e^(−t/τ) = (θidéale − θréfri)/(θ0 − θréfri)\n→ tidéale = −τ·ln((θidéale − θréfri)/(θ0 − θréfri))",
+      "Q7": "7. Données : θidéale = 16 °C ; θréfri = 6,8 °C ; θ0 = 20,4 °C ; τ = 12×10 3 s\ntidéale = −12×10 3 × ln((16 − 6,8)/(20,4 − 6,8)) ≈ 4,7×10 3 s\ncohérent avec le graphe (doc 1)",
+      "Q8": "8. Données : n constant (système fermé) ; V = 0,15 m³ constant (volume fixe)\n→ P/T constant",
+      "Q9": "9. Données : P0 = 1 009,1×10 2 Pa ; T0 = 293 K ; Tf = 277 K\n1 009,1×10 2 × 277/293 ≈ 9,54×10 4 Pa",
+      "Q10": "10. Système non fermé : de l'air rentre par les joints pendant le refroidissement (doc 2).",
+      "Q11": "11. D'après le doc 2 : Pint ≈ 1 008,55×10 2 Pa à t1 + 3 s\nPint > Pamb → l'air intérieur pousse plus fort sur la porte.",
+      "Q12": "12. Données : S = 1,2 m² ; ΔP = (1 009,1 − 1 008,55)×10 2 = 55 Pa\nF = ΔP·S ≈ 66 N\nperp. à la porte, vers l'intérieur. Commentaire : ouverture difficile."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit déplacement de matière dans un fluide, réponse correcte."
+      },
+      "Q2": {
+        "C1": "Dit que le transfert va spontanément du chaud vers le froid.",
+        "C2": "Indique la bouteille vers l'air intérieur, avec Q < 0 pour S."
+      },
+      "Q3": {
+        "C1": "Passe aux valeurs numériques, sans expression littérale.",
+        "C2": "Donne B ≈ 7,0 °C comme asymptote.",
+        "C3": "Donne A ≈ 13,5 °C, unité précisée."
+      },
+      "Q5": {
+        "C1": "Écrit ΔU = Q car W = 0, premier principe correct.",
+        "C2": "Écrit Q = Φ/Δt, division par Δt au lieu de multiplication.",
+        "C3": "Relation finale correcte en θ(t+Δt) − θ(t)."
+      },
+      "Q6": {
+        "C1": "Isole correctement l'exponentielle.",
+        "C2": "Écrit tidéale avec −τ·ln et les bonnes différences."
+      },
+      "Q7": {
+        "C1": "Donne tidéale ≈ 4,7×10 3 s, valeur juste.",
+        "C2": "Compare au graphe, résultat cohérent."
+      },
+      "Q8": {
+        "C1": "Passe aux valeurs numériques, sans expression littérale P/T.",
+        "C2": "Justifie n constant (système fermé) et V constant (volume fixe)."
+      },
+      "Q9": {
+        "C1": "Calcul uniquement numérique, sans expression littérale.",
+        "C2": "Pf ≈ 9,54×10 4 Pa, valeur correcte."
+      },
+      "Q10": {
+        "C1": "Donne l'entrée d'air par les joints comme raison de l'écart."
+      },
+      "Q11": {
+        "C1": "Lit Pint ≈ 1 008,55×10 2 Pa à t1 + 3 s.",
+        "C2": "Affirme Pint > Pamb, donc pression intérieure plus grande."
+      },
+      "Q12": {
+        "C1": "F = ΔP·S ≈ 66 N, valeur correcte.",
+        "C2": "Direction perpendiculaire, vers l'intérieur, avec commentaire."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E003",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "1- Il y a déplacement de la matiere\n- dans un fluide",
+      "Q2": "2- Le transfere se fai tous seul du chaud au froid\n- dont le froid rentre dans la bouteille",
+      "Q3": "3- θ(0) = A\n- B ≈ 6,5 °C (lecture graphique)\n- soit A ≈ 20,4 °C",
+      "Q5": "5- Le premier principe s'écrit ΔU = W + Q\n- soit Q = Φ/Δt\n- d'où θ(t+Δt) − θ(t) = α·(θ(t) − θréfri)/(ρS·VS·cS·Δt)",
+      "Q6": "",
+      "Q7": "7- tidéale = −12×10 3 × ln(9,2/13,6)\n- soit tidéale ≈ 4,7×10 3 s\n- cohérent avec le graphique",
+      "Q8": "8- P/T = n·V/R\n- donc P/T constant car P/T reste constant pendant le refroidissement",
+      "Q9": "9- Pf = P0·Tf/T0\n- T0 = 20 °C et Tf = 4 °C\n- Pf = 1 009,1×10 2 × 4 / 20 ≈ 2,02×10 4 Pa",
+      "Q10": "10- PV = nRT donc P dépend de T et de n\n- la pression varie avec la température",
+      "Q11": "11- Avant fermeture Pint ≈ 1 009,1×10 2 Pa\n- Pint > Pext donc l'air à l'intérieur pousse plus fort, la porte s'ouvre facilement",
+      "Q12": "12- F = 0,55×10 3 × 1,2 = 6,6×10 2 N"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit un déplacement de matière dans un fluide, en liste."
+      },
+      "Q2": {
+        "C1": "Écrit que le transfert se fait tout seul du chaud au froid.",
+        "C2": "Dit que le froid entre dans la bouteille, sens inversé."
+      },
+      "Q3": {
+        "C1": "Écrit θ(0) = A, relation fausse.",
+        "C2": "Lit B ≈ 6,5 °C sur le graphique, valeur fausse.",
+        "C3": "Donne A ≈ 20,4 °C, valeur de l'énoncé recopiée."
+      },
+      "Q5": {
+        "C1": "Donne le premier principe en général, sans W = 0.",
+        "C2": "Écrit Q = Φ/Δt, division au lieu de multiplication.",
+        "C3": "Relation finale avec (θ(t) − θréfri), signe inversé."
+      },
+      "Q6": {
+        "C1": "Question non traitée : rien à corriger.",
+        "C2": "Question non traitée : rien à corriger."
+      },
+      "Q7": {
+        "C1": "Donne tidéale ≈ 4,7×10 3 s, valeur juste.",
+        "C2": "Dit que le résultat est cohérent avec le graphique."
+      },
+      "Q8": {
+        "C1": "Écrit P/T = n·V/R, expression fausse.",
+        "C2": "Justifie P/T constant par P/T constant, raisonnement circulaire."
+      },
+      "Q9": {
+        "C1": "Écrit Pf = P0·Tf/T0 correctement.",
+        "C2": "Pf ≈ 2,02×10 4 Pa, températures converties en °C."
+      },
+      "Q10": {
+        "C1": "Rappelle PV = nRT sans en tirer la cause de l'écart."
+      },
+      "Q11": {
+        "C1": "Lit la pression avant fermeture, pas à 3 s.",
+        "C2": "Affirme Pint > Pext, donc force intérieure plus grande."
+      },
+      "Q12": {
+        "C1": "Calcule F = 6,6×10 2 N, puissance de 10 erronée.",
+        "C2": "Pas de direction ni de commentaire sur la force."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E004",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "Question 1 : Déplacement de matière dans un fluide ⇒ convection.",
+      "Q2": "Question 2 : Données : T bouteille > T air ⇒ le transfert se fait spontanément du plus chaud au plus froid, donc de la bouteille vers l'air du réfrigérateur (Q < 0 pour S).",
+      "Q3": "Question 3 : Données : θ0 = 20,5 °C ; asymptote = 7,5 °C\nθ(0) = (A + B)/2 ; limite = B/2\nSoit B ≈ 7,5 °C et A ≈ 13,5 °C (lu sur le graphe)",
+      "Q5": "Question 5 : Premier principe : ΔU = Q car W = 0 ⇒ Q = Φ/Δt\nd'où θ(t+Δt) − θ(t) = α·(θréfri − θ(t))·Δt/(ρS·VS·cS)",
+      "Q6": "Question 6 : θidéale − θréfri = (θ0 − θréfri)·e^(−t/τ) => e^(−t/τ) = (θidéale − θréfri)/(θ0 − θréfri)\n⇒ tidéale = −τ·ln((θidéale − θréfri)/(θ0 − θréfri))",
+      "Q7": "Question 7 : Données : τ = 12.10^3 s ; θidéale = 16 °C ; θréfri = 6,8 °C ; θ0 = 20,4 °C\ntidéale = −12.10^3 × ln((16 − 6,8)/(20,4 − 6,8)) ≈ 4,7.10^3 s\n=> cohérent avec le graphique",
+      "Q8": "Question 8 : P/T = nR/V ⇒ P/T constant car la température est constante.",
+      "Q9": "Question 9 : Données : T0 = 293 K ; Tf = 271 K\nPf = P0·Tf/T0 = 1 009,1.10^2 × 271 / 293 ≈ 9,33.10^4 Pa",
+      "Q10": "Question 10 : Système non fermé : de l'air entre par les joints, donc n varie.",
+      "Q11": "Question 11 : Pint ≈ 1 008,55.10^2 Pa à t1 + 3 s < Pamb\nPint < Pext ⇒ l'air de l'extérieur appuie davantage sur la porte",
+      "Q12": "Question 12 : Données : S = 1,2 m² ; ΔP = (1 009,1 − 1 008,55).10^2 = 55 Pa\nF = ΔP·S = 55 × 1,2 ≈ 66 N"
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Écrit que la matière se déplace dans un fluide, nommé convection."
+      },
+      "Q2": {
+        "C1": "Écrit un transfert spontané du plus chaud au plus froid.",
+        "C2": "Indique la bouteille vers l'air intérieur, avec Q < 0 pour S."
+      },
+      "Q3": {
+        "C1": "Écrit θ(0) = (A + B)/2 et limite B/2, facteur 1/2 ajouté.",
+        "C2": "Lit B ≈ 7,5 °C sur l'asymptote, graduation mal lue.",
+        "C3": "Donne A ≈ 13,5 °C, unité précisée."
+      },
+      "Q5": {
+        "C1": "Écrit ΔU = Q car W = 0, premier principe correct.",
+        "C2": "Écrit Q = Φ/Δt, division par Δt.",
+        "C3": "Relation finale juste en θ(t+Δt) − θ(t)."
+      },
+      "Q6": {
+        "C1": "Isole l'exponentielle en soustrayant bien θréfri.",
+        "C2": "Écrit tidéale = −τ·ln avec les bonnes différences."
+      },
+      "Q7": {
+        "C1": "Donne tidéale ≈ 4,7.10^3 s, valeur juste.",
+        "C2": "Compare au graphique, résultat cohérent."
+      },
+      "Q8": {
+        "C1": "Écrit P/T = nR/V à partir de PV = nRT.",
+        "C2": "Justifie par une température constante, argument faux."
+      },
+      "Q9": {
+        "C1": "Écrit Pf = P0·Tf/T0 correctement.",
+        "C2": "Pf ≈ 9,33.10^4 Pa, Tf mal recopiée (271 K)."
+      },
+      "Q10": {
+        "C1": "Donne système non fermé et entrée d'air par les joints."
+      },
+      "Q11": {
+        "C1": "Lit Pint ≈ 1 008,55.10^2 Pa à t1 + 3 s.",
+        "C2": "Écrit Pint < Pext, force extérieure plus grande."
+      },
+      "Q12": {
+        "C1": "F = ΔP·S ≈ 66 N, calcul juste.",
+        "C2": "Ne donne ni direction ni commentaire, seulement la valeur."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E005",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "",
+      "Q2": "2) Transfert spontané, du chaud vers le froid ⇒ ~~de l'air vers la bouteille~~ de la bouteille vers l'air du réfrigérateur (Q < 0 pour S).",
+      "Q3": "3) ~~θ(0) = A~~ θ(0) = A + B\nlimite (t → +∞) = B\nB ≈ 7,0 °C (asymptote)\nA ≈ 13,5 °C",
+      "Q5": "5) Premier principe : ~~ΔU = W + Q~~ ΔU = Q, W = 0\nΔU = ρS·VS·cS·Δθ\nQ = Φ·Δt = α·(θréfri − θ(t))·Δt\n⇒ θ(t+Δt) − θ(t) = α·(θréfri − θ(t))·Δt/(ρS·VS·cS)",
+      "Q6": "6) θidéale − θréfri = (θ0 − θréfri)·e^(−t/τ)\n⇒ e^(−t/τ) = (θidéale − θréfri)/(θ0 − θréfri)\n⇒ tidéale = τ·ln((θ0 − θréfri)/(θidéale − θréfri)) soit −τ·ln((θidéale − θréfri)/(θ0 − θréfri))",
+      "Q7": "7) tidéale ≈ 4,7×10^3 s\nθ = 16 °C vers 4,7×10^3 s sur le graphique : cohérent",
+      "Q8": "8) PV = nRT ⇒ ~~P/T = nRT/V~~ P/T = nR/V\n⇒ P/T constant pendant le refroidissement",
+      "Q9": "9) P0/T0 = Pf/Tf ⇒ Pf = P0·Tf/T0 = 1 009,1×10^2 × 277/293 ≈ 9,54×10^4 Pa",
+      "Q10": "10) Système non fermé : entrée d'air par les joints, c'est la raison probable.",
+      "Q11": "11) Figure 2 : Pint ≈ 1 008,55×10^2 Pa à t1 + 3 s\nPint < Pext ⇒ force pressante extérieure plus grande",
+      "Q12": "12) ~~F = P·S~~ ΔP = (1 009,1 − 1 008,55)×10^2 = 55 Pa\nF = ΔP·S = 55 × 1,2 ≈ 66 N\nForce perpendiculaire à la porte, dirigée vers l'intérieur ; ouverture difficile (≈ 6,7 kg)."
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Question non traitée, rien à corriger."
+      },
+      "Q2": {
+        "C1": "Dit le transfert spontané du chaud vers le froid.",
+        "C2": "Indique la bouteille vers l'air du réfrigérateur, Q < 0 pour S."
+      },
+      "Q3": {
+        "C1": "Écrit θ(0) = A + B et limite B, barré puis corrigé.",
+        "C2": "Donne B ≈ 7,0 °C, lu sur l'asymptote.",
+        "C3": "Donne A ≈ 13,5 °C avec unité."
+      },
+      "Q5": {
+        "C1": "Premier principe ΔU = Q, W = 0, ancienne écriture barrée.",
+        "C2": "Écrit ΔU = ρS·VS·cS·Δθ et Q = Φ·Δt.",
+        "C3": "Relation finale juste, avec Δt et α."
+      },
+      "Q6": {
+        "C1": "Isole l'exponentielle en soustrayant θréfri.",
+        "C2": "Écrit tidéale avec −τ·ln, forme équivalente à la correction."
+      },
+      "Q7": {
+        "C1": "Donne tidéale ≈ 4,7×10^3 s.",
+        "C2": "Compare au graphique : cohérent."
+      },
+      "Q8": {
+        "C1": "Écrit P/T = nR/V à partir de PV = nRT.",
+        "C2": "Conclut P/T constant sans argument complet."
+      },
+      "Q9": {
+        "C1": "Écrit Pf = P0·Tf/T0 correctement.",
+        "C2": "Pf ≈ 9,54×10^4 Pa, valeur juste."
+      },
+      "Q10": {
+        "C1": "Donne système non fermé et entrée d'air par les joints."
+      },
+      "Q11": {
+        "C1": "Donne Pint ≈ 1 008,55×10^2 Pa à t1 + 3 s.",
+        "C2": "Écrit Pint < Pext, force extérieure plus grande."
+      },
+      "Q12": {
+        "C1": "F = ΔP·S ≈ 66 N, valeur juste.",
+        "C2": "Direction perpendiculaire, vers l'intérieur, avec commentaire d'ouverture difficile."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  },
+  {
+    "eleve_id": "E006",
+    "exercice_id": "le-refrigerateur",
+    "reponses": {
+      "Q1": "",
+      "Q2": "Q2. Données : bouteille plus chaude que l'air. Le transfert est spontanée du chaud vers le froid. Le froid rentre dans la bouteille.",
+      "Q3": "Q3. Données : θ(0) = 20,5 + A ; B ≈ 7,0 °C (asymptote)\nA = 13,428571 °C",
+      "Q5": "",
+      "Q6": "Q6. e^(−t/τ) = θidéale/(θ0 − θréfri)\nt = τ·ln(θidéale/(θ0 − θréfri))",
+      "Q7": "Q7. Données : τ = 12×10 3 s ; θidéale = 16 ; θréfri = 6,8 ; θ0 = 20,4\nt = 12×10 3 × ln(16 − 6,8/20,4 − 6,8) ≈ 3,3×10 4 s",
+      "Q8": "",
+      "Q9": "Q9. Données : T0 = 293 K ; Tf = 277 K\nPf = P0·Tf/T0 = 1 009,1×10 2 × 277 / 293 = 9,539966×10 4 Pa",
+      "Q10": "Q10. Le système est pas fermé, de l'air rentre par les joints.",
+      "Q11": "",
+      "Q12": ""
+    },
+    "justifications": {
+      "Q1": {
+        "C1": "Question non traitée, rien à corriger."
+      },
+      "Q2": {
+        "C1": "Dit le transfert spontané du chaud vers le froid.",
+        "C2": "Dit que le froid rentre dans la bouteille, sens inversé."
+      },
+      "Q3": {
+        "C1": "Écrit θ(0) = 20,5 + A, mélange sans expression littérale finale.",
+        "C2": "Donne B ≈ 7,0 °C sur l'asymptote.",
+        "C3": "Donne A ≈ 13,428571 °C, avec tous les chiffres."
+      },
+      "Q5": {
+        "C1": "Question non traitée, rien à corriger.",
+        "C2": "Question non traitée, rien à corriger.",
+        "C3": "Question non traitée, rien à corriger."
+      },
+      "Q6": {
+        "C1": "Écrit e^(−t/τ) avec θidéale sans soustraire θréfri.",
+        "C2": "Écrit t = τ·ln sans signe moins."
+      },
+      "Q7": {
+        "C1": "Donne t ≈ 3,3×10 4 s, résultat aberrant non vu.",
+        "C2": "Pas de comparaison avec le graphique."
+      },
+      "Q8": {
+        "C1": "Question non traitée, rien à corriger.",
+        "C2": "Question non traitée, rien à corriger."
+      },
+      "Q9": {
+        "C1": "Écrit Pf = P0·Tf/T0 correctement.",
+        "C2": "Pf = 9,539966×10 4 Pa, trop de chiffres recopiés."
+      },
+      "Q10": {
+        "C1": "Dit que le système n'est pas fermé, air entrant par les joints."
+      },
+      "Q11": {
+        "C1": "Question non traitée, rien à corriger.",
+        "C2": "Question non traitée, rien à corriger."
+      },
+      "Q12": {
+        "C1": "Question non traitée, rien à corriger.",
+        "C2": "Question non traitée, rien à corriger."
+      }
+    },
+    "reports_erreur": [],
+    "ajustement": null
+  }
+]
