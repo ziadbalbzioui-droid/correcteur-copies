@@ -1,0 +1,230 @@
+[
+{"eleve_id": "E013", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1- j'ai dz = 1.10^-3 m et rho du mercure = 13,6.10^3 kg/m3 donc ≈ 133 Pa",
+"Q2": "2- 8,74.10^3 Pa",
+"Q3": "3- je regarde les criteres\nvitesse : vB = 4,2 m/s > 4 m/s ok\npression : 8,74.10^3 / 133 = 65,7 ≈ 66 mmHg > 50 mmHg ok\ndebit : SB = SA.vA/vB\nSB = pi.(1,01)^2 x 1,0 / 4,2 = 0,76 cm2 < 1 cm2 ok\ndonc c'est grave pour le patient",
+"Q4": "",
+"Q5": "5- Dv = |dP|/R = (16,0 - 1,3).10^3 / 1,0.10^16 = 1,5.10^-12 m3/s",
+"Q6": "6- le debit de l'artere se repartit dans les capillaires donc Dv artere = somme des Dv des capillaires\nNC = Dv(artere)/Dv(capillaire) = 5.10^-6 / 1,5.10^-12 = 3,3.10^7 plusieurs millions"
+},
+"justifications": {
+"Q1": {"C1": "Bernoulli absent : seulement un résultat avec données, sans équation.", "C2": "Expression ΔP = ρHg·g·Δz absente de la copie.", "C3": "Écrit ≈ 133 Pa avec dz = 1.10^-3 m et masse volumique du mercure."},
+"Q2": {"C1": "Expression PA − PB absente, seul le résultat est donné.", "C2": "Écrit 8,74.10^3 Pa, valeur correcte.", "C3": "Aucune conversion en mmHg dans la réponse."},
+"Q3": {"C1": "Vitesse 4,2 m/s comparée au seuil de 4 m/s.", "C2": "Pression 65,7 ≈ 66 mmHg comparée à 50 mmHg.", "C3": "Écrit la conservation du débit SB = SA.vA/vB.", "C4": "SB = 0,76 cm² calculé avec le rayon 1,01 cm.", "C5": "Conclusion sans bilan des critères, phrase hors sujet."},
+"Q4": {},
+"Q5": {"C1": "Écrit Dv = |dP|/R avant le calcul.", "C2": "Résultat 1,5.10^-12 correct.", "C3": "Unité m3/s écrite."},
+"Q6": {"C1": "Écrit Dv artère = somme des Dv des capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Écrit 3,3.10^7, puissance de 10 erronée.", "C4": "Conclut à un accord avec plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E014", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "Q1.\n- Bernoulli avec vA = vB = 0 : PA + ρ·g·zA = PB + ρ·g·zB\n- AN : PB − PA = 13,6×103 × 9,81 × 1×10-3 ≈ 133 Pa\n- Δz = 1×10-3 m et ρ du mercure = 13,6×103 kg/m3",
+"Q2": "Q2.\n- PA − PB = ½ρ(vB² − vA²)\n- AN : ½ × 1,05×103 × (4,2² − 1,0²) = 8,74×103 Pa",
+"Q3": "Q3.\n- Vitesse : c'est un rétrécissement donc on regarde la vitesse, ça colle\n- Pression : c'est un rétrécissement donc ΔP est forcément au-dessus de 50 mmHg\n- Débit : SB = SA·vB/vA\n- AN : SB = π×(1,01)²×1,0/4,2 ≈ 0,76 cm² (r = dA/2 = 1,01 cm)\n- Il faut revoir le patient, il y a un souci de valve.",
+"Q4": "Q4.\n- Conclusion : la résistance du capillaire est beaucoup plus grande.",
+"Q5": "",
+"Q6": "Q6.\n- NC : 5×10-6 / 1,5×10-12 ≈ 3×106 capillaires"
+},
+"justifications": {
+"Q1": {"C1": "Bernoulli avec vA = vB = 0 écrit en premier.", "C2": "Pas d'expression ΔP = ρHg·g·Δz, application numérique directe.", "C3": "Donne ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²) correctement.", "C2": "Application numérique donne 8,74×103 Pa, valeur juste.", "C3": "Pas de conversion en mmHg dans la réponse."},
+"Q3": {"C1": "Vitesse justifiée par le rétrécissement, raisonnement circulaire.", "C2": "Pression justifiée par le rétrécissement, raisonnement circulaire.", "C3": "Écrit SB = SA·vB/vA, rapport inversé.", "C4": "SB ≈ 0,76 cm² avec rayon dA/2 utilisé.", "C5": "Conclusion hors sujet sur le suivi du patient."},
+"Q4": {"C1": "Passe à la conclusion sans justification intermédiaire.", "C2": "Ne cite ni le diamètre ni les documents."},
+"Q5": {},
+"Q6": {"C1": "Pas de relation de somme des débits écrite.", "C2": "Seule l'application numérique est écrite, sans expression littérale.", "C3": "NC ≈ 3×106 obtenu par application numérique.", "C4": "Pas de comparaison avec plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E015", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "Q1. Calcul de la différence de pression entre A et B.\nBernoulli avec vA = vB = 0 (statique) : PA + ρ·g·zA = PB + ρ·g·zB.\nDonc ΔP = ρHg·g·Δz.\nApplication numérique : ΔP = 13,6×103 × 9,81 × 1×10-3 ≈ 133 Pa, avec Δz = 1×10-3 m et ρ du mercure = 13,6×103 kg/m³ (cf. document 1 : 1 mmHg = 133 Pa).",
+"Q2": "Q2. Il faut déterminer PA − PB. D'après Bernoulli (zA = zB) : PA − PB = ½ρ(vB² − vA²).\nApplication numérique : PA − PB = ½ × 1,05×103 × (4,2² − 1,0²) = 8,74×103 Pa.\nSoit en mmHg : ΔP / 133 = 8,74×103 / 133 ≈ 66 mmHg (division par 133).",
+"Q3": "Q3. Je vérifie les trois critères demandés.\n- Critère de vitesse vérifié (4,2 > 4 m/s) : d'après le doc 2, vB = 4,2 m/s donc vB > 4 m/s.\n- Critère de pression vérifié (≈ 66 > 50 mmHg) : ΔP ≈ 66 mmHg donc ΔP > 50 mmHg.\n- Conservation du débit : SB = SA·vA/vB.\n- Rayon dA/2 = 1,01 cm, donc SB = π(1,01 cm)²×1,0/4,2 ≈ 0,76 cm².\nConclusion : les critères de vitesse et de pression sont vérifiés, la section SB est inférieure à 1 cm².",
+"Q4": "Q4. Expliquer pourquoi la résistance du capillaire est plus grande.\nDonc la résistance du capillaire est plus grande car le diamètre est plus faible, d'après le doc 3.\nLe diamètre du capillaire est bien plus petit (figure 3).",
+"Q5": "Q5. Calcul du débit volumique du sang dans un capillaire.\nDv = |ΔP|/R\nDv = (16,0 − 1,3)×103 / 1,0×1016 ≈ 1,5×10-12 m³/s",
+"Q6": "Q6. Montrer que NC est en accord avec « plusieurs millions ».\nLe débit de l'artère se répartit : Dv artère = somme des Dv des capillaires.\nNC = Dv(artère)/Dv(capillaire) = 5×10-6 / 1,5×10-12 ≈ 3×106 capillaires.\nDonc NC est bien de l'ordre de plusieurs millions, accord avec le texte."
+},
+"justifications": {
+"Q1": {"C1": "Bernoulli avec vA = vB = 0 écrit explicitement.", "C2": "Écrit ΔP = ρHg·g·Δz avant l'application numérique.", "C3": "Donne ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²) avec justification Bernoulli.", "C2": "Calcule 8,74×103 Pa, correct.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Compare la vitesse 4,2 m/s au seuil de 4 m/s.", "C2": "Compare ≈ 66 mmHg au seuil de 50 mmHg.", "C3": "Écrit la conservation du débit SB = SA·vA/vB.", "C4": "SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Conclusion ne reprend pas l'ensemble des critères, bilan incomplet."},
+"Q4": {"C1": "Explication sans relation inversement proportionnelle à d^4.", "C2": "Cite le diamètre plus petit du capillaire, figure 3."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5×10-12.", "C3": "Unité m³/s donnée."},
+"Q6": {"C1": "Écrit que le débit artériel est la somme des capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3×106.", "C4": "Conclut à un accord avec plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E016", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "Q1.\nΔP = ρHg·g·Δz ⇒ 13,6×10^3 × 9,81 × 1×10^-3 ⇒ ≈ 133 Pa\nΔz = 1×10^-3 m, ρ Hg = 13,6×10^3",
+"Q2": "Q2.\nPA − PB = ½ρ(vB − vA)² ⇒ ½ × 1,05×10^3 × (4,2² − 1,0²) ⇒ 8,74×10^3 Pa\n8,74×10^3 / 133 ⇒ ≈ 66 mmHg",
+"Q3": "Q3.\nvitesse : c'est le rétrécissement qui le dit ⇒ ok\npression : ça doit être ok car c'est serré ⇒ ok\nconservation : SB = SA·vA/vB\nSB = π × 2,02² × 1,0/4,2 ≈ 3 cm² ⇒ au-dessus de 1 cm²\nConclusion : vitesse et pression dépassent les valeurs de référence.",
+"Q4": "Q4.\nR proportionnelle à d ⇒ capillaire petit ⇒ R grand\nd'après le doc 3, capillaire ≈ 0,5 mm",
+"Q5": "Q5.\nDv = |ΔP|/R\nDv = (16,0 − 1,8)×10^3 / 1,0×10^16 ⇒ 1,4×10^-12 m³/s",
+"Q6": "Q6.\nArtère : le débit vient de la vitesse du sang dans les veines\nNC = Dv(artère)/Dv(capillaire) ⇒ 5×10^-6 / 1,4×10^-12 ⇒ ≈ 3,5×10^6 capillaires\nConclusion : accord avec plusieurs millions."
+},
+"justifications": {
+"Q1": {"C1": "Pas de Bernoulli, argument essentiel absent de la réponse.", "C2": "Écrit ΔP = ρHg·g·Δz, expression correcte.", "C3": "Donne ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit ½ρ(vB − vA)², carré de la différence.", "C2": "Obtient 8,74×10^3 Pa, valeur correcte.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Vitesse justifiée par le rétrécissement, raisonnement circulaire.", "C2": "Pression justifiée par le rétrécissement, raisonnement circulaire.", "C3": "Écrit SB = SA·vA/vB, conservation du débit correcte.", "C4": "Utilise le diamètre 2,02 cm, obtient ≈ 3 cm².", "C5": "Conclusion ne répond pas exactement à la question posée."},
+"Q4": {"C1": "Écrit R proportionnelle à d, relation fausse.", "C2": "Lecture du doc 3 imprécise, valeur 0,5 mm."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient 1,4×10^-12 : valeur de l'énoncé mal recopiée.", "C3": "Unité m³/s écrite."},
+"Q6": {"C1": "Argument sans rapport, somme des débits non écrite.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient ≈ 3,5×10^6 à partir de son Dv du Q5.", "C4": "Écrit l'accord avec plusieurs millions."}
+},
+"reports_erreur": ["Q6.C3"],
+"ajustement": null},
+{"eleve_id": "E017", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1) Bernoulli avec vA = vB = 0 dc\nΔP = ρHg.g.Δz\nRép : 1,33.10^-1 Pa",
+"Q2": "2) PA-PB = ½ρ(vB²-vA²) dc\nAN : ½ x 1,05.10^3 x (4,2² - 1²) = 8,7.10^2 Pa\nRép : 8,7.10^2/133 = 6,5 mmHg",
+"Q3": "3) Rép : oui, il y a un souci de valve",
+"Q4": "4) R proportionnelle à d\ndc le diametre du capillaire est bien plus petit (figure 3)",
+"Q5": "5) Dv = |ΔP|/R\nAN : 14,7.10^3 / 1.10^16 = 1,47.10^-12 m3/s",
+"Q6": "6) il y a plusieurs millions de capillaires cad accord\nNC = 5.10^-6 / 1,47.10^-12 = 3,4.10^6"
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0 au début.", "C2": "Écrit ΔP = ρHg·g·Δz.", "C3": "Donne 1,33.10^-1 Pa, puissance de 10 fausse."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²).", "C2": "Écrit 8,7.10^2 Pa, mauvaise puissance de 10.", "C3": "Divise par 133, obtient 6,5 mmHg à partir de son résultat."},
+"Q3": {"C1": "Pas de démarche, seul un résultat est donné.", "C2": "Pas de démarche, pression non comparée au seuil.", "C3": "Pas d'expression de la conservation du débit.", "C4": "Pas de calcul de la section du rétrécissement.", "C5": "Répond oui avec souci de valve, sans bilan des trois critères."},
+"Q4": {"C1": "Écrit R proportionnelle à d, relation fausse.", "C2": "Écrit diamètre du capillaire bien plus petit, figure 3 citée."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient 1,47.10^-12, pas 1,5.10^-12.", "C3": "Unité m3/s écrite."},
+"Q6": {"C1": "Affirme plusieurs millions sans relation de somme des débits.", "C2": "Rapport écrit en valeurs, sans expression littérale Dv(artère)/Dv(capillaire).", "C3": "Obtient 3,4.10^6 à partir de son Dv du Q5.", "C4": "Écrit l'accord avec plusieurs millions."}
+},
+"reports_erreur": ["Q2.C3", "Q6.C3"],
+"ajustement": null},
+{"eleve_id": "E018", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1. On sait que la presion dans le sang est environ 12 mmHg, il me semble\n=> nous avons le coeur qui pompe",
+"Q2": "2. je pense 8,9 x 10^3 Pa",
+"Q3": "3. On a la vitesse, c'est un retrecissement donc la vitesse est ok car c'est le critere qu'on veut montrer, il me semble\npression : 8,9 x 10^3 / 133 = 66,9 mmHg > 50 mmHg, nous avons ok\nSB = SA·vB/vA\nSA = π × 1,01² = 3,2 cm2 => SB = 3,2 x 4,2 / 1,0 = 13,4 cm2\ndonc c'est bon, il me semble",
+"Q4": "4. On sait que R depend surtout de la longueur du vaisseau, il me semble\n=> nous avons un capillaire qui est fin",
+"Q5": "5. Dv = |ΔP|/R\nDv ≈ 1,5 x 10^-12 soit 1,470000 x 10^-12",
+"Q6": "6. On sait que NC est plusieurs millions donc le debit se repartit entre tous les capillaires\nNC = Dv(artere)/Dv(capillaire) = 5 x 10^-6 / 1,5 x 10^-12 ≈ 3 x 10^6\n=> nous avons accord avec plusieurs millions"
+},
+"justifications": {
+"Q1": {"C1": "Pas de Bernoulli, réponse hors sujet sur la pression.", "C2": "Aucune expression ΔP = ρHg·g·Δz, hors sujet.", "C3": "Aucune valeur de 133 Pa, réponse hors sujet."},
+"Q2": {"C1": "Aucune démarche, pas d'expression de PA − PB.", "C2": "Donne 8,9.10^3 Pa, valeur différente du corrigé.", "C3": "Pas de conversion en mmHg dans la réponse."},
+"Q3": {"C1": "Vitesse justifiée de façon circulaire, sans comparaison chiffrée.", "C2": "Pression 66,9 mmHg comparée à 50, calcul issu du Q2.", "C3": "Écrit SB = SA·vB/vA, rapport inversé.", "C4": "Calcule SB sur expression fausse, obtient 13,4 cm².", "C5": "Conclusion favorable sans comparaison à la valeur de référence."},
+"Q4": {"C1": "Argument sur la longueur, sans relation en d^4.", "C2": "Ne parle ni du diamètre ni de la figure 3."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Écrit ≈ 1,5.10^-12, valeur correcte.", "C3": "Chiffres en excès et unité absente."},
+"Q6": {"C1": "Justification circulaire, somme des débits non écrite.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Écrit ≈ 3.10^6 à partir de la formule.", "C4": "Écrit accord avec plusieurs millions."}
+},
+"reports_erreur": ["Q3.C2"],
+"ajustement": null},
+{"eleve_id": "E019", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "Question 1 :\nBernoulli avec vA = vB = 0 ⇒ PB − PA = ρHg·g·Δz\nΔP = ρHg·g·Δz\n13,6×103 × 9,81 × 1×10-3 ≈ 133 Pa\nAvec Δz = 1×10-3 m et ρHg = 13,6×103 kg/m³, donc Conclusion : 133 Pa",
+"Q2": "Question 2 :\nPA − PB = ½ρ(vB² − vA²)\n= ½ × 1,05×103 × (4,2² − 1,0²)\n≈ 8,74×103 Pa\n8,74×103 / 133 ≈ 66 mmHg\nDonc ΔP ≈ 66 mmHg",
+"Q3": "Question 3 :\nvitesse : c'est un rétrécissement donc la vitesse est vérifiée\npression : la valve est en bon état donc ok\nSB = SA·vB/vA\nSB = π×(1,01 cm)²×1,0/4,2 ≈ 0,76 cm² (rayon dA/2)\nLes trois critères sont vérifiés : rétrécissement serré.",
+"Q4": "Question 4 :\nC'est ce qu'il faut démontrer : R est grande donc la résistance du capillaire est grande.\nLe capillaire est long, donc sa résistance est plus grande.",
+"Q5": "Question 5 :\nDv = |ΔP|/R\nDv = 14,7×103 / 1,0×1016\nDv ≈ 1,5×10-12 m³/s",
+"Q6": "Question 6 :\nLe débit de l'artère se répartit : somme des débits des capillaires.\nNC = Dv(artère)/Dv(capillaire)\nNC = 5×10-6 / 1,5×10-12 ≈ 3×106\nDonc accord avec plusieurs millions. Conclusion : oui."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0 en premier.", "C2": "Écrit ΔP = ρHg·g·Δz.", "C3": "Obtient ≈ 133 Pa avec Δz et ρHg donnés."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²).", "C2": "Obtient 8,74×103 Pa, valeur correcte.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Vitesse justifiée par le rétrécissement, raisonnement circulaire.", "C2": "Pression justifiée par une valve en bon état, argument faux.", "C3": "Écrit SB = SA·vB/vA, rapport inversé.", "C4": "Obtient SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Affirme que les trois critères sont vérifiés, rétrécissement serré."},
+"Q4": {"C1": "Justification circulaire, utilise le résultat à démontrer.", "C2": "Invoque la longueur du capillaire sans parler du diamètre."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5×10-12, valeur correcte.", "C3": "Unité m³/s écrite."},
+"Q6": {"C1": "Écrit que le débit artériel est la somme des débits capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3×106.", "C4": "Écrit accord avec plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E020", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1.1\n- Données : Bernoulli avec vA = vB = 0\n- ΔP = ρHg.g.Δz (cf. document 1)\n- Δz = 1 x 10^-3 m ; rho mercure = 13,6 x 10^3 kg/m3\n- Rép : ≈ 133 Pa",
+"Q2": "1.2\n- PA − PB = ½ρ(vB² − vA²)\n- Données : ρ = 1,50 x 10^3 kg/m3\n- AN : ½ x 1,50 x 10^3 x (4,2² − 1,0²) = 12,5 x 10^3 Pa\n- Rép : 12,5 x 10^3 / 133 ≈ 94 mmHg",
+"Q3": "1.3\n- Critère de vitesse vérifié (4,2 > 4 m/s) : d'après le doc 2, vB = 4,2 m/s\n- Critère de pression vérifié (≈ 94 > 50 mmHg) : d'après 1.2\n- Conservation du débit : SB = SA·vA/vB\n- rayon = dA/2 = 1,01 cm, SB = π x 1,01² x 1,0/4,2 ≈ 0,76 cm²\n- Rép : donc le patient a une valve qui se rétrécit",
+"Q4": "1.4\n- R inversement proportionnelle à d^4 (cf. document 2)\n- cf. document 3 : capillaire = petit calibre",
+"Q5": "1.5\n- Données : P1 = 16,0 x 10^3 Pa ; P2 = 1,3 x 10^3 Pa ; R = 1,0 x 10^16\n- Dv = |ΔP|/R\n- Dv = (16,0 − 1,3) x 10^3 / 1,0 x 10^16 ≈ 1,5 x 10^-12 m³/s",
+"Q6": "1.6\n- Le débit se répartit : débit artère = somme des débits des capillaires\n- NC = Dv(artère)/Dv(capillaire)\n- NC = 5 x 10^-6 / 1,5 x 10^-12 ≈ 3 x 10^6\n- Rép : d'après le doc 1, accord avec plusieurs millions"
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0 dans les données.", "C2": "Écrit ΔP = ρHg·g·Δz avec renvoi au document.", "C3": "Donne ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²) correctement.", "C2": "Obtient 12,5 x 10^3 Pa, ρ mal recopié, valeur fausse.", "C3": "Divise par 133 et obtient ≈ 94 mmHg."},
+"Q3": {"C1": "Compare vB = 4,2 m/s au seuil de 4 m/s.", "C2": "Compare ≈ 94 mmHg au seuil de 50 mmHg, valeur issue de 1.2.", "C3": "Écrit SB = SA·vA/vB, conservation du débit correcte.", "C4": "Obtient SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Conclusion incomplète, ne reprend pas l'ensemble des critères."},
+"Q4": {"C1": "Écrit R inversement proportionnelle à d^4, correct.", "C2": "Lit le document 3 trop vite, ne cite pas le diamètre."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5 x 10^-12, valeur correcte.", "C3": "Unité m³/s donnée."},
+"Q6": {"C1": "Écrit que le débit artériel est la somme des débits capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3 x 10^6.", "C4": "Écrit accord avec plusieurs millions."}
+},
+"reports_erreur": ["Q2.C3", "Q3.C2"],
+"ajustement": null},
+{"eleve_id": "E021", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1.\n- nous avons la pression constante donc on ne calcule pas la vitesse\n- 13,6×10^3 × 9,81 × Δz ≈ 133 Pa (Δz = 1×10^-3 m, ρ du mercure)",
+"Q2": "2.\n- PA − PB = ½ρ(vA² − vB²)\n- AN : ½ × 1,05×10^3 × (4,2² − 1,0²) ≈ 8,74×10^3 Pa\n- 8,74×10^3 / 133 ≈ 66 mmHg\nDonc on a ≈ 66 mmHg",
+"Q3": "3.\n- Rép : oui, le patient est malade ≈ ok",
+"Q4": "4.\n- R proportionnelle à d\n- le diametre du capillaire est bien plus petit (figure 3)",
+"Q5": "",
+"Q6": "6.\n- le debit de l'artere est grand donc c'est le sang qui va vite\n- NC = Dv(artère)/Dv(capillaire) = 5×10^-6 / 1,5×10^-12 ≈ 3×10^6\nConclusion : c'est un grand nombre."
+},
+"justifications": {
+"Q1": {"C1": "Argument faux sur la pression, Bernoulli absent.", "C2": "Mélange de valeurs et de lettres, sans ΔP = ρHg·g·Δz.", "C3": "Donne ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit ½ρ(vA² − vB²), rapport inversé.", "C2": "Obtient ≈ 8,74×10^3 Pa, valeur correcte.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Aucune démarche, seul un résultat sans comparaison.", "C2": "Aucune démarche, pression non comparée au seuil.", "C3": "Pas d'expression de la conservation du débit.", "C4": "Pas de calcul de la section SB.", "C5": "Répond oui sans bilan des trois critères."},
+"Q4": {"C1": "Écrit R proportionnelle à d, relation fausse.", "C2": "Écrit le diamètre du capillaire bien plus petit, figure 3."},
+"Q5": {},
+"Q6": {"C1": "Argument faux, somme des débits non écrite.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3×10^6.", "C4": "Pas de comparaison au texte, aucune mention de plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E022", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1- Données : Δz = 1×10^-3 m ; ρHg = 13,6×10^3 kg/m³.\nJe calcule avec Bernoulli avec vA = vB = 0.\nJ'utilise ΔP = Δz / (ρHg·g).\nApplication numérique : ΔP ≈ 133 Pa.",
+"Q2": "2- Données : vA = 1,0 m/s ; vB = 4,2 m/s.\nJe calcule PA − PB = ½ρ(vB² − vA²).\nPA − PB = ½ × 1,05×10^3 × (4,2² − 1,0²) ≈ 8,74×10^3 Pa.\nSoit 8,74×10^3 / 133 ≈ 66 mmHg.",
+"Q3": "3- Je regarde la vitesse vB = 4,2 m/s, valeur donnée dans l'énoncé.\nJe vérifie la pression : ≈ 66 > 50 mmHg, c'est bien au-dessus.\nConservation du débit : SA·vA = SB·vB donc SB = SA·vA/vB.\nRayon = dA/2 = 1,01 cm ; SB = π×(1,01)²×1,0/4,2 ≈ 0,76 cm².\nJe conclus : la valve a un problème.",
+"Q4": "4- Je dis que la résistance est plus grande car le capillaire est fin.\nLe diamètre du capillaire est bien plus petit que celui de l'artère (figure 3).",
+"Q5": "5- Données : P1 = 16,0×10^3 Pa ; P2 = 1,3×10^3 Pa ; R = 1,0×10^16.\nJe calcule Dv = |ΔP|/R.\nDv = (16,0 − 1,3)×10^3 / 1,0×10^16 ≈ 1,5×10^-12 m³/s.",
+"Q6": "6- Le débit de l'artère est réparti entre les capillaires : somme de leurs débits.\nDonc NC = Dv(artère)/Dv(capillaire).\nJ'arrondis Dv(capillaire) à 1×10^-12 m³/s.\nNC = 5×10^-6 / 1×10^-12 = 5×10^6 capillaires.\nAccord avec plusieurs millions."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0.", "C2": "Écrit ΔP = Δz/(ρHg·g), rapport inversé.", "C3": "Donne ≈ 133 Pa avec Δz et ρHg."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²).", "C2": "Obtient ≈ 8,74×10^3 Pa, valeur correcte.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Recopie la vitesse 4,2 m/s sans comparer au seuil.", "C2": "Compare ≈ 66 mmHg à 50 mmHg.", "C3": "Écrit SB = SA·vA/vB, conservation correcte.", "C4": "Obtient SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Conclut à un problème de valve, sans bilan des critères."},
+"Q4": {"C1": "Justification incomplète, aucune relation en d^4.", "C2": "Diamètre du capillaire plus petit, figure 3 citée."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5×10^-12, valeur correcte.", "C3": "Unité m³/s écrite."},
+"Q6": {"C1": "Écrit que le débit artériel est la somme des débits capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Arrondit Dv et obtient NC = 5×10^6, pas 3×10^6.", "C4": "Écrit accord avec plusieurs millions."}
+},
+"reports_erreur": [],
+"ajustement": null},
+{"eleve_id": "E023", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "Q1. Bernoulli avec vA = vB = 0 (statique), donc PB − PA = ρHg·g·Δz.\nDonc ΔP = ρHg·g·Δz.\nApplication : 13,6.10^3 × 9,81 × 1×10^-3 ≈ 133 Pa, avec Δz = 1×10^-3 m et ρ du mercure.\nConclusion : ΔP ≈ 133 Pa.",
+"Q2": "Q2. PA − PB = ½ρ(vB² − vA²).\nPA − PB = ½ × 1,05×10^3 × (4,4² − 1,0²) ≈ 9,6×10^3 Pa.\nConclusion : 9,6×10^3 / 133 ≈ 72 mmHg.",
+"Q3": "Q3. La vitesse est bonne, c'est évident.\nCritère de pression vérifié (≈ 72 > 50 mmHg), donc ok.\nConservation du débit : SB = SA·vA/vB.\nAvec rayon dA/2 = 1,01 cm, SB ≈ 0,76 cm².\nConclusion : Les trois critères sont vérifiés : rétrécissement serré.",
+"Q4": "Q4. R est inversement proportionnelle à d^4. Le diamètre du capillaire est bien plus petit que celui de l'artère ou de la veine (figure 3), donc R est beaucoup plus grande.",
+"Q5": "Q5. Dv = |ΔP|/R, soit Dv = (16,0 − 1,3)×10^3 / 1,0×10^16 ≈ 1,5×10^-12 m³/s.",
+"Q6": "Q6. Le débit de l'artère est la somme des débits des capillaires.\nNC = Dv(artère)/Dv(capillaire) = 5×10^-6 / 1,5×10^-12 ≈ 3×10^6.\nConclusion : NC est en accord avec « plusieurs millions »."
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0.", "C2": "Écrit ΔP = ρHg·g·Δz.", "C3": "Obtient ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²).", "C2": "Obtient 9,6×10^3 Pa, vB recopié faux.", "C3": "Divise par 133, obtient ≈ 72 mmHg."},
+"Q3": {"C1": "Affirme que la vitesse est bonne, sans chiffres ni comparaison.", "C2": "Compare ≈ 72 mmHg à 50, valeur issue du Q2.", "C3": "Écrit SB = SA·vA/vB, conservation correcte.", "C4": "Obtient SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Conclut que les trois critères sont vérifiés."},
+"Q4": {"C1": "Écrit R inversement proportionnelle à d^4.", "C2": "Diamètre du capillaire bien plus petit, figure 3 citée."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5×10^-12.", "C3": "Unité m³/s écrite."},
+"Q6": {"C1": "Écrit que le débit artériel est la somme des débits capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3×10^6.", "C4": "Écrit accord avec plusieurs millions."}
+},
+"reports_erreur": ["Q2.C3", "Q3.C2"],
+"ajustement": null},
+{"eleve_id": "E024", "exercice_id": "des-ecoulements-sanguins",
+"reponses": {
+"Q1": "1. Q1 Calcul de ΔP entre A et B\nOn sait que Bernoulli avec vA = vB = 0\nΔP = ρHg·g·Δz\n13,6×10^3 × 9,81 × 1×10^-3\n≈ 133 Pa (Δz = 1×10^-3 m, ρ du mercure)",
+"Q2": "2. Q2 Déterminer PA − PB\nOn a PA − PB = ½ρ(vB² − vA²)\n½ × 1,05×10^3 × (4,2² − 1,0²)\n≈ 8,74×10^3 Pa\n8,74×10^3 / 133\n≈ 66 mmHg",
+"Q3": "3. Q3 Justifier le rétrécissement\nOn sait que Critère de vitesse vérifié (4,2 > 4 m/s)\nOn a Critère de pression vérifié (≈ 66 > 50 mmHg)\nConservation du débit : SB = SA·vA/vB\nSB ≈ 0,76 cm² (rayon dA/2 = 1,01 cm)",
+"Q4": "4. Q4 R proportionnelle à d\nDiamètre du capillaire bien plus petit (figure 3)",
+"Q5": "5. Q5 Débit\nDv = |ΔP|/R\nDv = (16,0 − 1,3)×10^3 / 1,0×10^16\n≈ 1,5×10^-12 m³/s",
+"Q6": "6. Q6 Nombre de capillaires\nOn a débit artère = somme des débits des capillaires\nNC = Dv(artère)/Dv(capillaire)\n5×10^-6 / 1,5×10^-12\nNC ≈ 3×10^6"
+},
+"justifications": {
+"Q1": {"C1": "Écrit Bernoulli avec vA = vB = 0.", "C2": "Écrit ΔP = ρHg·g·Δz.", "C3": "Obtient ≈ 133 Pa avec Δz et ρ du mercure."},
+"Q2": {"C1": "Écrit PA − PB = ½ρ(vB² − vA²).", "C2": "Obtient ≈ 8,74×10^3 Pa.", "C3": "Divise par 133 et obtient ≈ 66 mmHg."},
+"Q3": {"C1": "Compare la vitesse 4,2 m/s au seuil de 4 m/s.", "C2": "Compare ≈ 66 mmHg au seuil de 50 mmHg.", "C3": "Écrit SB = SA·vA/vB.", "C4": "Obtient SB ≈ 0,76 cm² avec rayon dA/2.", "C5": "Pas de conclusion ni de commentaire final."},
+"Q4": {"C1": "Écrit R proportionnelle à d, relation fausse.", "C2": "Cite diamètre du capillaire bien plus petit, figure 3."},
+"Q5": {"C1": "Écrit Dv = |ΔP|/R.", "C2": "Obtient ≈ 1,5×10^-12.", "C3": "Unité m³/s écrite."},
+"Q6": {"C1": "Écrit débit artériel somme des débits capillaires.", "C2": "Écrit NC = Dv(artère)/Dv(capillaire).", "C3": "Obtient NC ≈ 3×10^6.", "C4": "Pas de comparaison au texte, sans accord écrit."}
+},
+"reports_erreur": [],
+"ajustement": null}
+]
