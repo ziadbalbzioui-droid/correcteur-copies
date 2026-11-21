@@ -1,0 +1,250 @@
+{
+ "id": "lancer-de-marteau",
+ "titre": "Lancer de marteau",
+ "source": "Labolycée — Bac 2026 Centres étrangers 1 J2 (sujet SI, partie sciences physiques), exercice B",
+ "discipline": "physique",
+ "theme": "2e loi de Newton ; mouvement circulaire ; repère de Frenet",
+ "points_total": 5.0,
+ "contexte": "Chronophotographie d'un lancer de marteau à 30 images par seconde (figure 1). Échelle : 6,4 cm sur la figure représentent 2,5 m ; la distance entre les positions 49 et 50 mesure 2,5 cm sur la figure. Marteau de masse m = 4,00 kg, g = 9,81 m·s−2. Accélération dans le repère de Frenet (uT, uN). Première phase : mouvement circulaire non uniforme (vitesse croissante) ; plusieurs schémas proposés du vecteur accélération (le schéma 2 a une composante tangentielle positive et une composante normale vers le centre). Pour Q5 à Q7 : seule force la tension du fil, mouvement circulaire uniforme juste avant le lâcher, rayon R = 2,0 m.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "En mesurant sur la figure 1, montrer que la distance parcourue entre les positions 49 et 50 est d'environ 1,0 m.",
+   "corrige": "d = 2,5 cm × 2,5 m/6,4 cm ≈ 0,98 m ≈ 1,0 m.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Utilisation de l'échelle (proportionnalité)."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "d ≈ 1,0 m."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Inverse l'échelle et trouve 6,4 m."
+    },
+    {
+     "critere": "C2",
+     "desc": "Donne 2,5 m sans conversion."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Sachant que la chronophotographie est à 30 images par seconde, en déduire que la vitesse au moment du lâcher est d'environ 30 m·s−1.",
+   "corrige": "Δt = 1/30 s entre deux images : v = d/Δt = 1,0 × 30 = 30 m·s−1.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Δt = 1/30 s."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "v ≈ 30 m·s−1."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Prend Δt = 30 s."
+    },
+    {
+     "critere": "C2",
+     "desc": "Calcule d × Δt."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Rappeler les coordonnées du vecteur accélération dans le repère de Frenet pour un mouvement circulaire.",
+   "corrige": "a = (dv/dt)·uT + (v²/R)·uN.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Composante tangentielle dv/dt."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "Composante normale v²/R."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Composante normale v/R."
+    },
+    {
+     "critere": "C1",
+     "desc": "Composante tangentielle nulle dans tous les cas."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Pour la première phase (mouvement circulaire non uniforme), indiquer en justifiant quel schéma correspond à la situation.",
+   "corrige": "La vitesse augmente : dv/dt > 0, donc a a une composante positive selon uT en plus de la composante normale v²/R : schéma 2.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Vitesse croissante : dv/dt > 0."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "Schéma 2 (composantes tangentielle positive et normale vers le centre)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Choisit un schéma où a est uniquement centripète."
+    },
+    {
+     "critere": "C1",
+     "desc": "Dit dv/dt = 0."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "À l'aide de la deuxième loi de Newton, montrer que la norme de la tension du fil vaut T = m·v²/R.",
+   "corrige": "Système {marteau}, référentiel terrestre galiléen, seule force la tension T : T = m·a ; mouvement circulaire uniforme : a = (v²/R) uN, donc T = m·v²/R.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Système, référentiel galiléen, seule force la tension."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "expression",
+     "attendu": "T = m·a."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "a = v²/R (uniforme) d'où T = m v²/R."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Écrit T = m·v/R."
+    },
+    {
+     "critere": "C2",
+     "desc": "Ajoute le poids malgré la consigne."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q6",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "En déduire que T vaut environ 1,8×10^3 N au lâcher. Vérifier qu'il est pertinent de négliger le poids.",
+   "corrige": "T = 4,00 × 30²/2,0 = 1,8×10^3 N ; P = 4,00 × 9,81 = 39 N ; T/P ≈ 46 : le poids est négligeable.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "T ≈ 1,8×10^3 N."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "P ≈ 39 N."
+    },
+    {
+     "id": "C3",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "T/P ≈ 46 : poids négligeable."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Oublie le carré de la vitesse."
+    },
+    {
+     "critere": "C3",
+     "desc": "Compare sans conclure."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q7",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Déterminer la masse d'un objet dont le poids vaudrait 1,8×10^3 N et commenter.",
+   "corrige": "m = P/g = 1,8×10^3/9,81 ≈ 1,8×10^2 kg : le marteau « pèse » comme un objet de 180 kg au bout du fil : performance sportive remarquable.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "calcul",
+     "attendu": "m ≈ 1,8×10^2 kg."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "conclusion",
+     "attendu": "Commentaire sur l'effort considérable du lanceur."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Calcule P × g."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  }
+ ]
+}

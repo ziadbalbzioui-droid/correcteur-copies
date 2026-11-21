@@ -1,0 +1,192 @@
+{
+ "id": "une-histoire-de-briques",
+ "titre": "Une histoire de briques",
+ "source": "Labolycée — Bac 2026 Centres étrangers 1 J2 (sujet SI, partie sciences physiques), exercice A",
+ "discipline": "physique",
+ "theme": "Thermodynamique ; transferts thermiques",
+ "points_total": 5.0,
+ "contexte": "Résistance thermique d'une paroi : Rth = e/(λ·A) (Rth en K·W−1, λ conductivité en W·m−1·K−1, e épaisseur en m, A aire en m²). Conductivités : béton 1,5 ; brique 0,69 W·m−1·K−1. Mur en brique : A = 7,50 m², e = 0,20 m. Flux thermique à travers une paroi : φ = (Tint − Text)/Rth. Jour d'hiver : paroi intérieure Tint = 19 °C, paroi extérieure Text = 3,0 °C.",
+ "questions": [
+  {
+   "id": "Q1",
+   "points": 1.0,
+   "textuel": true,
+   "enonce": "Montrer que la résistance thermique d'un mur en brique d'aire 7,50 m² et d'épaisseur 0,20 m vaut environ 3,9×10^−2 K·W−1.",
+   "corrige": "Rth = e/(λA) = 0,20/(0,69 × 7,50) = 3,9×10^−2 K·W−1.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "Utilisation de Rth = e/(λ·A) avec λ de la brique."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "Rth ≈ 3,9×10^−2 K·W−1."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "Utilise λ du béton et trouve 1,8×10^−2."
+    },
+    {
+     "critere": "C2",
+     "desc": "Calcule λ·A/e."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q2",
+   "points": 0.5,
+   "textuel": true,
+   "enonce": "Rappeler les deux autres modes de transfert thermique (autres que la conduction).",
+   "corrige": "Convection et rayonnement.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Convection."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Rayonnement."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "Cite « évaporation » à la place du rayonnement."
+    },
+    {
+     "critere": "C1",
+     "desc": "Cite « isolation »."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q3",
+   "points": 0.75,
+   "textuel": true,
+   "enonce": "Prévoir le sens du transfert thermique un jour d'hiver (Tint = 19 °C, Text = 3,0 °C).",
+   "corrige": "Le transfert thermique se fait spontanément du corps chaud vers le corps froid : de l'intérieur vers l'extérieur.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.25,
+     "nature": "connaissance",
+     "attendu": "Transfert spontané du chaud vers le froid."
+    },
+    {
+     "id": "C2",
+     "points": 0.5,
+     "nature": "conclusion",
+     "attendu": "De l'intérieur vers l'extérieur."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C2",
+     "desc": "De l'extérieur (froid) vers l'intérieur."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q4",
+   "points": 1.25,
+   "textuel": true,
+   "enonce": "Montrer que le flux thermique vaut environ 4,1×10^2 W pour le mur en brique.",
+   "corrige": "φ = (Tint − Text)/Rth = (19 − 3,0)/3,9×10^−2 = 4,1×10^2 W.",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "φ = (Tint − Text)/Rth."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Écart de température de 16 K (pas de conversion nécessaire)."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "φ ≈ 4,1×10^2 W."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C3",
+     "desc": "Multiplie par Rth et trouve 0,62 W."
+    },
+    {
+     "critere": "C2",
+     "desc": "Convertit une seule température en kelvin."
+    }
+   ],
+   "tolerances": [],
+   "alternatives": []
+  },
+  {
+   "id": "Q5",
+   "points": 1.5,
+   "textuel": true,
+   "enonce": "Calculer l'épaisseur d'un mur en béton de même aire ayant la même résistance thermique que le mur en brique.",
+   "corrige": "e = Rth·λbéton·A = 3,9×10^−2 × 1,5 × 7,50 ≈ 0,43 m (43 cm).",
+   "criteres": [
+    {
+     "id": "C1",
+     "points": 0.5,
+     "nature": "expression",
+     "attendu": "e = Rth·λ·A."
+    },
+    {
+     "id": "C2",
+     "points": 0.25,
+     "nature": "raisonnement",
+     "attendu": "Utilisation de λ du béton et du même Rth."
+    },
+    {
+     "id": "C3",
+     "points": 0.5,
+     "nature": "calcul",
+     "attendu": "e ≈ 0,43 m."
+    },
+    {
+     "id": "C4",
+     "points": 0.25,
+     "nature": "unite",
+     "attendu": "Unité (m ou cm)."
+    }
+   ],
+   "erreurs": [
+    {
+     "critere": "C1",
+     "desc": "e = Rth/(λ·A)."
+    },
+    {
+     "critere": "C2",
+     "desc": "Utilise λ de la brique et retrouve 0,20 m."
+    }
+   ],
+   "tolerances": [
+    "0,44 m accepté avec la valeur arrondie de Rth."
+   ],
+   "alternatives": []
+  }
+ ]
+}
