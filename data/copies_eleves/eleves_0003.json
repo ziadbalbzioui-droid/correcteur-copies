@@ -1,0 +1,209 @@
+[
+{"eleve_id": "E001", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "1- On sait que les trois modes sont la conduction, la convection et le rayonnement.",
+"Q2": "2- On a 20 °C\nLe transfert se fait du chaud vers le froid jusqu'à l'équilibre thermique",
+"Q3": "3- On sait que Rth = e/(S×λ) avec S la surface d'échange\nOn a ST = 0,24 + 0,24 + 0,24 + 0,16 + 0,16 = 1,04 m²\nRth = 8,0/(1,04×0,17) ≈ 45 °C/W",
+"Q4": "4- On sait que la puissance doit valoir 130 W puisque c'est ce qu'on demande, donc on pose Pth = Δθ/Rth\nOn a Pth = 6/0,046 ≈ 130 W",
+"Q5": "5- On a 30 W < 130 W\nDonc la température baisse",
+"Q6": "6- On a PS reçue du Soleil (rayonnement)\nPuissance perdue vers l'air ambiant par les parois",
+"Q7": "7- On a τ = m·c·Rth = 100×3930×0,046 ≈ 1,8×104",
+"Q8": "8- Limite de l'exponentielle nulle quand t tend vers l'infini\nOn a θf = 20 + 30/0,046 ≈ 672 °C",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Cite conduction, convection et rayonnement, les trois modes attendus."},
+"Q2": {"C1": "Donne 20 °C comme température de l'air ambiant.", "C2": "Décrit le transfert du chaud vers le froid jusqu'à l'équilibre."},
+"Q3": {"C1": "Écrit une formule générale de cours, sans l'appliquer à l'aquarium.", "C2": "Calcule ST = 1,04 m² à partir des dimensions.", "C3": "Calcule Rth ≈ 45 °C/W en gardant l'épaisseur en mm."},
+"Q4": {"C1": "Justification circulaire : suppose 130 W, qui est le résultat demandé.", "C2": "Calcule Pth = 6/0,046 ≈ 130 W."},
+"Q5": {"C1": "Compare 30 W à 130 W.", "C2": "Conclut que la température baisse."},
+"Q6": {"C1": "Identifie PS reçue du Soleil par rayonnement.", "C2": "Identifie la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Calcule τ ≈ 1,8×104 avec m, c et Rth.", "C2": "Ne donne pas d'unité pour τ."},
+"Q8": {"C1": "Invoque la limite de l'exponentielle nulle.", "C2": "Calcule 20 + 30/0,046, division au lieu de produit."},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": "Erreur e en mm (Q3.C3) non reportée en Q4-Q5 : le report rendrait impossible le critère VALIDÉ Q5.C2."},
+
+{"eleve_id": "E002", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "1. Conduction, convection et rayonnement",
+"Q2": "2. d'après le doc 1 : 20 °C\nLe chaud va vers le froid jusqu'à l'équilibre thermique",
+"Q3": "3. Données : L = 0,60 m ; P = 0,40 m ; H = 0,40 m\nSurface : 4 parois latérales + couvercle, sans le fond\nST = 0,60×0,40×2 + 0,40×0,40×2 + 0,60×0,40 = 1,04 m²\nRth = e·ST/λ = 8,0×10-3×1,04/0,17 ≈ 4,9×10-2 °C/W",
+"Q4": "4. Données : Δθ = 26 − 20 = 6 °C\nRégime permanent : puissance de chauffage = flux perdu\nPth = 6/0,049 ≈ 122 W",
+"Q5": "5. Données : PS = 30 W",
+"Q6": "6. d'après le doc 2 : PS reçue du Soleil (rayonnement)\nPuissance perdue vers l'air ambiant à travers les parois",
+"Q7": "7. Données : m = 100 kg ; c = 3930 ; Rth = 0,049\nτ = m·c·Rth = 100×3930×0,049 ≈ 1,9×104",
+"Q8": "",
+"Q9": "9. Données : θ0 = 36 °C\nFaisable : 21 °C est « proche » de 24 °C\nSoleil seul insuffisant sur une journée mais on s'en approche"
+},
+"justifications": {
+"Q1": {"C1": "Donne les trois modes : conduction, convection, rayonnement."},
+"Q2": {"C1": "Donne 20 °C, température de l'air, d'après le doc 1.", "C2": "Décrit le transfert du chaud vers le froid jusqu'à l'équilibre."},
+"Q3": {"C1": "Pose la surface : quatre parois et couvercle, sans fond.", "C2": "Calcule ST = 1,04 m² correctement.", "C3": "Écrit Rth = e·ST/λ, expression fausse : 4,9×10-2 °C/W."},
+"Q4": {"C1": "Énonce que la puissance de chauffage égale le flux perdu, en régime permanent.", "C2": "Calcule 6/0,049 ≈ 122 W avec son Rth faux."},
+"Q5": {"C1": "Donne seulement PS = 30 W, sans comparaison.", "C2": "Aucune conclusion écrite sur l'évolution de la température."},
+"Q6": {"C1": "Cite PS reçue du Soleil par rayonnement, d'après le doc 2.", "C2": "Cite la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Calcule τ ≈ 1,9×104 avec son Rth faux.", "C2": "Donne le résultat sans unité."},
+"Q8": {},
+"Q9": {"C1": "Conclut à la faisabilité car 21 °C est proche de 24 °C.", "C2": "Ne donne ni durée ni argument sur τ ; θ0 recopié à 36 °C.", "C3": "Affirme que le Soleil seul est insuffisant sur une journée."}
+},
+"reports_erreur": ["Q4.C2", "Q7.C1"],
+"ajustement": null},
+
+{"eleve_id": "E003", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "- évaporassion\n- isolassion",
+"Q2": "",
+"Q3": "- or la résistance dépend de la section, de l'épaisseur e et de la conductivité λ\n- ST = 0,40 m²\n- d'où Rth = 8,0/(0,40×0,17) soit ≈ 118 °C/W",
+"Q4": "- Φ = Δθ/Rth d'après le cours\n- Δθ = 26 °C\n- Pth = 26/0,046 soit ≈ 565 W",
+"Q5": "- 30 W < 565 W\n- soit la température monte",
+"Q6": "- reçue : PS du Soleil (rayonnement)\n- or puissance perdue vers l'air ambiant à travers les parois",
+"Q7": "- or τ = 100×3930/0,046 ≈ 8,5×106",
+"Q8": "- θf ≈ 21 °C car c'est la valeur à trouver",
+"Q9": "- 24 °C atteint au bout de ≈ 3 h"
+},
+"justifications": {
+"Q1": {"C1": "Cite évaporation et isolation, réponses erronées."},
+"Q2": {},
+"Q3": {"C1": "Récite une règle de cours sans décrire la surface de l'aquarium.", "C2": "Recopie 0,40 m² depuis l'énoncé, ST faux.", "C3": "Rth ≈ 118 °C/W : épaisseur laissée en mm."},
+"Q4": {"C1": "Cite la loi de Fourier sans l'appliquer à la situation.", "C2": "Utilise Δθ = 26 °C au lieu de 6 °C."},
+"Q5": {"C1": "Compare 30 W à 565 W, valeur de son calcul (report).", "C2": "Conclut que la température monte, sans référence à la valeur demandée."},
+"Q6": {"C1": "Cite PS reçue du Soleil par rayonnement.", "C2": "Cite la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Divise par Rth au lieu de multiplier : τ ≈ 8,5×106.", "C2": "Donne τ sans unité."},
+"Q8": {"C1": "Justifie θf par le résultat à démontrer, raisonnement circulaire.", "C2": "Donne θf ≈ 21 °C, valeur attendue."},
+"Q9": {"C1": "Donne seulement une réponse, sans conclusion sur 24 °C.", "C2": "Donne une durée d'environ 3 h avant 24 °C.", "C3": "Ne conclut pas sur l'insuffisance du Soleil seul."}
+},
+"reports_erreur": ["Q5.C1"],
+"ajustement": "Erreur e en mm (Q3.C3) non reportée sur Q4-Q8 : sinon Q8.C2 (θf ≈ 21 °C) deviendrait impossible."},
+
+{"eleve_id": "E004", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "Question 1 : Conduction, convection et rayonnement.",
+"Q2": "Question 2 : Données : air à 20 °C\nLe transfert va du chaud vers le froid jusqu'à l'équilibre thermique ⇒ l'eau tend vers 20 °C",
+"Q3": "Question 3 : Données : L = 0,60 m ; P = 0,40 m ; H = 0,40 m ; e = 8,0 mm\nSurface : 4 parois latérales + couvercle, sans le fond ⇒ ST = 1,04 m²\nRth = e/(ST.λ) = 8,0/(1,04×0,17) ≈ 45 °C/W",
+"Q4": "Question 4 : Puissance de chauffage = flux perdu (régime permanent) ⇒ Pth = Δθ/Rth\nPth = 6/0,046 ≈ 130 W",
+"Q5": "Question 5 : ⇒ La température baisse.",
+"Q6": "Question 6 : PS reçue du Soleil (rayonnement)\nPuissance perdue vers l'air ambiant à travers les parois",
+"Q7": "Question 7 : τ = m.c.Rth = 100×3930×0,046 ≈ 1,8.10^4 min",
+"Q8": "Question 8 : limite de l'exponentielle nulle quand t → ∞ ⇒ θf = θair + Rth·PS = 20 + 0,046×30 ≈ 21 °C",
+"Q9": "Question 9 : θf ≈ 21 °C < 24 °C ⇒ sortie de l'intervalle à terme\nDonnées : θ0 = 28 °C ⇒ Soleil seul insuffisant sur une journée"
+},
+"justifications": {
+"Q1": {"C1": "Cite conduction, convection et rayonnement, les trois modes."},
+"Q2": {"C1": "Donne 20 °C comme température de l'air.", "C2": "Décrit le transfert du chaud vers le froid jusqu'à équilibre."},
+"Q3": {"C1": "Décrit les faces : quatre parois et couvercle, sans fond.", "C2": "Donne ST = 1,04 m², correct.", "C3": "Rth ≈ 45 °C/W : épaisseur gardée en mm."},
+"Q4": {"C1": "Affirme puissance de chauffage égale au flux perdu, en régime permanent.", "C2": "Calcule Pth = 6/0,046 ≈ 130 W."},
+"Q5": {"C1": "Ne donne que le résultat, aucune comparaison écrite.", "C2": "Conclut que la température baisse."},
+"Q6": {"C1": "Cite PS reçue du Soleil par rayonnement.", "C2": "Cite la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Donne τ ≈ 1,8×104 avec m, c et Rth.", "C2": "Écrit l'unité min, conversion oubliée."},
+"Q8": {"C1": "Invoque la limite de l'exponentielle nulle.", "C2": "Donne θf ≈ 21 °C."},
+"Q9": {"C1": "Écrit θf ≈ 21 °C < 24 °C, sortie de l'intervalle.", "C2": "Ne donne aucune durée ; θ0 recopié à 28 °C.", "C3": "Conclut que le Soleil seul est insuffisant sur une journée."}
+},
+"reports_erreur": [],
+"ajustement": "Erreur e en mm (Q3.C3) non reportée : sinon Q5.C2 (température baisse) deviendrait impossible."},
+
+{"eleve_id": "E005", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "1) ~~Évaporation~~ Conduction, convection et rayonnement.",
+"Q2": "2) 20 °C => température de l'air ~~l'eau refroidit à 0~~ Transfert du chaud vers le froid jusqu'à l'équilibre thermique",
+"Q3": "3) ~~ST ≈ 1,2 m²~~ ST ≈ 1,04 m²\nRth ≈ 4,5×10^-2 °C/W",
+"Q4": "4) ~~Pth = Δθ × Rth~~ Température stable => Pth = 6/0,046 ≈ 130 W",
+"Q5": "5) 30 W < 130 W => La température baisse",
+"Q6": "6) PS reçue du Soleil (rayonnement)\nPuissance perdue vers l'air ambiant à travers les parois",
+"Q7": "7) τ ≈ ~~1,8×10^3~~ 1,8×10^4 s",
+"Q8": "8) t → ∞ => limite de l'exponentielle nulle => θf ≈ 21 °C",
+"Q9": "9) Durée avant 24 °C : t ≈ 1,0×10^4 s ≈ 3 h => Soleil seul insuffisant sur une journée"
+},
+"justifications": {
+"Q1": {"C1": "Donne les trois modes après avoir barré évaporation."},
+"Q2": {"C1": "Écrit 20 °C comme température de l'air.", "C2": "Décrit le transfert du chaud vers le froid jusqu'à équilibre."},
+"Q3": {"C1": "Donne seulement le résultat, sans décrire les faces.", "C2": "Donne ST ≈ 1,04 m² après une valeur barrée.", "C3": "Donne Rth ≈ 4,5×10^-2 °C/W sans démarche écrite."},
+"Q4": {"C1": "Justifie par température stable, argument essentiel incomplet.", "C2": "Calcule Pth = 6/0,046 ≈ 130 W."},
+"Q5": {"C1": "Écrit 30 W < 130 W.", "C2": "Conclut que la température baisse."},
+"Q6": {"C1": "Cite PS reçue du Soleil par rayonnement.", "C2": "Cite la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Donne τ ≈ 1,8×10^4 après avoir barré une valeur.", "C2": "Donne l'unité s."},
+"Q8": {"C1": "Invoque la limite de l'exponentielle nulle.", "C2": "Donne θf ≈ 21 °C."},
+"Q9": {"C1": "Justification incomplète : pas d'écart chiffré avec la limite basse.", "C2": "Donne t ≈ 1,0×10^4 s, soit environ 3 h.", "C3": "Conclut que le Soleil seul est insuffisant sur une journée."}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E006", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "Q1. Conduction, convection et rayonnement.",
+"Q2": "Q2. Données : eau à 26 °C\nLa température la plus basse est 0 °C.",
+"Q3": "Q3. Rth = 0,05 °C/W",
+"Q4": "Q4. Le soleil chauffe l'eau donc peu de chauffage.\nDonnées : Δθ = 6 °C ; Rth = 0,05 °C/W\nPth = Δθ × Rth = 6 × 0,05 = 0,3 W",
+"Q5": "Q5. La température augmente grâce au Soleil.",
+"Q6": "",
+"Q7": "",
+"Q8": "",
+"Q9": ""
+},
+"justifications": {
+"Q1": {"C1": "Donne conduction, convection et rayonnement, correct."},
+"Q2": {"C1": "Répond 0 °C, valeur fausse.", "C2": "Passe directement à la conclusion sans l'équilibre thermique."},
+"Q3": {"C1": "Ne donne qu'un résultat, sans décrire la surface.", "C2": "Ne donne pas ST, seulement une valeur de Rth.", "C3": "Donne Rth = 0,05 °C/W sans démarche."},
+"Q4": {"C1": "Invoque un argument sans rapport avec le chauffage.", "C2": "Calcule Δθ × Rth = 0,3 W."},
+"Q5": {"C1": "Ne compare pas la puissance du Soleil à celle du chauffage.", "C2": "Affirme que la température augmente grâce au Soleil."},
+"Q6": {},
+"Q7": {},
+"Q8": {},
+"Q9": {}
+},
+"reports_erreur": [],
+"ajustement": null},
+
+{"eleve_id": "E007", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "1- Quels sont les modes de transfert thermique ?\nConduction, convection et rayonnement",
+"Q2": "2- Température la plus basse sans chauffage ?\nJ'utilise air a 20 °C\nLe chaud va vers le froid jusqu'a l'equilibre thermique",
+"Q3": "3- Résistance thermique totale ?\nJe calcule ST = 0,60 x 0,40 = 0,24 m2\nRth = 8,0×10-3/(0,24 x 0,17) ≈ 2,0×10-1 °C/W",
+"Q4": "4- Puissance de chauffage pour 26 °C ?\nRegime permanent : puissance de chauffage = flux perdu\nPth = 6/0,20 ≈ 30 W",
+"Q5": "5- PS = 30 W\nLa temperature augmente grace au Soleil",
+"Q6": "6- Bilan des puissances\nPS recue du Soleil (rayonnement)\nPuissance perdue vers l'air ambiant a travers les parois",
+"Q7": "7- Temps caracteristique ?\nJ'utilise tau = m x c x Rth = 100 x 3930 x 0,20 ≈ 7,9×104 s",
+"Q8": "8- Je repete : θf a demontrer\nJe calcule θf = 20 + 30/0,20 = 170 °C",
+"Q9": "9- Temps pour atteindre 24 °C ?\nJ'utilise tau = 7,9×104 s, la montee est lente\nSoleil seul insuffisant sur une journee"
+},
+"justifications": {
+"Q1": {"C1": "Recopie la question puis donne les trois modes."},
+"Q2": {"C1": "Donne 20 °C comme température de l'air.", "C2": "Écrit le transfert du chaud vers le froid jusqu'à l'équilibre."},
+"Q3": {"C1": "Ne compte que le couvercle : L×P = 0,24 m².", "C2": "Donne ST = 0,24 m², expression fausse.", "C3": "Calcule Rth avec ST faux : 2,0×10-1 °C/W (report)."},
+"Q4": {"C1": "Énonce puissance de chauffage égale au flux perdu, régime permanent.", "C2": "Calcule 6/0,20 ≈ 30 W, Rth reporté."},
+"Q5": {"C1": "Affirme sans comparaison ni justification ; PS = 30 W seulement.", "C2": "Dit que la température augmente grâce au Soleil."},
+"Q6": {"C1": "Donne PS reçue du Soleil par rayonnement.", "C2": "Donne la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Calcule τ ≈ 7,9×104 avec Rth reporté.", "C2": "Donne l'unité s."},
+"Q8": {"C1": "Reprend le résultat à démontrer, raisonnement circulaire.", "C2": "Calcule 20 + 30/0,20 = 170 °C, division au lieu de produit."},
+"Q9": {"C1": "Non écrit : avec θf ≈ 170 °C, la phrase deviendrait fausse.", "C2": "Utilise τ = 7,9×104 s pour argumenter la lenteur.", "C3": "Conclut que le Soleil seul est insuffisant sur une journée."}
+},
+"reports_erreur": ["Q3.C3", "Q4.C2", "Q7.C1", "Q9.C2"],
+"ajustement": "Q9.C1 omis : avec le report θf ≈ 170 °C, la phrase « θf < 24 °C » deviendrait fausse."},
+
+{"eleve_id": "E008", "exercice_id": "au-bonheur-des-hippocampes",
+"reponses": {
+"Q1": "1.1 Conduction, convection et rayonnement.",
+"Q2": "1.2 Données : θair = 20 °C\nTransfert du chaud vers le froid jusqu'à l'équilibre thermique, soit 20 °C",
+"Q3": "1.3 Données : e = 8,0×10^-3 m ; λ = 0,17\nST = 1,04 m²\nAN : Rth = e/(ST×λ) = 8,0×10^-3/(1,04×0,17) ≈ 4,5×10^-3 °C/W",
+"Q4": "1.4 Puissance de chauffage = flux perdu (régime permanent)\nAN : Pth = 6/4,5×10^-3 ≈ 1,3×10^3 W",
+"Q5": "1.5 AN : 30 W < 1,3×10^3 W\nLa température baisse",
+"Q6": "1.6 Les transferts se font par conduction et convection dans l'eau\nPuissance perdue vers l'air ambiant à travers les parois",
+"Q7": "1.7 τ = m·c·Rth\nAN : τ = 100×3930×4,5×10^-3 ≈ 1,8×10^3 s",
+"Q8": "1.8 t → ∞ : limite de l'exponentielle nulle\nAN : θf = 20 + 4,5×10^-3×30 ≈ 20,1 °C",
+"Q9": "1.9 θf = 20,1 °C < 24 °C : sortie de l'intervalle à terme\nAN : 24 − 20,1 = 3,9×10^-1 °C"
+},
+"justifications": {
+"Q1": {"C1": "Donne les trois modes : conduction, convection, rayonnement."},
+"Q2": {"C1": "Écrit θair = 20 °C dans les données.", "C2": "Décrit le transfert du chaud vers le froid jusqu'à l'équilibre."},
+"Q3": {"C1": "Donne ST sans décrire la surface, étape logique manquante.", "C2": "Donne ST = 1,04 m², correct.", "C3": "Calcule Rth ≈ 4,5×10^-3 : erreur de puissance de 10."},
+"Q4": {"C1": "Énonce puissance de chauffage égale au flux perdu, en régime permanent.", "C2": "Calcule 6/4,5×10^-3 ≈ 1,3×10^3 W (report de Rth)."},
+"Q5": {"C1": "Compare 30 W à 1,3×10^3 W (report).", "C2": "Conclut que la température baisse."},
+"Q6": {"C1": "Cite conduction et convection, réponse de cours hors sujet.", "C2": "Cite la puissance perdue vers l'air à travers les parois."},
+"Q7": {"C1": "Calcule τ ≈ 1,8×10^3 (report de Rth).", "C2": "Écrit l'unité s."},
+"Q8": {"C1": "Invoque la limite de l'exponentielle nulle.", "C2": "Calcule θf ≈ 20,1 °C (report de Rth)."},
+"Q9": {"C1": "Écrit θf ≈ 20,1 °C < 24 °C, sortie de l'intervalle.", "C2": "Calcul 24 − 20,1 avec une mauvaise puissance de 10, sans durée.", "C3": "Aucune conclusion sur le Soleil seul."}
+},
+"reports_erreur": ["Q4.C2", "Q5.C1", "Q7.C1", "Q8.C2", "Q9.C1"],
+"ajustement": null}
+]
