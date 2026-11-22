@@ -26,9 +26,11 @@ import pipeline as P  # noqa: E402
 COMMUN = dict(dtype="half", tensor_parallel_size=2, max_model_len=12288, gpu_memory_utilization=0.92,
               limit_mm_per_prompt={"image": 0, "video": 0})
 MODELS = {  # tous en 4 bits (AWQ/GPTQ), seuls formats utilisables sur T4 (pas de bf16, FP8 ni NVFP4)
-    "qwen36_a3b": dict(llm=dict(model="palmfuture/Qwen3.6-35B-A3B-GPTQ-Int4", enforce_eager=True, **COMMUN),
+    "qwen36_a3b": dict(llm=dict(COMMUN, model="palmfuture/Qwen3.6-35B-A3B-GPTQ-Int4", enforce_eager=True,
+                                gpu_memory_utilization=0.97, max_model_len=8192, max_num_seqs=16,
+                                max_num_batched_tokens=2048),  # 24 Go de poids sur 2×15 Go : peu de marge
                        chat_kwargs={"enable_thinking": False}),          # MoE 35B, 3B actifs : rapide
-    "qwen36_27b": dict(llm=dict(model="QuantTrio/Qwen3.6-27B-AWQ", **COMMUN),
+    "qwen36_27b": dict(llm=dict(COMMUN, model="QuantTrio/Qwen3.6-27B-AWQ", max_num_seqs=48),  # cache « Mamba » limité
                        chat_kwargs={"enable_thinking": False}),          # dense 27B : meilleur ?, plus lent
     "gemma4_a4b": dict(llm=dict(model="cyankiwi/gemma-4-26B-A4B-it-AWQ-4bit", **COMMUN),
                        chat_kwargs=None, attention="FLEX_ATTENTION"),    # Triton : mémoire partagée du T4 insuffisante
