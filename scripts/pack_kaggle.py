@@ -15,7 +15,7 @@ def main():
     dist.mkdir(exist_ok=True)
     out = dist / "correcteur-data.zip"
     files = []
-    for pattern in ("data/exercices/*.json", "data/copies_claude/*.json", "data/generated_haiku/copies.jsonl", "data/specs*.jsonl", "data/eleves/*.json", "data/eleves/*.gz", "data/copies_eleves/eleves_*.json", "config/*.json", "prompts/*.txt", "scripts/*.py"):
+    for pattern in ("data/exercices/*.json", "data/copies_claude/*.json", "data/generated_haiku/copies.jsonl", "data/specs*.jsonl", "data/eleves/*.json", "data/eleves/*.gz", "data/copies_eleves/eleves_*.json", "data/final/test_eval.jsonl", "config/*.json", "prompts/*.txt", "scripts/*.py"):
         files += sorted(ROOT.glob(pattern))
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for f in files:
